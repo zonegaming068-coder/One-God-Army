@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad042875713346c490d0f11780ad71e, type: 3}
+  m_Name: hades_undead_dragon
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.HeroDefinition
+  id: hades_undead_dragon
+  displayName: Undead Dragon
+  god: 1
+  rarity: 4
+  role: 2
+  description: Death could not keep it from the sky.
+  manaCost: 8
+  summonCooldown: 4.3
+  health: 2050
+  damage: 78
+  attackSpeed: 0.8
+  range: 3.6
+  moveSpeed: 1.4
+  critChance: 0.13
+  attackStyle: 1
+  projectile: 1
+  targeting: 0
+  element: 2
+  unitsPerSummon: 1
+  ability: 3
+  abilityName: Plague Breath
+  abilityDescription: Toxic breath explodes and poisons the area.
+  abilityValue1: 1.7
+  abilityValue2: 0.75
+  abilityEveryNAttacks: 0
+  abilityChance: 1
+  secondary: 7
+  secondaryValue1: 0.4
+  secondaryValue2: 4
+  visual:
+    body: 7
+    weapon: 0
+    primary: {r: 0.22745098, g: 0.20784314, b: 0.3137255, a: 1}
+    secondary: {r: 0.38431373, g: 0.9607843, b: 0.70980394, a: 1}
+    skin: {r: 0.9647059, g: 0.8117647, b: 0.6627451, a: 1}
+    glow: {r: 0.9843137, g: 0.7490196, b: 0.14117648, a: 1}
+    size: 1.6
+    flying: 1
+    horns: 0
+    crown: 1
+    cape: 1
+    wings: 0
+    overrideSprite: {fileID: 0}

@@ -1,0 +1,177 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23d9b60b5242e402ea0cbfed95625057, type: 3}
+  m_Name: 06_World_6_Realm_of_Titans
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.WorldDefinition
+  index: 6
+  displayName: Realm of Titans
+  description: Kronos stirs in his prison beyond time.
+  stageCount: 10
+  difficulty: 7
+  skyTop: {r: 0.29803923, g: 0.11372549, b: 0.58431375, a: 1}
+  skyBottom: {r: 0.9411765, g: 0.67058825, b: 0.9882353, a: 1}
+  groundA: {r: 0.41960785, g: 0.12941177, b: 0.65882355, a: 1}
+  groundB: {r: 0.23137255, g: 0.02745098, b: 0.39215687, a: 1}
+  accent: {r: 0.9607843, g: 0.61960787, b: 0.043137256, a: 1}
+  fog: {r: 0.9137255, g: 0.8352941, b: 1, a: 1}
+  environmentEffect: Stars
+  enemies:
+  - id: titan_spawn
+    displayName: Titan Spawn
+    archetype: 0
+    health: 420
+    damage: 30
+    attackSpeed: 0.9
+    range: 0.9
+    moveSpeed: 1
+    attackStyle: 0
+    projectile: 0
+    unlockStage: 0
+    visual:
+      body: 14
+      weapon: 9
+      primary: {r: 0.41960785, g: 0.12941177, b: 0.65882355, a: 1}
+      secondary: {r: 0.9607843, g: 0.61960787, b: 0.043137256, a: 1}
+      skin: {r: 1, g: 0.85, b: 0.7, a: 1}
+      glow: {r: 1, g: 0.3529412, b: 0.3529412, a: 1}
+      size: 1.1
+      flying: 0
+      horns: 0
+      crown: 0
+      cape: 0
+      wings: 0
+      overrideSprite: {fileID: 0}
+  - id: chrono_wisp
+    displayName: Chrono Wisp
+    archetype: 3
+    health: 260
+    damage: 24
+    attackSpeed: 1.2
+    range: 0.8
+    moveSpeed: 2
+    attackStyle: 0
+    projectile: 0
+    unlockStage: 0
+    visual:
+      body: 9
+      weapon: 11
+      primary: {r: 0.654902, g: 0.54509807, b: 0.98039216, a: 1}
+      secondary: {r: 0.99215686, g: 0.9019608, b: 0.5411765, a: 1}
+      skin: {r: 1, g: 0.85, b: 0.7, a: 1}
+      glow: {r: 1, g: 0.3529412, b: 0.3529412, a: 1}
+      size: 0.85
+      flying: 1
+      horns: 0
+      crown: 0
+      cape: 0
+      wings: 0
+      overrideSprite: {fileID: 0}
+  - id: star_archer
+    displayName: Star Archer
+    archetype: 2
+    health: 290
+    damage: 32
+    attackSpeed: 0.75
+    range: 3.8
+    moveSpeed: 1
+    attackStyle: 1
+    projectile: 2
+    unlockStage: 0
+    visual:
+      body: 1
+      weapon: 2
+      primary: {r: 0.19215687, g: 0.18039216, b: 0.5058824, a: 1}
+      secondary: {r: 0.99215686, g: 0.9019608, b: 0.5411765, a: 1}
+      skin: {r: 1, g: 0.85, b: 0.7, a: 1}
+      glow: {r: 1, g: 0.3529412, b: 0.3529412, a: 1}
+      size: 1
+      flying: 0
+      horns: 0
+      crown: 0
+      cape: 0
+      wings: 0
+      overrideSprite: {fileID: 0}
+  - id: hekatoncheir
+    displayName: Hekatoncheir
+    archetype: 1
+    health: 1600
+    damage: 52
+    attackSpeed: 0.5
+    range: 1.2
+    moveSpeed: 0.6
+    attackStyle: 0
+    projectile: 0
+    unlockStage: 0
+    visual:
+      body: 8
+      weapon: 7
+      primary: {r: 0.4862745, g: 0.22745098, b: 0.92941177, a: 1}
+      secondary: {r: 0.9882353, g: 0.827451, b: 0.3019608, a: 1}
+      skin: {r: 1, g: 0.85, b: 0.7, a: 1}
+      glow: {r: 1, g: 0.3529412, b: 0.3529412, a: 1}
+      size: 1.65
+      flying: 0
+      horns: 1
+      crown: 0
+      cape: 0
+      wings: 0
+      overrideSprite: {fileID: 0}
+  - id: time_priest
+    displayName: Time Priest
+    archetype: 5
+    health: 300
+    damage: 22
+    attackSpeed: 0.8
+    range: 3.2
+    moveSpeed: 0.9
+    attackStyle: 1
+    projectile: 1
+    unlockStage: 0
+    visual:
+      body: 2
+      weapon: 3
+      primary: {r: 0.2627451, g: 0.21960784, b: 0.7921569, a: 1}
+      secondary: {r: 0.9607843, g: 0.61960787, b: 0.043137256, a: 1}
+      skin: {r: 1, g: 0.85, b: 0.7, a: 1}
+      glow: {r: 1, g: 0.3529412, b: 0.3529412, a: 1}
+      size: 1
+      flying: 0
+      horns: 0
+      crown: 0
+      cape: 0
+      wings: 0
+      overrideSprite: {fileID: 0}
+  boss:
+    displayName: Kronos
+    health: 34000
+    damage: 150
+    attackSpeed: 0.6
+    range: 2
+    moveSpeed: 0.55
+    mechanics: 06000000010000000400000003000000i
+    visual:
+      body: 13
+      weapon: 6
+      primary: {r: 0.29803923, g: 0.11372549, b: 0.58431375, a: 1}
+      secondary: {r: 0.9607843, g: 0.61960787, b: 0.043137256, a: 1}
+      skin: {r: 1, g: 0.85, b: 0.7, a: 1}
+      glow: {r: 1, g: 0.23137255, b: 0.23137255, a: 1}
+      size: 2.7
+      flying: 0
+      horns: 1
+      crown: 1
+      cape: 0
+      wings: 0
+      overrideSprite: {fileID: 0}
+  completionGold: 5800
+  completionCrystals: 340
+  completionShards: 46

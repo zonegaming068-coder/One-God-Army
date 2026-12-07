@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad042875713346c490d0f11780ad71e, type: 3}
+  m_Name: poseidon_trident_guardian
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.HeroDefinition
+  id: poseidon_trident_guardian
+  displayName: Trident Guardian
+  god: 2
+  rarity: 2
+  role: 4
+  description: Keeper of the sacred trident vault.
+  manaCost: 5
+  summonCooldown: 3.25
+  health: 900
+  damage: 40
+  attackSpeed: 0.9
+  range: 1.4
+  moveSpeed: 1.3
+  critChance: 0.09
+  attackStyle: 0
+  projectile: 6
+  targeting: 0
+  element: 3
+  unitsPerSummon: 1
+  ability: 18
+  abilityName: War Conch
+  abilityDescription: Nearby allies attack 25% faster.
+  abilityValue1: 0.25
+  abilityValue2: 2.6
+  abilityEveryNAttacks: 0
+  abilityChance: 1
+  secondary: 12
+  secondaryValue1: 0.5
+  secondaryValue2: 0
+  visual:
+    body: 0
+    weapon: 5
+    primary: {r: 0.043137256, g: 0.23137255, b: 0.4, a: 1}
+    secondary: {r: 0.9607843, g: 0.76862746, b: 0.31764707, a: 1}
+    skin: {r: 0.9647059, g: 0.8117647, b: 0.6627451, a: 1}
+    glow: {r: 0.65882355, g: 0.33333334, b: 0.96862745, a: 1}
+    size: 1.1
+    flying: 0
+    horns: 0
+    crown: 0
+    cape: 1
+    wings: 0
+    overrideSprite: {fileID: 0}

@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad042875713346c490d0f11780ad71e, type: 3}
+  m_Name: poseidon_leviathan
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.HeroDefinition
+  id: poseidon_leviathan
+  displayName: Leviathan
+  god: 2
+  rarity: 3
+  role: 0
+  description: The sea itself, given teeth.
+  manaCost: 7
+  summonCooldown: 3.95
+  health: 2800
+  damage: 85
+  attackSpeed: 0.55
+  range: 1.4
+  moveSpeed: 0.9
+  critChance: 0.11
+  attackStyle: 0
+  projectile: 4
+  targeting: 0
+  element: 3
+  unitsPerSummon: 1
+  ability: 2
+  abilityName: Tidal Crush
+  abilityDescription: Crushes every enemy around its target.
+  abilityValue1: 2
+  abilityValue2: 0.9
+  abilityEveryNAttacks: 0
+  abilityChance: 1
+  secondary: 12
+  secondaryValue1: 1.2
+  secondaryValue2: 0
+  visual:
+    body: 6
+    weapon: 0
+    primary: {r: 0.043137256, g: 0.23137255, b: 0.4, a: 1}
+    secondary: {r: 0.40392157, g: 0.9098039, b: 0.9764706, a: 1}
+    skin: {r: 0.9647059, g: 0.8117647, b: 0.6627451, a: 1}
+    glow: {r: 0.9372549, g: 0.26666668, b: 0.26666668, a: 1}
+    size: 1.75
+    flying: 0
+    horns: 0
+    crown: 0
+    cape: 1
+    wings: 0
+    overrideSprite: {fileID: 0}

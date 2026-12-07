@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad042875713346c490d0f11780ad71e, type: 3}
+  m_Name: anubis_pharaoh_eternal
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.HeroDefinition
+  id: anubis_pharaoh_eternal
+  displayName: Pharaoh Eternal
+  god: 5
+  rarity: 4
+  role: 7
+  description: 
+  manaCost: 7
+  summonCooldown: 3.95
+  health: 1104
+  damage: 147.2
+  attackSpeed: 0.9
+  range: 3.8
+  moveSpeed: 1.4
+  critChance: 0.13
+  attackStyle: 1
+  projectile: 1
+  targeting: 0
+  element: 0
+  unitsPerSummon: 1
+  ability: 0
+  abilityName: Coming soon
+  abilityDescription: Ability will be revealed when this god is released.
+  abilityValue1: 0
+  abilityValue2: 0
+  abilityEveryNAttacks: 0
+  abilityChance: 1
+  secondary: 0
+  secondaryValue1: 0
+  secondaryValue2: 0
+  visual:
+    body: 13
+    weapon: 3
+    primary: {r: 0.7921569, g: 0.5411765, b: 0.015686275, a: 1}
+    secondary: {r: 0.11764706, g: 0.22745098, b: 0.5411765, a: 1}
+    skin: {r: 0.9647059, g: 0.8117647, b: 0.6627451, a: 1}
+    glow: {r: 0.9843137, g: 0.7490196, b: 0.14117648, a: 1}
+    size: 1.48
+    flying: 0
+    horns: 0
+    crown: 1
+    cape: 1
+    wings: 0
+    overrideSprite: {fileID: 0}

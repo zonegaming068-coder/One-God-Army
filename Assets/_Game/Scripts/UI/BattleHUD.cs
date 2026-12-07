@@ -1,0 +1,671 @@
+using System.Collections.Generic;
+using System.Linq;
+using TMPro;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
+
+namespace OneGodArmy
+{
+    /// <summary>The in-battle interface: cards, mana, god abilities, waves, boss bar, blessings, pause and results.</summary>
+    public class BattleHUD : MonoBehaviour
+    {
+        BattleManager bm;
+        Canvas canvas;
+        RectTransform root, safe;
+        readonly List<CardView> cards = new List<CardView>();
+        ProgressBar manaBar;
+        TextMeshProUGUI manaText, waveText, killsText, mergeHint;
+        Image[] manaPips;
+        Button activeBtn, ultBtn, speedBtn;
+        Image activeFill, ultFill, ultGlow, activeGlow;
+        TextMeshProUGUI activeCdText;
+        RectTransform bossPanel;
+        ProgressBar bossBar;
+        TextMeshProUGUI bossName;
+        RectTransform blessingRow;
+        int blessingCountShown = -1;
+        RectTransform overlay;
+
+        public static BattleHUD Create(BattleManager bm)
+        {
+            var c = UI.CreateCanvas("BattleHUD", 10);
+            var hud = c.gameObject.AddComponent<BattleHUD>();
+            hud.canvas = c;
+            hud.bm = bm;
+            hud.Build();
+            return hud;
+        }
+
+        void Build()
+        {
+            root = (RectTransform)canvas.transform;
+            // Field input catcher (behind everything)
+            var catcher = UI.Img(root, null, new Color(0, 0, 0, 0), "fieldInput", true);
+            catcher.rectTransform.Stretch();
+            var fi = catcher.gameObject.AddComponent<FieldInput>();
+            fi.bm = bm;
+            fi.hud = this;
+
+            safe = UI.Rect(root, "safe");
+            safe.Stretch();
+            safe.gameObject.AddComponent<SafeArea>();
+
+            BuildTop();
+            BuildBottom();
+
+            mergeHint = UI.Text(safe, "Drag a hero onto its twin to MERGE!", 36, new Color(1f, 0.92f, 0.6f), false);
+            mergeHint.rectTransform.HBand(0, 680, 60);
+            UIAnimator.On(mergeHint).pulse = 0.05f;
+            mergeHint.gameObject.SetActive(false);
+
+            Toaster.Init(root);
+            bm.WaveStarted += _ => { };
+            bm.Banner += ShowBanner;
+            bm.BlessingOffered += ShowBlessings;
+            bm.BossSpawned += ShowBoss;
+            bm.Ended += ShowResult;
+        }
+
+        void OnDestroy()
+        {
+            if (bm == null) return;
+            bm.Banner -= ShowBanner;
+            bm.BlessingOffered -= ShowBlessings;
+            bm.BossSpawned -= ShowBoss;
+            bm.Ended -= ShowResult;
+        }
+
+        // ------------------------------------------------------------ top
+
+        void BuildTop()
+        {
+            var top = UI.Rect(safe, "top");
+            top.HBand(1, -20, 150, 20, 20, 1f);
+
+            var wavePanel = UI.Panel(top, new Color(0.08f, 0.1f, 0.22f, 0.85f), "wave");
+            wavePanel.rectTransform.Place(new Vector2(0, 0.5f), new Vector2(0, 0), new Vector2(330, 120), new Vector2(0, 0.5f));
+            waveText = UI.Text(wavePanel.transform, "WAVE 1", 48, Color.white, true);
+            waveText.rectTransform.Stretch(10, 8, 10, 40);
+            killsText = UI.Text(wavePanel.transform, "", 30, Palette.TextDim, false);
+            killsText.rectTransform.Stretch(10, 70, 10, 6);
+
+            var title = UI.Text(top, bm.setup.Title.ToUpperInvariant(), 40, Palette.Gold, true);
+            title.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(0, 20), new Vector2(380, 60));
+            title.enableAutoSizing = true; title.fontSizeMin = 20; title.fontSizeMax = 40;
+
+            var pause = UI.Button(top, "II", Palette.ButtonBlue, ShowPause, 120, 120, 54);
+            pause.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), Vector2.zero, new Vector2(120, 120), new Vector2(1, 0.5f));
+            speedBtn = UI.Button(top, bm.Speed + "x", Palette.ButtonOrange, ToggleSpeed, 120, 120, 50);
+            speedBtn.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-140, 0), new Vector2(120, 120), new Vector2(1, 0.5f));
+
+            // boss bar
+            bossPanel = UI.Rect(safe, "boss");
+            bossPanel.HBand(1, -185, 110, 60, 60, 1f);
+            var bp = UI.Panel(bossPanel, new Color(0.2f, 0.04f, 0.06f, 0.9f), "bossBack");
+            bp.rectTransform.Stretch();
+            bossName = UI.Text(bossPanel, "", 40, new Color(1f, 0.8f, 0.6f), true);
+            bossName.rectTransform.HBand(1, -8, 50, 20, 20, 1f);
+            bossBar = UI.Bar(bossPanel, new Color(0.9f, 0.15f, 0.15f), 800, 40);
+            bossBar.GetComponent<RectTransform>().HBand(0, 14, 40, 24, 24, 0f);
+            bossPanel.gameObject.SetActive(false);
+
+            blessingRow = UI.Rect(safe, "blessings");
+            blessingRow.HBand(1, -300, 70, 30, 30, 1f);
+            var hl = blessingRow.gameObject.AddComponent<HorizontalLayoutGroup>();
+            hl.spacing = 8; hl.childAlignment = TextAnchor.MiddleLeft; hl.childControlWidth = false; hl.childControlHeight = false; hl.childForceExpandWidth = false;
+        }
+
+        // ------------------------------------------------------------ bottom
+
+        void BuildBottom()
+        {
+            var bottom = UI.Rect(safe, "bottom");
+            bottom.HBand(0, 0, 470, 0, 0, 0f);
+            var back = UI.Img(bottom, SpriteFactory.Gradient(new Color(0.05f, 0.05f, 0.12f, 0.0f), new Color(0.03f, 0.03f, 0.08f, 0.96f)), Color.white, "fade");
+            back.rectTransform.Stretch(-40, -120, -40, -200);
+            var panel = UI.Panel(bottom, new Color(0.07f, 0.08f, 0.18f, 0.92f), "panel", true, 36);
+            panel.rectTransform.Stretch(14, 120, 14, 10);
+
+            // Cards
+            int n = bm.setup.deck.Count;
+            float cw = 160, ch = 222, gap = 10;
+            float totalW = n * cw + (n - 1) * gap;
+            for (int i = 0; i < n; i++)
+            {
+                var cv = CardView.Create(panel.transform, bm.setup.deck[i], cw, ch, false, true);
+                cv.Rt.Place(new Vector2(0.5f, 0), new Vector2(-totalW / 2 + cw / 2 + i * (cw + gap), 22 + ch / 2), new Vector2(cw, ch));
+                cv.levelText.text = "LV " + bm.HeroLevel(cv.hero);
+                var slot = cv.gameObject.AddComponent<CardSlot>();
+                slot.Init(this, bm, i, cv);
+                cards.Add(cv);
+            }
+
+            // Mana bar
+            var manaBack = UI.Img(panel.transform, SpriteFactory.UIRound(22, 0), new Color(0.02f, 0.02f, 0.06f, 0.9f), "manaBack");
+            manaBack.rectTransform.HBand(1, -14, 56, 110, 30, 1f);
+            manaPips = new Image[bm.Cfg.maxMana];
+            var pipRoot = UI.Rect(manaBack.transform, "pips");
+            pipRoot.Stretch(8, 8, 8, 8);
+            var hl = pipRoot.gameObject.AddComponent<HorizontalLayoutGroup>();
+            hl.spacing = 5; hl.childForceExpandWidth = true; hl.childControlWidth = true; hl.childControlHeight = true;
+            for (int i = 0; i < manaPips.Length; i++)
+            {
+                var pipBack = UI.Img(pipRoot, SpriteFactory.UIRound(12, 0), new Color(0.2f, 0.1f, 0.3f), "pip" + i);
+                var pip = UI.Img(pipBack.transform, SpriteFactory.UIRound(12, 1), new Color(0.82f, 0.4f, 1f), "fill");
+                pip.rectTransform.Stretch();
+                pip.type = Image.Type.Filled;
+                pip.fillMethod = Image.FillMethod.Horizontal;
+                pip.sprite = SpriteFactory.Flat(SpriteFactory.Shape.Box);
+                manaPips[i] = pip;
+            }
+            var gem = UI.Img(panel.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Diamond), new Color(0.75f, 0.35f, 1f), "manaGem");
+            gem.rectTransform.Place(new Vector2(0, 1), new Vector2(66, -42), new Vector2(90, 104));
+            var gemGlow = UI.Img(gem.transform, SpriteFactory.Glow, new Color(0.8f, 0.4f, 1f, 0.6f), "glow");
+            gemGlow.rectTransform.Stretch(-40, -40, -40, -40);
+            gemGlow.transform.SetAsFirstSibling();
+            manaText = UI.Text(gem.transform, "5", 54, Color.white, true);
+            manaText.rectTransform.Stretch();
+
+            // God abilities
+            var god = bm.godDef;
+            activeBtn = AbilityButton(bottom, god.active.name, god.themeColor, new Vector2(0, 1), new Vector2(110, 60), () => bm.CastActive(), out activeFill, out activeGlow, out activeCdText);
+            ultBtn = AbilityButton(bottom, god.ultimate.name, god.accentColor, new Vector2(1, 1), new Vector2(-110, 60), () => bm.CastUltimate(), out ultFill, out ultGlow, out _);
+        }
+
+        Button AbilityButton(Transform parent, string label, Color color, Vector2 anchor, Vector2 pos, System.Action onClick, out Image fill, out Image glow, out TextMeshProUGUI cdText)
+        {
+            var holder = UI.Rect(parent, "ability_" + label);
+            holder.Place(anchor, pos, new Vector2(170, 170));
+            glow = UI.Img(holder, SpriteFactory.Glow, color.WithAlpha(0.9f), "glow");
+            glow.rectTransform.Stretch(-60, -60, -60, -60);
+            var ring = UI.Img(holder, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), Palette.Gold, "ring", true);
+            ring.rectTransform.Stretch();
+            var btn = ring.gameObject.AddComponent<Button>();
+            btn.transition = Selectable.Transition.None;
+            ring.gameObject.AddComponent<ButtonFx>();
+            btn.onClick.AddListener(() => onClick());
+            var inner = UI.Img(holder, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), color, "inner");
+            inner.rectTransform.Stretch(12, 12, 12, 12);
+            var icon = UI.Img(inner.transform, SpriteFactory.Shaded(bm.godDef.id == GodId.Hades ? SpriteFactory.Shape.Crescent : bm.godDef.id == GodId.Poseidon ? SpriteFactory.Shape.Teardrop : SpriteFactory.Shape.Star, 0.05f), Color.white, "icon");
+            icon.rectTransform.Stretch(30, 30, 30, 30);
+            fill = UI.Img(holder, SpriteFactory.Circle, new Color(0, 0, 0, 0.65f), "cooldown");
+            fill.rectTransform.Stretch(12, 12, 12, 12);
+            fill.type = Image.Type.Filled;
+            fill.fillMethod = Image.FillMethod.Radial360;
+            fill.fillOrigin = (int)Image.Origin360.Top;
+            fill.fillClockwise = false;
+            cdText = UI.Text(holder, "", 52, Color.white, true);
+            cdText.rectTransform.Stretch();
+            var lbl = UI.Text(holder, label.ToUpperInvariant(), 26, Color.white, true);
+            lbl.rectTransform.Place(new Vector2(0.5f, 0), new Vector2(0, -16), new Vector2(240, 40));
+            lbl.enableAutoSizing = true; lbl.fontSizeMin = 14; lbl.fontSizeMax = 26;
+            return btn;
+        }
+
+        void ToggleSpeed()
+        {
+            bm.SetSpeed(bm.Speed == 1 ? 2 : 1);
+            speedBtn.SetLabel(bm.Speed + "x");
+        }
+
+        // ------------------------------------------------------------ update
+
+        void Update()
+        {
+            if (bm == null) return;
+            float mana = bm.mana;
+            manaText.text = Mathf.FloorToInt(mana).ToString();
+            for (int i = 0; i < manaPips.Length; i++) manaPips[i].fillAmount = Mathf.Clamp01(mana - i);
+
+            for (int i = 0; i < cards.Count; i++)
+            {
+                var cv = cards[i];
+                var h = bm.setup.deck[i];
+                bool afford = bm.mana >= h.manaCost;
+                float cd = bm.cardCooldowns[i];
+                cv.cooldownOverlay.fillAmount = cd > 0 ? Mathf.Clamp01(cd / h.summonCooldown) : (afford ? 0 : 1f - Mathf.Clamp01(bm.mana / h.manaCost));
+                cv.costText.color = afford ? Color.white : new Color(1f, 0.6f, 0.6f);
+                var slot = cv.GetComponent<CardSlot>();
+                float lift = bm.CanSummon(i) && !slot.dragging ? 10f : 0f;
+                var p = cv.Rt.anchoredPosition;
+                p.y = Mathf.Lerp(p.y, 22 + 111 + lift, Time.unscaledDeltaTime * 12f);
+                cv.Rt.anchoredPosition = p;
+            }
+
+            bool activeReady = bm.ActiveReady;
+            activeFill.fillAmount = bm.activeCooldown > 0 ? bm.activeCooldown / Mathf.Max(0.01f, bm.activeCooldownMax) : 0f;
+            activeCdText.text = bm.activeCooldown > 0 ? Mathf.CeilToInt(bm.activeCooldown).ToString() : "";
+            activeGlow.enabled = activeReady;
+            activeGlow.transform.localScale = Vector3.one * (1f + Mathf.Sin(Time.unscaledTime * 5f) * 0.08f);
+            ultFill.fillAmount = 1f - bm.ultCharge;
+            ultGlow.enabled = bm.UltimateReady;
+            ultGlow.transform.localScale = Vector3.one * (1.1f + Mathf.Sin(Time.unscaledTime * 6f) * 0.12f);
+
+            waveText.text = bm.setup.endless ? $"WAVE {bm.wave + 1}" : $"WAVE {bm.wave + 1}/{bm.setup.waveCount}";
+            killsText.text = $"Defeated {bm.kills}";
+
+            if (bm.currentBoss != null && bm.currentBoss.Alive)
+            {
+                bossPanel.gameObject.SetActive(true);
+                bossBar.Set(bm.currentBoss.HpFraction, $"{UI.Format(Mathf.CeilToInt(bm.currentBoss.hp))}");
+            }
+            else bossPanel.gameObject.SetActive(false);
+
+            bool canMerge = bm.state == BattleManager.State.Fighting && bm.MergeablePairs().Any();
+            mergeHint.gameObject.SetActive(canMerge && Profile.Data.stats.merges < 5);
+
+            if (bm.blessings.Count != blessingCountShown) RefreshBlessingRow();
+        }
+
+        void RefreshBlessingRow()
+        {
+            blessingCountShown = bm.blessings.Count;
+            blessingRow.Clear();
+            foreach (var kv in bm.blessings.All)
+            {
+                var b = kv.Key;
+                var chip = UI.Img(blessingRow, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), Palette.Of(b.rarity), "chip");
+                chip.rectTransform.sizeDelta = new Vector2(64, 64);
+                var g = UI.Img(chip.transform, SpriteFactory.Shaded(UI.GlyphShape(b.glyph), 0.12f), Color.white, "glyph");
+                g.rectTransform.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(34, 34));
+                if (kv.Value > 1)
+                {
+                    var n = UI.Text(chip.transform, "x" + kv.Value, 24, Palette.Gold, true, TextAlignmentOptions.BottomRight);
+                    n.rectTransform.Stretch(0, 0, -6, -6);
+                }
+            }
+        }
+
+        // ------------------------------------------------------------ banners & overlays
+
+        public void ShowBanner(string text, Color color)
+        {
+            var b = UI.Rect(safe, "banner");
+            b.HBand(0.62f, 0, 200);
+            var back = UI.Img(b, SpriteFactory.Gradient(new Color(0, 0, 0, 0), new Color(0, 0, 0, 0)), Color.white, "back");
+            var band = UI.Img(b, SpriteFactory.UIRound(40, 0), new Color(0.02f, 0.02f, 0.08f, 0.65f), "band");
+            band.rectTransform.Stretch(60, 30, 60, 30);
+            var t = UI.Text(b, text, 96, Color.white, true);
+            t.rectTransform.Stretch(40, 0, 40, 0);
+            t.Gradient(Color.Lerp(color, Color.white, 0.6f), color);
+            t.enableAutoSizing = true; t.fontSizeMin = 40; t.fontSizeMax = 96;
+            t.textWrappingMode = TextWrappingModes.NoWrap;
+            var g = b.Group();
+            g.blocksRaycasts = false;
+            UI.TweenScale(b, new Vector3(1.6f, 0.2f, 1), Vector3.one, 0.35f, Ease.OutBack);
+            UI.TweenAlpha(g, 1, 0, 0.35f, 1.3f, () => { if (b) Destroy(b.gameObject); });
+        }
+
+        void ShowBoss(Unit boss)
+        {
+            bossName.text = boss.displayName.ToUpperInvariant();
+            bossPanel.gameObject.SetActive(true);
+            UI.TweenScale(bossPanel, Vector3.one * 0.5f, Vector3.one, 0.4f, Ease.OutBack);
+        }
+
+        RectTransform Overlay(string name, float dim = 0.75f)
+        {
+            if (overlay != null) Destroy(overlay.gameObject);
+            overlay = UI.Rect(root, name);
+            overlay.Stretch();
+            var d = UI.Img(overlay, SpriteFactory.Solid, new Color(0.02f, 0.02f, 0.06f, dim), "dim", true);
+            d.rectTransform.Stretch(-50, -50, -50, -50);
+            var inner = UI.Rect(overlay, "safe");
+            inner.Stretch();
+            inner.gameObject.AddComponent<SafeArea>();
+            overlay.Group().alpha = 0;
+            UI.TweenAlpha(overlay.Group(), 0, 1, 0.2f);
+            return inner;
+        }
+
+        void CloseOverlay()
+        {
+            if (overlay == null) return;
+            var o = overlay;
+            overlay = null;
+            UI.TweenAlpha(o.Group(), 1, 0, 0.15f, 0, () => { if (o) Destroy(o.gameObject); });
+        }
+
+        void ShowBlessings(List<BlessingDefinition> offers)
+        {
+            var o = Overlay("blessings");
+            var title = UI.Text(o, "CHOOSE A DIVINE BLESSING", 76, Palette.Gold, true);
+            title.rectTransform.HBand(0.82f, 0, 120, 40, 40);
+            title.Gradient(new Color(1f, 0.97f, 0.8f), Palette.Gold);
+            UI.PopIn(title.transform);
+            var sub = UI.Text(o, $"Wave {bm.wave + 1} cleared!", 44, Color.white, false);
+            sub.rectTransform.HBand(0.82f, -90, 60);
+
+            float w = 320, h = 560, gap = 24;
+            float total = offers.Count * w + (offers.Count - 1) * gap;
+            for (int i = 0; i < offers.Count; i++)
+            {
+                var b = offers[i];
+                var rc = Palette.Of(b.rarity);
+                var card = UI.Img(o, SpriteFactory.UIRound(32, 1), rc, "blessing", true);
+                card.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(-total / 2 + w / 2 + i * (w + gap), 0), new Vector2(w, h));
+                var inner = UI.Img(card.transform, SpriteFactory.UIRound(26, 2), Color.Lerp(Palette.PanelDark, rc, 0.3f), "inner");
+                inner.rectTransform.Stretch(12, 12, 12, 12);
+                var glow = UI.Img(inner.transform, SpriteFactory.Glow, rc.WithAlpha(0.7f), "glow");
+                glow.rectTransform.Place(new Vector2(0.5f, 0.72f), Vector2.zero, new Vector2(300, 300));
+                UIAnimator.On(glow).pulse = 0.08f;
+                var orb = UI.Img(inner.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), rc.Lerp(Color.white, 0.2f), "orb");
+                orb.rectTransform.Place(new Vector2(0.5f, 0.72f), Vector2.zero, new Vector2(150, 150));
+                var glyph = UI.Img(orb.transform, SpriteFactory.Shaded(UI.GlyphShape(b.glyph), 0.1f), Color.white, "glyph");
+                glyph.rectTransform.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(84, 84));
+                UIAnimator.On(glyph).spin = UI.GlyphShape(b.glyph) == SpriteFactory.Shape.Star ? 25 : 0;
+                var name = UI.Text(inner.transform, b.displayName.ToUpperInvariant(), 44, Color.white, true);
+                name.rectTransform.HBand(0.45f, 0, 110, 14, 14);
+                name.enableAutoSizing = true; name.fontSizeMin = 24; name.fontSizeMax = 44;
+                var desc = UI.Text(inner.transform, b.FormatDescription(), 32, Palette.TextLight, false);
+                desc.rectTransform.HBand(0.22f, 0, 160, 20, 20);
+                desc.enableAutoSizing = true; desc.fontSizeMin = 18; desc.fontSizeMax = 32;
+                var tag = UI.Text(inner.transform, Palette.Name(b.rarity) + (b.hasGodRestriction ? "  •  " + b.exclusiveGod.ToString().ToUpper() : ""), 26, rc.Lerp(Color.white, 0.3f), false);
+                tag.rectTransform.HBand(0, 30, 40);
+                int stacks = bm.blessings.Stacks(b);
+                if (stacks > 0)
+                {
+                    var st = UI.Text(inner.transform, $"Owned {stacks}/{b.maxStacks}", 26, Palette.Gold, false);
+                    st.rectTransform.HBand(1, -30, 40);
+                }
+                var btn = card.gameObject.AddComponent<Button>();
+                btn.transition = Selectable.Transition.None;
+                card.gameObject.AddComponent<ButtonFx>();
+                var chosen = b;
+                btn.onClick.AddListener(() =>
+                {
+                    Sfx.Play("blessing");
+                    CloseOverlay();
+                    bm.ChooseBlessing(chosen);
+                });
+                card.transform.localScale = Vector3.zero;
+                UI.TweenScale(card.transform, Vector3.zero, Vector3.one, 0.4f, Ease.OutBack, 0.15f + i * 0.12f);
+            }
+        }
+
+        void ShowPause()
+        {
+            if (bm.state == BattleManager.State.Victory || bm.state == BattleManager.State.Defeat) return;
+            bm.SetPaused(true);
+            var o = Overlay("pause");
+            var panel = UI.Panel(o, Palette.PanelMid, "panel");
+            panel.rectTransform.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(760, 900));
+            var t = UI.Text(panel.transform, "PAUSED", 90, Palette.Gold, true);
+            t.rectTransform.HBand(1, -90, 120);
+            var resume = UI.Button(panel.transform, "RESUME", Palette.ButtonGreen, () => { CloseOverlay(); bm.SetPaused(false); }, 520, 140, 64);
+            resume.GetComponent<RectTransform>().Place(new Vector2(0.5f, 1), new Vector2(0, -280), new Vector2(520, 140));
+            var dmg = UI.Button(panel.transform, "DAMAGE NUMBERS: " + (Fx.DamageNumbers ? "ON" : "OFF"), Palette.ButtonBlue, null, 520, 110, 40);
+            dmg.GetComponent<RectTransform>().Place(new Vector2(0.5f, 1), new Vector2(0, -430), new Vector2(520, 110));
+            dmg.onClick.AddListener(() =>
+            {
+                Fx.DamageNumbers = !Fx.DamageNumbers;
+                Profile.Data.settings.showDamageNumbers = Fx.DamageNumbers;
+                dmg.SetLabel("DAMAGE NUMBERS: " + (Fx.DamageNumbers ? "ON" : "OFF"));
+            });
+            var fx = UI.Button(panel.transform, "EFFECTS: " + (Fx.HighQuality ? "HIGH" : "LOW"), Palette.ButtonBlue, null, 520, 110, 40);
+            fx.GetComponent<RectTransform>().Place(new Vector2(0.5f, 1), new Vector2(0, -560), new Vector2(520, 110));
+            fx.onClick.AddListener(() =>
+            {
+                Fx.HighQuality = !Fx.HighQuality;
+                Profile.Data.settings.highQualityFx = Fx.HighQuality;
+                fx.SetLabel("EFFECTS: " + (Fx.HighQuality ? "HIGH" : "LOW"));
+            });
+            var quit = UI.Button(panel.transform, "SURRENDER", Palette.ButtonRed, () => { CloseOverlay(); bm.Forfeit(); }, 520, 120, 52);
+            quit.GetComponent<RectTransform>().Place(new Vector2(0.5f, 1), new Vector2(0, -730), new Vector2(520, 120));
+            UI.PopIn(panel.transform);
+        }
+
+        // ------------------------------------------------------------ results
+
+        void ShowResult(BattleResult r)
+        {
+            StartCoroutine(ResultRoutine(r));
+        }
+
+        System.Collections.IEnumerator ResultRoutine(BattleResult r)
+        {
+            yield return new WaitForSecondsRealtime(r.victory ? 1.2f : 1.4f);
+            var o = Overlay("result", 0.82f);
+            var color = r.victory ? Palette.Gold : new Color(0.75f, 0.75f, 0.85f);
+
+            var rays = UI.Sunburst(o, (r.victory ? Palette.Gold : Palette.ButtonGray).WithAlpha(r.victory ? 0.1f : 0.05f), 1500, 14);
+            rays.Place(new Vector2(0.5f, 0.71f), Vector2.zero, new Vector2(1500, 1500));
+            UIAnimator.On(rays).spin = 10f;
+            var halo = UI.Img(o, SpriteFactory.Glow, color.WithAlpha(r.victory ? 0.45f : 0.2f), "halo");
+            halo.rectTransform.Place(new Vector2(0.5f, 0.68f), Vector2.zero, new Vector2(900, 900));
+            var title = UI.Text(o, r.victory ? "VICTORY!" : (bm.setup.mode == GameMode.EndlessSurvival ? "FALLEN" : "DEFEAT"), 150, Color.white, true);
+            title.rectTransform.HBand(0.8f, 0, 200);
+            title.Gradient(Color.Lerp(color, Color.white, 0.6f), color);
+            UI.TweenScale(title.transform, Vector3.one * 2.2f, Vector3.one, 0.5f, Ease.OutBack);
+
+            var god = PortraitView.Create(o, bm.godDef.visual, bm.godDef.visual.glow, true, 380);
+            god.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.64f), new Vector2(0, -60), new Vector2(380, 380));
+
+            // stars
+            if (r.stars > 0 || r.victory)
+            {
+                for (int i = 0; i < 3; i++)
+                {
+                    bool got = i < r.stars;
+                    var s = UI.Img(o, SpriteFactory.Shaded(SpriteFactory.Shape.Star), got ? Palette.Gold : new Color(0.25f, 0.25f, 0.35f), "star" + i);
+                    float x = (i - 1) * 170;
+                    s.rectTransform.Place(new Vector2(0.5f, 0.71f), new Vector2(x, i == 1 ? 30 : 0), new Vector2(i == 1 ? 170 : 140, i == 1 ? 170 : 140));
+                    s.transform.localScale = Vector3.zero;
+                    UI.TweenScale(s.transform, Vector3.zero, Vector3.one, 0.4f, Ease.OutBack, 0.4f + i * 0.25f);
+                }
+            }
+
+            var panel = UI.Panel(o, new Color(0.07f, 0.09f, 0.2f, 0.95f), "rewards");
+            panel.rectTransform.Place(new Vector2(0.5f, 0.38f), Vector2.zero, new Vector2(900, 560));
+            var head = UI.Text(panel.transform, r.victory ? "REWARDS" : "CONSOLATION REWARDS", 50, Palette.Gold, true);
+            head.rectTransform.HBand(1, -55, 70);
+            var grid = UI.Rect(panel.transform, "grid");
+            grid.Stretch(30, 110, 30, 30);
+            var gl = grid.gameObject.AddComponent<GridLayoutGroup>();
+            gl.cellSize = new Vector2(260, 120);
+            gl.spacing = new Vector2(16, 16);
+            gl.childAlignment = TextAnchor.UpperCenter;
+            gl.constraint = GridLayoutGroup.Constraint.FixedColumnCount;
+            gl.constraintCount = 3;
+            int idx = 0;
+            void Reward(Currency c, int amount)
+            {
+                if (amount == 0) return;
+                var cell = UI.Img(grid, SpriteFactory.UIRound(20, 0), new Color(0, 0, 0, 0.35f), "cell");
+                var lbl = UI.CurrencyLabel(cell.transform, c, amount, 70, out var txt);
+                lbl.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(230, 70));
+                txt.text = (amount > 0 ? "+" : "") + UI.Format(amount);
+                cell.transform.localScale = Vector3.zero;
+                UI.TweenScale(cell.transform, Vector3.zero, Vector3.one, 0.3f, Ease.OutBack, 0.8f + idx++ * 0.12f);
+            }
+            void TextReward(string s, Color c)
+            {
+                var cell = UI.Img(grid, SpriteFactory.UIRound(20, 0), new Color(0, 0, 0, 0.35f), "cell");
+                var t = UI.Text(cell.transform, s, 36, c, true);
+                t.rectTransform.Stretch(8, 8, 8, 8);
+                t.enableAutoSizing = true; t.fontSizeMin = 16; t.fontSizeMax = 36;
+                cell.transform.localScale = Vector3.zero;
+                UI.TweenScale(cell.transform, Vector3.zero, Vector3.one, 0.3f, Ease.OutBack, 0.8f + idx++ * 0.12f);
+            }
+            Reward(Currency.Gold, r.gold);
+            Reward(Currency.Crystals, r.crystals);
+            Reward(Currency.DivineShards, r.shards);
+            Reward(Currency.Essence, r.essence);
+            Reward(Currency.Trophies, r.trophies);
+            TextReward($"+{r.playerXp} XP", new Color(0.6f, 0.9f, 1f));
+            TextReward($"+{r.godXp} GOD XP", bm.godDef.accentColor);
+            if (r.chest.HasValue) TextReward(GameDatabase.Instance.Chest(r.chest.Value).displayName.ToUpper() + "!", Palette.Gold);
+            if (bm.setup.mode == GameMode.EndlessSurvival) TextReward($"WAVES {r.wavesCleared}", Color.white);
+            foreach (var h in r.newHeroes) TextReward("NEW HERO\n" + h.displayName.ToUpper(), Palette.Of(h.rarity));
+
+            var btnRow = UI.Rect(o, "buttons");
+            btnRow.HBand(0.08f, 40, 160, 40, 40);
+            var home = UI.Button(btnRow, "CONTINUE", Palette.ButtonGreen, () => App.ReturnToMenu(), 440, 150, 60);
+            bool canNext = r.victory && bm.setup.mode == GameMode.Campaign;
+            bool canRetry = !r.victory && bm.setup.mode == GameMode.Campaign;
+            if (canNext || canRetry || bm.setup.mode == GameMode.TowerOfGods || bm.setup.mode == GameMode.EndlessSurvival)
+            {
+                home.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), new Vector2(-240, 0), new Vector2(440, 150));
+                string label = canNext ? "NEXT" : "RETRY";
+                var setup = bm.setup;
+                var next = UI.Button(btnRow, label, Palette.ButtonOrange, () =>
+                {
+                    BattleSetup s = setup;
+                    if (setup.mode == GameMode.Campaign)
+                    {
+                        int world = setup.world, stage = setup.stage;
+                        if (canNext)
+                        {
+                            stage++;
+                            if (stage >= setup.World.stageCount) { stage = 0; world = Mathf.Min(world + 1, GameDatabase.Instance.worlds.Count - 1); }
+                        }
+                        s = BattleSetup.Campaign(world, stage);
+                    }
+                    else if (setup.mode == GameMode.TowerOfGods) s = BattleSetup.Tower(Profile.Data.towerFloor);
+                    else if (setup.mode == GameMode.EndlessSurvival) s = BattleSetup.Endless();
+                    App.StartBattle(s);
+                }, 440, 150, 60);
+                next.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), new Vector2(240, 0), new Vector2(440, 150));
+            }
+            else home.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(520, 150));
+        }
+
+        // ------------------------------------------------------------ helpers for card dragging
+
+        public Vector3 ScreenToWorld(Vector2 screen)
+        {
+            var cam = bm.field.cam;
+            var w = cam.ScreenToWorldPoint(new Vector3(screen.x, screen.y, 10));
+            w.z = 0;
+            return w;
+        }
+
+        public void SetDeployHighlight(bool on) => bm.field.ShowDeployZone(on);
+    }
+
+    /// <summary>Tap a card to summon at the front line, or drag it onto the battlefield to place it.</summary>
+    public class CardSlot : MonoBehaviour, IPointerDownHandler, IBeginDragHandler, IDragHandler, IEndDragHandler, IPointerClickHandler
+    {
+        BattleHUD hud;
+        BattleManager bm;
+        int index;
+        CardView card;
+        public bool dragging;
+        RectTransform ghost;
+
+        public void Init(BattleHUD h, BattleManager b, int i, CardView cv)
+        {
+            hud = h; bm = b; index = i; card = cv;
+        }
+
+        public void OnPointerDown(PointerEventData e)
+        {
+            UI.TweenScale(transform, transform.localScale, Vector3.one * 1.06f, 0.1f, Ease.OutCubic);
+        }
+
+        public void OnPointerClick(PointerEventData e)
+        {
+            if (dragging) return;
+            UI.TweenScale(transform, transform.localScale, Vector3.one, 0.2f, Ease.OutBack);
+            if (bm.Summon(index)) Pulse();
+            else { Deny(); if (bm.ArmyFull) Toaster.Show("Army is full! Merge twin heroes to make room"); }
+        }
+
+        public void OnBeginDrag(PointerEventData e)
+        {
+            dragging = true;
+            hud.SetDeployHighlight(true);
+            ghost = UI.Rect(hud.transform, "ghost");
+            ghost.sizeDelta = new Vector2(150, 150);
+            var g = UI.Img(ghost, SpriteFactory.Glow, Palette.Of(card.hero.rarity).WithAlpha(0.8f), "glow");
+            g.rectTransform.Stretch(-40, -40, -40, -40);
+            var pv = PortraitView.Create(ghost, card.hero.visual, Color.clear, false, 150);
+            pv.GetComponent<RectTransform>().Stretch();
+            ghost.Group().blocksRaycasts = false;
+            ghost.Group().alpha = 0.85f;
+            OnDrag(e);
+        }
+
+        public void OnDrag(PointerEventData e)
+        {
+            if (ghost == null) return;
+            RectTransformUtility.ScreenPointToLocalPointInRectangle((RectTransform)hud.transform, e.position, null, out var local);
+            ghost.anchoredPosition = local + new Vector2(0, 60);
+            ghost.anchorMin = ghost.anchorMax = new Vector2(0.5f, 0.5f);
+        }
+
+        public void OnEndDrag(PointerEventData e)
+        {
+            hud.SetDeployHighlight(false);
+            if (ghost) Destroy(ghost.gameObject);
+            var world = hud.ScreenToWorld(e.position + new Vector2(0, 60));
+            bool onField = world.y > bm.GodY && e.position.y > Screen.height * 0.24f;
+            if (onField)
+            {
+                if (bm.Summon(index, world)) Pulse(); else Deny();
+            }
+            transform.localScale = Vector3.one;
+            dragging = false;
+        }
+
+        void Pulse() => UI.TweenScale(transform, Vector3.one * 1.15f, Vector3.one, 0.3f, Ease.OutBack);
+
+        void Deny()
+        {
+            var rt = (RectTransform)transform;
+            var p = rt.anchoredPosition;
+            Tweener.Add(rt, 0.3f, 0, k => { if (rt) rt.anchoredPosition = p + new Vector2(Mathf.Sin(k * 30f) * 12f * (1 - k), 0); }, Ease.Linear, null);
+        }
+    }
+
+    /// <summary>Drag heroes on the battlefield: drop onto an identical hero to merge, elsewhere to reposition.</summary>
+    public class FieldInput : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerUpHandler
+    {
+        public BattleManager bm;
+        public BattleHUD hud;
+        Unit dragged;
+        Unit hover;
+        Vector3 offset;
+
+        public void OnPointerDown(PointerEventData e)
+        {
+            if (bm == null || bm.state != BattleManager.State.Fighting) return;
+            var w = hud.ScreenToWorld(e.position);
+            var u = bm.HeroAt(w, 0.9f);
+            if (u == null) return;
+            dragged = u;
+            dragged.dragging = true;
+            offset = dragged.transform.position - w;
+            Fx.Ring(dragged.Pos, Color.white, 1.6f, 0.3f);
+        }
+
+        public void OnDrag(PointerEventData e)
+        {
+            if (dragged == null) return;
+            if (!dragged.Alive) { dragged = null; return; }
+            var w = hud.ScreenToWorld(e.position) + offset;
+            dragged.transform.position = w;
+            var cand = bm.MergeCandidate(dragged);
+            if (cand != hover)
+            {
+                hover = cand;
+                if (hover != null) Fx.Ring(hover.Pos, new Color(1f, 0.85f, 0.3f), 2f, 0.4f);
+            }
+        }
+
+        public void OnPointerUp(PointerEventData e)
+        {
+            if (dragged == null) return;
+            dragged.dragging = false;
+            if (dragged.Alive)
+            {
+                var cand = bm.MergeCandidate(dragged);
+                if (cand != null) bm.Merge(cand, dragged);
+                else bm.MoveHeroHome(dragged, dragged.Pos);
+            }
+            dragged = null;
+            hover = null;
+        }
+    }
+}

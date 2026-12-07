@@ -1,0 +1,133 @@
+using System;
+using System.Collections.Generic;
+
+namespace OneGodArmy
+{
+    [Serializable]
+    public class GodProgress
+    {
+        public GodId id;
+        public bool unlocked;
+        public int level = 1;
+        public int xp;
+        public int mastery;
+        public int masteryXp;
+        public int activeLevel = 1;
+        public int ultimateLevel = 1;
+        public int skin;
+    }
+
+    [Serializable]
+    public class HeroProgress
+    {
+        public string id;
+        public bool unlocked;
+        public int level = 1;
+        public int cards;
+        public int mastery;
+        public bool seen;
+    }
+
+    [Serializable]
+    public class DeckData
+    {
+        public GodId god;
+        public List<string> heroes = new List<string>();
+    }
+
+    [Serializable]
+    public class WorldProgress
+    {
+        public int world;
+        public int stagesCleared;
+        public List<int> stars = new List<int>();
+        public bool completionClaimed;
+    }
+
+    [Serializable]
+    public class QuestProgress
+    {
+        public string id;
+        public int progress;
+        public bool claimed;
+    }
+
+    [Serializable]
+    public class SettingsData
+    {
+        public float music = 0.7f;
+        public float sfx = 0.9f;
+        public bool haptics = true;
+        public bool highQualityFx = true;
+        public bool showDamageNumbers = true;
+        public int battleSpeed = 1;
+        public bool skipChestAnimations;
+    }
+
+    [Serializable]
+    public class StatsData
+    {
+        public int battlesPlayed;
+        public int battlesWon;
+        public int enemiesKilled;
+        public int heroesSummoned;
+        public int merges;
+        public int ultimatesUsed;
+        public int chestsOpened;
+        public int heroUpgrades;
+        public int wavesCleared;
+        public int blessingsPicked;
+        public int bossesDefeated;
+    }
+
+    [Serializable]
+    public class SaveData
+    {
+        public int version = 1;
+        public string playerName = "Demigod";
+        public int playerLevel = 1;
+        public int playerXp;
+        public int gold;
+        public int crystals;
+        public int divineShards;
+        public int essence;
+        public int trophies;
+        public GodId selectedGod = GodId.Zeus;
+        public List<GodProgress> gods = new List<GodProgress>();
+        public List<HeroProgress> heroes = new List<HeroProgress>();
+        public List<DeckData> decks = new List<DeckData>();
+        public List<WorldProgress> worlds = new List<WorldProgress>();
+        public int selectedWorld;
+        public int endlessBestWave;
+        public int titanHuntBest;
+        public int towerFloor;
+        public int dungeonBest;
+        public SettingsData settings = new SettingsData();
+        public StatsData stats = new StatsData();
+
+        // Daily systems
+        public string lastLoginDate = "";
+        public int loginStreak;
+        public bool loginClaimedToday;
+        public string lastFreeRewardDate = "";
+        public string dailyOfferDate = "";
+        public List<string> dailyOffersBought = new List<string>();
+        public string dailyQuestDate = "";
+        public string weeklyQuestWeek = "";
+        public List<QuestProgress> quests = new List<QuestProgress>();
+        public List<QuestProgress> achievements = new List<QuestProgress>();
+
+        // Chests
+        public List<ChestId> chestInventory = new List<ChestId>();
+        public int chestsSinceLegendary;
+
+        // Temple (passive income)
+        public int templeLevel = 1;
+        public long templeLastCollectTicks;
+
+        public bool tutorialDone;
+        public int tutorialStep;
+        public long createdTicks;
+        public long lastSaveTicks;
+    }
+}

@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad042875713346c490d0f11780ad71e, type: 3}
+  m_Name: poseidon_sea_serpent
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.HeroDefinition
+  id: poseidon_sea_serpent
+  displayName: Sea Serpent
+  god: 2
+  rarity: 1
+  role: 2
+  description: Coils, waits, then fires.
+  manaCost: 4
+  summonCooldown: 2.9
+  health: 380
+  damage: 40
+  attackSpeed: 0.9
+  range: 3.6
+  moveSpeed: 1.5
+  critChance: 0.07
+  attackStyle: 1
+  projectile: 4
+  targeting: 0
+  element: 3
+  unitsPerSummon: 1
+  ability: 21
+  abilityName: Pressure Jet
+  abilityDescription: Water jets pierce through 2 enemies.
+  abilityValue1: 2
+  abilityValue2: 0
+  abilityEveryNAttacks: 0
+  abilityChance: 1
+  secondary: 0
+  secondaryValue1: 0
+  secondaryValue2: 0
+  visual:
+    body: 6
+    weapon: 0
+    primary: {r: 0.078431375, g: 0.72156864, b: 0.6509804, a: 1}
+    secondary: {r: 0.99215686, g: 0.9019608, b: 0.5411765, a: 1}
+    skin: {r: 0.9647059, g: 0.8117647, b: 0.6627451, a: 1}
+    glow: {r: 0.13333334, g: 0.827451, b: 0.93333334, a: 1}
+    size: 1.1
+    flying: 0
+    horns: 0
+    crown: 0
+    cape: 0
+    wings: 0
+    overrideSprite: {fileID: 0}

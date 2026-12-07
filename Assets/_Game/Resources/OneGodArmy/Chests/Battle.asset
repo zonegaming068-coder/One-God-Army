@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f0c3034586bf453d8241599a3921052, type: 3}
+  m_Name: Battle
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.ChestDefinition
+  id: 6
+  displayName: Battle Chest
+  costCrystals: 0
+  purchasable: 0
+  cardCount: 4
+  goldMin: 40
+  goldMax: 90
+  shardsMin: 0
+  shardsMax: 1
+  crystalsMin: 0
+  crystalsMax: 3
+  rarityWeights:
+  - 72
+  - 21
+  - 5
+  - 1.5
+  - 0.5
+  hasGuarantee: 0
+  guaranteedMinimum: 0
+  guaranteedCount: 1
+  color: {r: 0.05882353, g: 0.4627451, b: 0.43137255, a: 1}
+  accent: {r: 0.36862746, g: 0.91764706, b: 0.83137256, a: 1}

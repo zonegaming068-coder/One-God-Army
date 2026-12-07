@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad042875713346c490d0f11780ad71e, type: 3}
+  m_Name: zeus_storm_dragon
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.HeroDefinition
+  id: zeus_storm_dragon
+  displayName: Storm Dragon
+  god: 0
+  rarity: 4
+  role: 2
+  description: Ancient dragon of the high storms.
+  manaCost: 8
+  summonCooldown: 4.3
+  health: 2000
+  damage: 82
+  attackSpeed: 0.8
+  range: 3.6
+  moveSpeed: 1.4
+  critChance: 0.13
+  attackStyle: 1
+  projectile: 2
+  targeting: 0
+  element: 1
+  unitsPerSummon: 1
+  ability: 3
+  abilityName: Tempest Breath
+  abilityDescription: Lightning breath explodes on impact.
+  abilityValue1: 1.6
+  abilityValue2: 0.8
+  abilityEveryNAttacks: 0
+  abilityChance: 1
+  secondary: 1
+  secondaryValue1: 2
+  secondaryValue2: 0.5
+  visual:
+    body: 7
+    weapon: 0
+    primary: {r: 0.14509805, g: 0.25490198, b: 0.69803923, a: 1}
+    secondary: {r: 0.60784316, g: 0.90588236, b: 1, a: 1}
+    skin: {r: 0.9647059, g: 0.8117647, b: 0.6627451, a: 1}
+    glow: {r: 0.9843137, g: 0.7490196, b: 0.14117648, a: 1}
+    size: 1.6
+    flying: 1
+    horns: 0
+    crown: 1
+    cape: 1
+    wings: 0
+    overrideSprite: {fileID: 0}

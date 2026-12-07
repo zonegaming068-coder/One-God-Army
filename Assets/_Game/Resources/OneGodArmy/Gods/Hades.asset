@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb0547e0c91d74681acb4c50732719b9, type: 3}
+  m_Name: Hades
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.GodDefinition
+  id: 1
+  displayName: HADES
+  title: Lord of the Underworld
+  lore: Every soul eventually comes home to him.
+  element: 2
+  unlockCostCrystals: 500
+  playable: 1
+  themeColor: {r: 0.4862745, g: 0.22745098, b: 0.92941177, a: 1}
+  accentColor: {r: 0.20392157, g: 0.827451, b: 0.6, a: 1}
+  backgroundTop: {r: 0.23137255, g: 0.12156863, b: 0.36078432, a: 1}
+  backgroundBottom: {r: 0.047058824, g: 0.03137255, b: 0.078431375, a: 1}
+  health: 2900
+  damage: 52
+  attackSpeed: 1
+  range: 6.3
+  critChance: 0.1
+  healthPerLevel: 0.06
+  damagePerLevel: 0.05
+  projectile: 1
+  passive:
+    type: 1
+    name: Soul Reap
+    description: Slain enemies have a 22% chance to rise as skeleton warriors fighting for Hades.
+    value1: 0.22
+    value2: 0.5
+  active:
+    type: 2
+    name: Grasp of the Dead
+    description: Skeletal hands erupt, rooting and poisoning enemies in an area.
+    cooldown: 10
+    power: 1.4
+    radius: 2.2
+    duration: 2.5
+  ultimate:
+    type: 3
+    name: Army of the Damned
+    description: Raises 6 empowered skeletons and drains life from every enemy.
+    cooldown: 12
+    power: 1
+    radius: 0
+    duration: 0
+  evolutionPerks:
+  - 'Mortal God: passive, active ability and ultimate.'
+  - 'Awakened God: +15% stats, divine aura and faster ultimate charge.'
+  - 'Ascended God: empowered active ability and halo of light.'
+  - 'Supreme God: empowered ultimate and the supreme crown.'
+  heroes:
+  - {fileID: 11400000, guid: f868a6accf51f4089a77b78249888dae, type: 2}
+  - {fileID: 11400000, guid: 186574a88dba24de4955d2c08716d0c5, type: 2}
+  - {fileID: 11400000, guid: fc134fca111ff417e81d371388a63787, type: 2}
+  - {fileID: 11400000, guid: b727ec35c1e324ce49628f9203ff4555, type: 2}
+  - {fileID: 11400000, guid: be83bd16c97cf454892d8bbfbc5a0372, type: 2}
+  - {fileID: 11400000, guid: 113b9e94d480e4c8498c7f69e8575535, type: 2}
+  - {fileID: 11400000, guid: b806e785b772543399957df9e2d40a43, type: 2}
+  - {fileID: 11400000, guid: 54df9b34dfb5e4c6594d22934c613c9e, type: 2}
+  - {fileID: 11400000, guid: 97142f9a9dd5d4bfda11a36485a361c1, type: 2}
+  - {fileID: 11400000, guid: 74c8de025f89144ff87656e9050fe7f3, type: 2}
+  visual:
+    body: 13
+    weapon: 6
+    primary: {r: 0.16862746, g: 0.13725491, b: 0.2509804, a: 1}
+    secondary: {r: 0.20392157, g: 0.827451, b: 0.6, a: 1}
+    skin: {r: 1, g: 0.85, b: 0.7, a: 1}
+    glow: {r: 0.654902, g: 0.54509807, b: 0.98039216, a: 1}
+    size: 1.6
+    flying: 0
+    horns: 1
+    crown: 1
+    cape: 1
+    wings: 0
+    overrideSprite: {fileID: 0}

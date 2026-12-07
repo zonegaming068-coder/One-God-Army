@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad042875713346c490d0f11780ad71e, type: 3}
+  m_Name: poseidon_coral_archer
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.HeroDefinition
+  id: poseidon_coral_archer
+  displayName: Coral Archer
+  god: 2
+  rarity: 0
+  role: 2
+  description: Her coral arrows never miss a tide.
+  manaCost: 3
+  summonCooldown: 2.55
+  health: 220
+  damage: 28
+  attackSpeed: 1.05
+  range: 4.2
+  moveSpeed: 1.5
+  critChance: 0.05
+  attackStyle: 1
+  projectile: 0
+  targeting: 0
+  element: 3
+  unitsPerSummon: 1
+  ability: 10
+  abilityName: Coral Barbs
+  abilityDescription: Arrows slow enemies by 30% for 2s.
+  abilityValue1: 0.3
+  abilityValue2: 2
+  abilityEveryNAttacks: 0
+  abilityChance: 1
+  secondary: 0
+  secondaryValue1: 0
+  secondaryValue2: 0
+  visual:
+    body: 1
+    weapon: 2
+    primary: {r: 1, g: 0.47843137, b: 0.47843137, a: 1}
+    secondary: {r: 0.9137255, g: 0.9843137, b: 1, a: 1}
+    skin: {r: 0.9647059, g: 0.8117647, b: 0.6627451, a: 1}
+    glow: {r: 0.23137255, g: 0.50980395, b: 0.9647059, a: 1}
+    size: 0.95
+    flying: 0
+    horns: 0
+    crown: 0
+    cape: 0
+    wings: 0
+    overrideSprite: {fileID: 0}

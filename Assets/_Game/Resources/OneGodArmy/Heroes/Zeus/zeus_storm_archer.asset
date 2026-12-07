@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad042875713346c490d0f11780ad71e, type: 3}
+  m_Name: zeus_storm_archer
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.HeroDefinition
+  id: zeus_storm_archer
+  displayName: Storm Archer
+  god: 0
+  rarity: 0
+  role: 2
+  description: Swift marksman whose arrows crackle with static.
+  manaCost: 2
+  summonCooldown: 2.2
+  health: 230
+  damage: 29
+  attackSpeed: 1.1
+  range: 4.2
+  moveSpeed: 1.6
+  critChance: 0.05
+  attackStyle: 1
+  projectile: 0
+  targeting: 0
+  element: 1
+  unitsPerSummon: 1
+  ability: 16
+  abilityName: Volley
+  abilityDescription: Every 4th shot fires 2 extra charged arrows.
+  abilityValue1: 2
+  abilityValue2: 0
+  abilityEveryNAttacks: 4
+  abilityChance: 1
+  secondary: 0
+  secondaryValue1: 0
+  secondaryValue2: 0
+  visual:
+    body: 1
+    weapon: 2
+    primary: {r: 0.4862745, g: 0.76862746, b: 1, a: 1}
+    secondary: {r: 0.9098039, g: 0.94509804, b: 1, a: 1}
+    skin: {r: 0.9647059, g: 0.8117647, b: 0.6627451, a: 1}
+    glow: {r: 0.23137255, g: 0.50980395, b: 0.9647059, a: 1}
+    size: 0.95
+    flying: 0
+    horns: 0
+    crown: 0
+    cape: 0
+    wings: 0
+    overrideSprite: {fileID: 0}

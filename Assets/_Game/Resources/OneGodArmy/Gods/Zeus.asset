@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb0547e0c91d74681acb4c50732719b9, type: 3}
+  m_Name: Zeus
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.GodDefinition
+  id: 0
+  displayName: ZEUS
+  title: King of Olympus
+  lore: Ruler of the sky. His storms answer only to him.
+  element: 1
+  unlockCostCrystals: 0
+  playable: 1
+  themeColor: {r: 0.23137255, g: 0.50980395, b: 0.9647059, a: 1}
+  accentColor: {r: 0.98039216, g: 0.8, b: 0.08235294, a: 1}
+  backgroundTop: {r: 0.30980393, g: 0.49019608, b: 0.9411765, a: 1}
+  backgroundBottom: {r: 0.0627451, g: 0.105882354, b: 0.27058825, a: 1}
+  health: 2600
+  damage: 58
+  attackSpeed: 1.15
+  range: 6.8
+  critChance: 0.1
+  healthPerLevel: 0.06
+  damagePerLevel: 0.05
+  projectile: 2
+  passive:
+    type: 0
+    name: Static Charge
+    description: Zeus' bolts chain to 2 extra enemies for 45% damage.
+    value1: 2
+    value2: 0.45
+  active:
+    type: 0
+    name: Thunderbolt
+    description: Calls down a massive bolt that damages and stuns enemies in an area.
+    cooldown: 9
+    power: 4.5
+    radius: 1.8
+    duration: 1.2
+  ultimate:
+    type: 1
+    name: Wrath of Olympus
+    description: A storm of lightning strikes every enemy on the battlefield repeatedly.
+    cooldown: 0
+    power: 3
+    radius: 0
+    duration: 3
+  evolutionPerks:
+  - 'Mortal God: passive, active ability and ultimate.'
+  - 'Awakened God: +15% stats, divine aura and faster ultimate charge.'
+  - 'Ascended God: empowered active ability and halo of light.'
+  - 'Supreme God: empowered ultimate and the supreme crown.'
+  heroes:
+  - {fileID: 11400000, guid: 585399581c6a74c6a8538b682f2eb9df, type: 2}
+  - {fileID: 11400000, guid: 91b87d40b92a847288b18779ad60b43d, type: 2}
+  - {fileID: 11400000, guid: 6655ab92ec03a42489d1339dbf7c4c7e, type: 2}
+  - {fileID: 11400000, guid: 2488a80e9073446aab3e5dc5ceb53c68, type: 2}
+  - {fileID: 11400000, guid: 9ba34b160254a469eadc477d3f3eb4e8, type: 2}
+  - {fileID: 11400000, guid: b586c4f1e5a7640fd9a1a606c4ae82fa, type: 2}
+  - {fileID: 11400000, guid: 61b15da4c763c4975b3840596068996a, type: 2}
+  - {fileID: 11400000, guid: 2bfd6c7da83e4402bab921bdaf9841df, type: 2}
+  - {fileID: 11400000, guid: 60371aa428201430584b877827d1afca, type: 2}
+  - {fileID: 11400000, guid: 3314054c241ee414abe785a72fc2dd1d, type: 2}
+  visual:
+    body: 13
+    weapon: 12
+    primary: {r: 0.94509804, g: 0.9607843, b: 1, a: 1}
+    secondary: {r: 0.98039216, g: 0.8, b: 0.08235294, a: 1}
+    skin: {r: 1, g: 0.85, b: 0.7, a: 1}
+    glow: {r: 0.49019608, g: 0.827451, b: 0.9882353, a: 1}
+    size: 1.6
+    flying: 0
+    horns: 0
+    crown: 1
+    cape: 1
+    wings: 0
+    overrideSprite: {fileID: 0}

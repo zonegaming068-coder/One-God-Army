@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad042875713346c490d0f11780ad71e, type: 3}
+  m_Name: hades_hellhound
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.HeroDefinition
+  id: hades_hellhound
+  displayName: Hellhound
+  god: 1
+  rarity: 1
+  role: 1
+  description: Faster than mortal fear.
+  manaCost: 3
+  summonCooldown: 2.55
+  health: 360
+  damage: 34
+  attackSpeed: 1.3
+  range: 0.8
+  moveSpeed: 2.6
+  critChance: 0.07
+  attackStyle: 0
+  projectile: 5
+  targeting: 0
+  element: 2
+  unitsPerSummon: 1
+  ability: 8
+  abilityName: Hellfire Bite
+  abilityDescription: Bites set enemies ablaze.
+  abilityValue1: 0.35
+  abilityValue2: 3
+  abilityEveryNAttacks: 0
+  abilityChance: 1
+  secondary: 0
+  secondaryValue1: 0
+  secondaryValue2: 0
+  visual:
+    body: 3
+    weapon: 9
+    primary: {r: 0.23137255, g: 0.12156863, b: 0.16862746, a: 1}
+    secondary: {r: 1, g: 0.41960785, b: 0.23921569, a: 1}
+    skin: {r: 0.9647059, g: 0.8117647, b: 0.6627451, a: 1}
+    glow: {r: 0.13333334, g: 0.827451, b: 0.93333334, a: 1}
+    size: 0.95
+    flying: 0
+    horns: 0
+    crown: 0
+    cape: 0
+    wings: 0
+    overrideSprite: {fileID: 0}

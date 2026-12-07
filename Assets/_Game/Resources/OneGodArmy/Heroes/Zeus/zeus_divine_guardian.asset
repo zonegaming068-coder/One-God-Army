@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad042875713346c490d0f11780ad71e, type: 3}
+  m_Name: zeus_divine_guardian
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.HeroDefinition
+  id: zeus_divine_guardian
+  displayName: Divine Guardian
+  god: 0
+  rarity: 2
+  role: 4
+  description: Temple sentinel blessed with an unbreakable aegis.
+  manaCost: 4
+  summonCooldown: 2.9
+  health: 720
+  damage: 30
+  attackSpeed: 0.8
+  range: 2.6
+  moveSpeed: 1.3
+  critChance: 0.09
+  attackStyle: 1
+  projectile: 6
+  targeting: 0
+  element: 1
+  unitsPerSummon: 1
+  ability: 5
+  abilityName: Sacred Bulwark
+  abilityDescription: Every 3rd attack shields allies for 20% of max health.
+  abilityValue1: 0.2
+  abilityValue2: 2.6
+  abilityEveryNAttacks: 3
+  abilityChance: 1
+  secondary: 15
+  secondaryValue1: 2
+  secondaryValue2: 0
+  visual:
+    body: 0
+    weapon: 4
+    primary: {r: 0.9098039, g: 0.94509804, b: 1, a: 1}
+    secondary: {r: 0.96862745, g: 0.7882353, b: 0.28235295, a: 1}
+    skin: {r: 0.9647059, g: 0.8117647, b: 0.6627451, a: 1}
+    glow: {r: 0.65882355, g: 0.33333334, b: 0.96862745, a: 1}
+    size: 1.05
+    flying: 0
+    horns: 0
+    crown: 0
+    cape: 1
+    wings: 0
+    overrideSprite: {fileID: 0}

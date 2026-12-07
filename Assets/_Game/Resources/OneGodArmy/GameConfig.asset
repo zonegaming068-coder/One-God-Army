@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bfb4e7cb6e8e4655af7d69adca59fef, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.GameConfig
+  startGold: 1000
+  startCrystals: 100
+  starterHeroes:
+  - zeus_thunder_knight
+  - zeus_storm_archer
+  - zeus_thunder_mage
+  earlyRewardHeroes:
+  - zeus_storm_eagle
+  - zeus_divine_guardian
+  - zeus_lightning_golem
+  maxMana: 10
+  manaRegenPerSecond: 0.55
+  startMana: 5
+  deckSize: 6
+  handSize: 4
+  waveIntermission: 1.2
+  campaignWaves: 5
+  starHealthMult:
+  - 1
+  - 1.8
+  - 3.2
+  starDamageMult:
+  - 1
+  - 1.7
+  - 3
+  starAttackSpeedMult:
+  - 1
+  - 1.15
+  - 1.35
+  starAbilityMult:
+  - 1
+  - 1.4
+  - 2
+  ultimateChargePerDamage: 0.0009
+  ultimateChargePerKill: 0.025
+  maxHeroLevel: 15
+  heroCardsPerLevel: 02000000040000000a000000140000003200000064000000c80000009001000020030000e8030000dc050000d0070000b80b000088130000i
+  heroGoldPerLevel: 14000000320000009600000090010000e8030000d0070000a00f0000401f0000983a0000a8610000409c000060ea000080380100a0860100i
+  rarityGoldMult:
+  - 1
+  - 1.5
+  - 2.5
+  - 4
+  - 6
+  heroStatPerLevel: 0.1
+  maxGodLevel: 50
+  evolutionLevels: 010000000a0000001900000032000000i
+  evolutionNames:
+  - Mortal God
+  - Awakened God
+  - Ascended God
+  - Supreme God
+  godXpBase: 120
+  godXpGrowth: 1.13
+  godLevelGoldBase: 150
+  godLevelGoldGrowth: 1.16
+  evolutionShardCost: 000000001400000050000000fa000000i
+  evolutionCrystalCost: 0000000032000000c800000058020000i
+  masteryMax: 20
+  masteryXpPerLevel: 10
+  masteryStatBonusPerLevel: 0.01
+  playerXpBase: 100
+  playerXpGrowth: 1.2
+  playerLevelUpCrystals: 20
+  victoryGoldBase: 120
+  victoryGoldPerStage: 18
+  victoryXpBase: 40
+  godXpPerBattle: 60
+  crystalsFirstClear: 15
+  crystalsReplayChance: 25
+  crystalsReplay: 3
+  defeatRewardFraction: 0.3
+  bossStageCrystals: 40
+  trophiesPerWin: 12
+  trophiesPerLoss: 4
+  endlessGoldPerWave: 25
+  endlessCrystalsPer10Waves: 15
+  dailyFreeGold: 200
+  dailyFreeCrystals: 10
+  loginRewardsGold: 6400000096000000c80000002c01000090010000f401000000000000i
+  loginRewardsCrystals: 0000000005000000000000000a000000000000000f00000032000000i
+  goldPacks:
+  - gold: 1000
+    crystals: 60
+  - gold: 5500
+    crystals: 300
+  - gold: 12000
+    crystals: 600
+  newHeroBias: 0.35
+  legendaryPity: 40
+  maxDistinctCardsPerChest: 6
+  templeGoldPerHourBase: 60
+  templeMaxHours: 8
+  templeUpgradeCostBase: 500

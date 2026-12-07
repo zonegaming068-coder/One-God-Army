@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad042875713346c490d0f11780ad71e, type: 3}
+  m_Name: poseidon_water_golem
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.HeroDefinition
+  id: poseidon_water_golem
+  displayName: Water Golem
+  god: 2
+  rarity: 2
+  role: 0
+  description: A living wave that refuses to break.
+  manaCost: 5
+  summonCooldown: 3.25
+  health: 1500
+  damage: 44
+  attackSpeed: 0.7
+  range: 1
+  moveSpeed: 1
+  critChance: 0.09
+  attackStyle: 0
+  projectile: 4
+  targeting: 0
+  element: 3
+  unitsPerSummon: 1
+  ability: 15
+  abilityName: Undertow
+  abilityDescription: Pulls enemy attention to itself.
+  abilityValue1: 2.4
+  abilityValue2: 0
+  abilityEveryNAttacks: 0
+  abilityChance: 1
+  secondary: 10
+  secondaryValue1: 0.35
+  secondaryValue2: 2.5
+  visual:
+    body: 4
+    weapon: 0
+    primary: {r: 0.21960784, g: 0.7411765, b: 0.972549, a: 1}
+    secondary: {r: 0.9137255, g: 0.9843137, b: 1, a: 1}
+    skin: {r: 0.9647059, g: 0.8117647, b: 0.6627451, a: 1}
+    glow: {r: 0.65882355, g: 0.33333334, b: 0.96862745, a: 1}
+    size: 1.35
+    flying: 0
+    horns: 0
+    crown: 0
+    cape: 1
+    wings: 0
+    overrideSprite: {fileID: 0}

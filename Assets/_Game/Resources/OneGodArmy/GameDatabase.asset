@@ -1,0 +1,227 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a43875b940c6c47fc87d888834b8da0c, type: 3}
+  m_Name: GameDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.GameDatabase
+  config: {fileID: 11400000, guid: e7d63b603d94a487487e85dc645f270a, type: 2}
+  gods:
+  - {fileID: 11400000, guid: 2dda8de0d66d142bca2a925769b02fec, type: 2}
+  - {fileID: 11400000, guid: 36d03fd4dcd4244438f9f078e04c4b31, type: 2}
+  - {fileID: 11400000, guid: 64fd34eb9cba347db88d9566bdfb3e4b, type: 2}
+  - {fileID: 11400000, guid: 29814c4023d834e4bbc76ea0181025dc, type: 2}
+  - {fileID: 11400000, guid: 33073de07d8c84000823eef19d6ddbc4, type: 2}
+  - {fileID: 11400000, guid: 202a795cee31b4b75ba07e967c8c7bdc, type: 2}
+  - {fileID: 11400000, guid: 60c785b52cdfd455fb41bc803f1b320e, type: 2}
+  - {fileID: 11400000, guid: 5aba80dc05e2e4875b4850ee437f8edb, type: 2}
+  - {fileID: 11400000, guid: 444bd8f41d4934b0c9077ce531c5128a, type: 2}
+  - {fileID: 11400000, guid: 00557b3e76def40f18bdf46e4d8bb531, type: 2}
+  blessings:
+  - {fileID: 11400000, guid: a849da1cb038f4050879349b2a693013, type: 2}
+  - {fileID: 11400000, guid: a2ca75387155d427eb8306ee09fd85e3, type: 2}
+  - {fileID: 11400000, guid: 0b3a4ca25e1884884883f51980e06665, type: 2}
+  - {fileID: 11400000, guid: 99fac2b49e34447f1861d109965b98ff, type: 2}
+  - {fileID: 11400000, guid: af56608404df441148b208be010be702, type: 2}
+  - {fileID: 11400000, guid: 0d109006aa31e45109ed0159c4adc7fc, type: 2}
+  - {fileID: 11400000, guid: 3d30b0883ecff42f7b1c3ada98f32a94, type: 2}
+  - {fileID: 11400000, guid: 870945c537ccb434493186ed65174d69, type: 2}
+  - {fileID: 11400000, guid: 195adfe52ff904786a1b8676888e2177, type: 2}
+  - {fileID: 11400000, guid: 129f4792c52bd40d7bcf1c69bc0617ff, type: 2}
+  - {fileID: 11400000, guid: 24a5fba0767ca4179b27c1ad4c7af0e1, type: 2}
+  - {fileID: 11400000, guid: 32c5b659a2ebe44f4b96c6ea1dd450dc, type: 2}
+  - {fileID: 11400000, guid: dc0c17537a55840a181e2b0d641e6a98, type: 2}
+  - {fileID: 11400000, guid: bb5eb758744d64845bba8c758268a4a2, type: 2}
+  - {fileID: 11400000, guid: 7f8a34e50266844c4957373d45d3c58e, type: 2}
+  - {fileID: 11400000, guid: e2a5e837414b444b78faf080aa68e034, type: 2}
+  - {fileID: 11400000, guid: e9f08aecae1844703b05a10fad6b0762, type: 2}
+  - {fileID: 11400000, guid: 23db6e4b609d44fc0b65e6eafd75df7d, type: 2}
+  - {fileID: 11400000, guid: cef1f5e41e23049d293660aca156a166, type: 2}
+  - {fileID: 11400000, guid: f5e113dd907db405d8ee50d2771d425b, type: 2}
+  - {fileID: 11400000, guid: 57ad7b79b87ba40ac8288793c5a3abe5, type: 2}
+  - {fileID: 11400000, guid: 7d9574705468841e3bdf08c248f44f77, type: 2}
+  - {fileID: 11400000, guid: d6b6b2b15ee494882a604b6f5efcf7f3, type: 2}
+  - {fileID: 11400000, guid: 56de127f92f7e4e2599ae26707ceaa63, type: 2}
+  - {fileID: 11400000, guid: eb8b58fa2ed9f4d0c96691f98fd4705c, type: 2}
+  - {fileID: 11400000, guid: 5d88aad3917d942ca87a54e4b7c5da8f, type: 2}
+  - {fileID: 11400000, guid: 9a2537f5a93994504a97258ab0a3b7ad, type: 2}
+  - {fileID: 11400000, guid: 55866ba06bf3a46a3bed4be2526a5172, type: 2}
+  - {fileID: 11400000, guid: 65cd24ccdc3f14534832fd19f9d45fa9, type: 2}
+  - {fileID: 11400000, guid: ae3ad4511209f42238694a5b58cdb765, type: 2}
+  - {fileID: 11400000, guid: b0be7369036924488a98f798f46e8aa7, type: 2}
+  - {fileID: 11400000, guid: bf2ccbbc21891445ebc429b711872fa3, type: 2}
+  - {fileID: 11400000, guid: 4cb45612c97424ed685bfda2534f9e8a, type: 2}
+  - {fileID: 11400000, guid: 2804e116567cb448ca14de0f8247fdd4, type: 2}
+  - {fileID: 11400000, guid: c45ec7d3854a4419a851893280f608d6, type: 2}
+  - {fileID: 11400000, guid: d90221a4fc6774cc4b888e10f1b96169, type: 2}
+  - {fileID: 11400000, guid: 8e10d048241b24c6eb31dcea062be2aa, type: 2}
+  chests:
+  - {fileID: 11400000, guid: e3ac9335db76943798be53ed0070d1d6, type: 2}
+  - {fileID: 11400000, guid: 1dee0bc1618fa4787b065d45b741ec6a, type: 2}
+  - {fileID: 11400000, guid: 097d66253eefe460a964319a8cd69b60, type: 2}
+  - {fileID: 11400000, guid: 648197683bb714577ad87e47995ffe22, type: 2}
+  - {fileID: 11400000, guid: 05989b183557a4ec28deef9f8c467a32, type: 2}
+  - {fileID: 11400000, guid: d5ce515c05a4b463c9402cf57813a843, type: 2}
+  - {fileID: 11400000, guid: b6eab74ed6e6649c8a03efd0abcde56c, type: 2}
+  - {fileID: 11400000, guid: fd7ed7b130a2c46edbc08732a3885072, type: 2}
+  worlds:
+  - {fileID: 11400000, guid: 8db0550cdccc7432a980522c4bcf8249, type: 2}
+  - {fileID: 11400000, guid: 05d6f7c5e2e8349a0a13c37cc17f5a0f, type: 2}
+  - {fileID: 11400000, guid: 3cfe8345715d14ca08837a52172f75f7, type: 2}
+  - {fileID: 11400000, guid: 7af633ed7093a42388f3c51eb432c40d, type: 2}
+  - {fileID: 11400000, guid: 87dcea5411c14468b9ff098ec3066975, type: 2}
+  - {fileID: 11400000, guid: c82d9034e8e63455297047b292fcc380, type: 2}
+  - {fileID: 11400000, guid: 2a12aee1f19e34ed7bc54d9eeb5e8406, type: 2}
+  - {fileID: 11400000, guid: 5fbe67d4d3ea948288b1c8f057619be1, type: 2}
+  quests:
+  - id: d_win3
+    description: Win 3 battles
+    type: 0
+    target: 3
+    rewardCurrency: 0
+    rewardAmount: 300
+    weekly: 0
+  - id: d_kill150
+    description: Defeat 150 enemies
+    type: 1
+    target: 150
+    rewardCurrency: 0
+    rewardAmount: 250
+    weekly: 0
+  - id: d_summon30
+    description: Summon 30 heroes
+    type: 2
+    target: 30
+    rewardCurrency: 1
+    rewardAmount: 10
+    weekly: 0
+  - id: d_merge5
+    description: Merge heroes 5 times
+    type: 5
+    target: 5
+    rewardCurrency: 1
+    rewardAmount: 10
+    weekly: 0
+  - id: d_ult3
+    description: Unleash 3 ultimates
+    type: 4
+    target: 3
+    rewardCurrency: 3
+    rewardAmount: 20
+    weekly: 0
+  - id: w_win20
+    description: Win 20 battles
+    type: 0
+    target: 20
+    rewardCurrency: 1
+    rewardAmount: 60
+    weekly: 1
+  - id: w_kill1500
+    description: Defeat 1500 enemies
+    type: 1
+    target: 1500
+    rewardCurrency: 2
+    rewardAmount: 10
+    weekly: 1
+  - id: w_chests5
+    description: Open 5 chests
+    type: 3
+    target: 5
+    rewardCurrency: 1
+    rewardAmount: 40
+    weekly: 1
+  - id: w_blessings40
+    description: Pick 40 blessings
+    type: 9
+    target: 40
+    rewardCurrency: 0
+    rewardAmount: 2000
+    weekly: 1
+  achievements:
+  - id: a_first_win
+    displayName: First Victory
+    description: Win your first battle
+    type: 0
+    target: 1
+    rewardCrystals: 20
+    rewardChest: 7
+    givesChest: 1
+  - id: a_win25
+    displayName: Warlord
+    description: Win 25 battles
+    type: 0
+    target: 25
+    rewardCrystals: 60
+    rewardChest: 7
+    givesChest: 1
+  - id: a_win100
+    displayName: Conqueror
+    description: Win 100 battles
+    type: 0
+    target: 100
+    rewardCrystals: 150
+    rewardChest: 7
+    givesChest: 1
+  - id: a_kill500
+    displayName: Slayer
+    description: Defeat 500 enemies
+    type: 1
+    target: 500
+    rewardCrystals: 30
+    rewardChest: 7
+    givesChest: 0
+  - id: a_kill5000
+    displayName: Divine Executioner
+    description: Defeat 5000 enemies
+    type: 1
+    target: 5000
+    rewardCrystals: 120
+    rewardChest: 7
+    givesChest: 1
+  - id: a_merge25
+    displayName: Divine Evolution
+    description: Merge heroes 25 times
+    type: 5
+    target: 25
+    rewardCrystals: 40
+    rewardChest: 7
+    givesChest: 0
+  - id: a_ult20
+    displayName: Wrath Unleashed
+    description: Use 20 ultimates
+    type: 4
+    target: 20
+    rewardCrystals: 40
+    rewardChest: 7
+    givesChest: 0
+  - id: a_chest10
+    displayName: Treasure Hunter
+    description: Open 10 chests
+    type: 3
+    target: 10
+    rewardCrystals: 50
+    rewardChest: 7
+    givesChest: 0
+  - id: a_upgrade10
+    displayName: Army Builder
+    description: Upgrade heroes 10 times
+    type: 7
+    target: 10
+    rewardCrystals: 50
+    rewardChest: 7
+    givesChest: 1
+  - id: a_waves100
+    displayName: Unbreakable
+    description: Clear 100 waves
+    type: 8
+    target: 100
+    rewardCrystals: 60
+    rewardChest: 7
+    givesChest: 0

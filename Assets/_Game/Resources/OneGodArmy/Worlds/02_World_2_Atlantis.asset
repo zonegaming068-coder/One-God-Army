@@ -1,0 +1,177 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23d9b60b5242e402ea0cbfed95625057, type: 3}
+  m_Name: 02_World_2_Atlantis
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.WorldDefinition
+  index: 2
+  displayName: Atlantis
+  description: The drowned city rises with its monstrous guardians.
+  stageCount: 10
+  difficulty: 2.4
+  skyTop: {r: 0.05490196, g: 0.45490196, b: 0.5647059, a: 1}
+  skyBottom: {r: 0.40392157, g: 0.9098039, b: 0.9764706, a: 1}
+  groundA: {r: 0.12156863, g: 0.43137255, b: 0.47843137, a: 1}
+  groundB: {r: 0.09019608, g: 0.32941177, b: 0.36862746, a: 1}
+  accent: {r: 0.99215686, g: 0.9019608, b: 0.5411765, a: 1}
+  fog: {r: 0.64705884, g: 0.9529412, b: 0.9882353, a: 1}
+  environmentEffect: Bubbles
+  enemies:
+  - id: fishman_raider
+    displayName: Fishman Raider
+    archetype: 0
+    health: 170
+    damage: 17
+    attackSpeed: 1
+    range: 0.85
+    moveSpeed: 1.15
+    attackStyle: 0
+    projectile: 0
+    unlockStage: 0
+    visual:
+      body: 15
+      weapon: 4
+      primary: {r: 0.05882353, g: 0.4627451, b: 0.43137255, a: 1}
+      secondary: {r: 0.6, g: 0.9647059, b: 0.89411765, a: 1}
+      skin: {r: 1, g: 0.85, b: 0.7, a: 1}
+      glow: {r: 1, g: 0.3529412, b: 0.3529412, a: 1}
+      size: 1
+      flying: 0
+      horns: 0
+      crown: 0
+      cape: 0
+      wings: 0
+      overrideSprite: {fileID: 0}
+  - id: siren
+    displayName: Siren
+    archetype: 5
+    health: 170
+    damage: 12
+    attackSpeed: 0.8
+    range: 3.2
+    moveSpeed: 0.95
+    attackStyle: 1
+    projectile: 4
+    unlockStage: 0
+    visual:
+      body: 2
+      weapon: 11
+      primary: {r: 0.05490196, g: 0.64705884, b: 0.9137255, a: 1}
+      secondary: {r: 0.9411765, g: 0.67058825, b: 0.9882353, a: 1}
+      skin: {r: 1, g: 0.85, b: 0.7, a: 1}
+      glow: {r: 1, g: 0.3529412, b: 0.3529412, a: 1}
+      size: 1
+      flying: 0
+      horns: 0
+      crown: 0
+      cape: 0
+      wings: 0
+      overrideSprite: {fileID: 0}
+  - id: crab_knight
+    displayName: Crab Knight
+    archetype: 1
+    health: 700
+    damage: 30
+    attackSpeed: 0.55
+    range: 1.1
+    moveSpeed: 0.7
+    attackStyle: 0
+    projectile: 0
+    unlockStage: 0
+    visual:
+      body: 4
+      weapon: 9
+      primary: {r: 0.8627451, g: 0.14901961, b: 0.14901961, a: 1}
+      secondary: {r: 0.99215686, g: 0.7294118, b: 0.45490196, a: 1}
+      skin: {r: 1, g: 0.85, b: 0.7, a: 1}
+      glow: {r: 1, g: 0.3529412, b: 0.3529412, a: 1}
+      size: 1.4
+      flying: 0
+      horns: 1
+      crown: 0
+      cape: 0
+      wings: 0
+      overrideSprite: {fileID: 0}
+  - id: eel_lancer
+    displayName: Eel Lancer
+    archetype: 4
+    health: 190
+    damage: 22
+    attackSpeed: 1.2
+    range: 0.9
+    moveSpeed: 2.3
+    attackStyle: 0
+    projectile: 0
+    unlockStage: 0
+    visual:
+      body: 6
+      weapon: 0
+      primary: {r: 0.11764706, g: 0.22745098, b: 0.5411765, a: 1}
+      secondary: {r: 0.99215686, g: 0.8784314, b: 0.2784314, a: 1}
+      skin: {r: 1, g: 0.85, b: 0.7, a: 1}
+      glow: {r: 1, g: 0.3529412, b: 0.3529412, a: 1}
+      size: 0.95
+      flying: 0
+      horns: 0
+      crown: 0
+      cape: 0
+      wings: 0
+      overrideSprite: {fileID: 0}
+  - id: abyss_archer
+    displayName: Abyss Archer
+    archetype: 2
+    health: 150
+    damage: 19
+    attackSpeed: 0.75
+    range: 3.6
+    moveSpeed: 1
+    attackStyle: 1
+    projectile: 4
+    unlockStage: 0
+    visual:
+      body: 1
+      weapon: 2
+      primary: {r: 0.08627451, g: 0.30588236, b: 0.3882353, a: 1}
+      secondary: {r: 0.40392157, g: 0.9098039, b: 0.9764706, a: 1}
+      skin: {r: 1, g: 0.85, b: 0.7, a: 1}
+      glow: {r: 1, g: 0.3529412, b: 0.3529412, a: 1}
+      size: 1
+      flying: 0
+      horns: 0
+      crown: 0
+      cape: 0
+      wings: 0
+      overrideSprite: {fileID: 0}
+  boss:
+    displayName: Kraken
+    health: 11000
+    damage: 95
+    attackSpeed: 0.6
+    range: 2.2
+    moveSpeed: 0.55
+    mechanics: 010000000000000005000000i
+    visual:
+      body: 12
+      weapon: 0
+      primary: {r: 0.4862745, g: 0.1764706, b: 0.3529412, a: 1}
+      secondary: {r: 0.9764706, g: 0.65882355, b: 0.83137256, a: 1}
+      skin: {r: 1, g: 0.85, b: 0.7, a: 1}
+      glow: {r: 1, g: 0.23137255, b: 0.23137255, a: 1}
+      size: 2.6
+      flying: 0
+      horns: 1
+      crown: 1
+      cape: 0
+      wings: 0
+      overrideSprite: {fileID: 0}
+  completionGold: 2600
+  completionCrystals: 180
+  completionShards: 22

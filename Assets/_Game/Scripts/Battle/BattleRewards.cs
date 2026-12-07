@@ -1,0 +1,152 @@
+using System.Linq;
+using UnityEngine;
+
+namespace OneGodArmy
+{
+    /// <summary>Computes and grants battle rewards for every mode. All numbers come from GameConfig.</summary>
+    public static class BattleRewards
+    {
+        public static BattleResult Grant(BattleManager bm, bool victory)
+        {
+            var cfg = GameDatabase.Instance.config;
+            var s = bm.setup;
+            var r = new BattleResult { victory = victory, kills = bm.kills, time = bm.elapsed, wavesCleared = victory ? s.waveCount : bm.wave, title = s.Title };
+            float rewardMul = 1f + bm.blessings.Sum(BlessingEffect.RewardPct) / 100f;
+            float frac = victory ? 1f : cfg.defeatRewardFraction;
+
+            switch (s.mode)
+            {
+                case GameMode.Campaign:
+                {
+                    int stageNumber = s.world * 10 + s.stage;
+                    r.gold = Mathf.RoundToInt((cfg.victoryGoldBase + cfg.victoryGoldPerStage * stageNumber) * frac * rewardMul) + bm.goldFromKills;
+                    r.playerXp = Mathf.RoundToInt((cfg.victoryXpBase + stageNumber * 3) * frac);
+                    r.godXp = Mathf.RoundToInt((cfg.godXpPerBattle + stageNumber * 4) * frac);
+                    if (victory)
+                    {
+                        float hp = bm.god.HpFraction;
+                        r.stars = hp > 0.7f ? 3 : hp > 0.35f ? 2 : 1;
+                        r.firstClear = Profile.RecordStageWin(s.world, s.stage, r.stars);
+                        if (r.firstClear)
+                        {
+                            r.crystals += cfg.crystalsFirstClear + (s.IsWorldBossStage ? cfg.bossStageCrystals : 0);
+                            // Early heroes so a full deck can be built quickly.
+                            int idx = s.world * 10 + s.stage;
+                            if (s.world == 0 && idx < cfg.earlyRewardHeroes.Length && s.god == GodId.Zeus)
+                            {
+                                var h = GameDatabase.Instance.Hero(cfg.earlyRewardHeroes[idx]);
+                                if (h != null && !Profile.IsUnlocked(h)) { Profile.AddHeroCards(h.id, 1); r.newHeroes.Add(h); }
+                            }
+                            else if (s.stage <= 2)
+                            {
+                                // other gods: unlock the next locked hero of their army
+                                var h = GameDatabase.Instance.God(s.god).heroes.Where(x => !Profile.IsUnlocked(x)).OrderBy(x => x.rarity).FirstOrDefault();
+                                if (h != null && h.rarity <= Rarity.Epic) { Profile.AddHeroCards(h.id, 1); r.newHeroes.Add(h); }
+                            }
+                            if (s.IsWorldBossStage)
+                            {
+                                var w = s.World;
+                                var wp = Profile.World(s.world);
+                                if (!wp.completionClaimed)
+                                {
+                                    wp.completionClaimed = true;
+                                    r.gold += w.completionGold;
+                                    r.crystals += w.completionCrystals;
+                                    r.shards += w.completionShards;
+                                    r.chest = ChestId.Royal;
+                                }
+                            }
+                        }
+                        else if (Random.Range(0, 100) < cfg.crystalsReplayChance) r.crystals += cfg.crystalsReplay;
+                        if (r.chest == null && (s.stage % 3 == 2 || Random.value < 0.25f)) r.chest = ChestId.Battle;
+                        r.trophies = cfg.trophiesPerWin;
+                        r.essence = 2 + s.world;
+                    }
+                    else r.trophies = -cfg.trophiesPerLoss;
+                    break;
+                }
+                case GameMode.EndlessSurvival:
+                {
+                    int waves = bm.wave;
+                    r.wavesCleared = waves;
+                    r.gold = Mathf.RoundToInt(cfg.endlessGoldPerWave * waves * rewardMul) + bm.goldFromKills;
+                    r.crystals = waves / 10 * cfg.endlessCrystalsPer10Waves;
+                    r.playerXp = 10 + waves * 6;
+                    r.godXp = 20 + waves * 8;
+                    r.essence = waves / 3;
+                    if (waves > Profile.Data.endlessBestWave) { Profile.Data.endlessBestWave = waves; r.crystals += 10; }
+                    if (waves >= 10) r.chest = ChestId.Battle;
+                    r.stars = waves >= 20 ? 3 : waves >= 10 ? 2 : waves >= 5 ? 1 : 0;
+                    break;
+                }
+                case GameMode.TitanHunt:
+                {
+                    r.gold = Mathf.RoundToInt(400 * frac * rewardMul * (1 + Profile.Data.titanHuntBest * 0.2f));
+                    r.playerXp = Mathf.RoundToInt(60 * frac);
+                    r.godXp = Mathf.RoundToInt(90 * frac);
+                    r.essence = victory ? 15 : 4;
+                    if (victory)
+                    {
+                        Profile.Data.titanHuntBest++;
+                        r.shards = 3 + s.world * 2;
+                        r.crystals = 10;
+                        r.stars = 3;
+                        r.chest = ChestId.Battle;
+                    }
+                    break;
+                }
+                case GameMode.TowerOfGods:
+                {
+                    r.gold = Mathf.RoundToInt((150 + s.floor * 40) * frac * rewardMul) + bm.goldFromKills;
+                    r.playerXp = Mathf.RoundToInt((40 + s.floor * 5) * frac);
+                    r.godXp = Mathf.RoundToInt((50 + s.floor * 6) * frac);
+                    if (victory)
+                    {
+                        r.stars = 3;
+                        if (s.floor >= Profile.Data.towerFloor)
+                        {
+                            Profile.Data.towerFloor = s.floor + 1;
+                            r.crystals = (s.floor + 1) % 5 == 0 ? 50 : 8;
+                            r.shards = (s.floor + 1) % 5 == 0 ? 5 : 0;
+                            r.firstClear = true;
+                        }
+                        if ((s.floor + 1) % 5 == 0) r.chest = ChestId.Royal;
+                    }
+                    break;
+                }
+                case GameMode.DivineDungeon:
+                {
+                    r.gold = Mathf.RoundToInt(300 * frac * rewardMul) + bm.goldFromKills;
+                    r.playerXp = Mathf.RoundToInt(50 * frac);
+                    r.godXp = Mathf.RoundToInt(70 * frac);
+                    if (victory)
+                    {
+                        r.stars = 3;
+                        r.crystals = 12;
+                        r.essence = 8;
+                        r.chest = ChestId.Battle;
+                        Profile.Data.dungeonBest++;
+                    }
+                    break;
+                }
+            }
+
+            if (victory)
+            {
+                Profile.Data.stats.battlesWon++;
+                Profile.Track(QuestType.WinBattles, 1);
+            }
+            Profile.Add(Currency.Gold, r.gold);
+            Profile.Add(Currency.Crystals, r.crystals);
+            Profile.Add(Currency.DivineShards, r.shards);
+            Profile.Add(Currency.Essence, r.essence);
+            Profile.Add(Currency.Trophies, r.trophies);
+            Profile.AddPlayerXp(r.playerXp);
+            Profile.AddGodXp(s.god, r.godXp);
+            if (r.chest.HasValue) Profile.Data.chestInventory.Add(r.chest.Value);
+            if (!Profile.Data.tutorialDone && victory) Profile.Data.tutorialDone = true;
+            Profile.Save();
+            return r;
+        }
+    }
+}

@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad042875713346c490d0f11780ad71e, type: 3}
+  m_Name: thor_shield_jarl
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.HeroDefinition
+  id: thor_shield_jarl
+  displayName: Shield Jarl
+  god: 6
+  rarity: 2
+  role: 4
+  description: 
+  manaCost: 5
+  summonCooldown: 3.25
+  health: 1680
+  damage: 84
+  attackSpeed: 0.9
+  range: 1
+  moveSpeed: 1.4
+  critChance: 0.09
+  attackStyle: 0
+  projectile: 1
+  targeting: 0
+  element: 0
+  unitsPerSummon: 1
+  ability: 0
+  abilityName: Coming soon
+  abilityDescription: Ability will be revealed when this god is released.
+  abilityValue1: 0
+  abilityValue2: 0
+  abilityEveryNAttacks: 0
+  abilityChance: 1
+  secondary: 0
+  secondaryValue1: 0
+  secondaryValue2: 0
+  visual:
+    body: 0
+    weapon: 10
+    primary: {r: 0.11372549, g: 0.30588236, b: 0.84705883, a: 1}
+    secondary: {r: 0.88235295, g: 0.11372549, b: 0.28235295, a: 1}
+    skin: {r: 0.9647059, g: 0.8117647, b: 0.6627451, a: 1}
+    glow: {r: 0.65882355, g: 0.33333334, b: 0.96862745, a: 1}
+    size: 1.24
+    flying: 0
+    horns: 0
+    crown: 0
+    cape: 1
+    wings: 0
+    overrideSprite: {fileID: 0}

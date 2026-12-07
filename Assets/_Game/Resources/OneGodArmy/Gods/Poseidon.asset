@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb0547e0c91d74681acb4c50732719b9, type: 3}
+  m_Name: Poseidon
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.GodDefinition
+  id: 2
+  displayName: POSEIDON
+  title: Lord of the Seas
+  lore: The ocean rises when he is angry. He is often angry.
+  element: 3
+  unlockCostCrystals: 750
+  playable: 1
+  themeColor: {r: 0.023529412, g: 0.7137255, b: 0.83137256, a: 1}
+  accentColor: {r: 0.99215686, g: 0.9019608, b: 0.5411765, a: 1}
+  backgroundTop: {r: 0.05490196, g: 0.45490196, b: 0.5647059, a: 1}
+  backgroundBottom: {r: 0.011764706, g: 0.105882354, b: 0.18039216, a: 1}
+  health: 3100
+  damage: 50
+  attackSpeed: 1.05
+  range: 6.5
+  critChance: 0.1
+  healthPerLevel: 0.06
+  damagePerLevel: 0.05
+  projectile: 4
+  passive:
+    type: 2
+    name: Tidal Blessing
+    description: Heroes regenerate 1.5% health per second. Poseidon's attacks slow by 25%.
+    value1: 0.015
+    value2: 0.25
+  active:
+    type: 4
+    name: Tidal Wave
+    description: A great wave sweeps up the field, damaging and pushing back every enemy it hits.
+    cooldown: 10
+    power: 2.4
+    radius: 1.4
+    duration: 1.6
+  ultimate:
+    type: 5
+    name: Maelstrom
+    description: A vast whirlpool freezes all enemies and crushes them with the weight of the sea.
+    cooldown: 12
+    power: 3.5
+    radius: 2.5
+    duration: 3.5
+  evolutionPerks:
+  - 'Mortal God: passive, active ability and ultimate.'
+  - 'Awakened God: +15% stats, divine aura and faster ultimate charge.'
+  - 'Ascended God: empowered active ability and halo of light.'
+  - 'Supreme God: empowered ultimate and the supreme crown.'
+  heroes:
+  - {fileID: 11400000, guid: 85ca7edbcabf246d385456af98290a5f, type: 2}
+  - {fileID: 11400000, guid: 989012a0a4fbd4446820b2c2cec7fbdb, type: 2}
+  - {fileID: 11400000, guid: 744a95c9d2eab48c1a892d87c15fac9a, type: 2}
+  - {fileID: 11400000, guid: 4d6463e3c56ce47cd858411a412340c2, type: 2}
+  - {fileID: 11400000, guid: 969cb8f2e3e414b57b0148307aded3b6, type: 2}
+  - {fileID: 11400000, guid: 4b83bfeae948049e09598bc1fe3c30eb, type: 2}
+  - {fileID: 11400000, guid: ee9c1d5ee6f204e62a564b1772f721c9, type: 2}
+  - {fileID: 11400000, guid: 166f522e7c52841fea8814a4fa1ede74, type: 2}
+  - {fileID: 11400000, guid: a7f4002a6303b48f69237d679b211f46, type: 2}
+  - {fileID: 11400000, guid: 8e718b204516442b98a3233a9517f70b, type: 2}
+  visual:
+    body: 13
+    weapon: 5
+    primary: {r: 0.05490196, g: 0.3019608, b: 0.57254905, a: 1}
+    secondary: {r: 0.99215686, g: 0.9019608, b: 0.5411765, a: 1}
+    skin: {r: 1, g: 0.85, b: 0.7, a: 1}
+    glow: {r: 0.40392157, g: 0.9098039, b: 0.9764706, a: 1}
+    size: 1.6
+    flying: 0
+    horns: 0
+    crown: 1
+    cape: 1
+    wings: 0
+    overrideSprite: {fileID: 0}

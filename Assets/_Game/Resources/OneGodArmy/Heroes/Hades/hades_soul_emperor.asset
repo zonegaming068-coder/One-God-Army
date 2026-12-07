@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad042875713346c490d0f11780ad71e, type: 3}
+  m_Name: hades_soul_emperor
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.HeroDefinition
+  id: hades_soul_emperor
+  displayName: Soul Emperor
+  god: 1
+  rarity: 4
+  role: 7
+  description: Rules the souls Hades does not bother with.
+  manaCost: 8
+  summonCooldown: 4.3
+  health: 1600
+  damage: 60
+  attackSpeed: 0.85
+  range: 3.4
+  moveSpeed: 1.2
+  critChance: 0.13
+  attackStyle: 2
+  projectile: 1
+  targeting: 0
+  element: 2
+  unitsPerSummon: 1
+  ability: 1
+  abilityName: Soul Chain
+  abilityDescription: Soul beams chain between 4 enemies.
+  abilityValue1: 3
+  abilityValue2: 0.65
+  abilityEveryNAttacks: 0
+  abilityChance: 1
+  secondary: 6
+  secondaryValue1: 2
+  secondaryValue2: 0.8
+  visual:
+    body: 13
+    weapon: 3
+    primary: {r: 0.105882354, g: 0.08235294, b: 0.1882353, a: 1}
+    secondary: {r: 0.38431373, g: 0.9607843, b: 0.70980394, a: 1}
+    skin: {r: 0.9647059, g: 0.8117647, b: 0.6627451, a: 1}
+    glow: {r: 0.9843137, g: 0.7490196, b: 0.14117648, a: 1}
+    size: 1.3
+    flying: 0
+    horns: 0
+    crown: 1
+    cape: 1
+    wings: 0
+    overrideSprite: {fileID: 0}

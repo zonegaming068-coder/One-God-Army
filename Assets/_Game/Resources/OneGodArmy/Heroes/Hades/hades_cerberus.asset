@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad042875713346c490d0f11780ad71e, type: 3}
+  m_Name: hades_cerberus
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.HeroDefinition
+  id: hades_cerberus
+  displayName: Cerberus
+  god: 1
+  rarity: 3
+  role: 1
+  description: The guardian of the gate, now unleashed.
+  manaCost: 6
+  summonCooldown: 3.6
+  health: 1700
+  damage: 70
+  attackSpeed: 1
+  range: 1.1
+  moveSpeed: 1.8
+  critChance: 0.11
+  attackStyle: 0
+  projectile: 5
+  targeting: 0
+  element: 2
+  unitsPerSummon: 1
+  ability: 2
+  abilityName: Three Jaws
+  abilityDescription: Each bite strikes all nearby enemies.
+  abilityValue1: 1.6
+  abilityValue2: 0.75
+  abilityEveryNAttacks: 0
+  abilityChance: 1
+  secondary: 8
+  secondaryValue1: 0.3
+  secondaryValue2: 3
+  visual:
+    body: 3
+    weapon: 9
+    primary: {r: 0.18039216, g: 0.101960786, b: 0.14117648, a: 1}
+    secondary: {r: 1, g: 0.41960785, b: 0.23921569, a: 1}
+    skin: {r: 0.9647059, g: 0.8117647, b: 0.6627451, a: 1}
+    glow: {r: 0.9372549, g: 0.26666668, b: 0.26666668, a: 1}
+    size: 1.5
+    flying: 0
+    horns: 0
+    crown: 0
+    cape: 1
+    wings: 0
+    overrideSprite: {fileID: 0}

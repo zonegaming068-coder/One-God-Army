@@ -1,0 +1,876 @@
+using System.Collections.Generic;
+using System.Linq;
+using UnityEngine;
+
+namespace OneGodArmy
+{
+    public partial class BattleManager
+    {
+        // ------------------------------------------------------------ spawning
+
+        Unit NewUnit(string name, Team team, VisualSpec visual, Color rarityGlow, Vector2 pos, bool isGod = false, bool enemyLook = false, float sizeMul = 1f)
+        {
+            var go = new GameObject(name);
+            go.transform.SetParent(unitRoot, false);
+            go.transform.position = pos;
+            var u = go.AddComponent<Unit>();
+            u.team = team;
+            u.displayName = name;
+            u.view = CharacterView.Create(go.transform, visual, rarityGlow, isGod, enemyLook, sizeMul);
+            u.view.SetFacing(team == Team.Player ? 1 : -1);
+            u.spawnedTime = simTime;
+            return u;
+        }
+
+        void SpawnGod()
+        {
+            var v = godDef.visual.Clone();
+            if (evolution >= EvolutionStage.Ascended) v.wings = true;
+            var u = NewUnit(godDef.displayName, Team.Player, v, godDef.visual.glow, new Vector2(0, GodY), true);
+            u.isGod = true;
+            u.role = CombatRole.RangedDPS;
+            u.maxHp = u.hp = godDef.health * Profile.GodStatMultiplier(godProg, true);
+            u.damage = godDef.damage * Profile.GodStatMultiplier(godProg, false);
+            u.attackSpeed = godDef.attackSpeed;
+            u.range = godDef.range;
+            u.critChance = godDef.critChance;
+            u.attackStyle = godDef.id == GodId.Zeus ? AttackStyle.Beam : AttackStyle.Projectile;
+            u.projectile = godDef.projectile;
+            u.element = godDef.element;
+            u.radius = 0.7f;
+            u.homePosition = u.Pos;
+            if (evolution >= EvolutionStage.Awakened) Fx.CreateAura(u.transform, godDef.visual.glow, 1.6f);
+            if (evolution >= EvolutionStage.Supreme) Fx.CreateAura(u.transform, new Color(1f, 0.85f, 0.3f), 2.2f);
+            u.AttachBar(HealthBar.Create(unitRoot));
+            players.Add(u);
+            god = u;
+        }
+
+        public bool Summon(int card, Vector2? at = null)
+        {
+            if (!CanSummon(card)) return false;
+            var h = setup.deck[card];
+            mana -= h.manaCost;
+            cardCooldowns[card] = h.summonCooldown;
+            int count = h.unitsPerSummon;
+            if (Random.value < blessings.Sum(BlessingEffect.ExtraSummonChance) / 100f) count++;
+            Vector2 basePos = at ?? DefaultDeployPoint();
+            basePos.y = Mathf.Clamp(basePos.y, DeployMinY, DeployMaxY);
+            basePos.x = Mathf.Clamp(basePos.x, -HalfWidth + 0.5f, HalfWidth - 0.5f);
+            for (int i = 0; i < count; i++)
+            {
+                var p = basePos + (i == 0 ? Vector2.zero : Random.insideUnitCircle * 0.6f);
+                var u = SpawnHero(h, p, HeroLevel(h), 1);
+                if (i > 0) Fx.Number(u.view.HeadWorld, "x2!", new Color(1f, 0.9f, 0.4f), 0.8f);
+            }
+            Profile.Data.stats.heroesSummoned += count;
+            Profile.Track(QuestType.SummonHeroes, count);
+            Sfx.Play("summon");
+            return true;
+        }
+
+        Vector2 DefaultDeployPoint()
+        {
+            // Lean toward where the enemies are coming from.
+            float x = 0f;
+            var front = enemies.Where(e => e.Alive).OrderBy(e => e.Pos.y).FirstOrDefault();
+            if (front != null) x = Mathf.Clamp(front.Pos.x * 0.6f, -HalfWidth + 1f, HalfWidth - 1f);
+            return new Vector2(x + Random.Range(-1.2f, 1.2f), Mathf.Lerp(DeployMinY, DeployMaxY, Random.Range(0.25f, 0.6f)));
+        }
+
+        public Unit SpawnHero(HeroDefinition h, Vector2 pos, int level, int stars, bool summonUnit = false)
+        {
+            var u = NewUnit(h.displayName, Team.Player, h.visual, Palette.Of(h.rarity).WithAlpha(h.rarity >= Rarity.Epic ? 1f : 0f), pos);
+            u.hero = h;
+            u.heroLevel = level;
+            u.stars = stars;
+            u.isSummon = summonUnit;
+            u.homePosition = pos;
+            RecalculateHero(u, false);
+            u.hp = u.maxHp;
+            u.reviveAvailable = h.ability == HeroAbility.ReviveOnce || h.secondary == HeroAbility.ReviveOnce;
+            u.rebirthAvailable = h.ability == HeroAbility.Rebirth || h.secondary == HeroAbility.Rebirth;
+            u.AttachBar(HealthBar.Create(unitRoot));
+            players.Add(u);
+            // summon effect
+            Fx.Flash(u.view.CenterWorld, Palette.Of(h.rarity), 2.2f, 0.35f);
+            Fx.Ring(u.Pos, Palette.Of(h.rarity), 2.2f, 0.45f);
+            Fx.Burst(u.view.CenterWorld, Palette.Of(h.rarity), h.rarity >= Rarity.Mythic ? 18 : 8, 3f, 0.2f, 0.5f, 3f);
+            if (h.rarity == Rarity.Legendary) { Fx.Shake(0.12f, 0.25f); SkyBolt(u.view.CenterWorld, Palette.Legendary, 0.8f); }
+            if (h.ability == HeroAbility.Dash || h.secondary == HeroAbility.Dash) Schedule(0.3f, () => Dash(u));
+            return u;
+        }
+
+        /// <summary>Applies level, battle stars and blessings to a hero's stats. Keeps the health fraction.</summary>
+        public void RecalculateHero(Unit u, bool keepFraction)
+        {
+            var h = u.hero;
+            float frac = keepFraction && u.maxHp > 0 ? u.hp / u.maxHp : 1f;
+            int s = Mathf.Clamp(u.stars, 1, 3) - 1;
+            float lvl = Profile.HeroLevelMultiplier(u.heroLevel);
+            float humble = (h.rarity <= Rarity.SuperRare ? blessings.Sum(BlessingEffect.HumbleHeroes) : 0f) / 100f;
+            float legendary = h.rarity == Rarity.Legendary ? blessings.Sum(BlessingEffect.LegendaryAwakening) / 100f : 0f;
+            float summonMul = u.isSummon ? 0.6f : 1f;
+            u.maxHp = h.health * lvl * Cfg.starHealthMult[s] * (1f + blessings.Sum(BlessingEffect.HeroHealthPct) / 100f + humble) * summonMul;
+            u.damage = h.damage * lvl * Cfg.starDamageMult[s] * (1f + blessings.Sum(BlessingEffect.HeroDamagePct) / 100f + humble + legendary) * summonMul;
+            u.attackSpeed = h.attackSpeed * Cfg.starAttackSpeedMult[s] * (1f + blessings.Sum(BlessingEffect.AttackSpeedPct) / 100f);
+            u.moveSpeed = h.moveSpeed * (1f + blessings.Sum(BlessingEffect.MoveSpeedPct) / 100f);
+            u.range = h.range;
+            u.critChance = h.critChance + blessings.Sum(BlessingEffect.CritChance) / 100f;
+            u.critDamage = 1.6f + blessings.Sum(BlessingEffect.CritDamage) / 100f;
+            u.attackStyle = h.attackStyle;
+            u.projectile = h.projectile;
+            u.element = h.element;
+            u.targeting = h.targeting;
+            u.role = h.role;
+            u.rarity = h.rarity;
+            u.ability = h.ability; u.abilityV1 = h.abilityValue1; u.abilityV2 = h.abilityValue2;
+            u.abilityEvery = h.abilityEveryNAttacks; u.abilityChance = h.abilityChance;
+            u.secondary = h.secondary; u.secondaryV1 = h.secondaryValue1; u.secondaryV2 = h.secondaryValue2;
+            u.abilityMult = Cfg.starAbilityMult[s];
+            u.radius = 0.3f * h.visual.size;
+            u.tauntRadius = h.ability == HeroAbility.Taunt ? h.abilityValue1 : h.secondary == HeroAbility.Taunt ? h.secondaryValue1 : 0f;
+            u.aggroRange = 99f;
+            u.hp = u.maxHp * frac;
+            float giant = 1f + blessings.Sum(BlessingEffect.HeroHealthPct) / 100f * 0.35f;
+            u.view.transform.localScale = Vector3.one * Mathf.Min(1.4f, giant);
+            u.view.SetStars(u.stars, Palette.Of(h.rarity));
+            u.RefreshBar();
+        }
+
+        void SpawnEnemy(EnemySpec e, float power, Vector2 pos)
+        {
+            var u = NewUnit(e.displayName, Team.Enemy, e.visual, new Color(0, 0, 0, 0), pos, false, true);
+            u.enemy = e;
+            u.maxHp = u.hp = e.health * power;
+            u.damage = e.damage * Mathf.Pow(power, 0.85f);
+            u.attackSpeed = e.attackSpeed;
+            u.range = e.range;
+            u.moveSpeed = e.moveSpeed;
+            u.attackStyle = e.attackStyle;
+            u.projectile = e.projectile;
+            u.critChance = 0.03f;
+            u.radius = 0.3f * e.visual.size;
+            u.aggroRange = e.archetype == EnemyArchetype.Archer || e.archetype == EnemyArchetype.Shaman ? 4.2f : 3.2f;
+            u.role = e.archetype == EnemyArchetype.Brute ? CombatRole.Tank : CombatRole.MeleeDPS;
+            if (e.archetype == EnemyArchetype.Shaman) u.ability = HeroAbility.HealAllies;
+            if (e.archetype == EnemyArchetype.Runner) u.targeting = TargetPriority.Backline;
+            u.AttachBar(HealthBar.Create(unitRoot));
+            enemies.Add(u);
+        }
+
+        void SpawnBoss(BossSpec spec, float power, bool champion, EnemySpec baseEnemy)
+        {
+            var w = setup.World;
+            BossSpec b = spec;
+            if (champion)
+            {
+                b = new BossSpec
+                {
+                    displayName = "Champion " + baseEnemy.displayName,
+                    health = baseEnemy.health * 7f, damage = baseEnemy.damage * 1.8f, range = baseEnemy.range * 1.2f, attackSpeed = baseEnemy.attackSpeed,
+                    moveSpeed = baseEnemy.moveSpeed * 0.85f, mechanics = new List<BossMechanic> { BossMechanic.GroundSlam, BossMechanic.SummonMinions, BossMechanic.Enrage },
+                    visual = baseEnemy.visual.Clone(),
+                };
+                b.visual.size = baseEnemy.visual.size * 1.45f;
+                b.visual.crown = true;
+            }
+            var u = NewUnit(b.displayName, Team.Enemy, b.visual, new Color(1f, 0.25f, 0.2f, 1f), new Vector2(0, TopY + 1f), false, true);
+            u.isBoss = true;
+            u.boss = b;
+            u.maxHp = u.hp = b.health * power;
+            u.damage = b.damage * Mathf.Pow(power, 0.85f);
+            u.attackSpeed = b.attackSpeed;
+            u.range = b.range;
+            u.moveSpeed = b.moveSpeed;
+            u.attackStyle = AttackStyle.Melee;
+            u.radius = 0.35f * b.visual.size;
+            u.aggroRange = 4f;
+            u.role = CombatRole.Tank;
+            u.bossMechanicTimer = 5f;
+            u.AttachBar(HealthBar.Create(unitRoot));
+            enemies.Add(u);
+            currentBoss = u;
+            BossSpawned?.Invoke(u);
+            Banner?.Invoke(b.displayName.ToUpperInvariant(), new Color(1f, 0.35f, 0.25f));
+            Fx.Shake(champion ? 0.25f : 0.45f, 0.8f);
+            Fx.Flash(new Vector3(0, TopY - 1f, 0), new Color(1f, 0.3f, 0.2f), 10f, 0.8f);
+            Sfx.Music("boss");
+        }
+
+        Unit SpawnSummon(Unit owner, Vector2 pos, float powerMul)
+        {
+            // Each god's generic minion, reusing its rare melee hero's look.
+            var godHeroes = GameDatabase.Instance.God(setup.god).heroes;
+            var basis = setup.god == GodId.Hades ? godHeroes.First(h => h.displayName == "Skeleton Warrior") : godHeroes.First(h => h.rarity == Rarity.Rare);
+            var u = SpawnHero(basis, pos, owner != null && owner.hero != null ? owner.heroLevel : HeroLevel(basis), 1, true);
+            u.maxHp *= powerMul / 0.6f * 0.6f;
+            u.damage *= powerMul / 0.6f * 0.6f;
+            u.hp = u.maxHp;
+            u.reviveAvailable = false;
+            u.view.transform.localScale *= 0.85f;
+            u.RefreshBar();
+            return u;
+        }
+
+        // ------------------------------------------------------------ AI
+
+        void TickUnit(Unit u, float dt)
+        {
+            if (u == null) return;
+            if (u.dead) return;
+
+            TickStatuses(u, dt);
+            if (u.dead) return;
+
+            float tint = 0f; Color? tintCol = null;
+            if (u.Has(StatusType.Freeze)) { tint = 0.55f; tintCol = new Color(0.6f, 0.9f, 1f); }
+            else if (u.Has(StatusType.Poison)) { tint = 0.25f; tintCol = new Color(0.4f, 1f, 0.3f); }
+            else if (u.Has(StatusType.Burn)) { tint = 0.25f; tintCol = new Color(1f, 0.5f, 0.1f); }
+            else if (u.Has(StatusType.Curse)) { tint = 0.25f; tintCol = new Color(0.6f, 0.2f, 0.9f); }
+            else if (u.enraged) { tint = 0.3f; tintCol = new Color(1f, 0.2f, 0.1f); }
+
+            if (u.dragging) { u.view.Tick(dt, false, tint, tintCol); u.view.SetSortingByY(u.Pos.y, 5000); return; }
+            if (u.Disabled) { u.view.Tick(dt, false, tint, tintCol); return; }
+
+            if (u.attackCooldown > 0) u.attackCooldown -= dt;
+
+            // passive auras
+            if (u.team == Team.Player && setup.god == GodId.Poseidon && !u.isGod)
+                Heal(u, u.maxHp * godDef.passive.value1 * dt, false);
+            if (u.ability == HeroAbility.RallyAura && (auraTimer -= dt) <= 0f)
+            {
+                auraTimer = 0.5f;
+                foreach (var a in players) if (a.Alive && Vector2.Distance(a.Pos, u.Pos) < u.abilityV2) a.AddStatus(StatusType.AttackSpeedBuff, 0.8f, u.abilityV1 * u.abilityMult);
+            }
+            if (u.isBoss) TickBoss(u, dt);
+
+            // targeting
+            if (u.target == null || !u.target.Alive || Random.value < dt * 2f) u.target = FindTarget(u);
+
+            bool moving = false;
+            if (u.target != null)
+            {
+                Vector2 to = u.target.Pos - u.Pos;
+                float dist = to.magnitude - u.radius - u.target.radius;
+                u.view.SetFacing(to.x == 0 ? (u.team == Team.Player ? 1 : -1) : to.x);
+                if (dist <= u.range)
+                {
+                    if (u.attackCooldown <= 0f)
+                    {
+                        u.attackCooldown = 1f / Mathf.Max(0.1f, u.AttackSpeedNow);
+                        Attack(u, u.target);
+                    }
+                }
+                else if (!u.isGod)
+                {
+                    MoveTowards(u, u.target.Pos, dt);
+                    moving = true;
+                }
+            }
+            else if (!u.isGod)
+            {
+                Vector2 dest = u.team == Team.Player ? u.homePosition : god.Pos;
+                if ((dest - u.Pos).sqrMagnitude > 0.05f) { MoveTowards(u, dest, dt); moving = true; }
+            }
+
+            ClampToField(u);
+            u.view.Tick(dt, moving, tint, tintCol);
+            u.view.SetSortingByY(u.Pos.y);
+        }
+
+        void MoveTowards(Unit u, Vector2 dest, float dt)
+        {
+            var p = u.Pos;
+            var np = Vector2.MoveTowards(p, dest, u.MoveSpeedNow * dt);
+            u.transform.position = np;
+            u.view.SetFacing(dest.x - p.x);
+        }
+
+        void ClampToField(Unit u)
+        {
+            var p = u.transform.position;
+            p.x = Mathf.Clamp(p.x, -HalfWidth + 0.3f, HalfWidth - 0.3f);
+            if (u.team == Team.Player && !u.isGod) p.y = Mathf.Clamp(p.y, GodY - 0.3f, TopY + 0.5f);
+            u.transform.position = p;
+        }
+
+        void Separate(List<Unit> list)
+        {
+            for (int i = 0; i < list.Count; i++)
+            {
+                var a = list[i];
+                if (!a.Alive || a.isGod || a.dragging) continue;
+                for (int j = i + 1; j < list.Count; j++)
+                {
+                    var b = list[j];
+                    if (!b.Alive || b.dragging) continue;
+                    if (a.Flying != b.Flying) continue;
+                    Vector2 d = a.Pos - b.Pos;
+                    float min = (a.radius + b.radius) * 0.9f;
+                    float m = d.sqrMagnitude;
+                    if (m < min * min && m > 0.0001f)
+                    {
+                        float dist = Mathf.Sqrt(m);
+                        Vector2 push = d / dist * (min - dist) * 0.5f;
+                        a.transform.position += (Vector3)push;
+                        if (!b.isGod) b.transform.position -= (Vector3)push;
+                    }
+                    else if (m <= 0.0001f) a.transform.position += (Vector3)Random.insideUnitCircle * 0.05f;
+                }
+            }
+        }
+
+        Unit FindTarget(Unit u)
+        {
+            if (u.team == Team.Player)
+            {
+                Unit best = null;
+                float bestScore = float.MaxValue;
+                foreach (var e in enemies)
+                {
+                    if (!e.Alive) continue;
+                    if (e.Pos.y > TopY + 0.3f) continue; // not yet on the field
+                    float d = Vector2.Distance(u.Pos, e.Pos);
+                    if (u.isGod && d > u.range + e.radius + u.radius) continue;
+                    float score = u.targeting switch
+                    {
+                        TargetPriority.Backline => -e.Pos.y + (e.enemy != null && (e.enemy.archetype == EnemyArchetype.Archer || e.enemy.archetype == EnemyArchetype.Shaman) ? -5f : 0f),
+                        TargetPriority.LowestHealth => e.hp,
+                        _ => d + (u.role == CombatRole.Tank ? Vector2.Distance(e.Pos, god.Pos) * 0.5f : 0f),
+                    };
+                    if (score < bestScore) { bestScore = score; best = e; }
+                }
+                return best;
+            }
+            else
+            {
+                // taunters first
+                foreach (var p in players)
+                    if (p.Alive && p.tauntRadius > 0 && Vector2.Distance(p.Pos, u.Pos) < p.tauntRadius + 0.5f) return p;
+                Unit best = null;
+                float bestD = u.aggroRange;
+                foreach (var p in players)
+                {
+                    if (!p.Alive || p.isGod || p.dragging) continue;
+                    float d = Vector2.Distance(u.Pos, p.Pos);
+                    if (u.targeting == TargetPriority.Backline && (p.role == CombatRole.RangedDPS || p.role == CombatRole.Mage || p.role == CombatRole.Healer)) d -= 1.5f;
+                    if (d < bestD) { bestD = d; best = p; }
+                }
+                return best ?? (god.Alive ? god : null);
+            }
+        }
+
+        // ------------------------------------------------------------ statuses
+
+        void TickStatuses(Unit u, float dt)
+        {
+            for (int i = u.statuses.Count - 1; i >= 0; i--)
+            {
+                var s = u.statuses[i];
+                s.time -= dt;
+                if (s.type == StatusType.Poison || s.type == StatusType.Burn)
+                {
+                    s.tick -= dt;
+                    if (s.tick <= 0f)
+                    {
+                        s.tick = 0.5f;
+                        DealDamage(s.source, u, s.value * 0.5f, s.type == StatusType.Burn ? Element.Fire : Element.Curse, false, true, true);
+                        if (u.dead) return;
+                    }
+                }
+                if (s.time <= 0f) u.statuses.RemoveAt(i);
+            }
+        }
+
+        // ------------------------------------------------------------ attacks
+
+        void Attack(Unit u, Unit target)
+        {
+            bool ranged = u.attackStyle != AttackStyle.Melee;
+            u.view.PlayAttack(ranged, u.AttackSpeedNow);
+            u.attackCount++;
+            bool proc = u.ability != HeroAbility.None && (u.abilityEvery <= 0 || u.attackCount % u.abilityEvery == 0) && Random.value <= u.abilityChance;
+
+            var targets = new List<Unit> { target };
+            if (proc && u.ability == HeroAbility.Multishot) targets.AddRange(NearestEnemiesOf(u, target, Mathf.RoundToInt(u.abilityV1 * (u.stars >= 3 ? 1.5f : 1f)), 6f));
+            if (u.isGod) { /* gods never multi-shot via ability */ }
+
+            foreach (var t in targets)
+            {
+                var tt = t;
+                switch (u.attackStyle)
+                {
+                    case AttackStyle.Melee:
+                        Schedule(0.12f / Mathf.Max(1f, u.AttackSpeedNow), () =>
+                        {
+                            if (!u.Alive || !tt.Alive) return;
+                            float dealt = DealDamage(u, tt, u.damage, u.element, true, false);
+                            OnHitEffects(u, tt, dealt, proc);
+                        });
+                        break;
+                    case AttackStyle.Beam:
+                    {
+                        var from = u.view.MuzzleWorld;
+                        Fx.Lightning(from, tt.view.CenterWorld, ElementColor(u), u.isGod ? 0.28f : 0.18f, 0.2f);
+                        Fx.Flash(tt.view.CenterWorld, ElementColor(u), 1f, 0.2f);
+                        float dealt = DealDamage(u, tt, u.damage, u.element, true, false);
+                        OnHitEffects(u, tt, dealt, proc);
+                        break;
+                    }
+                    default:
+                    {
+                        var p = GetProjectile();
+                        int pierce = u.ability == HeroAbility.Pierce ? Mathf.RoundToInt(u.abilityV1) : 0;
+                        p.Launch(u, tt, u.view.MuzzleWorld, u.damage, u.projectile, ElementColor(u), pierce, (proj, hitUnit) =>
+                        {
+                            if (hitUnit == null || !hitUnit.Alive) return;
+                            float dealt = DealDamage(u, hitUnit, proj.damage, u.element, true, false);
+                            OnHitEffects(u, hitUnit, dealt, proc);
+                        });
+                        break;
+                    }
+                }
+            }
+            if (u.isGod) GodPassiveOnAttack(target);
+            if ((u.ability == HeroAbility.Dash && proc) && u.attackCount > 1) Schedule(0.2f, () => Dash(u));
+        }
+
+        Projectile GetProjectile()
+        {
+            foreach (var p in projectiles) if (!p.active) return p;
+            var np = Projectile.Create(projectileRoot);
+            projectiles.Add(np);
+            return np;
+        }
+
+        public Color ElementColor(Unit u)
+        {
+            if (u.team == Team.Enemy) return new Color(1f, 0.45f, 0.35f);
+            return u.element switch
+            {
+                Element.Lightning => new Color(0.55f, 0.85f, 1f),
+                Element.Undead => new Color(0.4f, 1f, 0.7f),
+                Element.Water => new Color(0.3f, 0.85f, 1f),
+                Element.Fire => new Color(1f, 0.55f, 0.2f),
+                _ => new Color(1f, 0.95f, 0.8f),
+            };
+        }
+
+        List<Unit> NearestEnemiesOf(Unit u, Unit exclude, int count, float maxDist)
+        {
+            var pool = u.team == Team.Player ? enemies : players;
+            return pool.Where(e => e.Alive && e != exclude && e.Pos.y < TopY + 0.3f && Vector2.Distance(e.Pos, exclude.Pos) < maxDist)
+                .OrderBy(e => Vector2.Distance(e.Pos, exclude.Pos)).Take(count).ToList();
+        }
+
+        List<Unit> InRadius(List<Unit> pool, Vector2 c, float r)
+        {
+            var res = new List<Unit>();
+            foreach (var e in pool) if (e.Alive && (e.Pos - c).sqrMagnitude <= (r + e.radius) * (r + e.radius)) res.Add(e);
+            return res;
+        }
+
+        void OnHitEffects(Unit u, Unit t, float dealt, bool proc)
+        {
+            if (u == null) return;
+            if (proc) ApplyAbility(u, u.ability, u.abilityV1, u.abilityV2, t, dealt);
+            if (u.secondary != HeroAbility.None)
+            {
+                bool cc = u.secondary == HeroAbility.StunHit || u.secondary == HeroAbility.FreezeHit || u.secondary == HeroAbility.Knockback || u.secondary == HeroAbility.Summon || u.secondary == HeroAbility.ShieldAllies || u.secondary == HeroAbility.ChainLightning;
+                if (!cc || u.attackCount % 3 == 0) ApplyAbility(u, u.secondary, u.secondaryV1, u.secondaryV2, t, dealt);
+            }
+            if (u.team == Team.Player && !u.isGod)
+            {
+                float burn = blessings.Sum(BlessingEffect.BurnOnHit) / 100f;
+                if (burn > 0 && t.Alive) t.AddStatus(StatusType.Burn, 3f, u.damage * burn, u);
+                float poison = blessings.Sum(BlessingEffect.PoisonOnHit) / 100f;
+                if (poison > 0 && t.Alive) t.AddStatus(StatusType.Poison, 4f, u.damage * poison, u);
+                float slow = blessings.Sum(BlessingEffect.SlowOnHit) / 100f;
+                if (slow > 0 && t.Alive) t.AddStatus(StatusType.Slow, 2f, slow);
+                float ls = blessings.Sum(BlessingEffect.Lifesteal) / 100f;
+                if (ls > 0) Heal(u, dealt * ls, false);
+            }
+            if (u.ability == HeroAbility.Lifesteal) Heal(u, dealt * u.abilityV1 * u.abilityMult, false);
+            if (u.ability == HeroAbility.Execute) TryExecute(u, t, u.abilityV1);
+            if (u.team == Team.Enemy && u.ability == HeroAbility.HealAllies && u.attackCount % 3 == 0)
+                foreach (var a in InRadius(enemies, u.Pos, 2.5f)) Heal(a, u.damage * 1.5f, true);
+        }
+
+        void ApplyAbility(Unit u, HeroAbility ab, float v1, float v2, Unit t, float dealt)
+        {
+            float m = u.abilityMult;
+            var foes = u.team == Team.Player ? enemies : players;
+            var friends = u.team == Team.Player ? players : enemies;
+            switch (ab)
+            {
+                case HeroAbility.ChainLightning:
+                    ChainLightning(u, t, Mathf.RoundToInt(v1 + (u.stars - 1) + (u.team == Team.Player ? blessings.Sum(BlessingEffect.ChainJumps) : 0)), u.damage * v2 * m);
+                    break;
+                case HeroAbility.Cleave:
+                case HeroAbility.Splash:
+                {
+                    var c = t != null ? t.Pos : u.Pos;
+                    Fx.Ring(c, ElementColor(u), v1 * 2f, 0.35f);
+                    if (ab == HeroAbility.Splash) Fx.Flash(c, ElementColor(u), v1 * 1.5f, 0.3f);
+                    foreach (var e in InRadius(foes, c, v1)) if (e != t) DealDamage(u, e, u.damage * v2 * m, u.element, false, true);
+                    break;
+                }
+                case HeroAbility.HealAllies:
+                {
+                    var hurt = InRadius(friends, u.Pos, v2).OrderBy(a => a.HpFraction).Take(3);
+                    foreach (var a in hurt)
+                    {
+                        Heal(a, u.damage * v1 * m, true);
+                        Fx.Lightning(u.view.MuzzleWorld, a.view.CenterWorld, new Color(0.5f, 1f, 0.6f), 0.08f, 0.25f, 5);
+                    }
+                    break;
+                }
+                case HeroAbility.ShieldAllies:
+                    foreach (var a in InRadius(friends, u.Pos, v2)) if (!a.isGod || u.team == Team.Enemy) AddShield(a, a.maxHp * v1 * m);
+                    Fx.Ring(u.Pos, new Color(0.7f, 0.9f, 1f), v2 * 2f, 0.4f);
+                    break;
+                case HeroAbility.Summon:
+                    if (u.team == Team.Player && Minions < Cfg.maxMinions)
+                        for (int i = 0; i < Mathf.RoundToInt(v1 * (u.stars >= 3 ? 2 : 1)); i++)
+                        {
+                            var pos = u.Pos + Random.insideUnitCircle * 0.8f + Vector2.up * 0.3f;
+                            Fx.Smoke(pos, new Color(0.3f, 0.8f, 0.6f, 0.7f), 3, 0.4f);
+                            SpawnSummon(u, pos, v2 * m);
+                        }
+                    break;
+                case HeroAbility.PoisonHit:
+                    if (t.Alive) t.AddStatus(StatusType.Poison, v2, u.damage * v1 * m, u);
+                    break;
+                case HeroAbility.BurnHit:
+                    if (t.Alive) { t.AddStatus(StatusType.Burn, v2, u.damage * v1 * m, u); Fx.Burst(t.view.CenterWorld, new Color(1f, 0.5f, 0.1f), 4, 1.5f, 0.18f, 0.4f, -2f); }
+                    break;
+                case HeroAbility.FreezeHit:
+                    if (t.Alive) { t.AddStatus(StatusType.Freeze, v1 * m, 1f); Fx.Burst(t.view.CenterWorld, new Color(0.7f, 0.95f, 1f), 6, 2f, 0.2f, 0.4f, 0f); }
+                    break;
+                case HeroAbility.SlowHit:
+                    if (t.Alive) t.AddStatus(StatusType.Slow, v2, Mathf.Min(0.7f, v1 * m));
+                    break;
+                case HeroAbility.StunHit:
+                    if (t.Alive) { t.AddStatus(StatusType.Stun, v1 * m, 1f); Fx.Number(t.view.HeadWorld, "STUN", new Color(1f, 0.95f, 0.4f), 0.6f, 0.6f); }
+                    break;
+                case HeroAbility.Knockback:
+                    if (t.Alive) Knockback(t, (t.Pos - u.Pos).normalized, v1 * m);
+                    break;
+                case HeroAbility.CurseHit:
+                    if (t.Alive) t.AddStatus(StatusType.Curse, v2, v1 * m);
+                    break;
+                case HeroAbility.Execute:
+                    TryExecute(u, t, v1);
+                    break;
+                case HeroAbility.Lifesteal:
+                    Heal(u, dealt * v1 * m, false);
+                    break;
+            }
+        }
+
+        void TryExecute(Unit u, Unit t, float threshold)
+        {
+            if (t == null || !t.Alive || t.isBoss || t.isGod) return;
+            if (t.HpFraction <= threshold)
+            {
+                Fx.Number(t.view.HeadWorld, "EXECUTE", new Color(0.8f, 0.4f, 1f), 0.8f);
+                DealDamage(u, t, t.hp + t.shield + 1, Element.Physical, false, true, true);
+            }
+        }
+
+        void ChainLightning(Unit u, Unit first, int jumps, float dmg)
+        {
+            var hit = new HashSet<Unit> { first };
+            var from = first;
+            var foes = u.team == Team.Player ? enemies : players;
+            for (int i = 0; i < jumps; i++)
+            {
+                Unit next = null;
+                float best = 3.2f;
+                foreach (var e in foes)
+                {
+                    if (!e.Alive || hit.Contains(e)) continue;
+                    float d = Vector2.Distance(e.Pos, from.Pos);
+                    if (d < best) { best = d; next = e; }
+                }
+                if (next == null) break;
+                Fx.Lightning(from.view.CenterWorld, next.view.CenterWorld, ElementColor(u), 0.14f, 0.22f, 6);
+                hit.Add(next);
+                DealDamage(u, next, dmg, Element.Lightning, true, true);
+                from = next;
+            }
+        }
+
+        public void Knockback(Unit t, Vector2 dir, float dist)
+        {
+            if (t.isBoss) dist *= 0.25f;
+            if (t.isGod) return;
+            if (dir.sqrMagnitude < 0.01f) dir = t.team == Team.Enemy ? Vector2.up : Vector2.down;
+            t.transform.position += (Vector3)(dir.normalized * dist);
+        }
+
+        void Dash(Unit u)
+        {
+            if (u == null || !u.Alive) return;
+            var target = enemies.Where(e => e.Alive && e.Pos.y < TopY).OrderByDescending(e => e.Pos.y).FirstOrDefault();
+            if (target == null) return;
+            Fx.Smoke(u.Pos, new Color(1, 1, 1, 0.6f), 3, 0.5f);
+            u.transform.position = target.Pos + new Vector2(Random.Range(-0.4f, 0.4f), -0.4f);
+            u.target = target;
+            Fx.Flash(u.view.CenterWorld, ElementColor(u), 1.5f, 0.25f);
+        }
+
+        // ------------------------------------------------------------ damage & healing
+
+        /// <returns>Damage actually dealt to health and shield.</returns>
+        public float DealDamage(Unit src, Unit t, float amount, Element el, bool canCrit, bool isAbility, bool silentNumbers = false)
+        {
+            if (t == null || !t.Alive) return 0f;
+            bool crit = false;
+            if (canCrit && src != null && Random.value < src.critChance)
+            {
+                crit = true;
+                amount *= src.critDamage;
+            }
+            if (src != null && src.team == Team.Player)
+            {
+                if (el == Element.Lightning) amount *= 1f + blessings.Sum(BlessingEffect.ElementDamagePct) / 100f;
+            }
+            if (t.Has(StatusType.Curse)) amount *= 1f + t.StatusValue(StatusType.Curse);
+            if (t.isGod && setup.mode == GameMode.Campaign && setup.stage == 0 && setup.world == 0) amount *= 0.6f; // gentle first battle
+            amount *= Random.Range(0.92f, 1.08f);
+
+            float dealt = amount;
+            if (t.shield > 0)
+            {
+                float absorbed = Mathf.Min(t.shield, amount);
+                t.shield -= absorbed;
+                amount -= absorbed;
+            }
+            t.hp -= amount;
+            t.lastHitTime = simTime;
+            t.view.PlayHit(crit ? new Color(1f, 0.9f, 0.4f) : Color.white);
+            t.RefreshBar();
+
+            if (!silentNumbers || dealt >= 1f)
+            {
+                var col = t.team == Team.Player ? new Color(1f, 0.45f, 0.4f) : crit ? new Color(1f, 0.85f, 0.2f) : Color.white;
+                if (el == Element.Curse && t.team == Team.Enemy) col = new Color(0.6f, 1f, 0.5f);
+                if (el == Element.Fire && t.team == Team.Enemy) col = new Color(1f, 0.6f, 0.3f);
+                if (t.team == Team.Enemy || t.isGod || Random.value < 0.4f)
+                    Fx.Number(t.view.HeadWorld + Vector3.up * 0.2f, crit ? Mathf.RoundToInt(dealt) + "!" : Mathf.RoundToInt(dealt).ToString(), col, crit ? 1.25f : (silentNumbers ? 0.6f : 0.85f));
+            }
+            if (crit)
+            {
+                Fx.Burst(t.view.CenterWorld, new Color(1f, 0.85f, 0.3f), 6, 3f, 0.18f, 0.35f, 0f);
+                Sfx.Play("crit");
+            }
+            else if (!silentNumbers) Fx.Sprite(SpriteFactory.Spark, t.view.CenterWorld, ElementColorFor(src), 0.18f, 0.35f, 0.7f, default, true, 0, 300);
+
+            // ultimate charge
+            if (src != null && src.team == Team.Player)
+                ultCharge = Mathf.Min(1f, ultCharge + dealt * Cfg.ultimateChargePerDamage / Mathf.Max(1f, god.damage / 50f) * UltChargeMul);
+
+            // thorns
+            if (src != null && !isAbility && src.Alive && src.attackStyle == AttackStyle.Melee && src.team != t.team)
+            {
+                float th = (t.ability == HeroAbility.Thorns ? t.abilityV1 : 0) + (t.secondary == HeroAbility.Thorns ? t.secondaryV1 : 0);
+                if (t.team == Team.Player && !t.isGod) th += blessings.Sum(BlessingEffect.Thorns) / 100f;
+                if (th > 0) DealDamage(null, src, dealt * th, Element.Physical, false, true, true);
+            }
+
+            // execute blessing
+            if (t.team == Team.Enemy && t.Alive && !t.isBoss)
+            {
+                float ex = blessings.Sum(BlessingEffect.ExecuteThreshold) / 100f;
+                if (ex > 0 && t.hp / t.maxHp <= ex)
+                {
+                    Fx.Number(t.view.HeadWorld, "JUDGED", new Color(1f, 0.85f, 0.3f), 0.7f);
+                    t.hp = 0;
+                }
+            }
+
+            if (t.hp <= 0f) Die(t, src);
+            if (t.isGod && (simTime - lastGodHitShake) > 0.5f && dealt > t.maxHp * 0.03f) { lastGodHitShake = simTime; Fx.Shake(0.08f, 0.15f); }
+            return dealt;
+        }
+
+        float lastGodHitShake;
+
+        float UltChargeMul => (1f + blessings.Sum(BlessingEffect.UltChargePct) / 100f) * (evolution >= EvolutionStage.Awakened ? 1.25f : 1f);
+
+        Color ElementColorFor(Unit u) => u == null ? Color.white : ElementColor(u);
+
+        public void Heal(Unit u, float amount, bool showNumber)
+        {
+            if (u == null || !u.Alive || amount <= 0) return;
+            float before = u.hp;
+            u.hp = Mathf.Min(u.maxHp, u.hp + amount);
+            if (showNumber && u.hp - before >= 1f) Fx.Number(u.view.HeadWorld, "+" + Mathf.RoundToInt(u.hp - before), new Color(0.45f, 1f, 0.5f), 0.7f);
+            u.RefreshBar();
+        }
+
+        public void AddShield(Unit u, float amount)
+        {
+            if (u == null || !u.Alive) return;
+            u.shield = Mathf.Min(u.maxHp * 0.6f, u.shield + amount);
+            u.RefreshBar();
+        }
+
+        void Die(Unit u, Unit killer)
+        {
+            if (u.dead) return;
+            // Revive mechanics
+            if (u.isGod && !godRevived && blessings.Has(BlessingEffect.GodRevive))
+            {
+                godRevived = true;
+                u.hp = u.maxHp * 0.5f;
+                u.statuses.Clear();
+                Banner?.Invoke("IMMORTALITY!", new Color(1f, 0.9f, 0.4f));
+                Fx.Flash(u.view.CenterWorld, new Color(1f, 0.9f, 0.5f), 6f, 0.8f);
+                Fx.Burst(u.view.CenterWorld, new Color(1f, 0.9f, 0.5f), 30, 5f, 0.3f, 1f, 1f);
+                u.RefreshBar();
+                return;
+            }
+            if (u.reviveAvailable)
+            {
+                u.reviveAvailable = false;
+                u.hp = u.maxHp * u.abilityV1;
+                u.statuses.Clear();
+                Fx.Smoke(u.Pos, new Color(0.8f, 0.8f, 0.7f, 0.7f), 4, 0.5f);
+                Fx.Number(u.view.HeadWorld, "RISE!", new Color(0.5f, 1f, 0.7f), 0.8f);
+                u.RefreshBar();
+                return;
+            }
+            if (u.rebirthAvailable)
+            {
+                u.rebirthAvailable = false;
+                float mult = u.ability == HeroAbility.Rebirth ? u.abilityV1 : u.secondaryV1;
+                foreach (var e in InRadius(enemies, u.Pos, 2.4f)) DealDamage(u, e, u.damage * mult * 3f, Element.Fire, false, true);
+                Fx.Flash(u.view.CenterWorld, new Color(1f, 0.6f, 0.2f), 5f, 0.6f);
+                Fx.Burst(u.view.CenterWorld, new Color(1f, 0.6f, 0.2f), 30, 5f, 0.3f, 0.8f, 1f);
+                Fx.Shake(0.15f, 0.3f);
+                u.hp = u.maxHp * 0.5f;
+                u.statuses.Clear();
+                u.RefreshBar();
+                return;
+            }
+            if (u.team == Team.Player && !u.isGod && !u.isSummon && Random.value < blessings.Sum(BlessingEffect.HeroResurrection) / 100f)
+            {
+                u.hp = u.maxHp * 0.6f;
+                u.statuses.Clear();
+                Fx.Flash(u.view.CenterWorld, new Color(1f, 1f, 0.8f), 2.5f, 0.6f);
+                Fx.Number(u.view.HeadWorld, "RESURRECTED", new Color(1f, 0.95f, 0.6f), 0.7f);
+                u.RefreshBar();
+                return;
+            }
+
+            u.dead = true;
+            u.hp = 0;
+            u.RefreshBar();
+            Fx.Burst(u.view.CenterWorld, u.team == Team.Enemy ? new Color(1f, 0.85f, 0.5f) : new Color(0.7f, 0.85f, 1f), u.isBoss ? 40 : 8, u.isBoss ? 6f : 3f, 0.22f, 0.6f, 3f);
+            Fx.Smoke(u.Pos, new Color(0.9f, 0.9f, 0.95f, 0.5f), u.isBoss ? 10 : 3, u.isBoss ? 1.5f : 0.5f);
+
+            if (u.team == Team.Enemy)
+            {
+                kills++;
+                Profile.Data.stats.enemiesKilled++;
+                Profile.Track(QuestType.KillEnemies, 1);
+                ultCharge = Mathf.Min(1f, ultCharge + Cfg.ultimateChargePerKill * UltChargeMul * (u.isBoss ? 5 : 1));
+                goldFromKills += Mathf.RoundToInt(blessings.Sum(BlessingEffect.GoldOnKill));
+                mana = Mathf.Min(Cfg.maxMana, mana + blessings.Sum(BlessingEffect.ManaOnKill));
+                // Hades passive: Soul Reap
+                if (setup.god == GodId.Hades && !u.isBoss)
+                {
+                    float chance = godDef.passive.value1 + blessings.Sum(BlessingEffect.SoulHarvest) / 100f;
+                    if (Random.value < chance && Minions < Cfg.maxMinions)
+                    {
+                        var pos = u.Pos;
+                        Schedule(0.4f, () =>
+                        {
+                            Fx.Smoke(pos, new Color(0.3f, 1f, 0.7f, 0.6f), 4, 0.6f);
+                            SpawnSummon(null, pos, godDef.passive.value2);
+                        });
+                    }
+                }
+                if (u.isBoss)
+                {
+                    Fx.Shake(0.5f, 0.8f);
+                    Banner?.Invoke("BOSS DEFEATED!", new Color(1f, 0.85f, 0.3f));
+                    if (currentBoss == u) currentBoss = null;
+                    Profile.Data.stats.bossesDefeated++;
+                }
+            }
+            u.view.PlayDeath(() =>
+            {
+                if (u.team == Team.Player) players.Remove(u); else enemies.Remove(u);
+                u.DestroyUnit();
+            });
+
+            if (u.isGod) Schedule(0.6f, () => Finish(false));
+        }
+
+        // ------------------------------------------------------------ merge
+
+        public Unit HeroAt(Vector2 world, float maxDist = 0.75f)
+        {
+            Unit best = null;
+            float bestD = maxDist;
+            foreach (var p in players)
+            {
+                if (!p.Alive || p.isGod || p.isSummon) continue;
+                float d = Vector2.Distance(world, p.Pos + Vector2.up * 0.4f * p.view.Height);
+                if (d < bestD) { bestD = d; best = p; }
+            }
+            return best;
+        }
+
+        public Unit MergeCandidate(Unit dragged)
+        {
+            if (dragged == null || dragged.stars >= 3) return null;
+            Unit best = null;
+            float bestD = 1.0f;
+            foreach (var p in players)
+            {
+                if (p == dragged || !p.Alive || p.isGod || p.isSummon || p.hero != dragged.hero || p.stars != dragged.stars) continue;
+                float d = Vector2.Distance(p.Pos, dragged.Pos);
+                if (d < bestD) { bestD = d; best = p; }
+            }
+            return best;
+        }
+
+        public bool Merge(Unit keep, Unit consume)
+        {
+            if (keep == null || consume == null || keep.hero != consume.hero || keep.stars != consume.stars || keep.stars >= 3) return false;
+            float frac = Mathf.Max(keep.HpFraction, consume.HpFraction);
+            consume.dead = true;
+            players.Remove(consume);
+            consume.DestroyUnit();
+            keep.stars++;
+            RecalculateHero(keep, false);
+            keep.hp = keep.maxHp * Mathf.Clamp01(frac + 0.25f);
+            keep.RefreshBar();
+            var col = keep.stars == 3 ? new Color(1f, 0.8f, 0.2f) : new Color(0.6f, 0.9f, 1f);
+            Fx.Flash(keep.view.CenterWorld, col, 3.5f, 0.6f);
+            Fx.Ring(keep.Pos, col, 3f, 0.5f);
+            Fx.Burst(keep.view.CenterWorld, col, keep.stars == 3 ? 30 : 16, 4f, 0.25f, 0.7f, 2f);
+            if (keep.stars == 3) { Fx.Shake(0.15f, 0.3f); SkyBolt(keep.view.CenterWorld, col, 1f); }
+            Fx.Number(keep.view.HeadWorld + Vector3.up * 0.3f, keep.stars == 3 ? "3 STARS - DIVINE!" : "2 STARS - EVOLVED!", col, 1f, 1.1f);
+            Profile.Data.stats.merges++;
+            Profile.Track(QuestType.MergeHeroes, 1);
+            Sfx.Play("merge");
+            Haptics.Medium();
+            return true;
+        }
+
+        public void MoveHeroHome(Unit u, Vector2 pos)
+        {
+            pos.x = Mathf.Clamp(pos.x, -HalfWidth + 0.4f, HalfWidth - 0.4f);
+            pos.y = Mathf.Clamp(pos.y, DeployMinY, TopY - 1f);
+            u.transform.position = pos;
+            u.homePosition = new Vector2(pos.x, Mathf.Clamp(pos.y, DeployMinY, DeployMaxY));
+            u.target = null;
+        }
+    }
+}

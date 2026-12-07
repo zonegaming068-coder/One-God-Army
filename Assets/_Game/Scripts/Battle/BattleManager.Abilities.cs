@@ -1,0 +1,343 @@
+using System.Linq;
+using UnityEngine;
+
+namespace OneGodArmy
+{
+    public partial class BattleManager
+    {
+        float ActivePower => godDef.active.power * (1f + (godProg.activeLevel - 1) * 0.12f) * (evolution >= EvolutionStage.Ascended ? 1.3f : 1f);
+        float UltPower => godDef.ultimate.power * (1f + (godProg.ultimateLevel - 1) * 0.12f) * (evolution >= EvolutionStage.Supreme ? 1.4f : 1f);
+        float CooldownMul => Mathf.Max(0.4f, 1f - blessings.Sum(BlessingEffect.AbilityCooldownPct) / 100f);
+
+        void GodPassiveOnAttack(Unit target)
+        {
+            if (target == null) return;
+            switch (godDef.passive.type)
+            {
+                case GodPassiveType.StaticCharge:
+                    ChainLightning(god, target, Mathf.RoundToInt(godDef.passive.value1 + blessings.Sum(BlessingEffect.ChainJumps)), god.damage * godDef.passive.value2);
+                    break;
+                case GodPassiveType.TidalBlessing:
+                    if (target.Alive) target.AddStatus(StatusType.Slow, 1.5f, godDef.passive.value2);
+                    break;
+            }
+        }
+
+        /// <summary>Finds the point with the most enemies within radius (prefers bosses and the front line).</summary>
+        Vector2 BestClusterPoint(float radius)
+        {
+            Vector2 best = god.Pos + Vector2.up * 4f;
+            float bestScore = -1;
+            foreach (var e in enemies)
+            {
+                if (!e.Alive || e.Pos.y > TopY) continue;
+                float score = 0;
+                foreach (var o in enemies)
+                    if (o.Alive && (o.Pos - e.Pos).sqrMagnitude < radius * radius) score += o.isBoss ? 4f : 1f;
+                score += Mathf.Clamp01((TopY - e.Pos.y) / 10f) * 0.5f;
+                if (score > bestScore) { bestScore = score; best = e.Pos; }
+            }
+            return best;
+        }
+
+        public void SkyBolt(Vector3 at, Color color, float width)
+        {
+            var top = new Vector3(at.x + Random.Range(-1f, 1f), TopY + 4f, 0);
+            Fx.Lightning(top, at, color, 0.35f * width, 0.3f, 12);
+            Fx.Flash(at, color, 2.5f * width, 0.35f);
+            Fx.Ring(at, color, 2f * width, 0.35f);
+        }
+
+        public bool CastActive()
+        {
+            if (!ActiveReady) return false;
+            activeCooldown = activeCooldownMax * CooldownMul;
+            god.view.PlayAttack(true, 1f);
+            var a = godDef.active;
+            float dmg = god.damage * ActivePower;
+            switch (a.type)
+            {
+                case GodAbilityType.Thunderbolt:
+                {
+                    var c = BestClusterPoint(a.radius);
+                    float r = a.radius * (evolution >= EvolutionStage.Ascended ? 1.3f : 1f);
+                    SkyBolt(c, new Color(0.6f, 0.85f, 1f), 1.6f);
+                    Schedule(0.08f, () => SkyBolt(c + Random.insideUnitCircle * 0.5f, Color.white, 1f));
+                    Fx.Burst(c, new Color(0.6f, 0.9f, 1f), 24, 6f, 0.25f, 0.5f, 2f);
+                    Fx.Shake(0.3f, 0.35f);
+                    foreach (var e in InRadius(enemies, c, r))
+                    {
+                        DealDamage(god, e, dmg, Element.Lightning, true, true);
+                        if (e.Alive) e.AddStatus(StatusType.Stun, a.duration, 1f);
+                    }
+                    break;
+                }
+                case GodAbilityType.GraspOfTheDead:
+                {
+                    var c = BestClusterPoint(a.radius);
+                    Fx.Ring(c, new Color(0.4f, 1f, 0.7f), a.radius * 2.2f, 0.6f);
+                    Fx.Smoke(c, new Color(0.2f, 0.6f, 0.4f, 0.6f), 8, 1f);
+                    for (int i = 0; i < 7; i++)
+                    {
+                        var p = c + Random.insideUnitCircle * a.radius;
+                        Fx.Sprite(SpriteFactory.Shaded(SpriteFactory.Shape.Triangle), p, new Color(0.9f, 0.88f, 0.8f), 0.9f, 0.4f, 0.25f, Vector3.up * 0.6f, false, 1.5f, 0, 14000);
+                    }
+                    Fx.Shake(0.2f, 0.3f);
+                    foreach (var e in InRadius(enemies, c, a.radius))
+                    {
+                        DealDamage(god, e, dmg * 0.6f, Element.Undead, true, true);
+                        if (!e.Alive) continue;
+                        e.AddStatus(StatusType.Stun, a.duration, 1f);
+                        e.AddStatus(StatusType.Poison, a.duration + 2f, dmg * 0.25f, god);
+                        if (evolution >= EvolutionStage.Ascended) e.AddStatus(StatusType.Curse, 4f, 0.2f);
+                    }
+                    break;
+                }
+                case GodAbilityType.TidalWave:
+                {
+                    float waveY = GodY + 0.5f;
+                    float hitWidth = a.radius;
+                    var hitSet = new System.Collections.Generic.HashSet<Unit>();
+                    int steps = 14;
+                    for (int i = 0; i <= steps; i++)
+                    {
+                        float y = Mathf.Lerp(waveY, TopY, (float)i / steps);
+                        Schedule(i * 0.07f, () =>
+                        {
+                            for (int k = -3; k <= 3; k++)
+                            {
+                                var p = new Vector3(k * HalfWidth / 3.2f, y, 0);
+                                Fx.Sprite(SpriteFactory.Cloud, p, new Color(0.5f, 0.9f, 1f, 0.85f), 0.45f, 1.2f, 1.8f, Vector3.up * 2f, false, 0, 0, 14500);
+                                Fx.Sprite(SpriteFactory.Glow, p, new Color(0.3f, 0.8f, 1f, 0.5f), 0.4f, 1.4f, 2f, default, true);
+                            }
+                            foreach (var e in enemies.ToList())
+                            {
+                                if (!e.Alive || hitSet.Contains(e) || Mathf.Abs(e.Pos.y - y) > hitWidth) continue;
+                                hitSet.Add(e);
+                                DealDamage(god, e, dmg, Element.Water, true, true);
+                                if (e.Alive)
+                                {
+                                    Knockback(e, Vector2.up, 1.6f);
+                                    e.AddStatus(StatusType.Slow, a.duration + 1f, 0.4f);
+                                }
+                            }
+                        });
+                    }
+                    Fx.Shake(0.2f, 0.6f);
+                    break;
+                }
+                default:
+                {
+                    var c = BestClusterPoint(2f);
+                    Fx.Flash(c, godDef.themeColor, 4f, 0.5f);
+                    foreach (var e in InRadius(enemies, c, 2f)) DealDamage(god, e, dmg, godDef.element, true, true);
+                    break;
+                }
+            }
+            Sfx.Play("ability");
+            return true;
+        }
+
+        public bool CastUltimate()
+        {
+            if (!UltimateReady) return false;
+            ultCharge = 0f;
+            Profile.Data.stats.ultimatesUsed++;
+            Profile.Track(QuestType.UseUltimate, 1);
+            var u = godDef.ultimate;
+            float dmg = god.damage * UltPower;
+            Banner?.Invoke(u.name.ToUpperInvariant(), godDef.accentColor);
+            Fx.Flash(god.view.CenterWorld, godDef.visual.glow, 8f, 0.8f);
+            Fx.Shake(0.35f, 0.5f);
+            Haptics.Medium();
+            switch (u.type)
+            {
+                case GodAbilityType.WrathOfOlympus:
+                {
+                    int ticks = Mathf.RoundToInt(u.duration / 0.25f);
+                    for (int i = 0; i < ticks; i++)
+                    {
+                        Schedule(0.2f + i * 0.25f, () =>
+                        {
+                            var alive = enemies.Where(e => e.Alive && e.Pos.y < TopY + 0.5f).OrderBy(_ => Random.value).Take(3).ToList();
+                            foreach (var e in alive)
+                            {
+                                SkyBolt(e.view.CenterWorld, new Color(0.65f, 0.9f, 1f), 1.1f);
+                                DealDamage(god, e, dmg * 0.35f, Element.Lightning, true, true);
+                                if (e.Alive) e.AddStatus(StatusType.Stun, 0.3f, 1f);
+                            }
+                            if (alive.Count > 0) Fx.Shake(0.12f, 0.15f);
+                        });
+                    }
+                    break;
+                }
+                case GodAbilityType.ArmyOfTheDamned:
+                {
+                    for (int i = 0; i < 6; i++)
+                    {
+                        var pos = new Vector2(Mathf.Lerp(-HalfWidth + 1f, HalfWidth - 1f, i / 5f), Mathf.Lerp(DeployMinY, DeployMaxY, 0.6f));
+                        Schedule(i * 0.1f, () =>
+                        {
+                            Fx.Smoke(pos, new Color(0.3f, 1f, 0.7f, 0.7f), 4, 0.6f);
+                            Fx.Flash(pos, new Color(0.3f, 1f, 0.7f), 1.5f, 0.4f);
+                            if (Minions >= Cfg.maxMinions + 6) return;
+                            var s = SpawnSummon(null, pos, 1.2f * u.power * (evolution >= EvolutionStage.Supreme ? 1.4f : 1f));
+                            s.view.SetStars(2, Color.green);
+                        });
+                    }
+                    float drained = 0;
+                    foreach (var e in enemies.ToList())
+                    {
+                        if (!e.Alive) continue;
+                        Fx.Lightning(e.view.CenterWorld, god.view.CenterWorld, new Color(0.4f, 1f, 0.7f, 0.8f), 0.08f, 0.5f, 6);
+                        drained += DealDamage(god, e, dmg * 0.6f, Element.Undead, false, true);
+                    }
+                    Heal(god, drained * 0.5f, true);
+                    break;
+                }
+                case GodAbilityType.Maelstrom:
+                {
+                    var c = new Vector2(0, (field.midY + TopY) * 0.5f);
+                    for (int i = 0; i < 10; i++)
+                    {
+                        int ii = i;
+                        Schedule(ii * 0.12f, () =>
+                        {
+                            Fx.Ring(c, new Color(0.3f, 0.8f, 1f, 0.8f), 9f - ii * 0.5f, 0.6f);
+                            Fx.Sprite(SpriteFactory.Glow, c, new Color(0.2f, 0.6f, 1f, 0.5f), 0.6f, 6f, 8f, default, true);
+                        });
+                    }
+                    foreach (var e in enemies)
+                        if (e.Alive) e.AddStatus(StatusType.Freeze, u.duration, 1f);
+                    int ticks = 6;
+                    for (int i = 0; i < ticks; i++)
+                        Schedule(0.3f + i * (u.duration / ticks), () =>
+                        {
+                            foreach (var e in enemies.ToList())
+                                if (e.Alive) DealDamage(god, e, dmg / ticks, Element.Water, false, true, true);
+                        });
+                    break;
+                }
+                default:
+                    foreach (var e in enemies.ToList()) if (e.Alive) DealDamage(god, e, dmg, godDef.element, true, true);
+                    break;
+            }
+            Sfx.Play("ultimate");
+            return true;
+        }
+
+        // ------------------------------------------------------------ bosses
+
+        void TickBoss(Unit b, float dt)
+        {
+            if (b.boss == null) return;
+            // entrance: walk in slowly
+            if (b.Pos.y > TopY - 1f) return;
+
+            if (!b.enraged && b.boss.mechanics.Contains(BossMechanic.Enrage) && b.HpFraction < 0.4f)
+            {
+                b.enraged = true;
+                b.moveSpeed *= 1.3f;
+                Banner?.Invoke($"{b.boss.displayName.ToUpperInvariant()} IS ENRAGED!", new Color(1f, 0.3f, 0.2f));
+                Fx.Flash(b.view.CenterWorld, new Color(1f, 0.2f, 0.1f), 5f, 0.6f);
+                Fx.Shake(0.3f, 0.5f);
+            }
+
+            b.bossMechanicTimer -= dt;
+            if (b.bossMechanicTimer > 0) return;
+            b.bossMechanicTimer = b.enraged ? Random.Range(4f, 5.5f) : Random.Range(6f, 8f);
+            var options = b.boss.mechanics.Where(m => m != BossMechanic.Enrage).ToList();
+            if (options.Count == 0) return;
+            var mech = options[Random.Range(0, options.Count)];
+            switch (mech)
+            {
+                case BossMechanic.GroundSlam:
+                {
+                    var c = b.Pos;
+                    float r = 1.6f + b.view.Height * 0.4f;
+                    Fx.Ring(c, new Color(1f, 0.2f, 0.1f, 0.7f), r * 2f, 0.8f);
+                    Fx.Number(b.view.HeadWorld, "!", new Color(1f, 0.3f, 0.2f), 1.6f, 0.8f);
+                    Schedule(0.8f, () =>
+                    {
+                        if (!b.Alive) return;
+                        b.view.PlayAttack(false, 0.6f);
+                        Fx.Shake(0.35f, 0.4f);
+                        Fx.Smoke(c, new Color(0.8f, 0.7f, 0.6f, 0.7f), 8, 1.2f);
+                        Fx.Ring(c, new Color(1f, 0.8f, 0.5f), r * 2.2f, 0.4f);
+                        foreach (var p in InRadius(players, c, r))
+                        {
+                            DealDamage(b, p, b.damage * 1.6f, Element.Physical, false, true);
+                            if (p.Alive) { p.AddStatus(StatusType.Stun, 0.9f, 1f); Knockback(p, (p.Pos - c).normalized, 0.8f); }
+                        }
+                    });
+                    break;
+                }
+                case BossMechanic.SummonMinions:
+                {
+                    var pool = setup.World.enemies.Where(e => e.archetype != EnemyArchetype.Brute).ToList();
+                    for (int i = 0; i < 3; i++)
+                    {
+                        var spec = pool[Random.Range(0, pool.Count)];
+                        var pos = b.Pos + new Vector2(Random.Range(-1.5f, 1.5f), Random.Range(0.3f, 1f));
+                        Fx.Smoke(pos, new Color(0.5f, 0.2f, 0.2f, 0.6f), 3, 0.6f);
+                        SpawnEnemy(spec, setup.power * 0.8f, pos);
+                    }
+                    Fx.Number(b.view.HeadWorld, "MINIONS!", new Color(1f, 0.5f, 0.3f), 1f);
+                    break;
+                }
+                case BossMechanic.Charge:
+                {
+                    var target = god.Alive ? god : FindTarget(b);
+                    if (target == null) break;
+                    var start = b.Pos;
+                    var dir = (target.Pos - start).normalized;
+                    var end = start + dir * Mathf.Min(3.5f, Vector2.Distance(start, target.Pos) - 1f);
+                    Fx.Number(b.view.HeadWorld, "CHARGE!", new Color(1f, 0.4f, 0.2f), 1f);
+                    for (int i = 1; i <= 8; i++)
+                    {
+                        float k = i / 8f;
+                        Schedule(0.5f + i * 0.04f, () =>
+                        {
+                            if (!b.Alive) return;
+                            b.transform.position = Vector2.Lerp(start, end, k);
+                            Fx.Smoke(b.Pos, new Color(0.8f, 0.7f, 0.6f, 0.5f), 1, 0.6f);
+                            foreach (var p in InRadius(players, b.Pos, 0.9f))
+                            {
+                                if (p.isGod) continue;
+                                DealDamage(b, p, b.damage * 0.5f, Element.Physical, false, true, true);
+                                if (p.Alive) Knockback(p, new Vector2(Mathf.Sign(p.Pos.x - b.Pos.x), 0), 0.6f);
+                            }
+                        });
+                    }
+                    break;
+                }
+                case BossMechanic.Barrage:
+                {
+                    var targets = players.Where(p => p.Alive).OrderBy(_ => Random.value).Take(5).ToList();
+                    for (int i = 0; i < targets.Count; i++)
+                    {
+                        var t = targets[i];
+                        Schedule(i * 0.15f, () =>
+                        {
+                            if (!b.Alive || !t.Alive) return;
+                            var p = GetProjectile();
+                            p.Launch(b, t, b.view.CenterWorld + Vector3.up * 0.4f, b.damage * 0.7f, ProjectileStyle.Orb, new Color(1f, 0.3f, 0.2f), 0, (proj, hit) =>
+                            {
+                                if (hit != null && hit.Alive) DealDamage(b, hit, proj.damage, Element.Physical, false, true);
+                            });
+                        });
+                    }
+                    break;
+                }
+                case BossMechanic.Regenerate:
+                    for (int i = 0; i < 6; i++) Schedule(i * 0.5f, () => { if (b.Alive) { Heal(b, b.maxHp * 0.015f, true); Fx.Burst(b.view.CenterWorld, new Color(0.4f, 1f, 0.5f), 3, 1.5f, 0.2f, 0.5f, -1f); } });
+                    break;
+                case BossMechanic.TimeStop:
+                    Banner?.Invoke("TIME STOPS!", new Color(0.8f, 0.6f, 1f));
+                    Fx.Flash(new Vector3(0, field.midY, 0), new Color(0.6f, 0.4f, 1f), 14f, 0.8f);
+                    foreach (var p in players) if (p.Alive && !p.isGod) p.AddStatus(StatusType.Freeze, 1.6f, 1f);
+                    break;
+            }
+        }
+    }
+}

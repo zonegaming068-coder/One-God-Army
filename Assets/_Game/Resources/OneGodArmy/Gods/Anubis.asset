@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb0547e0c91d74681acb4c50732719b9, type: 3}
+  m_Name: Anubis
+  m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.GodDefinition
+  id: 5
+  displayName: ANUBIS
+  title: Guardian of the Dead
+  lore: Coming in a future update.
+  element: 6
+  unlockCostCrystals: 1500
+  playable: 0
+  themeColor: {r: 0.7921569, g: 0.5411765, b: 0.015686275, a: 1}
+  accentColor: {r: 0.11764706, g: 0.22745098, b: 0.5411765, a: 1}
+  backgroundTop: {r: 0.52156866, g: 0.3019608, b: 0.05490196, a: 1}
+  backgroundBottom: {r: 0.10980392, g: 0.07450981, b: 0.019607844, a: 1}
+  health: 2500
+  damage: 55
+  attackSpeed: 1.1
+  range: 6.5
+  critChance: 0.1
+  healthPerLevel: 0.06
+  damagePerLevel: 0.05
+  projectile: 2
+  passive:
+    type: 3
+    name: Weighing of Hearts
+    description: Weighing of Hearts
+    value1: 0
+    value2: 0
+  active:
+    type: 6
+    name: Sand Curse
+    description: Sand Curse
+    cooldown: 12
+    power: 2
+    radius: 2.5
+    duration: 2
+  ultimate:
+    type: 6
+    name: Judgment of Duat
+    description: Judgment of Duat
+    cooldown: 12
+    power: 2
+    radius: 2.5
+    duration: 2
+  evolutionPerks:
+  - 'Mortal God: passive, active ability and ultimate.'
+  - 'Awakened God: +15% stats, divine aura and faster ultimate charge.'
+  - 'Ascended God: empowered active ability and halo of light.'
+  - 'Supreme God: empowered ultimate and the supreme crown.'
+  heroes:
+  - {fileID: 11400000, guid: 6c07a12e2a9434b519e6343bd8f66ff7, type: 2}
+  - {fileID: 11400000, guid: f148b30a1cab748dc8a6251a46061980, type: 2}
+  - {fileID: 11400000, guid: 6385576f5fd3442f9847ba31dba3f2f3, type: 2}
+  - {fileID: 11400000, guid: 98c8c924ca1b54435aab41d67b105474, type: 2}
+  - {fileID: 11400000, guid: 171b4a72475da45828fa26be992693a8, type: 2}
+  - {fileID: 11400000, guid: ad726f789e7434d3aa31658990093430, type: 2}
+  - {fileID: 11400000, guid: 7fc05bb2ff01543c09417f2e6ce23c00, type: 2}
+  - {fileID: 11400000, guid: c8b9fad41758d48358b172416af8ce5c, type: 2}
+  - {fileID: 11400000, guid: 7929cae89ae7149e1b1fedce8e2d213b, type: 2}
+  - {fileID: 11400000, guid: 4077df4ce04944fbf85be02be9a8df09, type: 2}
+  visual:
+    body: 13
+    weapon: 3
+    primary: {r: 0.7921569, g: 0.5411765, b: 0.015686275, a: 1}
+    secondary: {r: 0.11764706, g: 0.22745098, b: 0.5411765, a: 1}
+    skin: {r: 1, g: 0.85, b: 0.7, a: 1}
+    glow: {r: 0.7921569, g: 0.5411765, b: 0.015686275, a: 1}
+    size: 1.6
+    flying: 0
+    horns: 0
+    crown: 1
+    cape: 1
+    wings: 0
+    overrideSprite: {fileID: 0}
