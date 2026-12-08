@@ -8,8 +8,11 @@ namespace OneGodArmy
     public static class Mats
     {
         static Material sprite, additive;
-        public static Material Sprite => sprite ??= Make("OneGodArmy/Sprite", "Sprites/Default");
-        public static Material Additive => additive ??= Make("OneGodArmy/Additive", "Sprites/Default");
+        public static Material Sprite { get { if (sprite == null) sprite = Make("OneGodArmy/Sprite", "Sprites/Default"); return sprite; } }
+        public static Material Additive { get { if (additive == null) additive = Make("OneGodArmy/Additive", "Sprites/Default"); return additive; } }
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetStatics() { sprite = null; additive = null; }
 
         static Material Make(string shader, string fallback)
         {

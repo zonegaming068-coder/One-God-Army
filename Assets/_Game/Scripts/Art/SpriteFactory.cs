@@ -17,7 +17,10 @@ namespace OneGodArmy
 
         delegate float Sdf(float x, float y);
 
-        public static Sprite Get(string key) => cache.TryGetValue(key, out var s) ? s : null;
+        public static Sprite Get(string key) => cache.TryGetValue(key, out var s) && s != null ? s : null;
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetStatics() => cache.Clear();
 
         // ------------------------------------------------------------ world shapes
 

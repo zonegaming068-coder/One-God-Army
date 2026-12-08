@@ -25,6 +25,7 @@ namespace OneGodArmy
             Screen.sleepTimeout = SleepTimeout.NeverSleep;
             Profile.Init();
             ApplySettings();
+            Profile.Toast -= Toaster.Show;
             Profile.Toast += Toaster.Show;
         }
 

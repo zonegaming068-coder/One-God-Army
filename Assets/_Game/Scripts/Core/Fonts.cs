@@ -8,8 +8,13 @@ namespace OneGodArmy
     {
         static TMP_FontAsset title, body;
 
-        public static TMP_FontAsset Title => title ??= Create("Fonts/Bangers") ?? TMP_Settings.defaultFontAsset;
-        public static TMP_FontAsset Body => body ??= Create("Fonts/Oswald-Bold") ?? Title;
+        // Unity-null checks (not ??=): with domain reload disabled for Play Mode, statics survive
+        // while the runtime objects they point to are destroyed when Play Mode exits.
+        public static TMP_FontAsset Title { get { if (title == null) title = Create("Fonts/Bangers") ?? TMP_Settings.defaultFontAsset; return title; } }
+        public static TMP_FontAsset Body { get { if (body == null) body = Create("Fonts/Oswald-Bold") ?? Title; return body; } }
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetStatics() { title = null; body = null; }
 
         static TMP_FontAsset Create(string path)
         {

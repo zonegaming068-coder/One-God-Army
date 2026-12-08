@@ -14,6 +14,9 @@ namespace OneGodArmy
         public const float RefW = 1080, RefH = 1920;
 
         static Material titleMat, bodyMat;
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetStatics() { titleMat = null; bodyMat = null; }
         public static Material TitleMat
         {
             get
