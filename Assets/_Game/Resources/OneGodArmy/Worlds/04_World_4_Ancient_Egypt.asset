@@ -50,6 +50,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   - id: scarab_swarm
     displayName: Scarab Swarm
     archetype: 4
@@ -75,6 +76,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   - id: tomb_archer
     displayName: Tomb Archer
     archetype: 2
@@ -100,6 +102,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   - id: sand_golem
     displayName: Sand Golem
     archetype: 1
@@ -125,6 +128,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   - id: cult_priest
     displayName: Cult Priest
     archetype: 5
@@ -150,6 +154,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   boss:
     displayName: Sphinx Pharaoh
     health: 20000
@@ -172,6 +177,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   completionGold: 4200
   completionCrystals: 260
   completionShards: 34

@@ -148,9 +148,28 @@ namespace OneGodArmy
             bg.rectTransform.Place(new Vector2(0.5f, 0.45f), Vector2.zero, new Vector2(760, 760));
             var v = g.visual.Clone();
             if (gp.unlocked && Profile.Stage(gp) >= EvolutionStage.Ascended) v.wings = true;
-            var portrait = PortraitView.Create(preview, v, g.visual.glow, true, 470);
-            portrait.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 20), new Vector2(470, 470), new Vector2(0.5f, 0));
-            UIAnimator.On(portrait).bob = 10;
+            Component portrait;
+            var epic = SpriteAnimSet.Load(g.visual.animSet);
+            if (epic != null && epic.portrait != null)
+            {
+                // Epic Fantasy portrait: the frame and painted sky stay put, only the god moves (shader).
+                var frame = UI.Panel(preview, Color.Lerp(Palette.Gold, g.themeColor, 0.25f), "epicFrame", true, 26);
+                frame.rectTransform.Place(new Vector2(0.5f, 0), new Vector2(0, 0), new Vector2(532, 560), new Vector2(0.5f, 0));
+                var inner = UI.Rect(frame.transform, "inner");
+                inner.Stretch(10, 10, 10, 10);
+                inner.gameObject.AddComponent<RectMask2D>();
+                var art = EpicPortrait.Create(inner, epic, new Vector2(512, 560));
+                art.rectTransform.anchorMin = art.rectTransform.anchorMax = new Vector2(0.5f, 0.5f);
+                art.rectTransform.anchoredPosition = Vector2.zero;
+                portrait = frame;
+            }
+            else
+            {
+                var pv = PortraitView.Create(preview, v, g.visual.glow, true, 470);
+                pv.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 20), new Vector2(470, 470), new Vector2(0.5f, 0));
+                UIAnimator.On(pv).bob = 10;
+                portrait = pv;
+            }
             if (!g.playable || !gp.unlocked) portrait.gameObject.AddComponent<CanvasGroup>().alpha = g.playable ? 0.85f : 0.45f;
             UI.PopIn(portrait.transform);
 

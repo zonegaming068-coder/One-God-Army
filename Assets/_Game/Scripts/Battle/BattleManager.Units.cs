@@ -19,6 +19,16 @@ namespace OneGodArmy
             u.view = CharacterView.Create(go.transform, visual, rarityGlow, isGod, enemyLook, sizeMul);
             u.view.SetFacing(team == Team.Player ? 1 : -1);
             u.spawnedTime = simTime;
+            if (u.view.SpriteAnim != null)
+            {
+                // Frame-animated characters deal their damage on the clip's impact frame.
+                u.view.SpriteAnim.Impact += () =>
+                {
+                    var a = u.pendingImpact;
+                    u.pendingImpact = null;
+                    if (u.Alive) a?.Invoke();
+                };
+            }
             return u;
         }
 
@@ -388,7 +398,25 @@ namespace OneGodArmy
         void Attack(Unit u, Unit target)
         {
             bool ranged = u.attackStyle != AttackStyle.Melee;
+            if (u.view.SpriteAnim != null)
+            {
+                // A previous swing that never reached its impact frame resolves now: damage is never lost or doubled.
+                if (u.pendingImpact != null) { var prev = u.pendingImpact; u.pendingImpact = null; prev(); }
+                u.view.PlayAttack(ranged, u.AttackSpeedNow);
+                u.pendingImpact = () =>
+                {
+                    var t = target != null && target.Alive ? target : FindTarget(u);
+                    if (t == null || !t.Alive) return;
+                    ResolveAttack(u, t, ranged);
+                };
+                return;
+            }
             u.view.PlayAttack(ranged, u.AttackSpeedNow);
+            ResolveAttack(u, target, ranged);
+        }
+
+        void ResolveAttack(Unit u, Unit target, bool ranged)
+        {
             u.attackCount++;
             bool proc = u.ability != HeroAbility.None && (u.abilityEvery <= 0 || u.attackCount % u.abilityEvery == 0) && Random.value <= u.abilityChance;
 
@@ -650,7 +678,7 @@ namespace OneGodArmy
             }
             t.hp -= amount;
             t.lastHitTime = simTime;
-            t.view.PlayHit(crit ? new Color(1f, 0.9f, 0.4f) : Color.white);
+            t.view.PlayHit(crit ? new Color(1f, 0.9f, 0.4f) : Color.white, crit || dealt >= t.maxHp * 0.025f);
             t.RefreshBar();
 
             if (!silentNumbers || dealt >= 1f)
@@ -768,6 +796,7 @@ namespace OneGodArmy
 
             u.dead = true;
             u.hp = 0;
+            u.pendingImpact = null;
             u.RefreshBar();
             Fx.Burst(u.view.CenterWorld, u.team == Team.Enemy ? new Color(1f, 0.85f, 0.5f) : new Color(0.7f, 0.85f, 1f), u.isBoss ? 40 : 8, u.isBoss ? 6f : 3f, 0.22f, 0.6f, 3f);
             Fx.Smoke(u.Pos, new Color(0.9f, 0.9f, 0.95f, 0.5f), u.isBoss ? 10 : 3, u.isBoss ? 1.5f : 0.5f);
@@ -810,7 +839,7 @@ namespace OneGodArmy
                 u.DestroyUnit();
             });
 
-            if (u.isGod) Schedule(0.6f, () => Finish(false));
+            if (u.isGod) Schedule(Mathf.Max(0.6f, u.view.DeathDuration - 0.3f), () => Finish(false));
         }
 
         // ------------------------------------------------------------ merge

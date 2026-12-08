@@ -26,6 +26,8 @@ namespace OneGodArmy
         public bool wings;
         [Tooltip("Optional final artwork. When set it replaces the procedural placeholder body.")]
         public Sprite overrideSprite;
+        [Tooltip("Optional imported frame animation set (Resources/Characters/<id>_AnimSet). Replaces the procedural body in battle and menus.")]
+        public string animSet;
 
         public VisualSpec Clone() => (VisualSpec)MemberwiseClone();
     }

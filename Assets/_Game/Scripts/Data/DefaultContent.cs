@@ -272,7 +272,7 @@ namespace OneGodArmy
             zeus.passive = new GodPassiveSpec { type = GodPassiveType.StaticCharge, name = "Static Charge", value1 = 2, value2 = 0.45f, description = "Zeus' bolts chain to 2 extra enemies for 45% damage." };
             zeus.active = new GodAbilitySpec { type = GodAbilityType.Thunderbolt, name = "Thunderbolt", cooldown = 9f, power = 4.5f, radius = 1.8f, duration = 1.2f, description = "Calls down a massive bolt that damages and stuns enemies in an area." };
             zeus.ultimate = new GodAbilitySpec { type = GodAbilityType.WrathOfOlympus, name = "Wrath of Olympus", cooldown = 0, power = 3.0f, radius = 0, duration = 3f, description = "A storm of lightning strikes every enemy on the battlefield repeatedly." };
-            zeus.visual.body = BodyShape.Emperor; zeus.visual.weapon = WeaponType.Bolt; zeus.visual.primary = C("F1F5FF"); zeus.visual.secondary = C("FACC15"); zeus.visual.glow = C("7DD3FC");
+            zeus.visual.body = BodyShape.Emperor; zeus.visual.weapon = WeaponType.Bolt; zeus.visual.primary = C("F1F5FF"); zeus.visual.secondary = C("FACC15"); zeus.visual.glow = C("7DD3FC"); zeus.visual.animSet = "Zeus";
             zeus.heroes = ZeusHeroes();
             list.Add(zeus);
 

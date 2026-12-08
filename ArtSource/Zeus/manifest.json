@@ -1,0 +1,127 @@
+{
+  "character": "Zeus",
+  "cellSize": [
+    384,
+    384
+  ],
+  "atlasOrder": "left to right, top to bottom",
+  "pivotNormalized": [
+    0.5,
+    0.125
+  ],
+  "suggestedPixelsPerUnit": 128,
+  "clips": {
+    "Idle": {
+      "atlas": "Gameplay/Atlases/Zeus_Idle.png",
+      "frames": "Gameplay/Frames/Idle",
+      "count": 16,
+      "columns": 4,
+      "rows": 4,
+      "sourceFrameDurationMs": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "sourceDurationSeconds": 1.6,
+      "loop": true,
+      "holdLastFrame": false,
+      "returnToIdle": false
+    },
+    "Attack": {
+      "atlas": "Gameplay/Atlases/Zeus_Attack.png",
+      "frames": "Gameplay/Frames/Attack",
+      "count": 16,
+      "columns": 4,
+      "rows": 4,
+      "sourceFrameDurationMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "sourceDurationSeconds": 1.28,
+      "loop": false,
+      "holdLastFrame": false,
+      "returnToIdle": true
+    },
+    "Hit": {
+      "atlas": "Gameplay/Atlases/Zeus_Hit.png",
+      "frames": "Gameplay/Frames/Hit",
+      "count": 12,
+      "columns": 4,
+      "rows": 3,
+      "sourceFrameDurationMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "sourceDurationSeconds": 0.96,
+      "loop": false,
+      "holdLastFrame": false,
+      "returnToIdle": true
+    },
+    "Death": {
+      "atlas": "Gameplay/Atlases/Zeus_Death.png",
+      "frames": "Gameplay/Frames/Death",
+      "count": 16,
+      "columns": 4,
+      "rows": 4,
+      "sourceFrameDurationMs": [
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110
+      ],
+      "sourceDurationSeconds": 1.76,
+      "loop": false,
+      "holdLastFrame": true,
+      "returnToIdle": false
+    }
+  }
+}

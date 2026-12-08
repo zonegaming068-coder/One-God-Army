@@ -50,8 +50,19 @@ namespace OneGodArmy
         public bool Dying => deathT >= 0f;
         Action onDeathDone;
         Vector3 baseScale = Vector3.one;
-        public float Height => (spec != null && spec.flying ? 1.7f : 1.15f) * size;
+        public float Height => anim != null ? animSet.characterHeight * SpriteScale * size : (spec != null && spec.flying ? 1.7f : 1.15f) * size;
         public bool Flying => spec != null && spec.flying;
+
+        // ---- frame-by-frame art (Animator driven), e.g. Zeus
+        SpriteRigAnimator anim;
+        SpriteAnimSet animSet;
+        SpriteRenderer[] idleGlows;
+        float idleGlowWeight = 1f;
+        bool spriteDeathDone;
+        float spriteDeathHold;
+        /// <summary>Animator-driven sprite character, or null for the procedural rig.</summary>
+        public SpriteRigAnimator SpriteAnim => anim;
+        float SpriteScale => animSet != null ? animSet.worldScale / 1.6f : 1f;
         SpriteRenderer starBadge;
         ParticleSystem starFx;
         SpriteRenderer shieldBubble;
@@ -96,7 +107,12 @@ namespace OneGodArmy
             wingR = MakeBone(CharacterRig.Bone.WingR);
             aura = MakeBone(CharacterRig.Bone.Aura);
 
-            if (s.overrideSprite != null)
+            animSet = SpriteAnimSet.Load(s.animSet);
+            if (animSet != null && animSet.controller != null && animSet.idle?.frames?.Length > 0)
+            {
+                BuildSpriteArt();
+            }
+            else if (s.overrideSprite != null)
             {
                 var r = NewSprite("art", body, s.overrideSprite, Color.white, 0);
                 r.transform.localPosition = new Vector3(0, 0.1f, 0);
@@ -127,6 +143,63 @@ namespace OneGodArmy
             t = UnityEngine.Random.value * 10f;
         }
 
+        void BuildSpriteArt()
+        {
+            float k = SpriteScale;
+            anim = SpriteRigAnimator.Create(rig, animSet, Mats.Sprite);
+            anim.transform.localScale = Vector3.one * k;
+            anim.sr.sortingOrder = 0;
+            renderers.Add(anim.sr);
+            // Bones follow the art so muzzle / head / centre lookups stay correct.
+            head.localPosition = animSet.Local(animSet.eyesPoint) * k;
+            weapon.localPosition = animSet.Local(animSet.muzzle) * k;
+            body.localPosition = new Vector3(0, animSet.characterHeight * 0.5f * k, 0);
+            shadow.localScale = new Vector3(1.25f, 0.36f, 1) * size;
+            // Subtle original lightning glow that flickers on the fist and bolt in Idle.
+            idleGlows = new SpriteRenderer[3];
+            var pts = new[] { animSet.fistPoint, animSet.boltPoint, animSet.eyesPoint };
+            var scales = new[] { 0.75f, 0.9f, 0.45f };
+            for (int i = 0; i < 3; i++)
+            {
+                var g = NewSprite("idleGlow" + i, anim.transform, SpriteFactory.Glow, new Color(0.45f, 0.8f, 1f, 0f), 2, true);
+                g.transform.localPosition = animSet.Local(pts[i]);
+                g.transform.localScale = Vector3.one * scales[i];
+                idleGlows[i] = g;
+            }
+            anim.BoltSwap += i =>
+            {
+                // The source attack moves the bolt between hands; the bolt re-forms in the new hand with a crackle.
+                var pts = animSet.swapPoints;
+                var cell = pts != null && i < pts.Length ? pts[i] : new Vector2(0.5f, 0.7f);
+                var p = anim.sr.transform.TransformPoint(animSet.Local(cell));
+                float k = size / 1.6f;
+                Fx.Flash(p, new Color(0.55f, 0.85f, 1f), 0.8f * k, 0.14f);
+                Fx.Burst(p, new Color(0.75f, 0.92f, 1f), 5, 1.8f * k, 0.08f * k, 0.2f, 0f);
+            };
+            anim.DeathFinished += () => spriteDeathDone = true;
+        }
+
+        void TickSpriteArt(float dt)
+        {
+            anim.Tick(dt);
+            var sc = rig.localScale;
+            float sx = Mathf.Abs(sc.x) * facing;
+            // Approved idle: feet planted, body rises and settles on a slow 4 s breath (rendered every frame).
+            bool idle = !anim.IsDead && anim.CurrentStateName == "Idle";
+            float breath = idle ? Mathf.Sin(t * Mathf.PI * 2f / Mathf.Max(0.5f, animSet.breathPeriod)) * animSet.breathAmount : 0f;
+            rig.localScale = new Vector3(sx, Mathf.Abs(sc.x) * (1f + breath), 1f);
+            rig.localPosition = Vector3.zero;
+            rig.localRotation = Quaternion.identity;
+            idleGlowWeight = Mathf.MoveTowards(idleGlowWeight, idle ? 1f : 0f, dt * 8f);
+            for (int i = 0; i < idleGlows.Length; i++)
+            {
+                float n = Mathf.PerlinNoise(t * (i == 2 ? 1.3f : 7f), i * 3.7f);
+                float a = (i == 2 ? 0.18f + 0.12f * n : 0.12f + 0.38f * n * n) * idleGlowWeight;
+                if (deathT >= 0f) a = 0f;
+                var c = idleGlows[i].color; c.a = a; idleGlows[i].color = c;
+            }
+        }
+
         SpriteRenderer NewSprite(string n, Transform parent, Sprite sp, Color c, int order, bool additive = false)
         {
             var go = new GameObject(n);
@@ -153,14 +226,16 @@ namespace OneGodArmy
 
         public void PlayAttack(bool ranged, float speedMul = 1f)
         {
+            if (anim != null) { anim.PlayAttack(speedMul); return; }
             rangedAttack = ranged;
             attackDur = Mathf.Clamp(0.32f / Mathf.Max(0.5f, speedMul), 0.12f, 0.4f);
             attackT = 0f;
         }
 
-        public void PlayHit(Color? color = null)
+        public void PlayHit(Color? color = null, bool heavy = true)
         {
-            hitT = 0f;
+            if (anim != null && heavy) anim.TryPlayHit();
+            hitT = anim != null ? -1f : 0f;
             flash = 1f;
             flashColor = color ?? Color.white;
         }
@@ -174,6 +249,9 @@ namespace OneGodArmy
             deathScale = new Vector2(rig.localScale.x, rig.localScale.y);
             deathAlpha.Clear();
             deathPuff = false;
+            spriteDeathDone = false;
+            spriteDeathHold = 0f;
+            if (anim != null) anim.PlayDeath();
             if (shadow) shadowBase = shadow.localScale;
             if (starBadge) starBadge.gameObject.SetActive(false);
             if (shieldBubble) shieldBubble.gameObject.SetActive(false);
@@ -181,6 +259,7 @@ namespace OneGodArmy
 
         public void SetStars(int stars, Color glow)
         {
+            if (anim != null) return; // gods with imported art do not merge
             if (stars <= 1)
             {
                 if (starBadge) starBadge.gameObject.SetActive(false);
@@ -229,6 +308,13 @@ namespace OneGodArmy
         public void Tick(float dt, bool moving, float statusTint = 0f, Color? tintColor = null)
         {
             t += dt;
+            if (anim != null)
+            {
+                TickSpriteArt(dt);
+                TickFlash(dt, statusTint, tintColor);
+                if (deathT >= 0f) TickSpriteDeath(dt);
+                return;
+            }
             float bobFreq = moving ? 11f : 2.6f;
 
             // facing
@@ -312,6 +398,12 @@ namespace OneGodArmy
             var s = rig.localScale;
             rig.localScale = new Vector3(s.x, Mathf.Abs(s.x) * squashY, 1);
 
+            TickFlash(dt, statusTint, tintColor);
+            TickDeath(dt);
+        }
+
+        void TickFlash(float dt, float statusTint, Color? tintColor)
+        {
             // flash / status tint
             float targetFlash = statusTint;
             Color fc = tintColor ?? flashColor;
@@ -322,7 +414,63 @@ namespace OneGodArmy
                 fc = flashColor;
             }
             ApplyFlash(targetFlash, fc);
+        }
 
+        void TickSpriteDeath(float dt)
+        {
+            // The death clip plays once and holds its last frame; then the body fades so the
+            // existing corpse-removal callback runs as before.
+            deathT += dt;
+            float clipLen = animSet.death.Length;
+            if (!spriteDeathDone && deathT > clipLen + 0.15f) spriteDeathDone = true; // safety if the event is missed
+            if (!spriteDeathDone) return;
+            spriteDeathHold += dt;
+            const float hold = 0.6f, fade = 0.4f;
+            float k = Mathf.Clamp01((spriteDeathHold - hold) / fade);
+            for (int i = 0; i < renderers.Count; i++)
+            {
+                var r = renderers[i];
+                if (!r) continue;
+                if (deathAlpha.Count <= i) deathAlpha.Add(r.color.a);
+                var c = r.color; c.a = deathAlpha[i] * (1f - k); r.color = c;
+            }
+            if (shadow) shadow.localScale = shadowBase * (1f - k);
+            if (!deathPuff && spriteDeathHold >= hold)
+            {
+                deathPuff = true;
+                var p = transform.position + Vector3.up * 0.3f * size;
+                Fx.Smoke(p, new Color(0.85f, 0.85f, 0.9f, 0.6f), 5, 0.5f * size);
+                Fx.Sprite(SpriteFactory.Glow, p + Vector3.up * 0.2f, soulColor, 0.8f, 0.6f * size, 0.2f * size, new Vector2(0, 1.6f), true);
+            }
+            if (k >= 1f)
+            {
+                var cb = onDeathDone;
+                onDeathDone = null;
+                deathT = -1f;
+                cb?.Invoke();
+            }
+        }
+
+        /// <summary>Total time from PlayDeath to the despawn callback.</summary>
+        public float DeathDuration => anim != null ? animSet.death.Length + 1.0f : 0.85f;
+
+        /// <summary>Respawn hook for animated characters (leaves the held death frame).</summary>
+        public void ResetAfterDeath()
+        {
+            deathT = -1f;
+            onDeathDone = null;
+            if (anim != null) anim.ResetToIdle();
+            for (int i = 0; i < renderers.Count && i < deathAlpha.Count; i++)
+            {
+                var r = renderers[i];
+                if (!r) continue;
+                var c = r.color; c.a = deathAlpha[i]; r.color = c;
+            }
+            if (shadow) shadow.localScale = shadowBase;
+        }
+
+        void TickDeath(float dt)
+        {
             if (deathT >= 0f)
             {
                 // Death: white flash, hop backwards, topple over, sink into the ground and fade out.
@@ -374,6 +522,6 @@ namespace OneGodArmy
 
         public Vector3 HeadWorld => head.position;
         public Vector3 CenterWorld => transform.position + Vector3.up * Height * 0.5f;
-        public Vector3 MuzzleWorld => weapon.position + Vector3.up * 0.3f * size;
+        public Vector3 MuzzleWorld => anim != null ? weapon.position : weapon.position + Vector3.up * 0.3f * size;
     }
 }

@@ -9,6 +9,7 @@ namespace OneGodArmy
         RectTransform rig, head, weapon, wingL, wingR;
         float t;
         public bool animate = true;
+        SpriteIdleImage spriteIdle;
         VisualSpec spec;
 
         /// <param name="size">Height in UI pixels that a 1-unit-tall character should occupy.</param>
@@ -24,6 +25,17 @@ namespace OneGodArmy
         void Build(VisualSpec v, Color glow, bool isGod, float size, bool enemy)
         {
             spec = v;
+            var set = SpriteAnimSet.Load(v.animSet);
+            if (set != null && set.idle?.frames?.Length > 0)
+            {
+                // Imported character art (e.g. Zeus): approved idle pose with breathing + lightning glow.
+                var shadow = UI.Img(transform, SpriteFactory.Shadow, Color.white, "shadow");
+                shadow.rectTransform.anchorMin = shadow.rectTransform.anchorMax = new Vector2(0.5f, 0f);
+                shadow.rectTransform.sizeDelta = new Vector2(size * 0.62f, size * 0.16f);
+                shadow.rectTransform.anchoredPosition = new Vector2(0, size * 0.04f);
+                spriteIdle = SpriteIdleImage.Create((RectTransform)transform, set, size);
+                return;
+            }
             float s = v.size;
             // Fit tall characters into the box.
             float height = (v.flying ? 1.6f : 1.2f) * Mathf.Max(1f, s);
@@ -105,6 +117,7 @@ namespace OneGodArmy
 
         void Update()
         {
+            if (spriteIdle != null) spriteIdle.animate = animate;
             if (!animate || rig == null) return;
             t += Time.unscaledDeltaTime;
             float sy = 1f + Mathf.Sin(t * 2.4f) * 0.025f;

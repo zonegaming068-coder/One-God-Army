@@ -83,3 +83,4 @@ MonoBehaviour:
     cape: 1
     wings: 0
     overrideSprite: {fileID: 0}
+    animSet: 

@@ -1,0 +1,74 @@
+using System;
+using UnityEngine;
+
+namespace OneGodArmy
+{
+    /// <summary>
+    /// Imported frame-by-frame art for one character (built by the editor asset builder, e.g.
+    /// "One God Army/Art/Rebuild Zeus Sprites"). Battle views play it through the Animator controller;
+    /// UI views cycle the sprites directly. Lives in Resources/Characters/&lt;id&gt;_AnimSet.
+    /// </summary>
+    [CreateAssetMenu(menuName = "One God Army/Sprite Anim Set")]
+    public class SpriteAnimSet : ScriptableObject
+    {
+        [Serializable]
+        public class Clip
+        {
+            public string name;
+            public Sprite[] frames;
+            public float[] durations;
+            public bool loop;
+            public float Length { get { float t = 0; if (durations != null) foreach (var d in durations) t += d; return t; } }
+            public float TimeOfFrame(int f) { float t = 0; for (int i = 0; i < f && i < durations.Length; i++) t += durations[i]; return t; }
+        }
+
+        public RuntimeAnimatorController controller;
+        public Clip idle, attack, hit, death;
+
+        [Header("Placement (cell space: 0..1, y from the bottom)")]
+        public Vector2 pivot = new Vector2(0.5f, 0.05f);
+        public Vector2 cellPixels = new Vector2(368, 320);
+        public float pixelsPerUnit = 128f;
+        [Tooltip("World scale applied for a VisualSpec.size of 1.6 (gods).")]
+        public float worldScale = 1f;
+        [Tooltip("Visible character height in world units at scale 1 (used for health bars, hit points).")]
+        public float characterHeight = 2.15f;
+
+        [Header("Attack")]
+        public int impactFrame = 8;
+        public Vector2 muzzle = new Vector2(0.96f, 0.5f);
+        public int[] swapFrames;
+        [Tooltip("Cell point where the bolt re-appears at each swap frame (spark that hides the hand change).")]
+        public Vector2[] swapPoints = { new Vector2(0.36f, 0.86f), new Vector2(0.72f, 0.46f) };
+
+        [Header("Idle (approved 60 fps reference motion)")]
+        [Tooltip("Breathing loop length in seconds (approved reference: 4 s).")]
+        public float breathPeriod = 4f;
+        [Tooltip("Vertical stretch from the feet at the top of the breath (approved reference ~0.4%).")]
+        public float breathAmount = 0.006f;
+        public Vector2 fistPoint = new Vector2(0.24f, 0.40f);
+        public Vector2 boltPoint = new Vector2(0.79f, 0.66f);
+        public Vector2 boltHandPoint = new Vector2(0.73f, 0.48f);
+        public Vector2 eyesPoint = new Vector2(0.48f, 0.70f);
+
+        [Header("God selection / upgrade portrait (Epic Fantasy art)")]
+        public Sprite portrait;
+        [Tooltip("Soft figure mask: white = character (animated), black = background (kept still).")]
+        public Texture2D portraitMask;
+        [Tooltip("Portrait-space (0..1, y from bottom) centres of the animated electric effects.")]
+        public Vector2[] portraitSparks = { new Vector2(0.20f, 0.30f), new Vector2(0.87f, 0.62f) };
+        public Vector4 portraitBolt = new Vector4(0.79f, 0.30f, 0.97f, 0.98f);
+        public Vector2 portraitEyes = new Vector2(0.455f, 0.905f);
+
+        public float ImpactTime => attack != null ? attack.TimeOfFrame(impactFrame) : 0f;
+
+        /// <summary>Cell-space point (0..1) to local units relative to the ground pivot, at scale 1.</summary>
+        public Vector2 Local(Vector2 cell) => new Vector2((cell.x - pivot.x) * cellPixels.x, (cell.y - pivot.y) * cellPixels.y) / pixelsPerUnit;
+
+        public static SpriteAnimSet Load(string id)
+        {
+            if (string.IsNullOrEmpty(id)) return null;
+            return Resources.Load<SpriteAnimSet>("Characters/" + id + "_AnimSet");
+        }
+    }
+}

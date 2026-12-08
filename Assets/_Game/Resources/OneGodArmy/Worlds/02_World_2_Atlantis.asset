@@ -50,6 +50,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   - id: siren
     displayName: Siren
     archetype: 5
@@ -75,6 +76,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   - id: crab_knight
     displayName: Crab Knight
     archetype: 1
@@ -100,6 +102,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   - id: eel_lancer
     displayName: Eel Lancer
     archetype: 4
@@ -125,6 +128,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   - id: abyss_archer
     displayName: Abyss Archer
     archetype: 2
@@ -150,6 +154,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   boss:
     displayName: Kraken
     health: 11000
@@ -172,6 +177,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   completionGold: 2600
   completionCrystals: 180
   completionShards: 22

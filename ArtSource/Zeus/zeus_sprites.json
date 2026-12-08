@@ -1,0 +1,151 @@
+{
+  "cell": [
+    368,
+    320
+  ],
+  "pivot": [
+    0.5,
+    0.050000000000000044
+  ],
+  "pixelsPerUnit": 128,
+  "clips": {
+    "Idle": {
+      "atlas": "Zeus_Idle.png",
+      "count": 1,
+      "cols": 1,
+      "frameMs": [
+        4000
+      ],
+      "loop": true,
+      "note": "Zeus_Base.png registered onto Idle frame 0; 60 fps breathing is procedural (approved reference)"
+    },
+    "Attack": {
+      "atlas": "Zeus_Attack.png",
+      "count": 14,
+      "cols": 4,
+      "frameMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "loop": false,
+      "sourceFrames": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "impactFrame": 8,
+      "swapFrames": [
+        3,
+        11
+      ],
+      "muzzle": [
+        0.967391304347826,
+        0.49687499999999996
+      ],
+      "fit": [
+        [
+          1.0,
+          -1,
+          -2
+        ],
+        [
+          1.05,
+          3,
+          -9
+        ]
+      ]
+    },
+    "Hit": {
+      "atlas": "Zeus_Hit.png",
+      "count": 12,
+      "cols": 4,
+      "frameMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "loop": false,
+      "fit": [
+        [
+          1.0,
+          -5,
+          -4
+        ],
+        [
+          1.05,
+          -5,
+          3
+        ]
+      ]
+    },
+    "Death": {
+      "atlas": "Zeus_Death.png",
+      "count": 16,
+      "cols": 4,
+      "frameMs": [
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110
+      ],
+      "loop": false,
+      "holdLastFrame": true,
+      "fit": [
+        [
+          1.0599999999999987,
+          -7,
+          -4
+        ]
+      ]
+    }
+  },
+  "baseFit": [
+    1.0,
+    4,
+    -4
+  ]
+}

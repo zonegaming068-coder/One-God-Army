@@ -60,6 +60,8 @@ namespace OneGodArmy
 
         public readonly List<StatusEffect> statuses = new List<StatusEffect>();
         public HealthBar bar;
+        /// <summary>Damage waiting for the attack clip's impact frame (frame-animated units only).</summary>
+        public System.Action pendingImpact;
 
         public Vector2 Pos => transform.position;
         public bool Alive => !dead && hp > 0;

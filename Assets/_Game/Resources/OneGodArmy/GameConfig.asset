@@ -26,6 +26,8 @@ MonoBehaviour:
   manaRegenPerSecond: 0.55
   startMana: 5
   deckSize: 6
+  maxFieldHeroes: 16
+  maxMinions: 12
   handSize: 4
   waveIntermission: 1.2
   campaignWaves: 5

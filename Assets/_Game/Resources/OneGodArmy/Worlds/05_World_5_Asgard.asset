@@ -50,6 +50,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   - id: frost_wolf
     displayName: Frost Wolf
     archetype: 4
@@ -75,6 +76,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   - id: rune_archer
     displayName: Rune Archer
     archetype: 2
@@ -100,6 +102,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   - id: frost_giant
     displayName: Frost Giant
     archetype: 1
@@ -125,6 +128,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   - id: ice_wraith
     displayName: Ice Wraith
     archetype: 3
@@ -150,6 +154,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   boss:
     displayName: Frost Jotun
     health: 26000
@@ -172,6 +177,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   completionGold: 5000
   completionCrystals: 300
   completionShards: 40

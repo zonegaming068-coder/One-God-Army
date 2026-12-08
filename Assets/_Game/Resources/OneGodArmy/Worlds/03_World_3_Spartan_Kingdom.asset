@@ -50,6 +50,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   - id: javelin_thrower
     displayName: Javelin Thrower
     archetype: 2
@@ -75,6 +76,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   - id: bronze_automaton
     displayName: Bronze Automaton
     archetype: 1
@@ -100,6 +102,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   - id: stymphalian_bird
     displayName: Stymphalian Bird
     archetype: 3
@@ -125,6 +128,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   - id: berserker
     displayName: Berserker
     archetype: 4
@@ -150,6 +154,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   boss:
     displayName: Fallen Titan
     health: 15000
@@ -172,6 +177,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
+      animSet: 
   completionGold: 3400
   completionCrystals: 220
   completionShards: 28
