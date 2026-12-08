@@ -42,6 +42,12 @@ namespace OneGodArmy
         float flash;
         Color flashColor = Color.white;
         float deathT = -1f;
+        Vector2 deathScale = Vector2.one;
+        Vector3 shadowBase = Vector3.one;
+        readonly List<float> deathAlpha = new List<float>();
+        bool deathPuff;
+        public Color soulColor = new Color(0.8f, 0.9f, 1f, 0.6f);
+        public bool Dying => deathT >= 0f;
         Action onDeathDone;
         Vector3 baseScale = Vector3.one;
         public float Height => (spec != null && spec.flying ? 1.7f : 1.15f) * size;
@@ -165,6 +171,12 @@ namespace OneGodArmy
             onDeathDone = done;
             flash = 1f;
             flashColor = Color.white;
+            deathScale = new Vector2(rig.localScale.x, rig.localScale.y);
+            deathAlpha.Clear();
+            deathPuff = false;
+            if (shadow) shadowBase = shadow.localScale;
+            if (starBadge) starBadge.gameObject.SetActive(false);
+            if (shieldBubble) shieldBubble.gameObject.SetActive(false);
         }
 
         public void SetStars(int stars, Color glow)
@@ -313,13 +325,34 @@ namespace OneGodArmy
 
             if (deathT >= 0f)
             {
+                // Death: white flash, hop backwards, topple over, sink into the ground and fade out.
                 deathT += dt;
-                float k = Mathf.Clamp01(deathT / 0.45f);
-                rig.localScale = new Vector3(rig.localScale.x * (1f - k * 0.6f), rig.localScale.y * (1f - k), 1);
-                rig.localRotation = Quaternion.Euler(0, 0, -k * 70f * facing);
-                foreach (var r in renderers) if (r) { var c = r.color; c.a = Mathf.Min(c.a, 1f - k); r.color = c; }
-                shadow.localScale *= (1f - dt * 3f);
-                if (deathT >= 0.45f)
+                const float dur = 0.85f;
+                float k = Mathf.Clamp01(deathT / dur);
+                float tp = 1f - Mathf.Clamp01(deathT / 0.35f);
+                float topple = 1f - tp * tp * tp;
+                float sink = Mathf.Clamp01((deathT - 0.35f) / (dur - 0.35f));
+                float hop = Mathf.Sin(Mathf.Clamp01(deathT / 0.3f) * Mathf.PI) * 0.25f * size;
+                rig.localPosition = new Vector3(-0.25f * size * topple * facing, hop - sink * 0.25f * size, 0);
+                rig.localRotation = Quaternion.Euler(0, 0, 85f * topple * facing);
+                rig.localScale = new Vector3(deathScale.x, deathScale.y * (1f - sink * 0.5f), 1);
+                float alpha = 1f - sink;
+                for (int i = 0; i < renderers.Count; i++)
+                {
+                    var r = renderers[i];
+                    if (!r) continue;
+                    if (deathAlpha.Count <= i) deathAlpha.Add(r.color.a);
+                    var c = r.color; c.a = deathAlpha[i] * alpha; r.color = c;
+                }
+                if (shadow) shadow.localScale = shadowBase * (1f - k);
+                if (!deathPuff && deathT >= 0.55f)
+                {
+                    deathPuff = true;
+                    var p = CenterWorld;
+                    Fx.Smoke(p, new Color(0.85f, 0.85f, 0.9f, 0.7f), 5, 0.5f * size);
+                    Fx.Sprite(SpriteFactory.Glow, p + Vector3.up * 0.2f, soulColor, 0.7f, 0.6f * size, 0.2f * size, new Vector2(0, 1.6f), true);
+                }
+                if (deathT >= dur)
                 {
                     var cb = onDeathDone;
                     onDeathDone = null;

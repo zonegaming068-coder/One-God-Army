@@ -143,7 +143,8 @@ namespace OneGodArmy
         {
             if (setup == null || cardCooldowns == null) return; // not started yet
             if (state == State.Victory || state == State.Defeat) { TickVisualsOnly(Time.deltaTime); return; }
-            if (paused || state == State.Blessing) return;
+            if (paused) return;
+            if (state == State.Blessing) { TickVisualsOnly(Mathf.Min(Time.unscaledDeltaTime, 0.05f), true); return; }
             float dt = Mathf.Min(Time.deltaTime, 0.05f);
             if (dt <= 0f) return;
             simTime += dt;
@@ -179,10 +180,10 @@ namespace OneGodArmy
             Changed?.Invoke();
         }
 
-        void TickVisualsOnly(float dt)
+        void TickVisualsOnly(float dt, bool dyingOnly = false)
         {
-            for (int i = 0; i < players.Count; i++) { var u = players[i]; if (u && u.view) u.view.Tick(dt, false); }
-            for (int i = 0; i < enemies.Count; i++) { var u = enemies[i]; if (u && u.view) u.view.Tick(dt, false); }
+            for (int i = players.Count - 1; i >= 0; i--) { if (i >= players.Count) continue; var u = players[i]; if (u && u.view && (!dyingOnly || u.view.Dying)) u.view.Tick(dt, false); }
+            for (int i = enemies.Count - 1; i >= 0; i--) { if (i >= enemies.Count) continue; var u = enemies[i]; if (u && u.view && (!dyingOnly || u.view.Dying)) u.view.Tick(dt, false); }
         }
 
         void TickMana(float dt)

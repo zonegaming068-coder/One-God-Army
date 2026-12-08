@@ -59,7 +59,7 @@ namespace OneGodArmy
         public float lastHitTime;
 
         public readonly List<StatusEffect> statuses = new List<StatusEffect>();
-        HealthBar bar;
+        public HealthBar bar;
 
         public Vector2 Pos => transform.position;
         public bool Alive => !dead && hp > 0;

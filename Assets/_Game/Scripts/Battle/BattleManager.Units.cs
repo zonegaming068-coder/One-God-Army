@@ -218,7 +218,7 @@ namespace OneGodArmy
         void TickUnit(Unit u, float dt)
         {
             if (u == null) return;
-            if (u.dead) return;
+            if (u.dead) { if (u.view && u.view.Dying) u.view.Tick(dt, false); return; }
 
             TickStatuses(u, dt);
             if (u.dead) return;
@@ -802,6 +802,8 @@ namespace OneGodArmy
                     Profile.Data.stats.bossesDefeated++;
                 }
             }
+            if (u.bar != null) u.bar.gameObject.SetActive(false);
+            if (u.team == Team.Enemy) u.view.soulColor = new Color(1f, 0.55f, 0.4f, 0.55f);
             u.view.PlayDeath(() =>
             {
                 if (u.team == Team.Player) players.Remove(u); else enemies.Remove(u);
