@@ -48,6 +48,9 @@ namespace OneGodArmy
         [Tooltip("Optional per-mechanic boss specials (only the mechanics the boss really has).")]
         public MechanicClip[] mechanicSpecials;
 
+        [Tooltip("Death plays once and holds its last frame (no fade-out); used by gods with an approved death clip.")]
+        public bool holdDeathFrame;
+
         [Header("Kind")]
         [Tooltip("Zeus-style idle extras: breathing stretch, lightning glows, bolt hand-swap sparks.")]
         public bool godIdleEffects = true;
@@ -108,7 +111,34 @@ namespace OneGodArmy
         public static SpriteAnimSet Load(string id)
         {
             if (string.IsNullOrEmpty(id)) return null;
+            // Lightweight mode: sets that ship a "_Lite" variant (Hades: 120-frame 30 fps idle, one idle page
+            // instead of two) load it instead. Only the selected character's set is ever loaded.
+            if (GodArtQuality.Lite && !id.Contains("/"))
+            {
+                var lite = Resources.Load<SpriteAnimSet>("Characters/" + id + "_Lite_AnimSet");
+                if (lite != null) return lite;
+            }
             return Resources.Load<SpriteAnimSet>("Characters/" + id + "_AnimSet");
+        }
+    }
+
+    /// <summary>
+    /// Memory mode for high-frame-count god idles. Full = approved 240-frame 60 fps idle (2 atlas pages);
+    /// Lite = every second frame at 30 fps (1 page, ~4 MB less VRAM on WebGL). Auto picks Lite on devices
+    /// reporting under 3 GB RAM. Override with PlayerPrefs "oga_god_idle" = 1 (full) / 2 (lite).
+    /// </summary>
+    public static class GodArtQuality
+    {
+        public static bool Lite
+        {
+            get
+            {
+                int pref = PlayerPrefs.GetInt("oga_god_idle", 0);
+                if (pref == 1) return false;
+                if (pref == 2) return true;
+                int mb = SystemInfo.systemMemorySize;
+                return mb > 0 && mb < 3072;
+            }
         }
     }
 }

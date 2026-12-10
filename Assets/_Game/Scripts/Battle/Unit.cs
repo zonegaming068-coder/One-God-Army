@@ -65,7 +65,12 @@ namespace OneGodArmy
         public System.Action pendingImpact;
 
         public Vector2 Pos => transform.position;
-        public bool Alive => !dead && hp > 0;
+        /// <summary>Hades minion still hidden in its skeleton / fog spawn: not on the field yet (no targeting,
+        /// no damage, no actions). Counted for army limits so summons cannot overshoot them.</summary>
+        public bool spawning;
+        /// <summary>Sim time until which a freshly revealed Hades minion stands still inside the thinning fog.</summary>
+        public float revealHoldUntil;
+        public bool Alive => !dead && hp > 0 && !spawning;
         public float HpFraction => maxHp > 0 ? hp / maxHp : 0;
         public bool Flying => view != null && view.Flying;
 

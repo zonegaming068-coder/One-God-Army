@@ -1,0 +1,97 @@
+{
+  "png_checks": [
+    {
+      "clip": "Attack",
+      "frames": 16,
+      "canvas_edge_contact_frames": 0,
+      "empty_frames": 0
+    },
+    {
+      "clip": "Walk",
+      "frames": 16,
+      "canvas_edge_contact_frames": 0,
+      "empty_frames": 0
+    },
+    {
+      "clip": "Hit",
+      "frames": 12,
+      "canvas_edge_contact_frames": 0,
+      "empty_frames": 0
+    },
+    {
+      "clip": "Death",
+      "frames": 16,
+      "canvas_edge_contact_frames": 0,
+      "empty_frames": 0
+    },
+    {
+      "clip": "Victory",
+      "frames": 16,
+      "canvas_edge_contact_frames": 0,
+      "empty_frames": 0
+    },
+    {
+      "clip": "Summon",
+      "frames": 16,
+      "canvas_edge_contact_frames": 0,
+      "empty_frames": 0
+    },
+    {
+      "clip": "Ultimate",
+      "frames": 16,
+      "canvas_edge_contact_frames": 0,
+      "empty_frames": 0
+    },
+    {
+      "clip": "SpecialAttack",
+      "frames": 16,
+      "canvas_edge_contact_frames": 0,
+      "empty_frames": 0
+    },
+    {
+      "clip": "Revive",
+      "frames": 16,
+      "canvas_edge_contact_frames": 0,
+      "empty_frames": 0
+    },
+    {
+      "clip": "Idle",
+      "frames": 240,
+      "canvas_edge_contact_frames": 0,
+      "empty_frames": 0
+    },
+    {
+      "clip": "SoulDrainProjectile",
+      "frames": 16,
+      "canvas_edge_contact_frames": 0,
+      "empty_frames": 0
+    },
+    {
+      "clip": "SpectralHandsRise",
+      "frames": 8,
+      "canvas_edge_contact_frames": 0,
+      "empty_frames": 0
+    },
+    {
+      "clip": "SpectralHandsSlam",
+      "frames": 16,
+      "canvas_edge_contact_frames": 0,
+      "empty_frames": 0
+    },
+    {
+      "clip": "MinionSkeletonSpawn",
+      "frames": 20,
+      "canvas_edge_contact_frames": 0,
+      "empty_frames": 0
+    },
+    {
+      "clip": "MinionFogReveal",
+      "frames": 12,
+      "canvas_edge_contact_frames": 0,
+      "empty_frames": 1
+    }
+  ],
+  "unity_tested": false,
+  "source_artifacts_may_remain": true,
+  "idle_frames": 240
+}

@@ -284,7 +284,7 @@ namespace OneGodArmy
             hades.passive = new GodPassiveSpec { type = GodPassiveType.SoulReap, name = "Soul Reap", value1 = 0.22f, value2 = 0.5f, description = "Slain enemies have a 22% chance to rise as skeleton warriors fighting for Hades." };
             hades.active = new GodAbilitySpec { type = GodAbilityType.GraspOfTheDead, name = "Grasp of the Dead", cooldown = 10f, power = 1.4f, radius = 2.2f, duration = 2.5f, description = "Skeletal hands erupt, rooting and poisoning enemies in an area." };
             hades.ultimate = new GodAbilitySpec { type = GodAbilityType.ArmyOfTheDamned, name = "Army of the Damned", power = 1.0f, duration = 0, radius = 0, description = "Raises 6 empowered skeletons and drains life from every enemy." };
-            hades.visual.weapon = WeaponType.Scythe; hades.visual.primary = C("2B2340"); hades.visual.secondary = C("34D399"); hades.visual.glow = C("A78BFA"); hades.visual.horns = true;
+            hades.visual.weapon = WeaponType.Scythe; hades.visual.primary = C("2B2340"); hades.visual.secondary = C("34D399"); hades.visual.glow = C("A78BFA"); hades.visual.horns = true; hades.visual.animSet = "Hades";
             hades.heroes = HadesHeroes();
             list.Add(hades);
 

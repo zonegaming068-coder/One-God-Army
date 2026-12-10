@@ -1,0 +1,3521 @@
+fileFormatVersion: 2
+guid: 2d81492a937af4510b6d3f88e638f5f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4720514962794416766
+    second: Hades_IdleA_0
+  - first:
+      213: -4550236855885367354
+    second: Hades_IdleA_1
+  - first:
+      213: -3174021689752964308
+    second: Hades_IdleA_2
+  - first:
+      213: -791603232036346672
+    second: Hades_IdleA_3
+  - first:
+      213: 2570237556115863431
+    second: Hades_IdleA_4
+  - first:
+      213: -507490109960448090
+    second: Hades_IdleA_5
+  - first:
+      213: 4140490620677921805
+    second: Hades_IdleA_6
+  - first:
+      213: 1398902959817589754
+    second: Hades_IdleA_7
+  - first:
+      213: 7447437378728746661
+    second: Hades_IdleA_8
+  - first:
+      213: -6819343784514607654
+    second: Hades_IdleA_9
+  - first:
+      213: -7462187139578008775
+    second: Hades_IdleA_10
+  - first:
+      213: 486946413331693188
+    second: Hades_IdleA_11
+  - first:
+      213: -3905874681939106203
+    second: Hades_IdleA_12
+  - first:
+      213: -5918275322263619491
+    second: Hades_IdleA_13
+  - first:
+      213: -2048768713371261730
+    second: Hades_IdleA_14
+  - first:
+      213: 8485500451454594304
+    second: Hades_IdleA_15
+  - first:
+      213: 5249561983075081516
+    second: Hades_IdleA_16
+  - first:
+      213: 6310090887625730095
+    second: Hades_IdleA_17
+  - first:
+      213: 5159201904905395894
+    second: Hades_IdleA_18
+  - first:
+      213: -405309863459727998
+    second: Hades_IdleA_19
+  - first:
+      213: -6918987521368998004
+    second: Hades_IdleA_20
+  - first:
+      213: 2259390493209548570
+    second: Hades_IdleA_21
+  - first:
+      213: 5665687028813807795
+    second: Hades_IdleA_22
+  - first:
+      213: -3395298639069746504
+    second: Hades_IdleA_23
+  - first:
+      213: 5050533818341016721
+    second: Hades_IdleA_24
+  - first:
+      213: 7683770650249150674
+    second: Hades_IdleA_25
+  - first:
+      213: 5426203095906550266
+    second: Hades_IdleA_26
+  - first:
+      213: 6838147384385397242
+    second: Hades_IdleA_27
+  - first:
+      213: -2345562282150088607
+    second: Hades_IdleA_28
+  - first:
+      213: -4261407168101278809
+    second: Hades_IdleA_29
+  - first:
+      213: 1040048634338797068
+    second: Hades_IdleA_30
+  - first:
+      213: -293652104380406904
+    second: Hades_IdleA_31
+  - first:
+      213: 5481855856772426874
+    second: Hades_IdleA_32
+  - first:
+      213: -8263234681033284503
+    second: Hades_IdleA_33
+  - first:
+      213: 447116251644923989
+    second: Hades_IdleA_34
+  - first:
+      213: 1802819912724144080
+    second: Hades_IdleA_35
+  - first:
+      213: 3462647080928688084
+    second: Hades_IdleA_36
+  - first:
+      213: -7217956254973657813
+    second: Hades_IdleA_37
+  - first:
+      213: -3167348786657699800
+    second: Hades_IdleA_38
+  - first:
+      213: 79503490917178860
+    second: Hades_IdleA_39
+  - first:
+      213: 7125105272335491973
+    second: Hades_IdleA_40
+  - first:
+      213: 1160175791671858762
+    second: Hades_IdleA_41
+  - first:
+      213: -5822071342142790634
+    second: Hades_IdleA_42
+  - first:
+      213: -8369701644386705358
+    second: Hades_IdleA_43
+  - first:
+      213: -6482233737378352529
+    second: Hades_IdleA_44
+  - first:
+      213: -425008682384460605
+    second: Hades_IdleA_45
+  - first:
+      213: 7279646294081596533
+    second: Hades_IdleA_46
+  - first:
+      213: -3091467156101260026
+    second: Hades_IdleA_47
+  - first:
+      213: -4859037368570130120
+    second: Hades_IdleA_48
+  - first:
+      213: 5211649395543645651
+    second: Hades_IdleA_49
+  - first:
+      213: -8238485696836315120
+    second: Hades_IdleA_50
+  - first:
+      213: 8069445694647594464
+    second: Hades_IdleA_51
+  - first:
+      213: -4984957298464914300
+    second: Hades_IdleA_52
+  - first:
+      213: -4721232293447765031
+    second: Hades_IdleA_53
+  - first:
+      213: 4602894735392708441
+    second: Hades_IdleA_54
+  - first:
+      213: 4614614206993572844
+    second: Hades_IdleA_55
+  - first:
+      213: 2215077946161041281
+    second: Hades_IdleA_56
+  - first:
+      213: 6867952207653029939
+    second: Hades_IdleA_57
+  - first:
+      213: -5477839113600144118
+    second: Hades_IdleA_58
+  - first:
+      213: -5456064489304501467
+    second: Hades_IdleA_59
+  - first:
+      213: 2451766497173958284
+    second: Hades_IdleA_60
+  - first:
+      213: -7143236300895833438
+    second: Hades_IdleA_61
+  - first:
+      213: -8675584488483237841
+    second: Hades_IdleA_62
+  - first:
+      213: -1734386410089570567
+    second: Hades_IdleA_63
+  - first:
+      213: -7072078448678341209
+    second: Hades_IdleA_64
+  - first:
+      213: 4950435669028208179
+    second: Hades_IdleA_65
+  - first:
+      213: 2979304798005725733
+    second: Hades_IdleA_66
+  - first:
+      213: -8816619456164514850
+    second: Hades_IdleA_67
+  - first:
+      213: 971957315330334435
+    second: Hades_IdleA_68
+  - first:
+      213: -8974879971264820597
+    second: Hades_IdleA_69
+  - first:
+      213: -1496239477897269626
+    second: Hades_IdleA_70
+  - first:
+      213: -5528836248233693309
+    second: Hades_IdleA_71
+  - first:
+      213: -7141198993252176915
+    second: Hades_IdleA_72
+  - first:
+      213: -7898756185299981935
+    second: Hades_IdleA_73
+  - first:
+      213: -8726855551283030659
+    second: Hades_IdleA_74
+  - first:
+      213: -3908824012153419498
+    second: Hades_IdleA_75
+  - first:
+      213: -4295960531221983081
+    second: Hades_IdleA_76
+  - first:
+      213: 3957405377414639303
+    second: Hades_IdleA_77
+  - first:
+      213: -1488059290174621897
+    second: Hades_IdleA_78
+  - first:
+      213: 3689511715458718909
+    second: Hades_IdleA_79
+  - first:
+      213: -8615952489611288449
+    second: Hades_IdleA_80
+  - first:
+      213: -7216579408950952942
+    second: Hades_IdleA_81
+  - first:
+      213: 6763265106830418366
+    second: Hades_IdleA_82
+  - first:
+      213: 2963490763445559616
+    second: Hades_IdleA_83
+  - first:
+      213: 1737616468146308275
+    second: Hades_IdleA_84
+  - first:
+      213: 6210448836242342901
+    second: Hades_IdleA_85
+  - first:
+      213: -4579638474658292171
+    second: Hades_IdleA_86
+  - first:
+      213: 6995133434215376211
+    second: Hades_IdleA_87
+  - first:
+      213: -6170981611446988562
+    second: Hades_IdleA_88
+  - first:
+      213: 6621533490006921877
+    second: Hades_IdleA_89
+  - first:
+      213: 4396967671797502574
+    second: Hades_IdleA_90
+  - first:
+      213: 8539289117238508882
+    second: Hades_IdleA_91
+  - first:
+      213: -1208063257377532199
+    second: Hades_IdleA_92
+  - first:
+      213: 6593271530099010882
+    second: Hades_IdleA_93
+  - first:
+      213: -3135503304017290964
+    second: Hades_IdleA_94
+  - first:
+      213: -1502022644982358364
+    second: Hades_IdleA_95
+  - first:
+      213: 1470012495318950141
+    second: Hades_IdleA_96
+  - first:
+      213: -5656157898119049445
+    second: Hades_IdleA_97
+  - first:
+      213: -2985907131951452700
+    second: Hades_IdleA_98
+  - first:
+      213: -1326161767951766421
+    second: Hades_IdleA_99
+  - first:
+      213: 8593685645315479702
+    second: Hades_IdleA_100
+  - first:
+      213: 3147472799304259787
+    second: Hades_IdleA_101
+  - first:
+      213: -8213629259921913530
+    second: Hades_IdleA_102
+  - first:
+      213: -5422712660846282617
+    second: Hades_IdleA_103
+  - first:
+      213: 3425409802095021816
+    second: Hades_IdleA_104
+  - first:
+      213: -59670614629656572
+    second: Hades_IdleA_105
+  - first:
+      213: 5632393133406240419
+    second: Hades_IdleA_106
+  - first:
+      213: 4613816970377677521
+    second: Hades_IdleA_107
+  - first:
+      213: -1872481901052588151
+    second: Hades_IdleA_108
+  - first:
+      213: -2026332693968856983
+    second: Hades_IdleA_109
+  - first:
+      213: 3328575497744455114
+    second: Hades_IdleA_110
+  - first:
+      213: -3283800981732981569
+    second: Hades_IdleA_111
+  - first:
+      213: -9008215007393530042
+    second: Hades_IdleA_112
+  - first:
+      213: -4867544986036589747
+    second: Hades_IdleA_113
+  - first:
+      213: 6347052138951581500
+    second: Hades_IdleA_114
+  - first:
+      213: 3467972589362890286
+    second: Hades_IdleA_115
+  - first:
+      213: -8948834634520632433
+    second: Hades_IdleA_116
+  - first:
+      213: 2764870081968020672
+    second: Hades_IdleA_117
+  - first:
+      213: 3012060190916056251
+    second: Hades_IdleA_118
+  - first:
+      213: 2951214906373440326
+    second: Hades_IdleA_119
+  - first:
+      213: 3126455506851292296
+    second: Hades_IdleA_120
+  - first:
+      213: -7362046367040828555
+    second: Hades_IdleA_121
+  - first:
+      213: 4044132748638040662
+    second: Hades_IdleA_122
+  - first:
+      213: 8030478563836645
+    second: Hades_IdleA_123
+  - first:
+      213: 5784899881035011248
+    second: Hades_IdleA_124
+  - first:
+      213: 2693521963007136287
+    second: Hades_IdleA_125
+  - first:
+      213: -6785032599572987204
+    second: Hades_IdleA_126
+  - first:
+      213: 6091001593484463040
+    second: Hades_IdleA_127
+  - first:
+      213: 8206774939769748175
+    second: Hades_IdleA_128
+  - first:
+      213: 3536836333538165604
+    second: Hades_IdleA_129
+  - first:
+      213: 4919404286110676172
+    second: Hades_IdleA_130
+  - first:
+      213: 3159167908556207991
+    second: Hades_IdleA_131
+  - first:
+      213: 6649217492624542405
+    second: Hades_IdleA_132
+  - first:
+      213: -2789330576191614655
+    second: Hades_IdleA_133
+  - first:
+      213: 5151533117329135176
+    second: Hades_IdleA_134
+  - first:
+      213: -4004076923390772003
+    second: Hades_IdleA_135
+  - first:
+      213: -2289876189997397951
+    second: Hades_IdleA_136
+  - first:
+      213: -6793014706059546258
+    second: Hades_IdleA_137
+  - first:
+      213: 5969837530858187931
+    second: Hades_IdleA_138
+  - first:
+      213: -4443475646211001102
+    second: Hades_IdleA_139
+  - first:
+      213: 3724750751560382847
+    second: Hades_IdleA_140
+  - first:
+      213: -5147483825861149719
+    second: Hades_IdleA_141
+  - first:
+      213: -8399587319971256433
+    second: Hades_IdleA_142
+  - first:
+      213: -7322235347841668329
+    second: Hades_IdleA_143
+  - first:
+      213: 2133488797031625065
+    second: Hades_IdleA_144
+  - first:
+      213: -5802329167924035080
+    second: Hades_IdleA_145
+  - first:
+      213: -5971734681440093027
+    second: Hades_IdleA_146
+  - first:
+      213: 8678510243347731865
+    second: Hades_IdleA_147
+  - first:
+      213: 8916325882566030324
+    second: Hades_IdleA_148
+  - first:
+      213: -4452625316547120543
+    second: Hades_IdleA_149
+  - first:
+      213: 7546053399212068274
+    second: Hades_IdleA_150
+  - first:
+      213: -1717563444277027662
+    second: Hades_IdleA_151
+  - first:
+      213: 5254248319909411704
+    second: Hades_IdleA_152
+  - first:
+      213: 3365249830699181109
+    second: Hades_IdleA_153
+  - first:
+      213: 5997721008575242800
+    second: Hades_IdleA_154
+  - first:
+      213: -5306092833501368040
+    second: Hades_IdleA_155
+  - first:
+      213: -5801905166586828705
+    second: Hades_IdleA_156
+  - first:
+      213: 4704236369818520633
+    second: Hades_IdleA_157
+  - first:
+      213: -5190541793057646377
+    second: Hades_IdleA_158
+  - first:
+      213: -7359449339038438877
+    second: Hades_IdleA_159
+  - first:
+      213: 4466067809674315572
+    second: Hades_IdleA_160
+  - first:
+      213: -499433329962507495
+    second: Hades_IdleA_161
+  - first:
+      213: -2070490806372950551
+    second: Hades_IdleA_162
+  - first:
+      213: -8732743222008797814
+    second: Hades_IdleA_163
+  - first:
+      213: 912753749531273347
+    second: Hades_IdleA_164
+  - first:
+      213: 1443937269356575255
+    second: Hades_IdleA_165
+  - first:
+      213: -7289335603937706342
+    second: Hades_IdleA_166
+  - first:
+      213: -5672394897158376303
+    second: Hades_IdleA_167
+  - first:
+      213: -5110006843042977077
+    second: Hades_IdleA_168
+  - first:
+      213: 2523645642550905512
+    second: Hades_IdleA_169
+  - first:
+      213: -440106863668570576
+    second: Hades_IdleA_170
+  - first:
+      213: -6021620895820099540
+    second: Hades_IdleA_171
+  - first:
+      213: 2895649999859946107
+    second: Hades_IdleA_172
+  - first:
+      213: -2301055158369028280
+    second: Hades_IdleA_173
+  - first:
+      213: -8118450035879624827
+    second: Hades_IdleA_174
+  - first:
+      213: 4513557578938675985
+    second: Hades_IdleA_175
+  - first:
+      213: 7597081839833425042
+    second: Hades_IdleA_176
+  - first:
+      213: 1921511503767269634
+    second: Hades_IdleA_177
+  - first:
+      213: -5282088117548414423
+    second: Hades_IdleA_178
+  - first:
+      213: -3234291731650482165
+    second: Hades_IdleA_179
+  - first:
+      213: 5561068881488371634
+    second: Hades_IdleA_180
+  - first:
+      213: -662163958429982964
+    second: Hades_IdleA_181
+  - first:
+      213: -1773713369885510701
+    second: Hades_IdleA_182
+  - first:
+      213: -7616815626237282920
+    second: Hades_IdleA_183
+  - first:
+      213: 3664369169321786568
+    second: Hades_IdleA_184
+  - first:
+      213: 3239656871267652202
+    second: Hades_IdleA_185
+  - first:
+      213: -6205253751672520306
+    second: Hades_IdleA_186
+  - first:
+      213: -1760586687481371921
+    second: Hades_IdleA_187
+  - first:
+      213: 4922885397667872347
+    second: Hades_IdleA_188
+  - first:
+      213: 6838862506763561866
+    second: Hades_IdleA_189
+  - first:
+      213: 686462973100569038
+    second: Hades_IdleA_190
+  - first:
+      213: -1599609389332079430
+    second: Hades_IdleA_191
+  - first:
+      213: -5552064428990770567
+    second: Hades_IdleA_192
+  - first:
+      213: 2085857149660084470
+    second: Hades_IdleA_193
+  - first:
+      213: 7570322005099142774
+    second: Hades_IdleA_194
+  - first:
+      213: -2973759808678886407
+    second: Hades_IdleA_195
+  - first:
+      213: -7512983748474532922
+    second: Hades_IdleA_196
+  - first:
+      213: -7675584304965685002
+    second: Hades_IdleA_197
+  - first:
+      213: -1319010904887797451
+    second: Hades_IdleA_198
+  - first:
+      213: -837107438142848468
+    second: Hades_IdleA_199
+  - first:
+      213: -3558531381437031389
+    second: Hades_IdleA_200
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 74.24
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hades_Idle_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1870
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f5875c29984342fd9ca43ad0040d1ae
+      internalID: 1213066991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_002
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1870
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb288f47894b04516b940815a8f2181d
+      internalID: -256351616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_004
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1870
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fdc69944619e4eed857fcdd958508f7
+      internalID: 1550502086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_006
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1870
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a8d47f17ae3c43f6a2d201306e998aa
+      internalID: -1331231391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_008
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1870
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0857fdf4125d40dc95a391840ddb070
+      internalID: 1370380175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_010
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1870
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0364ec9ad2f29425890f5f8cc18be1cd
+      internalID: 31150257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_012
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1870
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5e3fadb4e7a34992ac2fd620067298d
+      internalID: -1100897671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_014
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 1870
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 427c317095fb0489997c5c6e45f2a360
+      internalID: 1691037988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_016
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 1870
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c49f437097fb249709f23dfb20cf5f4f
+      internalID: 654429759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_018
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 1870
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3ff5c41314134e5fab205046fd29fed
+      internalID: 1105042625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1700
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e03b55408988e4c268c17ad85911cfa9
+      internalID: -96793595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_022
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1700
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d52e0658f33e4fe6a5ddc4634877a75
+      internalID: 1230863572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_024
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1700
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4ac079fae4904f6c878eecbbacab86b
+      internalID: -308708065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_026
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1700
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a66f4c68d056b4ffcae9894cb3054a60
+      internalID: 1719513848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_028
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1700
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89f0adcbecfcd4bc8a60f92fd123fedd
+      internalID: 1337218115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_030
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1700
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82dc88d91290e490b8d61678d81f9921
+      internalID: -837863669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_032
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1700
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c42a39ce6b644f188373e57f42bf81a
+      internalID: 561697252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_034
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 1700
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9eb424817d56543ca8993002a02631e7
+      internalID: -2052549158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_036
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 1700
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fc2e803cbfc94c6dbd20914da5e2018
+      internalID: 699899670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_038
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 1700
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df5aba0c63cda4d3bad5e67e8032250a
+      internalID: 791933408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1530
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12694b17c56ed4e559b8385ee3f98c8c
+      internalID: 529915574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_042
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1530
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6235c1a79e3c4466849d35160a9f9df
+      internalID: 876155277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_044
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1530
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 558ae97370e1041f39beedcf1f2dc948
+      internalID: 1119293592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_046
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1530
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8444f22e16d054d2f8954928bdd0e5b2
+      internalID: 1487425577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_048
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1530
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b768c1f3d2a14b019495d8ebfbb29fa
+      internalID: -736971777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_050
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1530
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdcb07b88dd824943aedffdc14e8c3bd
+      internalID: -1005014310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_052
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1530
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37f515fb81b684d9f9f2de70cd8097f1
+      internalID: -2029791568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_054
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 1530
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e10f752a85b22411ab2723fef00ec616
+      internalID: -487561789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_056
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 1530
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d05d467b5ab364a08ad4bdb8865d5841
+      internalID: -400157620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_058
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 1530
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3becc5b227aa1418dadab7939ad05bc0
+      internalID: 1528332213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1360
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c243a40adaa9465babc1a88054b7e8b
+      internalID: -1930059661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_062
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1360
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5bb09853c6d64b65aa3e5f3ee9282f7
+      internalID: 439212026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_064
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1360
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44533f20875f749c0b16f933ea056011
+      internalID: 473815186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_066
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1360
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e8a3c519d12c4163a4a74668f4726f2
+      internalID: -873372213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_068
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1360
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 971c2f9a989aa47aaa615f7260437651
+      internalID: 1710233496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_070
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1360
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c37d9eabfc144b8ebc3b48cd01522e8
+      internalID: 531717496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_072
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1360
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a7cea5e4906f4ac893b79e0bbe2157f
+      internalID: -1222870102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_074
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 1360
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de32d9d9893894452b110113054cba00
+      internalID: -1880899341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_076
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 1360
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61f9b8cb383dd42c6b9929cd466b7758
+      internalID: 429404007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_078
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 1360
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b25c5a312b1444335aa16e883529cc82
+      internalID: 1299065087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1190
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f191c0578061646d185b1a6718ebec10
+      internalID: 1873898567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_082
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1190
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c60cf25555beb40e9bae9cc5d5ad1471
+      internalID: 698948449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_084
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1190
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f237c6eb4c48b446e9c3f3fdf0f63c4a
+      internalID: 1130541358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_086
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1190
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e80d62904b5340249e3a6093e7e89fe
+      internalID: -458365862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_088
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1190
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 930554a013a9a4bc5a254884e1b402f7
+      internalID: 1990470131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_090
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1190
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aace32af5927b4c2fbdccea73a418382
+      internalID: 974182855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_092
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1190
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a69655c1e2ebe4554b3cb8c92775f84d
+      internalID: -125006022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_094
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 1190
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f23c50d367a04e338db35de516b3a5a
+      internalID: 1336265881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_096
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 1190
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d02ec76d2e5e425aadeedf7cf13e2c8
+      internalID: 535657512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_098
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 1190
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5511f334d22714835be093e4cf6c63c3
+      internalID: -206674087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1020
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8802e4f90625c4c0fb688832d36e6e5d
+      internalID: 1293290710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_102
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1020
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f122a55a137d4485aab0a0e4dac974ee
+      internalID: 1362803325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_104
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1020
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2263f1ed6084d44ed9643cd8f0415e65
+      internalID: -396671662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_106
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1020
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aecff8863bd34466cb1fd6061bf069e0
+      internalID: 61932444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_108
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1020
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e735a1977c9c142f68f39154f24e2d3a
+      internalID: -2038021760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_110
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1020
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d61a06f57ce04b76b8cecf48b321e0d
+      internalID: -1053705813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_112
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1020
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15324a7b67c9d4a27baa01e3d6700b5f
+      internalID: -1632746603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_114
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 1020
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5351396360a3c436f99002137e64c88a
+      internalID: -179881693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_116
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 1020
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18eff4cd8e68f442984d298d21f8ac13
+      internalID: -1779255142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_118
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 1020
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98cda23e88bf440dbb0f2c2a9b62654f
+      internalID: -47149117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 850
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8032f36283840465eaf3bba1a26588ab
+      internalID: 1356360844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_122
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 850
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e294d0bc2e4d042bfa38c850bec3b19c
+      internalID: 680558436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_124
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 850
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab933692ca01a4705ac121aa5b469264
+      internalID: 1900524978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_126
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 850
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a77ac5f081ccf410096355cb7e267f1b
+      internalID: -165877267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_128
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 850
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d249c8764210a40b7bf84cea7802d9c9
+      internalID: -488458079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_130
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 850
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a811666e543704b498fdc52c6a2a717d
+      internalID: 1660141004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_132
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 850
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb6f09c53192f427ea5b2e352c35e455
+      internalID: 1014515665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_134
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 850
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1febbb19ccfa74c68af42c7f668a19e6
+      internalID: 1873967991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_136
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 850
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 422ed64feec6f41f79ad3d340526c487
+      internalID: -283203855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_138
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 850
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cc4e5e2a2d98471181680418ac89905
+      internalID: 1398674532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_140
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 680
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 134e62efb3b084c3f8199de6c9394b67
+      internalID: 574842257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_142
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 680
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ef2806011f9d44a494f3c36830d6a66
+      internalID: 2140032856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_144
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 680
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4062a8dedb9ef4454b70e276b08782ae
+      internalID: -1661725370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_146
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 680
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8558f010d9d2e496fa9908e9eeb9812f
+      internalID: 449112536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_148
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 680
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23b3d3d6a56d146ec85a30364e5a344d
+      internalID: 177376648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_150
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 680
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e2a9e796e22e4e93b6a1c1445826d89
+      internalID: -1829422073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_152
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 680
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21dad2c30da2343a2a80f5dbfebff850
+      internalID: 1251568895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_154
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 680
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0894c3eaf962a4f119becda8f2f564de
+      internalID: 345685173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_156
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 680
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac74910fbd5fa4d79b2179044268377c
+      internalID: 715974888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_158
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 680
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24804dc7111514c6eba9c02107aae2b6
+      internalID: 1438794957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_160
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 510
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4820dc2d5176b4918979267cd9b32a4f
+      internalID: -1393748820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_162
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 510
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4acbc14acc5c45a893a68b1f3cdfe94
+      internalID: 1612522255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_164
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 510
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2697fd0be1064b3fb186e5304e5d5a5
+      internalID: 1733032847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_166
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 510
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 204e33f86f7d8438eb8dd2719b6adf46
+      internalID: 1327985123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_168
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 510
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1e9d6f56a16648b5975f962fd6d6d02
+      internalID: -1331450613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_170
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 510
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3daa7093a71f149229e30314c3bd9e88
+      internalID: -219367165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_172
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 510
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebc60f5f3c56944068edcf32707c33fd
+      internalID: 827086460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_174
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 510
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71d8df553fa8d41ad9f42e3253f7ec91
+      internalID: 1615206164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_176
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 510
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a2f4f300e6444ba7822c8b223cdf587
+      internalID: -1118167260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_178
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 510
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4bea7d1937234392a2fc790893b3918
+      internalID: 663167122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_180
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 340
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 634592c4552b44162b169244b43b169a
+      internalID: -530210318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_182
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 340
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6230c6fb1579423baff267a2a5f60b5
+      internalID: -1056665928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_184
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 340
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e80a55a048e6940ffb9292c5e3a53d8a
+      internalID: -1868998257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_186
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 340
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c99e968168844c7d9915d139ba00bad
+      internalID: -787533380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_188
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 340
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f230ac525fb643e2a76db12a1d2baf2
+      internalID: 1966998114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_190
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 340
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e282e3769f340414b9cfcef2f83459d1
+      internalID: -1576916969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_192
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 340
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b8070fcb08c04b29808c2c05ce57546
+      internalID: 696846436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_194
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 340
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 345b9bbc2b7194cc9a21c3b1396b4550
+      internalID: -891565941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_196
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 340
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04be9067f35db4aa399b91a3efb16af6
+      internalID: -243689186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_198
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 340
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0da3ffd3a4634090a9a3765c56e288e
+      internalID: -1470050261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_200
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 170
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fecc5f6674b5a40a5aa318f6b6a67a85
+      internalID: 468687254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_202
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 170
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d3074997a9194734b85d39c4c934a0f
+      internalID: 1376247193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_204
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 170
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0f866ba65e564a6484b80004f0e4093
+      internalID: -1820706208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_206
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 170
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff5591faf51954f218223b4b80f86c71
+      internalID: -1587222767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_208
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 170
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 560ef7185254642a3a986397678c297a
+      internalID: -1908329507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_210
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 170
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95d6902b289f34c90841246a659b15ce
+      internalID: -1728546871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_212
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 170
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67378c3c384184e07a286dabe6931576
+      internalID: -998257144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_214
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 170
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2371a0ca740744e4c80a8f1f643649c1
+      internalID: 1621606119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_216
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 170
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aef616a41deaa4759b0d46959b76491a
+      internalID: -2051802001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_218
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 170
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fe987ee12026400a89ffbeed2544d5b
+      internalID: -385174013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_220
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34fa3f00f94374ef0922db48d16c628a
+      internalID: 686467829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_222
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 0
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67a21be1795d24739838c2d540c2a562
+      internalID: 1184242344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_224
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 0
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ae6623df88964dd7833638ad77b92a6
+      internalID: 592563488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_226
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 0
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b5c56b40d035469db2984e134221ff8
+      internalID: -1822445204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_228
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 0
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e481a2ac15a7145be92eb0b70dae2904
+      internalID: 599515249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_230
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 0
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7843b8da991364a5dbefaca9a0494f48
+      internalID: -1249316431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_232
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 0
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5eb433803fa284447acba48f20e31319
+      internalID: -365437141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_234
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 0
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09b077570df6140128097d5a4ff6d2d6
+      internalID: 669550062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_236
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 0
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45931d32b1faa42aab7bf8c54a09cefb
+      internalID: -2055596559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Idle_238
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 0
+        width: 194
+        height: 170
+      alignment: 9
+      pivot: {x: 0.53515, y: 0.02424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c55af4304fa6a404da6d324c54163d32
+      internalID: -986792940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 11db4f84ab552412dbc06af603a53d8d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hades_Idle_000: 1213066991
+      Hades_Idle_002: -256351616
+      Hades_Idle_004: 1550502086
+      Hades_Idle_006: -1331231391
+      Hades_Idle_008: 1370380175
+      Hades_Idle_010: 31150257
+      Hades_Idle_012: -1100897671
+      Hades_Idle_014: 1691037988
+      Hades_Idle_016: 654429759
+      Hades_Idle_018: 1105042625
+      Hades_Idle_020: -96793595
+      Hades_Idle_022: 1230863572
+      Hades_Idle_024: -308708065
+      Hades_Idle_026: 1719513848
+      Hades_Idle_028: 1337218115
+      Hades_Idle_030: -837863669
+      Hades_Idle_032: 561697252
+      Hades_Idle_034: -2052549158
+      Hades_Idle_036: 699899670
+      Hades_Idle_038: 791933408
+      Hades_Idle_040: 529915574
+      Hades_Idle_042: 876155277
+      Hades_Idle_044: 1119293592
+      Hades_Idle_046: 1487425577
+      Hades_Idle_048: -736971777
+      Hades_Idle_050: -1005014310
+      Hades_Idle_052: -2029791568
+      Hades_Idle_054: -487561789
+      Hades_Idle_056: -400157620
+      Hades_Idle_058: 1528332213
+      Hades_Idle_060: -1930059661
+      Hades_Idle_062: 439212026
+      Hades_Idle_064: 473815186
+      Hades_Idle_066: -873372213
+      Hades_Idle_068: 1710233496
+      Hades_Idle_070: 531717496
+      Hades_Idle_072: -1222870102
+      Hades_Idle_074: -1880899341
+      Hades_Idle_076: 429404007
+      Hades_Idle_078: 1299065087
+      Hades_Idle_080: 1873898567
+      Hades_Idle_082: 698948449
+      Hades_Idle_084: 1130541358
+      Hades_Idle_086: -458365862
+      Hades_Idle_088: 1990470131
+      Hades_Idle_090: 974182855
+      Hades_Idle_092: -125006022
+      Hades_Idle_094: 1336265881
+      Hades_Idle_096: 535657512
+      Hades_Idle_098: -206674087
+      Hades_Idle_100: 1293290710
+      Hades_Idle_102: 1362803325
+      Hades_Idle_104: -396671662
+      Hades_Idle_106: 61932444
+      Hades_Idle_108: -2038021760
+      Hades_Idle_110: -1053705813
+      Hades_Idle_112: -1632746603
+      Hades_Idle_114: -179881693
+      Hades_Idle_116: -1779255142
+      Hades_Idle_118: -47149117
+      Hades_Idle_120: 1356360844
+      Hades_Idle_122: 680558436
+      Hades_Idle_124: 1900524978
+      Hades_Idle_126: -165877267
+      Hades_Idle_128: -488458079
+      Hades_Idle_130: 1660141004
+      Hades_Idle_132: 1014515665
+      Hades_Idle_134: 1873967991
+      Hades_Idle_136: -283203855
+      Hades_Idle_138: 1398674532
+      Hades_Idle_140: 574842257
+      Hades_Idle_142: 2140032856
+      Hades_Idle_144: -1661725370
+      Hades_Idle_146: 449112536
+      Hades_Idle_148: 177376648
+      Hades_Idle_150: -1829422073
+      Hades_Idle_152: 1251568895
+      Hades_Idle_154: 345685173
+      Hades_Idle_156: 715974888
+      Hades_Idle_158: 1438794957
+      Hades_Idle_160: -1393748820
+      Hades_Idle_162: 1612522255
+      Hades_Idle_164: 1733032847
+      Hades_Idle_166: 1327985123
+      Hades_Idle_168: -1331450613
+      Hades_Idle_170: -219367165
+      Hades_Idle_172: 827086460
+      Hades_Idle_174: 1615206164
+      Hades_Idle_176: -1118167260
+      Hades_Idle_178: 663167122
+      Hades_Idle_180: -530210318
+      Hades_Idle_182: -1056665928
+      Hades_Idle_184: -1868998257
+      Hades_Idle_186: -787533380
+      Hades_Idle_188: 1966998114
+      Hades_Idle_190: -1576916969
+      Hades_Idle_192: 696846436
+      Hades_Idle_194: -891565941
+      Hades_Idle_196: -243689186
+      Hades_Idle_198: -1470050261
+      Hades_Idle_200: 468687254
+      Hades_Idle_202: 1376247193
+      Hades_Idle_204: -1820706208
+      Hades_Idle_206: -1587222767
+      Hades_Idle_208: -1908329507
+      Hades_Idle_210: -1728546871
+      Hades_Idle_212: -998257144
+      Hades_Idle_214: 1621606119
+      Hades_Idle_216: -2051802001
+      Hades_Idle_218: -385174013
+      Hades_Idle_220: 686467829
+      Hades_Idle_222: 1184242344
+      Hades_Idle_224: 592563488
+      Hades_Idle_226: -1822445204
+      Hades_Idle_228: 599515249
+      Hades_Idle_230: -1249316431
+      Hades_Idle_232: -365437141
+      Hades_Idle_234: 669550062
+      Hades_Idle_236: -2055596559
+      Hades_Idle_238: -986792940
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

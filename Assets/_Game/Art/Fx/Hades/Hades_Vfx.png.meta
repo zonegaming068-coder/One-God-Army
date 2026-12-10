@@ -1,0 +1,2216 @@
+fileFormatVersion: 2
+guid: bdb5c639d6a1446c4b593fd8368850f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4868155484860053087
+    second: Hades_Vfx_0
+  - first:
+      213: -1616163920419057288
+    second: Hades_Vfx_1
+  - first:
+      213: 7468820399993163980
+    second: Hades_Vfx_2
+  - first:
+      213: 7272408548047517746
+    second: Hades_Vfx_3
+  - first:
+      213: 4706930978323846079
+    second: Hades_Vfx_4
+  - first:
+      213: -8462010732372214254
+    second: Hades_Vfx_5
+  - first:
+      213: 3380334440664213843
+    second: Hades_Vfx_6
+  - first:
+      213: 6031750005859665450
+    second: Hades_Vfx_7
+  - first:
+      213: -8039075653311305890
+    second: Hades_Vfx_8
+  - first:
+      213: 5954543270704368820
+    second: Hades_Vfx_9
+  - first:
+      213: 5781063034756860414
+    second: Hades_Vfx_10
+  - first:
+      213: 513705479194834415
+    second: Hades_Vfx_11
+  - first:
+      213: 4970807588800802622
+    second: Hades_Vfx_12
+  - first:
+      213: 4976830522060105144
+    second: Hades_Vfx_13
+  - first:
+      213: -7942558563807052330
+    second: Hades_Vfx_14
+  - first:
+      213: -7303723129363905428
+    second: Hades_Vfx_15
+  - first:
+      213: -8983311932349374323
+    second: Hades_Vfx_16
+  - first:
+      213: -4978958118087291008
+    second: Hades_Vfx_17
+  - first:
+      213: 1265536150323417110
+    second: Hades_Vfx_18
+  - first:
+      213: -5996020913978652471
+    second: Hades_Vfx_19
+  - first:
+      213: -717964579923271541
+    second: Hades_Vfx_20
+  - first:
+      213: 6330853855119205253
+    second: Hades_Vfx_21
+  - first:
+      213: -5911636893099031576
+    second: Hades_Vfx_22
+  - first:
+      213: -5954148433550712082
+    second: Hades_Vfx_23
+  - first:
+      213: -7016035468945751129
+    second: Hades_Vfx_24
+  - first:
+      213: -9020309839492417434
+    second: Hades_Vfx_25
+  - first:
+      213: -3527212907827890870
+    second: Hades_Vfx_26
+  - first:
+      213: -2164412508422262583
+    second: Hades_Vfx_27
+  - first:
+      213: 3815505815978906196
+    second: Hades_Vfx_28
+  - first:
+      213: -5669647544966815999
+    second: Hades_Vfx_29
+  - first:
+      213: -3627279346814984765
+    second: Hades_Vfx_30
+  - first:
+      213: -2586599328762388364
+    second: Hades_Vfx_31
+  - first:
+      213: -3998686160724513370
+    second: Hades_Vfx_32
+  - first:
+      213: 8294763941100263161
+    second: Hades_Vfx_33
+  - first:
+      213: 1075216559013804935
+    second: Hades_Vfx_34
+  - first:
+      213: -401359430660749834
+    second: Hades_Vfx_35
+  - first:
+      213: 8403573473842598652
+    second: Hades_Vfx_36
+  - first:
+      213: -3463333738572375825
+    second: Hades_Vfx_37
+  - first:
+      213: 4724081584983668088
+    second: Hades_Vfx_38
+  - first:
+      213: 1955057751938051538
+    second: Hades_Vfx_39
+  - first:
+      213: -7669623176307611727
+    second: Hades_Vfx_40
+  - first:
+      213: 7792549747046292729
+    second: Hades_Vfx_41
+  - first:
+      213: -2490862928241679501
+    second: Hades_Vfx_42
+  - first:
+      213: 5650811074149528129
+    second: Hades_Vfx_43
+  - first:
+      213: 3426550293876089939
+    second: Hades_Vfx_44
+  - first:
+      213: -921409863811161933
+    second: Hades_Vfx_45
+  - first:
+      213: -5677247336532841516
+    second: Hades_Vfx_46
+  - first:
+      213: 7348370139908824580
+    second: Hades_Vfx_47
+  - first:
+      213: 7500108610506585010
+    second: Hades_Vfx_48
+  - first:
+      213: -2323274217623575300
+    second: Hades_Vfx_49
+  - first:
+      213: -9113076949826859816
+    second: Hades_Vfx_50
+  - first:
+      213: -5120038853254498876
+    second: Hades_Vfx_51
+  - first:
+      213: 7916857249253545077
+    second: Hades_Vfx_52
+  - first:
+      213: 2376011779753008481
+    second: Hades_Vfx_53
+  - first:
+      213: -130606954469935592
+    second: Hades_Vfx_54
+  - first:
+      213: -3455872948589386271
+    second: Hades_Vfx_55
+  - first:
+      213: 3771866240162593006
+    second: Hades_Vfx_56
+  - first:
+      213: -2790469652654563029
+    second: Hades_Vfx_57
+  - first:
+      213: -2646654706415603760
+    second: Hades_Vfx_58
+  - first:
+      213: 8794700832091564827
+    second: Hades_Vfx_59
+  - first:
+      213: 3470359445164456057
+    second: Hades_Vfx_60
+  - first:
+      213: 4830814510223590159
+    second: Hades_Vfx_61
+  - first:
+      213: 1233148040576267700
+    second: Hades_Vfx_62
+  - first:
+      213: 5953282086276982334
+    second: Hades_Vfx_63
+  - first:
+      213: -8780885962624248171
+    second: Hades_Vfx_64
+  - first:
+      213: 5086290877586319790
+    second: Hades_Vfx_65
+  - first:
+      213: 9133340007355197547
+    second: Hades_Vfx_66
+  - first:
+      213: -1950062957869060112
+    second: Hades_Vfx_67
+  - first:
+      213: -1583280712742151385
+    second: Hades_Vfx_68
+  - first:
+      213: -8925642777044548591
+    second: Hades_Vfx_69
+  - first:
+      213: 5968015474171011590
+    second: Hades_Vfx_70
+  - first:
+      213: 6216145503896288703
+    second: Hades_Vfx_71
+  - first:
+      213: -5123998060758920754
+    second: Hades_Vfx_72
+  - first:
+      213: -172689096990846664
+    second: Hades_Vfx_73
+  - first:
+      213: 1057398000021459048
+    second: Hades_Vfx_74
+  - first:
+      213: 2983983798128182727
+    second: Hades_Vfx_75
+  - first:
+      213: 8369520691338452329
+    second: Hades_Vfx_76
+  - first:
+      213: -4337238198613689986
+    second: Hades_Vfx_77
+  - first:
+      213: -166220427137117622
+    second: Hades_Vfx_78
+  - first:
+      213: -4489272109666811679
+    second: Hades_Vfx_79
+  - first:
+      213: -3006713278756155991
+    second: Hades_Vfx_80
+  - first:
+      213: 5166131287806106350
+    second: Hades_Vfx_81
+  - first:
+      213: -8021509283585091832
+    second: Hades_Vfx_82
+  - first:
+      213: -7340195040054463618
+    second: Hades_Vfx_83
+  - first:
+      213: -7961034986612109058
+    second: Hades_Vfx_84
+  - first:
+      213: -3152481347636906313
+    second: Hades_Vfx_85
+  - first:
+      213: -7523525109811394879
+    second: Hades_Vfx_86
+  - first:
+      213: 8260884300810559310
+    second: Hades_Vfx_87
+  - first:
+      213: -4239099598718209514
+    second: Hades_Vfx_88
+  - first:
+      213: 6041601070405960155
+    second: Hades_Vfx_89
+  - first:
+      213: -6846251145076252027
+    second: Hades_Vfx_90
+  - first:
+      213: 5112580995363668370
+    second: Hades_Vfx_91
+  - first:
+      213: -4058882955905228388
+    second: Hades_Vfx_92
+  - first:
+      213: -3101026432666300735
+    second: Hades_Vfx_93
+  - first:
+      213: -6925036120484570643
+    second: Hades_Vfx_94
+  - first:
+      213: 3303927405405722393
+    second: Hades_Vfx_95
+  - first:
+      213: -2673212767134740620
+    second: Hades_Vfx_96
+  - first:
+      213: -7400013297254629080
+    second: Hades_Vfx_97
+  - first:
+      213: -4548283754176132456
+    second: Hades_Vfx_98
+  - first:
+      213: -3921659069038019227
+    second: Hades_Vfx_99
+  - first:
+      213: -3163475575570223025
+    second: Hades_Vfx_100
+  - first:
+      213: 8544517457111987541
+    second: Hades_Vfx_101
+  - first:
+      213: -4604365441245920364
+    second: Hades_Vfx_102
+  - first:
+      213: 8043239810908411156
+    second: Hades_Vfx_103
+  - first:
+      213: -3990463147440379229
+    second: Hades_Vfx_104
+  - first:
+      213: -1174215708163026079
+    second: Hades_Vfx_105
+  - first:
+      213: 4852920073927336126
+    second: Hades_Vfx_106
+  - first:
+      213: -5421919498543559247
+    second: Hades_Vfx_107
+  - first:
+      213: -8453840775296202795
+    second: Hades_Vfx_108
+  - first:
+      213: -1135526592851822101
+    second: Hades_Vfx_109
+  - first:
+      213: -919116487882408749
+    second: Hades_Vfx_110
+  - first:
+      213: 7203727524563745383
+    second: Hades_Vfx_111
+  - first:
+      213: 7575392374457729145
+    second: Hades_Vfx_112
+  - first:
+      213: 4351578886442308132
+    second: Hades_Vfx_113
+  - first:
+      213: -7769364387651927581
+    second: Hades_Vfx_114
+  - first:
+      213: -3053040143819064602
+    second: Hades_Vfx_115
+  - first:
+      213: -5293452007601478775
+    second: Hades_Vfx_116
+  - first:
+      213: -8013408216292783226
+    second: Hades_Vfx_117
+  - first:
+      213: -3410101538831833801
+    second: Hades_Vfx_118
+  - first:
+      213: 446773447417410184
+    second: Hades_Vfx_119
+  - first:
+      213: -887893834637971155
+    second: Hades_Vfx_120
+  - first:
+      213: 3948290477306771482
+    second: Hades_Vfx_121
+  - first:
+      213: -3680319496059872967
+    second: Hades_Vfx_122
+  - first:
+      213: 7017372785131363603
+    second: Hades_Vfx_123
+  - first:
+      213: 4557278627579273161
+    second: Hades_Vfx_124
+  - first:
+      213: 7816367329620596766
+    second: Hades_Vfx_125
+  - first:
+      213: -7413491557550667847
+    second: Hades_Vfx_126
+  - first:
+      213: 317591471332802542
+    second: Hades_Vfx_127
+  - first:
+      213: -5245064527224092575
+    second: Hades_Vfx_128
+  - first:
+      213: 886561139601586702
+    second: Hades_Vfx_129
+  - first:
+      213: 2388677004500979131
+    second: Hades_Vfx_130
+  - first:
+      213: 4874338246590711407
+    second: Hades_Vfx_131
+  - first:
+      213: 7401617074262477588
+    second: Hades_Vfx_132
+  - first:
+      213: 4073976812922810771
+    second: Hades_Vfx_133
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HadesVfx_SoulDrainProjectile_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 853
+        width: 160
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.63684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4c896ec9c4f443b68df03752bc8eed4
+      internalID: 1148811546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SoulDrainProjectile_001
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 853
+        width: 160
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.63684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21278369912e943d5b7382cd54b89a1c
+      internalID: -244244289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SoulDrainProjectile_002
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 853
+        width: 160
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.63684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af8b8612f47b94e43ab8bc2f31699c69
+      internalID: 1412681889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SoulDrainProjectile_003
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 853
+        width: 160
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.63684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 026a33b1bdc314cc9b163db3870cd0cb
+      internalID: -428647114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SoulDrainProjectile_004
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 853
+        width: 160
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.63684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 440373e4a4dd1453b8c619e770947bea
+      internalID: -1340609202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SoulDrainProjectile_005
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 853
+        width: 160
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.63684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a415cd7c4df4d4b31bbdd49b91a75843
+      internalID: 1356041850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SoulDrainProjectile_006
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 853
+        width: 160
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.63684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e30166e53dd4b43f48cb2090e042ab53
+      internalID: -384083585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SoulDrainProjectile_007
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 853
+        width: 160
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.63684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f57a01e50b51d43a290e1ed90674db6a
+      internalID: -401638031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SoulDrainProjectile_008
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 853
+        width: 160
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.63684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92db991e4ead14a3bbd3dbd5a5d3c30a
+      internalID: -1718317420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SoulDrainProjectile_009
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 853
+        width: 160
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.63684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 564f412a1e9ca48f6be91d1840d9e6c1
+      internalID: -1505241478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SoulDrainProjectile_010
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 853
+        width: 160
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.63684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67b7bb97f2d764865b8b9732b652386a
+      internalID: -1278267933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SoulDrainProjectile_011
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 853
+        width: 160
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.63684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0e044ecd63284c2ab676bec04c58cf7
+      internalID: -1903241083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SoulDrainProjectile_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 758
+        width: 160
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.63684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21e440acdb70d4850b499cd112c44614
+      internalID: 1946005822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SoulDrainProjectile_013
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 758
+        width: 160
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.63684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a8493f4cddab40edbc6a7a6f6066335
+      internalID: 1651573141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SoulDrainProjectile_014
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 758
+        width: 160
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.63684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 328f2f89773f54a129c3447b3216fad8
+      internalID: -447524775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SoulDrainProjectile_015
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 758
+        width: 160
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.63684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27218e4bf5f104024a8d2c7955edffa8
+      internalID: -912419100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsRise_000
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 698
+        width: 170
+        height: 155
+      alignment: 9
+      pivot: {x: 0.50835, y: -0.00284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eb6adc84d4d34852892ec17b3ca7359
+      internalID: 1439725450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsRise_001
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 698
+        width: 170
+        height: 155
+      alignment: 9
+      pivot: {x: 0.50835, y: -0.00284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48efa48c020804976814abf2fd65712b
+      internalID: 1514147781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsRise_002
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 698
+        width: 170
+        height: 155
+      alignment: 9
+      pivot: {x: 0.50835, y: -0.00284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2f99b058303a484b8295ec50ca440e7
+      internalID: 833754611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsRise_003
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 698
+        width: 170
+        height: 155
+      alignment: 9
+      pivot: {x: 0.50835, y: -0.00284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0df8d553244e94e5cb25263324ef8dd7
+      internalID: -1895629732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsRise_004
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 698
+        width: 170
+        height: 155
+      alignment: 9
+      pivot: {x: 0.50835, y: -0.00284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50c3ae3230d684474aa00dc047cca4a6
+      internalID: -1405765870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsRise_005
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 698
+        width: 170
+        height: 155
+      alignment: 9
+      pivot: {x: 0.50835, y: -0.00284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5bd1efe3f09445c0b5a5f4069be2d3d
+      internalID: 1869247535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsRise_006
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 698
+        width: 170
+        height: 155
+      alignment: 9
+      pivot: {x: 0.50835, y: -0.00284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76f3b8b3b2ba04852a71b4a1b005671c
+      internalID: -988037567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsRise_007
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 698
+        width: 170
+        height: 155
+      alignment: 9
+      pivot: {x: 0.50835, y: -0.00284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fab8088593adb4ff8a2e75cf7c25ee4b
+      internalID: -65667019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsSlam_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 543
+        width: 174
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49667, y: 0.01961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 610ae3a8db53740eab806f797145c5f6
+      internalID: 836423886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsSlam_001
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 543
+        width: 174
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49667, y: 0.01961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9367c06f5526b401e916ab9b501e2333
+      internalID: -295971565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsSlam_002
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 543
+        width: 174
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49667, y: 0.01961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3215feae7f23e4236a4c36c9f3ba679a
+      internalID: 954089825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsSlam_003
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 543
+        width: 174
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49667, y: 0.01961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee04e7d7935a34cbebb96766c3e63988
+      internalID: -1051421435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsSlam_004
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 543
+        width: 174
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49667, y: 0.01961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38981fd7c63054374a476d7b1dbbe772
+      internalID: 964031678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsSlam_005
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 543
+        width: 174
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49667, y: 0.01961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa8147458adf64cc59cd66f59f042116
+      internalID: 2147095634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsSlam_006
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 543
+        width: 174
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49667, y: 0.01961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5063b3667c08f4e5285fcf5900fa0778
+      internalID: 1924399196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsSlam_007
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 543
+        width: 174
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49667, y: 0.01961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f79da6bb49f79420985d2e7df0e54fd8
+      internalID: 1318284165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsSlam_008
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 543
+        width: 174
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49667, y: 0.01961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f07e7226820764dd1818dfcc36781001
+      internalID: -1002407947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsSlam_009
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 543
+        width: 174
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49667, y: 0.01961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c8a88c0a5e0746a39699fc97261202c
+      internalID: 1174267216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsSlam_010
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 543
+        width: 174
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49667, y: 0.01961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a22ef2486ef1f4d7db4e1e7c29dde465
+      internalID: 1655370151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsSlam_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 388
+        width: 174
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49667, y: 0.01961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da3a4aedf5dec4adba04c5d3377ffcd4
+      internalID: 755070914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsSlam_012
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 388
+        width: 174
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49667, y: 0.01961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b2707f7abf744b13865b5709a828005
+      internalID: 536734348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsSlam_013
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 388
+        width: 174
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49667, y: 0.01961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e0ef3bbeb5954b29a92376df0930e85
+      internalID: -2077319510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsSlam_014
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 388
+        width: 174
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49667, y: 0.01961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d6dad5cba57a4554af0c6bae1087759
+      internalID: 1863753577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_SpectralHandsSlam_015
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 388
+        width: 174
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49667, y: 0.01961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d327374f522bd4614b0ddc73877affec
+      internalID: -1356001120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_000
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 358
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e095d467dfa24b14a70346a63a12743
+      internalID: -1891868526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_001
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 358
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5ed7efa2152b4abd8aa3bca166f60c4
+      internalID: -1253194975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_002
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 358
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5583123998bd447808bb78ec9e2c0ee9
+      internalID: -2064132751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_003
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 358
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b15a09ea117044c0bc8bd8d402f697f
+      internalID: 1229570455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_004
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 358
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43f61438796864d95a5787d91270762b
+      internalID: 1918452267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_005
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 358
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4baac7e9e938c4fd1b73001ecc1ea348
+      internalID: -200577365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_006
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 358
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d759e3db2412f4f71b3819a640698e05
+      internalID: -1876135150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 173
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 058d58dabbc5748feb6460025bc04ee0
+      internalID: -1163409560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_008
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 173
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 477843ebafa3645168d942aeb1479ddf
+      internalID: 1171781403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_009
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 173
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c985acd3e430e4e4c90f1a37d95cd320
+      internalID: 638947315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_010
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 173
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a285534524fa428faed88f4cdf40c79
+      internalID: -1373092528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_011
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 173
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 854c721784be84003bf4035d5e44d5af
+      internalID: -1124768638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_012
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 173
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01f3dcf5f61754693b5b201944a6cd15
+      internalID: -911490108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_013
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 173
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da16d36aaa42e42c2ab0a821e087cdf6
+      internalID: -1453321745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_014
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 173
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06bd2e116d23b4610abb1ba98c0eac1f
+      internalID: -1431392946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_015
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 173
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fcfd2465bf274e018197e2e877136b6
+      internalID: -454491598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_016
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 173
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fe843607d1444219ad1ac98b2cb7107
+      internalID: -58964688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_017
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 173
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5db41982e95a14ede9f703270e382c95
+      internalID: -324141415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_018
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 173
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c05b8329a1a4b4a53acc18e231538ed6
+      internalID: -1974688742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionSkeletonSpawn_019
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 173
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.50162, y: 0.06573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bbf10b882aba4b3aa9572909c9f7b38
+      internalID: 79712537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionFogReveal_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 148
+        height: 170
+      alignment: 9
+      pivot: {x: 0.50162, y: -0.01671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42623ca6fbce14e868699dff5f8c399b
+      internalID: 611923488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionFogReveal_001
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 3
+        width: 148
+        height: 170
+      alignment: 9
+      pivot: {x: 0.50162, y: -0.01671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89f00e87ac1ba434eb8eaad5e722e387
+      internalID: 847691930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionFogReveal_002
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 3
+        width: 148
+        height: 170
+      alignment: 9
+      pivot: {x: 0.50162, y: -0.01671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 101b788357a2345a8aba08eee7234934
+      internalID: -584753394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionFogReveal_003
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 3
+        width: 148
+        height: 170
+      alignment: 9
+      pivot: {x: 0.50162, y: -0.01671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eacbda5ebc5764939969ab187421fb08
+      internalID: 446507175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionFogReveal_004
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 3
+        width: 148
+        height: 170
+      alignment: 9
+      pivot: {x: 0.50162, y: -0.01671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 740a6b3befd7c404bb0ed83d1c207cd2
+      internalID: -28900845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionFogReveal_005
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 3
+        width: 148
+        height: 170
+      alignment: 9
+      pivot: {x: 0.50162, y: -0.01671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a67d5ff9b9dc04f72a390bdbe2ae3527
+      internalID: 1414348405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionFogReveal_006
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 3
+        width: 148
+        height: 170
+      alignment: 9
+      pivot: {x: 0.50162, y: -0.01671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a24e8747fa2eb40bc9bde92a58be5a4e
+      internalID: -900344908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionFogReveal_007
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 3
+        width: 148
+        height: 170
+      alignment: 9
+      pivot: {x: 0.50162, y: -0.01671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b86a3e850bcd4179bb715b1e2162526
+      internalID: -678319059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionFogReveal_008
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 3
+        width: 148
+        height: 170
+      alignment: 9
+      pivot: {x: 0.50162, y: -0.01671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 285902a238c224988854fd2b0f74555f
+      internalID: -857791591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionFogReveal_009
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 3
+        width: 148
+        height: 170
+      alignment: 9
+      pivot: {x: 0.50162, y: -0.01671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2b0fd557790b47f0b292d081e6fbe4d
+      internalID: -747898478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionFogReveal_010
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 3
+        width: 148
+        height: 170
+      alignment: 9
+      pivot: {x: 0.50162, y: -0.01671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b73a2f641863041b1b73c1ca9a2da8ec
+      internalID: 1873574018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HadesVfx_MinionFogReveal_011
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 3
+        width: 148
+        height: 170
+      alignment: 9
+      pivot: {x: 0.50162, y: -0.01671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b18dabbad4b2649c39d4eed8ca213b44
+      internalID: 1764820361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 75e7519b6f30d4ac6a7964c8d8450695
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HadesVfx_MinionFogReveal_000: 611923488
+      HadesVfx_MinionFogReveal_001: 847691930
+      HadesVfx_MinionFogReveal_002: -584753394
+      HadesVfx_MinionFogReveal_003: 446507175
+      HadesVfx_MinionFogReveal_004: -28900845
+      HadesVfx_MinionFogReveal_005: 1414348405
+      HadesVfx_MinionFogReveal_006: -900344908
+      HadesVfx_MinionFogReveal_007: -678319059
+      HadesVfx_MinionFogReveal_008: -857791591
+      HadesVfx_MinionFogReveal_009: -747898478
+      HadesVfx_MinionFogReveal_010: 1873574018
+      HadesVfx_MinionFogReveal_011: 1764820361
+      HadesVfx_MinionSkeletonSpawn_000: -1891868526
+      HadesVfx_MinionSkeletonSpawn_001: -1253194975
+      HadesVfx_MinionSkeletonSpawn_002: -2064132751
+      HadesVfx_MinionSkeletonSpawn_003: 1229570455
+      HadesVfx_MinionSkeletonSpawn_004: 1918452267
+      HadesVfx_MinionSkeletonSpawn_005: -200577365
+      HadesVfx_MinionSkeletonSpawn_006: -1876135150
+      HadesVfx_MinionSkeletonSpawn_007: -1163409560
+      HadesVfx_MinionSkeletonSpawn_008: 1171781403
+      HadesVfx_MinionSkeletonSpawn_009: 638947315
+      HadesVfx_MinionSkeletonSpawn_010: -1373092528
+      HadesVfx_MinionSkeletonSpawn_011: -1124768638
+      HadesVfx_MinionSkeletonSpawn_012: -911490108
+      HadesVfx_MinionSkeletonSpawn_013: -1453321745
+      HadesVfx_MinionSkeletonSpawn_014: -1431392946
+      HadesVfx_MinionSkeletonSpawn_015: -454491598
+      HadesVfx_MinionSkeletonSpawn_016: -58964688
+      HadesVfx_MinionSkeletonSpawn_017: -324141415
+      HadesVfx_MinionSkeletonSpawn_018: -1974688742
+      HadesVfx_MinionSkeletonSpawn_019: 79712537
+      HadesVfx_SoulDrainProjectile_000: 1148811546
+      HadesVfx_SoulDrainProjectile_001: -244244289
+      HadesVfx_SoulDrainProjectile_002: 1412681889
+      HadesVfx_SoulDrainProjectile_003: -428647114
+      HadesVfx_SoulDrainProjectile_004: -1340609202
+      HadesVfx_SoulDrainProjectile_005: 1356041850
+      HadesVfx_SoulDrainProjectile_006: -384083585
+      HadesVfx_SoulDrainProjectile_007: -401638031
+      HadesVfx_SoulDrainProjectile_008: -1718317420
+      HadesVfx_SoulDrainProjectile_009: -1505241478
+      HadesVfx_SoulDrainProjectile_010: -1278267933
+      HadesVfx_SoulDrainProjectile_011: -1903241083
+      HadesVfx_SoulDrainProjectile_012: 1946005822
+      HadesVfx_SoulDrainProjectile_013: 1651573141
+      HadesVfx_SoulDrainProjectile_014: -447524775
+      HadesVfx_SoulDrainProjectile_015: -912419100
+      HadesVfx_SpectralHandsRise_000: 1439725450
+      HadesVfx_SpectralHandsRise_001: 1514147781
+      HadesVfx_SpectralHandsRise_002: 833754611
+      HadesVfx_SpectralHandsRise_003: -1895629732
+      HadesVfx_SpectralHandsRise_004: -1405765870
+      HadesVfx_SpectralHandsRise_005: 1869247535
+      HadesVfx_SpectralHandsRise_006: -988037567
+      HadesVfx_SpectralHandsRise_007: -65667019
+      HadesVfx_SpectralHandsSlam_000: 836423886
+      HadesVfx_SpectralHandsSlam_001: -295971565
+      HadesVfx_SpectralHandsSlam_002: 954089825
+      HadesVfx_SpectralHandsSlam_003: -1051421435
+      HadesVfx_SpectralHandsSlam_004: 964031678
+      HadesVfx_SpectralHandsSlam_005: 2147095634
+      HadesVfx_SpectralHandsSlam_006: 1924399196
+      HadesVfx_SpectralHandsSlam_007: 1318284165
+      HadesVfx_SpectralHandsSlam_008: -1002407947
+      HadesVfx_SpectralHandsSlam_009: 1174267216
+      HadesVfx_SpectralHandsSlam_010: 1655370151
+      HadesVfx_SpectralHandsSlam_011: 755070914
+      HadesVfx_SpectralHandsSlam_012: 536734348
+      HadesVfx_SpectralHandsSlam_013: -2077319510
+      HadesVfx_SpectralHandsSlam_014: 1863753577
+      HadesVfx_SpectralHandsSlam_015: -1356001120
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

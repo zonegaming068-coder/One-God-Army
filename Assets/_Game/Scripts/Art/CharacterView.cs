@@ -439,6 +439,7 @@ namespace OneGodArmy
             float clipLen = animSet.death.Length;
             if (!spriteDeathDone && deathT > clipLen + 0.15f) spriteDeathDone = true; // safety if the event is missed
             if (!spriteDeathDone) return;
+            if (animSet.holdDeathFrame) return; // approved god death: the last frame stays until a real revive / battle end
             spriteDeathHold += dt;
             const float hold = 0.6f, fade = 0.4f;
             float k = Mathf.Clamp01((spriteDeathHold - hold) / fade);

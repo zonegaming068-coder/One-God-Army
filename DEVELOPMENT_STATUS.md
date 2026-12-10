@@ -2,6 +2,89 @@
 
 Branch: `claude/one-god-army-v1` · Unity 6000.6.12f1 (URP 2D)
 
+## 2026-12-11: Hades Final Asset Pack (approved dark-haired 2D cartoon Hades)
+
+Source: `ONE_GOD_ARMY_Hades_Final_Asset_Pack.zip` (manifest.json, README.md, VALIDATION.json: unity_tested false,
+source_artifacts_may_remain true; INTEGRATION_PROMPT.txt read first). Unpacked to `ArtSource/HadesFinal/` (outside
+Assets). Only `Sprites/` is processed; `Source/` GIFs, `PREVIEW.jpg`, the idle MP4/WebM and `Hades_Model.png` are
+not imported. The one runtime video is the approved selection loop, copied to
+`StreamingAssets/Video/Hades_Selection_Souls.mp4` (484 KB). No white-haired variant exists or is used; no second Hades.
+
+**Pipeline.** `Tools/build_hades_sprites.py` -> `Art/Characters/Hades/*.png`, `Art/Fx/Hades/Hades_Vfx.png`,
+`Art/UI/Gods/Hades_Selection.png`, `ArtSource/HadesFinal/hades_sprites.json`; then One God Army > Art > Rebuild Hades
+Sprites + Animator (`Editor/HadesAssetBuilder.cs`). Sprite Multiple, alpha is transparency, no mipmaps, full-rect,
+no per-frame trimming or re-centering: each clip has one crop box (union of its frames) and the pivot is recomputed
+from the pack's ground pivot (0.5, 0.0885), so every frame keeps its authored position. 384 px cells packed at x0.58
+(1 source px = 1/128 world unit, same scale as Zeus). Mirroring stays flipX (CharacterView facing).
+Compression: CompressedHQ crunched; Android/iOS ASTC 6x6; WebGL DXT5 crunched (portrait DXT1 crunched).
+
+**Clips (manifest counts / FPS / events).** Idle 240 @ 60 fps loop (approved idle, untouched), Walk 16 @ 12 loop,
+Attack 16 @ 12 (cast frame 6 = Impact), Hit 12 @ 15, Death 16 @ 10 holds its last frame, Victory 16 @ 10 holds,
+Summon 16 @ 12 (spawn_cast 7), Ultimate 16 @ 12 (cast 8), SpecialAttack 16 @ 12 (cast 6), Revive 16 @ 12 (heal 7).
+`Hades.controller`: hard cuts only (no blending, no ghosting); Attack / Hit / casts return to Idle (or Walk);
+Death from Any State, leaves only on the Reset trigger (a real revive), never on an animation event.
+
+**Source repairs.** Faint alpha noise (< 4/255) cleared on all frames (up to 11k haze pixels per Death frame).
+Ultimate was drawn ~10 % smaller than every other clip (body silhouette 250 px vs 277-290 px): scaled x1.10 about the
+feet. SpecialAttack and Revive stood 6-10 px right of Idle: shifted back. Idle loop seam (frame 239 -> 0) differs no
+more than a normal frame step (1.44 vs 1.07 mean px difference).
+
+**Gameplay hooks (stats, cooldowns, damage, heals, mana and rewards unchanged; each still applied once):**
+- Soul Drain (god attack): the old orb's single hit (same DealDamage + on-hit effects) resolves on the cast frame,
+  then the pooled SoulDrainProjectile flies FROM the enemy TO Hades' hand. The art points left; it is rotated so its
+  head leads along enemy -> hand, its length follows the distance, it follows both endpoints, and thins and fades
+  (later source frames + scale + alpha).
+- Grasp of the Dead: SpecialAttack plays; on its cast frame SpectralHandsRise spawns at the targeted cluster (world
+  VFX, not attached to Hades), holds its raised frame, then SpectralHandsSlam; the existing damage / stun / poison /
+  curse land on the slam's ground impact (frame 4); the hands then sink and return to the pool.
+- Universal minion spawn: every hero or summon fighting for Hades (cards, Soul Reap skeletons, Army of the Damned)
+  gets ground crack -> unarmoured skeleton -> dense fog; on the fully hidden frame (19) the skeleton becomes the real
+  hero, MinionFogReveal thins over it and the hero continues in its own Idle / Walk / Hover. The unit is created once
+  (one mana charge) but stays hidden, untargetable and inactive (`Unit.spawning`, counted for army limits) until the
+  swap, then waits 0.5 s inside the thinning fog. Fog scales to the hero's height / width; x1.3 taller for flyers.
+- Summon: Hades plays Summon when a card is played. Army of the Damned: Ultimate plays and the existing ultimate
+  (6 empowered summons, drain, heal) fires on its cast frame; the drain uses Soul Drain souls (max 10).
+- Revive: the existing GodRevive blessing (50 % HP, "IMMORTALITY!") plays Revive as a standing heal; no corpse /
+  get-up transition is needed because the system never puts Hades into Death first.
+- Victory: plays on battle victory and holds. Death: holds its last frame (no fade) until the battle ends.
+
+**God Selection / Upgrade (same Gods page).** `Resources/Characters/Hades_Selection` (GodSelectionArt) shows the
+realistic Epic Fantasy portrait; `GodSelectionVideo` layers the approved 60 fps loop (only the souls move: measured,
+5.8 % of pixels change, Hades and background static; loop seam 0.35 mean px) once the VideoPlayer has produced a
+frame. Missing / blocked / failing video keeps the static portrait. Browsing the page does not load battle atlases.
+Zeus keeps his own portrait path.
+
+**Memory / lightweight mode.** Pages: IdleA 1940x2040 (even idle frames), IdleB 1940x2040 (odd), Clips1 2036x1216,
+Clips2 2032x1132, Vfx 2000x948. VRAM in a Hades battle: WebGL DXT5 ~14.7 MB, ASTC 6x6 ~6.5 MB (editor reports BC7
+x2). `GodArtQuality.Lite` (auto under 3 GB RAM; PlayerPrefs `oga_god_idle` 1 = full, 2 = lite) loads
+`Hades_Lite_AnimSet`: idle 120 frames @ 30 fps, IdleB never loads (-4 MB). Only the selected god's set is loaded
+(checked: no Zeus textures resident in a Hades battle).
+
+**Tests run in Play Mode (2026-12-11).**
+- All 10 god clips via the Animator: Idle 240 frames loops, Walk loops, Attack -> Idle 0.95 s (fitted to attack
+  speed), Hit -> Idle 0.80 s, special / summon / ultimate / revive -> Idle 1.35 s, Victory and Death hold frame 15.
+- Soul Drain direction in a live battle: art head axis vs enemy->hand dot = 1.000; head approaches the hand.
+- Grasp of the Dead: slam impact frame shown at 119.376 s, damage at 119.409 s (same frame window), 3 targets hit.
+- All 10 Hades heroes spawned at once: skeleton -> fog -> hero for each; fog frame 19 and the 10 reveals on the same
+  frame; mana unchanged by SpawnHero; card summon charged once (8.4 -> 6.4, cost 2); no extra units.
+- GodRevive: lethal hit -> alive at 50 %, Revive clip playing. Defeat: Death frame 15 held, alpha 1.
+- Titan Hunt vs Cerberus (Hades, top-6 deck): victory, Victory pose held; allied Cerberus and boss Cerberus separate.
+- Army of the Damned: Ultimate clip, 6 minions through the fog spawn. Lite mode: Hades_Lite_AnimSet, IdleB unloaded.
+- Selection: video playing (frame 209/240, 60 fps, looping); forced missing file -> static portrait kept.
+- Zeus regression battle: Zeus_AnimSet, no FrameFx, no fog spawn. Console: no errors except the VideoPlayer "Cannot read file" raised on purpose by the missing-file fallback test.
+
+**Remaining defects / not done.**
+- A full WebGL player build was not run here (module installed). VideoPlayer URL playback from StreamingAssets is the
+  supported WebGL path, and the static fallback covers autoplay / codec refusals, but verify in the CrazyGames build.
+- Walk is never shown in battle because gods do not move; it is wired and tested via the Animator only.
+- Soul Drain damage now lands when the soul is torn out (cast frame) instead of when the old orb arrived (~0.3 s
+  later); the amount and effects are identical.
+- Summoned heroes reach the field 1.58 s later than before (skeleton + fog); the god's summon gesture plays in parallel.
+- Army of the Damned keeps its original green smoke / flash next to the purple pack art (preserved existing effects).
+- Evolution thumbnails on the Gods page and the HUD portrait still use the cartoon idle (only the main selection
+  portrait uses the fantasy art).
+- Pack notes remain true: some generated frames vary slightly in apparent scale inside a clip (left as authored).
+
 ## 2026-12-10: Hero & Effects prototype pack (30 heroes, boss additions, VFX, UI animations)
 
 Source: `ONE_GOD_ARMY_Hero_Effects_Pack.zip` (manifest.json, VALIDATION.json: 325 sheets, no errors, unityTested false;

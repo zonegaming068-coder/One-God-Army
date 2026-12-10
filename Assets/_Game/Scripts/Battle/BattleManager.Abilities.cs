@@ -23,6 +23,28 @@ namespace OneGodArmy
             }
         }
 
+        /// <summary>
+        /// Plays a god cast clip (Hades pack: special, summon, ultimate, revive, victory) when the god's art has it.
+        /// A swing still waiting for its impact frame resolves first, so no damage is lost or doubled; normal
+        /// attacks during the cast resolve without their own swing (InSpecial).
+        /// </summary>
+        bool GodGesture(string clip)
+        {
+            if (god == null || god.dead || god.view == null) return false;
+            if (god.view.SpriteAnim == null || god.view.SpriteAnim.set.Mechanic(clip) == null) return false;
+            if (god.pendingImpact != null) { var prev = god.pendingImpact; god.pendingImpact = null; prev(); }
+            return god.view.PlayMechanic(clip);
+        }
+
+        /// <summary>Seconds from the start of a god cast clip to its cast / spawn / heal frame (0 if none).</summary>
+        float GodCastTime(string clip)
+        {
+            var mc = god != null && god.view != null && god.view.SpriteAnim != null ? god.view.SpriteAnim.set.Mechanic(clip) : null;
+            if (mc == null) return 0f;
+            int f = Mathf.Min(mc.impactFrame, mc.clip.durations.Length - 1);
+            return mc.clip.TimeOfFrame(f) + mc.clip.durations[f] * 0.35f;
+        }
+
         /// <summary>Finds the point with the most enemies within radius (prefers bosses and the front line).</summary>
         Vector2 BestClusterPoint(float radius)
         {
@@ -52,7 +74,7 @@ namespace OneGodArmy
         {
             if (!ActiveReady) return false;
             activeCooldown = activeCooldownMax * CooldownMul;
-            god.view.PlayAttack(true, 1f);
+            if (!GodGesture("special")) god.view.PlayAttack(true, 1f);
             var a = godDef.active;
             float dmg = god.damage * ActivePower;
             switch (a.type)
@@ -71,6 +93,31 @@ namespace OneGodArmy
                         DealDamage(god, e, dmg, Element.Lightning, true, true);
                         if (e.Alive) e.AddStatus(StatusType.Stun, a.duration, 1f);
                     }
+                    break;
+                }
+                case GodAbilityType.GraspOfTheDead when HadesFx.Ready:
+                {
+                    // SpecialAttack cast -> SpectralHandsRise at the target -> SpectralHandsSlam. The existing damage,
+                    // root and poison land exactly once, on the slam's ground impact; then the hands sink away.
+                    var c = BestClusterPoint(a.radius);
+                    float cast = GodCastTime("special");
+                    Schedule(cast, () => HadesFx.SpectralHands(c, a.radius, Color.white));
+                    Schedule(cast + HadesFx.HandsImpactDelay, () =>
+                    {
+                        if (state != State.Fighting) return;
+                        if (HadesFx.LogTimings) Debug.Log($"[Hades] grasp damage t={Time.time:0.000} targets={InRadius(enemies, c, a.radius).Count}");
+                        Fx.Ring(c, new Color(0.7f, 0.4f, 1f), a.radius * 2.2f, 0.5f);
+                        Fx.Smoke(c, new Color(0.45f, 0.25f, 0.6f, 0.6f), 8, 1f);
+                        Fx.Shake(0.2f, 0.3f);
+                        foreach (var e in InRadius(enemies, c, a.radius))
+                        {
+                            DealDamage(god, e, dmg * 0.6f, Element.Undead, true, true);
+                            if (!e.Alive) continue;
+                            e.AddStatus(StatusType.Stun, a.duration, 1f);
+                            e.AddStatus(StatusType.Poison, a.duration + 2f, dmg * 0.25f, god);
+                            if (evolution >= EvolutionStage.Ascended) e.AddStatus(StatusType.Curse, 4f, 0.2f);
+                        }
+                    });
                     break;
                 }
                 case GodAbilityType.GraspOfTheDead:
@@ -141,6 +188,35 @@ namespace OneGodArmy
             return true;
         }
 
+        /// <summary>Army of the Damned (unchanged mechanics: 6 empowered summons, drain every enemy, heal the god).</summary>
+        void ArmyOfTheDamned(GodAbilitySpec u, float dmg)
+        {
+            for (int i = 0; i < 6; i++)
+
+                    {
+                        var pos = new Vector2(Mathf.Lerp(-HalfWidth + 1f, HalfWidth - 1f, i / 5f), Mathf.Lerp(DeployMinY, DeployMaxY, 0.6f));
+                        Schedule(i * 0.1f, () =>
+                        {
+                            Fx.Smoke(pos, new Color(0.3f, 1f, 0.7f, 0.7f), 4, 0.6f);
+                            HeroFx.GodAbility("army_of_the_damned", pos, 0.9f, new Color(0.4f, 1f, 0.7f));
+                            Fx.Flash(pos, new Color(0.3f, 1f, 0.7f), 1.5f, 0.4f);
+                            if (Minions >= Cfg.maxMinions + 6) return;
+                            var s = SpawnSummon(null, pos, 1.2f * u.power * (evolution >= EvolutionStage.Supreme ? 1.4f : 1f));
+                            s.view.SetStars(2, Color.green);
+                        });
+                    }
+                    float drained = 0;
+                    int souls = 0;
+                    foreach (var e in enemies.ToList())
+                    {
+                        if (!e.Alive) continue;
+                        if (HadesFx.Ready && souls++ < 10) HadesFx.SoulDrain(e, () => god != null && god.view != null ? god.view.CenterWorld : Vector3.zero, Color.white);
+                        else Fx.Lightning(e.view.CenterWorld, god.view.CenterWorld, new Color(0.4f, 1f, 0.7f, 0.8f), 0.08f, 0.5f, 6);
+                        drained += DealDamage(god, e, dmg * 0.6f, Element.Undead, false, true);
+                    }
+                    Heal(god, drained * 0.5f, true);
+        }
+
         public bool CastUltimate()
         {
             if (!UltimateReady) return false;
@@ -177,27 +253,10 @@ namespace OneGodArmy
                 }
                 case GodAbilityType.ArmyOfTheDamned:
                 {
-                    for (int i = 0; i < 6; i++)
-                    {
-                        var pos = new Vector2(Mathf.Lerp(-HalfWidth + 1f, HalfWidth - 1f, i / 5f), Mathf.Lerp(DeployMinY, DeployMaxY, 0.6f));
-                        Schedule(i * 0.1f, () =>
-                        {
-                            Fx.Smoke(pos, new Color(0.3f, 1f, 0.7f, 0.7f), 4, 0.6f);
-                            HeroFx.GodAbility("army_of_the_damned", pos, 0.9f, new Color(0.4f, 1f, 0.7f));
-                            Fx.Flash(pos, new Color(0.3f, 1f, 0.7f), 1.5f, 0.4f);
-                            if (Minions >= Cfg.maxMinions + 6) return;
-                            var s = SpawnSummon(null, pos, 1.2f * u.power * (evolution >= EvolutionStage.Supreme ? 1.4f : 1f));
-                            s.view.SetStars(2, Color.green);
-                        });
-                    }
-                    float drained = 0;
-                    foreach (var e in enemies.ToList())
-                    {
-                        if (!e.Alive) continue;
-                        Fx.Lightning(e.view.CenterWorld, god.view.CenterWorld, new Color(0.4f, 1f, 0.7f, 0.8f), 0.08f, 0.5f, 6);
-                        drained += DealDamage(god, e, dmg * 0.6f, Element.Undead, false, true);
-                    }
-                    Heal(god, drained * 0.5f, true);
+                    // Hades' Ultimate clip: the army rises and the drain hits on its cast frame.
+                    float cast = GodGesture("ultimate") ? GodCastTime("ultimate") : 0f;
+                    if (cast > 0f) { Schedule(cast, () => { if (state == State.Fighting) ArmyOfTheDamned(u, dmg); }); break; }
+                    ArmyOfTheDamned(u, dmg);
                     break;
                 }
                 case GodAbilityType.Maelstrom:

@@ -1,0 +1,460 @@
+{
+  "version": "1.0",
+  "god": "Hades",
+  "style": "approved dark-haired cartoon",
+  "frame_order": "row-major, top-left first",
+  "columns": 4,
+  "clips": {
+    "Attack": {
+      "sheets": [
+        {
+          "path": "Sprites/Gameplay/Attack.png",
+          "first_frame": 0,
+          "frame_count": 16,
+          "rows": 4
+        }
+      ],
+      "frame_width": 384,
+      "frame_height": 384,
+      "columns": 4,
+      "frame_count": 16,
+      "fps": 12,
+      "loop": false,
+      "pivot_normalized_bottom_left": [
+        0.5,
+        0.08854166666666667
+      ],
+      "notes": "Soul Drain hand cast only; separate projectile travels enemy to Hades.",
+      "suggested_events_zero_based": {
+        "cast": 6
+      }
+    },
+    "Walk": {
+      "sheets": [
+        {
+          "path": "Sprites/Gameplay/Walk.png",
+          "first_frame": 0,
+          "frame_count": 16,
+          "rows": 4
+        }
+      ],
+      "frame_width": 384,
+      "frame_height": 384,
+      "columns": 4,
+      "frame_count": 16,
+      "fps": 12,
+      "loop": true,
+      "pivot_normalized_bottom_left": [
+        0.5,
+        0.08854166666666667
+      ],
+      "notes": "Right-facing. Review foot sliding.",
+      "suggested_events_zero_based": {}
+    },
+    "Hit": {
+      "sheets": [
+        {
+          "path": "Sprites/Gameplay/Hit.png",
+          "first_frame": 0,
+          "frame_count": 12,
+          "rows": 3
+        }
+      ],
+      "frame_width": 384,
+      "frame_height": 384,
+      "columns": 4,
+      "frame_count": 12,
+      "fps": 15,
+      "loop": false,
+      "pivot_normalized_bottom_left": [
+        0.5,
+        0.08854166666666667
+      ],
+      "notes": "Return to Idle unless dead.",
+      "suggested_events_zero_based": {}
+    },
+    "Death": {
+      "sheets": [
+        {
+          "path": "Sprites/Gameplay/Death.png",
+          "first_frame": 0,
+          "frame_count": 16,
+          "rows": 4
+        }
+      ],
+      "frame_width": 384,
+      "frame_height": 384,
+      "columns": 4,
+      "frame_count": 16,
+      "fps": 10,
+      "loop": false,
+      "pivot_normalized_bottom_left": [
+        0.5,
+        0.08854166666666667
+      ],
+      "notes": "Kneels, souls escape, collapses. Hold last frame.",
+      "suggested_events_zero_based": {}
+    },
+    "Victory": {
+      "sheets": [
+        {
+          "path": "Sprites/Gameplay/Victory.png",
+          "first_frame": 0,
+          "frame_count": 16,
+          "rows": 4
+        }
+      ],
+      "frame_width": 384,
+      "frame_height": 384,
+      "columns": 4,
+      "frame_count": 16,
+      "fps": 10,
+      "loop": false,
+      "pivot_normalized_bottom_left": [
+        0.5,
+        0.08854166666666667
+      ],
+      "notes": "Victory pose. Hold final frame or transition to victory idle.",
+      "suggested_events_zero_based": {}
+    },
+    "Summon": {
+      "sheets": [
+        {
+          "path": "Sprites/Gameplay/Summon.png",
+          "first_frame": 0,
+          "frame_count": 16,
+          "rows": 4
+        }
+      ],
+      "frame_width": 384,
+      "frame_height": 384,
+      "columns": 4,
+      "frame_count": 16,
+      "fps": 12,
+      "loop": false,
+      "pivot_normalized_bottom_left": [
+        0.5,
+        0.08854166666666667
+      ],
+      "notes": "God cast; separate minion spawn VFX at selected unit position.",
+      "suggested_events_zero_based": {
+        "spawn_cast": 7
+      }
+    },
+    "Ultimate": {
+      "sheets": [
+        {
+          "path": "Sprites/Gameplay/Ultimate.png",
+          "first_frame": 0,
+          "frame_count": 16,
+          "rows": 4
+        }
+      ],
+      "frame_width": 384,
+      "frame_height": 384,
+      "columns": 4,
+      "frame_count": 16,
+      "fps": 12,
+      "loop": false,
+      "pivot_normalized_bottom_left": [
+        0.5,
+        0.08854166666666667
+      ],
+      "notes": "Army of the Damned; existing gameplay controls actual minions.",
+      "suggested_events_zero_based": {
+        "cast": 8
+      }
+    },
+    "SpecialAttack": {
+      "sheets": [
+        {
+          "path": "Sprites/Gameplay/SpecialAttack.png",
+          "first_frame": 0,
+          "frame_count": 16,
+          "rows": 4
+        }
+      ],
+      "frame_width": 384,
+      "frame_height": 384,
+      "columns": 4,
+      "frame_count": 16,
+      "fps": 12,
+      "loop": false,
+      "pivot_normalized_bottom_left": [
+        0.5,
+        0.08854166666666667
+      ],
+      "notes": "Cast only; spectral hands are independent world VFX.",
+      "suggested_events_zero_based": {
+        "cast": 6
+      }
+    },
+    "Revive": {
+      "sheets": [
+        {
+          "path": "Sprites/Gameplay/Revive.png",
+          "first_frame": 0,
+          "frame_count": 16,
+          "rows": 4
+        }
+      ],
+      "frame_width": 384,
+      "frame_height": 384,
+      "columns": 4,
+      "frame_count": 16,
+      "fps": 12,
+      "loop": false,
+      "pivot_normalized_bottom_left": [
+        0.5,
+        0.08854166666666667
+      ],
+      "notes": "Soul healing visual while standing; not a get-up from corpse.",
+      "suggested_events_zero_based": {
+        "heal": 7
+      }
+    },
+    "Idle": {
+      "sheets": [
+        {
+          "path": "Sprites/Gameplay/Idle_01.png",
+          "first_frame": 0,
+          "frame_count": 16,
+          "rows": 4
+        },
+        {
+          "path": "Sprites/Gameplay/Idle_02.png",
+          "first_frame": 16,
+          "frame_count": 16,
+          "rows": 4
+        },
+        {
+          "path": "Sprites/Gameplay/Idle_03.png",
+          "first_frame": 32,
+          "frame_count": 16,
+          "rows": 4
+        },
+        {
+          "path": "Sprites/Gameplay/Idle_04.png",
+          "first_frame": 48,
+          "frame_count": 16,
+          "rows": 4
+        },
+        {
+          "path": "Sprites/Gameplay/Idle_05.png",
+          "first_frame": 64,
+          "frame_count": 16,
+          "rows": 4
+        },
+        {
+          "path": "Sprites/Gameplay/Idle_06.png",
+          "first_frame": 80,
+          "frame_count": 16,
+          "rows": 4
+        },
+        {
+          "path": "Sprites/Gameplay/Idle_07.png",
+          "first_frame": 96,
+          "frame_count": 16,
+          "rows": 4
+        },
+        {
+          "path": "Sprites/Gameplay/Idle_08.png",
+          "first_frame": 112,
+          "frame_count": 16,
+          "rows": 4
+        },
+        {
+          "path": "Sprites/Gameplay/Idle_09.png",
+          "first_frame": 128,
+          "frame_count": 16,
+          "rows": 4
+        },
+        {
+          "path": "Sprites/Gameplay/Idle_10.png",
+          "first_frame": 144,
+          "frame_count": 16,
+          "rows": 4
+        },
+        {
+          "path": "Sprites/Gameplay/Idle_11.png",
+          "first_frame": 160,
+          "frame_count": 16,
+          "rows": 4
+        },
+        {
+          "path": "Sprites/Gameplay/Idle_12.png",
+          "first_frame": 176,
+          "frame_count": 16,
+          "rows": 4
+        },
+        {
+          "path": "Sprites/Gameplay/Idle_13.png",
+          "first_frame": 192,
+          "frame_count": 16,
+          "rows": 4
+        },
+        {
+          "path": "Sprites/Gameplay/Idle_14.png",
+          "first_frame": 208,
+          "frame_count": 16,
+          "rows": 4
+        },
+        {
+          "path": "Sprites/Gameplay/Idle_15.png",
+          "first_frame": 224,
+          "frame_count": 16,
+          "rows": 4
+        }
+      ],
+      "frame_width": 384,
+      "frame_height": 384,
+      "columns": 4,
+      "frame_count": 240,
+      "fps": 60,
+      "loop": true,
+      "pivot_normalized_bottom_left": [
+        0.5,
+        0.08854166666666667
+      ],
+      "notes": "Approved 4-second procedural idle, actual 240 frames decoded from transparent WebM; preserves bob and soul orbit. Do not ground-align individual frames.",
+      "suggested_events_zero_based": {}
+    },
+    "SoulDrainProjectile": {
+      "sheets": [
+        {
+          "path": "Sprites/VFX/SoulDrainProjectile.png",
+          "first_frame": 0,
+          "frame_count": 16,
+          "rows": 4
+        }
+      ],
+      "frame_width": 384,
+      "frame_height": 384,
+      "columns": 4,
+      "frame_count": 16,
+      "fps": 12,
+      "loop": false,
+      "pivot_normalized_bottom_left": [
+        0.5,
+        0.5
+      ],
+      "notes": "Mirrored original so soul head faces left; rotate at runtime toward caster; no frame blending.",
+      "suggested_events_zero_based": {}
+    },
+    "SpectralHandsRise": {
+      "sheets": [
+        {
+          "path": "Sprites/VFX/SpectralHandsRise.png",
+          "first_frame": 0,
+          "frame_count": 8,
+          "rows": 2
+        }
+      ],
+      "frame_width": 384,
+      "frame_height": 384,
+      "columns": 4,
+      "frame_count": 8,
+      "fps": 12,
+      "loop": false,
+      "pivot_normalized_bottom_left": [
+        0.5,
+        0.08854166666666667
+      ],
+      "notes": "Use only rising phase; original later frames descend. Hold last raised pose until slam.",
+      "suggested_events_zero_based": {
+        "ready": 7
+      }
+    },
+    "SpectralHandsSlam": {
+      "sheets": [
+        {
+          "path": "Sprites/VFX/SpectralHandsSlam.png",
+          "first_frame": 0,
+          "frame_count": 16,
+          "rows": 4
+        }
+      ],
+      "frame_width": 384,
+      "frame_height": 384,
+      "columns": 4,
+      "frame_count": 16,
+      "fps": 12,
+      "loop": false,
+      "pivot_normalized_bottom_left": [
+        0.5,
+        0.08854166666666667
+      ],
+      "notes": "Start raised, slam then sink; hide or return to pool after end.",
+      "suggested_events_zero_based": {
+        "impact": 4
+      }
+    },
+    "MinionSkeletonSpawn": {
+      "sheets": [
+        {
+          "path": "Sprites/VFX/MinionSkeletonSpawn_01.png",
+          "first_frame": 0,
+          "frame_count": 16,
+          "rows": 4
+        },
+        {
+          "path": "Sprites/VFX/MinionSkeletonSpawn_02.png",
+          "first_frame": 16,
+          "frame_count": 4,
+          "rows": 1
+        }
+      ],
+      "frame_width": 384,
+      "frame_height": 384,
+      "columns": 4,
+      "frame_count": 20,
+      "fps": 12,
+      "loop": false,
+      "pivot_normalized_bottom_left": [
+        0.5,
+        0.08854166666666667
+      ],
+      "notes": "Universal skeleton rises; final frame is dense fog. Swap to selected hero behind fog, not to a fixed skeleton unit.",
+      "suggested_events_zero_based": {
+        "swap_hidden": 19
+      }
+    },
+    "MinionFogReveal": {
+      "sheets": [
+        {
+          "path": "Sprites/VFX/MinionFogReveal.png",
+          "first_frame": 0,
+          "frame_count": 12,
+          "rows": 3
+        }
+      ],
+      "frame_width": 384,
+      "frame_height": 384,
+      "columns": 4,
+      "frame_count": 12,
+      "fps": 12,
+      "loop": false,
+      "pivot_normalized_bottom_left": [
+        0.5,
+        0.08854166666666667
+      ],
+      "notes": "Derived fade of final fog frame, not a newly drawn animation; first frame matches spawn last; final fully transparent.",
+      "suggested_events_zero_based": {}
+    }
+  },
+  "selection": {
+    "portrait": "Sprites/Selection/Hades_Fantasy_Portrait.png",
+    "animation": "References/Hades_Fantasy_Selection_Souls_60FPS.mp4",
+    "fps": 60,
+    "frame_count": 240,
+    "duration_seconds": 4,
+    "notes": "Opaque cinematic portrait/background by design; video is reference/fallback, WebGL verify browser playback or bake into frames/masked shader."
+  },
+  "notes": [
+    "All production sheets use 384x384 cells and 4 columns; no per-frame auto-trim. Original GIFs and static sources are retained for repair, not runtime import.",
+    "Frame timings and suggested event indices are starting points, not authoritative combat timings.",
+    "Some generated originals touch source cell boundaries, have effects near edges, or vary in apparent scale. Padding cannot recover clipped pixels. Visually verify in Unity.",
+    "Idle has 240 actual frames, other clips use native drawing counts and suggested FPS; runtime target 60 FPS is not the same as clip sample FPS.",
+    "No separate epic portrait mask supplied; use supplied portrait/video or create mask in Unity."
+  ]
+}

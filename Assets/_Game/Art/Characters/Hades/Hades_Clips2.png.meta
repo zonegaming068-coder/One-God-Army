@@ -1,0 +1,1957 @@
+fileFormatVersion: 2
+guid: 18d777d82fbcb4e62bfbf53e343b64ff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 349850735209847924
+    second: Hades_Clips2_0
+  - first:
+      213: -1803211796640704044
+    second: Hades_Clips2_1
+  - first:
+      213: -2101863172093779696
+    second: Hades_Clips2_2
+  - first:
+      213: -7071811523905766877
+    second: Hades_Clips2_3
+  - first:
+      213: 9204215755062953045
+    second: Hades_Clips2_4
+  - first:
+      213: 4895841902383066289
+    second: Hades_Clips2_5
+  - first:
+      213: -6400338717696566122
+    second: Hades_Clips2_6
+  - first:
+      213: 7169423643292485814
+    second: Hades_Clips2_7
+  - first:
+      213: -2531847116397098352
+    second: Hades_Clips2_8
+  - first:
+      213: -1731685750116679119
+    second: Hades_Clips2_9
+  - first:
+      213: 535716287201800447
+    second: Hades_Clips2_10
+  - first:
+      213: 4377710441446526129
+    second: Hades_Clips2_11
+  - first:
+      213: 8437743662092862866
+    second: Hades_Clips2_12
+  - first:
+      213: 407594825480447648
+    second: Hades_Clips2_13
+  - first:
+      213: 5520568317669007235
+    second: Hades_Clips2_14
+  - first:
+      213: 3361551651560959738
+    second: Hades_Clips2_15
+  - first:
+      213: -5001691679963346163
+    second: Hades_Clips2_16
+  - first:
+      213: -9116974067819965906
+    second: Hades_Clips2_17
+  - first:
+      213: -1047621314939516105
+    second: Hades_Clips2_18
+  - first:
+      213: -5705452568362343098
+    second: Hades_Clips2_19
+  - first:
+      213: -4097519988896292673
+    second: Hades_Clips2_20
+  - first:
+      213: -2648071206949783163
+    second: Hades_Clips2_21
+  - first:
+      213: 7514311854105885531
+    second: Hades_Clips2_22
+  - first:
+      213: 1846181842469638696
+    second: Hades_Clips2_23
+  - first:
+      213: -5265815484158479537
+    second: Hades_Clips2_24
+  - first:
+      213: -3801334600117788207
+    second: Hades_Clips2_25
+  - first:
+      213: 6715114887110528495
+    second: Hades_Clips2_26
+  - first:
+      213: -8731172173938124434
+    second: Hades_Clips2_27
+  - first:
+      213: 3782849476679687942
+    second: Hades_Clips2_28
+  - first:
+      213: -7283305937691657061
+    second: Hades_Clips2_29
+  - first:
+      213: 4552430995152285439
+    second: Hades_Clips2_30
+  - first:
+      213: -7236216460329415843
+    second: Hades_Clips2_31
+  - first:
+      213: 7293264645616111258
+    second: Hades_Clips2_32
+  - first:
+      213: 7290639105893582227
+    second: Hades_Clips2_33
+  - first:
+      213: -2681637899822002783
+    second: Hades_Clips2_34
+  - first:
+      213: -4472349586441270075
+    second: Hades_Clips2_35
+  - first:
+      213: 1051949539445698252
+    second: Hades_Clips2_36
+  - first:
+      213: 4100820967443796515
+    second: Hades_Clips2_37
+  - first:
+      213: -6843970633712799693
+    second: Hades_Clips2_38
+  - first:
+      213: 5734895860339939563
+    second: Hades_Clips2_39
+  - first:
+      213: 4963347599377305798
+    second: Hades_Clips2_40
+  - first:
+      213: -2280736586617102142
+    second: Hades_Clips2_41
+  - first:
+      213: 4748326614324915640
+    second: Hades_Clips2_42
+  - first:
+      213: 860663555474046980
+    second: Hades_Clips2_43
+  - first:
+      213: -3325140855889936822
+    second: Hades_Clips2_44
+  - first:
+      213: 9127337238772634308
+    second: Hades_Clips2_45
+  - first:
+      213: 8095171168027661462
+    second: Hades_Clips2_46
+  - first:
+      213: 8761222062178726191
+    second: Hades_Clips2_47
+  - first:
+      213: -7289379990671182592
+    second: Hades_Clips2_48
+  - first:
+      213: -159296591500297235
+    second: Hades_Clips2_49
+  - first:
+      213: -8295175943854138271
+    second: Hades_Clips2_50
+  - first:
+      213: 2134397043754340505
+    second: Hades_Clips2_51
+  - first:
+      213: -2933347264808152732
+    second: Hades_Clips2_52
+  - first:
+      213: 4573165845398903950
+    second: Hades_Clips2_53
+  - first:
+      213: -5125316290221793131
+    second: Hades_Clips2_54
+  - first:
+      213: -3965995974822461604
+    second: Hades_Clips2_55
+  - first:
+      213: 6526690352250678702
+    second: Hades_Clips2_56
+  - first:
+      213: -6488916729593235746
+    second: Hades_Clips2_57
+  - first:
+      213: -1407455863906357014
+    second: Hades_Clips2_58
+  - first:
+      213: -2619542460147499929
+    second: Hades_Clips2_59
+  - first:
+      213: -148930797344097627
+    second: Hades_Clips2_60
+  - first:
+      213: 7382919713289320960
+    second: Hades_Clips2_61
+  - first:
+      213: 2061160855582882028
+    second: Hades_Clips2_62
+  - first:
+      213: -6320318381196092742
+    second: Hades_Clips2_63
+  - first:
+      213: -5667311575836862515
+    second: Hades_Clips2_64
+  - first:
+      213: -9046572724605477740
+    second: Hades_Clips2_65
+  - first:
+      213: -4775318703320828132
+    second: Hades_Clips2_66
+  - first:
+      213: -1099004632098788251
+    second: Hades_Clips2_67
+  - first:
+      213: 7921816336673868069
+    second: Hades_Clips2_68
+  - first:
+      213: -3234091623168758452
+    second: Hades_Clips2_69
+  - first:
+      213: -3141358321197174338
+    second: Hades_Clips2_70
+  - first:
+      213: 2032578510106225835
+    second: Hades_Clips2_71
+  - first:
+      213: 3765430902590674931
+    second: Hades_Clips2_72
+  - first:
+      213: 5542600055655231433
+    second: Hades_Clips2_73
+  - first:
+      213: -99453996670984063
+    second: Hades_Clips2_74
+  - first:
+      213: -1841974005167797726
+    second: Hades_Clips2_75
+  - first:
+      213: -751657347086332478
+    second: Hades_Clips2_76
+  - first:
+      213: -4407679773466583891
+    second: Hades_Clips2_77
+  - first:
+      213: -7678399730571530845
+    second: Hades_Clips2_78
+  - first:
+      213: -200763155617056383
+    second: Hades_Clips2_79
+  - first:
+      213: 5155668936272522732
+    second: Hades_Clips2_80
+  - first:
+      213: -8172667195764058024
+    second: Hades_Clips2_81
+  - first:
+      213: -56148096283801787
+    second: Hades_Clips2_82
+  - first:
+      213: -3536781477103429960
+    second: Hades_Clips2_83
+  - first:
+      213: -189858852114457862
+    second: Hades_Clips2_84
+  - first:
+      213: -4630877315131134471
+    second: Hades_Clips2_85
+  - first:
+      213: 4700155121919566415
+    second: Hades_Clips2_86
+  - first:
+      213: 6543185099297167331
+    second: Hades_Clips2_87
+  - first:
+      213: 2000850565316473861
+    second: Hades_Clips2_88
+  - first:
+      213: -8649503909231012081
+    second: Hades_Clips2_89
+  - first:
+      213: 8872511078919961733
+    second: Hades_Clips2_90
+  - first:
+      213: -4071969516092270197
+    second: Hades_Clips2_91
+  - first:
+      213: 104070671959918927
+    second: Hades_Clips2_92
+  - first:
+      213: 942603830721513109
+    second: Hades_Clips2_93
+  - first:
+      213: 9113567858928613327
+    second: Hades_Clips2_94
+  - first:
+      213: -9133767213862723817
+    second: Hades_Clips2_95
+  - first:
+      213: -3762385768173509769
+    second: Hades_Clips2_96
+  - first:
+      213: 8917212255765396173
+    second: Hades_Clips2_97
+  - first:
+      213: 6507559973811144544
+    second: Hades_Clips2_98
+  - first:
+      213: 3205299904399947483
+    second: Hades_Clips2_99
+  - first:
+      213: 2549508400871218161
+    second: Hades_Clips2_100
+  - first:
+      213: 5884255561369412348
+    second: Hades_Clips2_101
+  - first:
+      213: -1774793242827495692
+    second: Hades_Clips2_102
+  - first:
+      213: -7185060910343508715
+    second: Hades_Clips2_103
+  - first:
+      213: 5592842421721968785
+    second: Hades_Clips2_104
+  - first:
+      213: -876782887861452092
+    second: Hades_Clips2_105
+  - first:
+      213: 288015759846666051
+    second: Hades_Clips2_106
+  - first:
+      213: 3374933860325181469
+    second: Hades_Clips2_107
+  - first:
+      213: -3032513004955101231
+    second: Hades_Clips2_108
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 74.24
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hades_Summon_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 952
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49944, y: 0.05589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eec6dcff237b43c7965991859300469
+      internalID: -1259899109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Summon_001
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 952
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49944, y: 0.05589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a721187a2c1c449aa4ef0946e2f9360
+      internalID: -1902491065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Summon_002
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 952
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49944, y: 0.05589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2189254d1fc44c678590eb300c5ddfa
+      internalID: -70496147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Summon_003
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 952
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49944, y: 0.05589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f28144ca029fe4ff38eadb7d56726d27
+      internalID: -935125519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Summon_004
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 952
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49944, y: 0.05589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b565b5d6e43914a5bbd60484402a1cfe
+      internalID: 320762090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Summon_005
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 952
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49944, y: 0.05589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a36097a3566b74fdbb4f22692f173485
+      internalID: 956499874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Summon_006
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 952
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49944, y: 0.05589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba925a05b13a8406793ac0415945106b
+      internalID: -886618750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Summon_007
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 952
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49944, y: 0.05589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc1dc33a90bfb4617a648efef005f917
+      internalID: 220678938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Summon_008
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 952
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49944, y: 0.05589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8668b4ad6ff6647aa85a400d0422094a
+      internalID: 292899196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Summon_009
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 952
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49944, y: 0.05589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ce6b3fc13e074f84915b94b15095040
+      internalID: 1187154636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Summon_010
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 952
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49944, y: 0.05589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a39e9eadb4dfd4f8aa9de8053370f55a
+      internalID: -290582096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Summon_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 772
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49944, y: 0.05589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8684fdf8caf3645c3b423f31717daa4b
+      internalID: -110482324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Summon_012
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 772
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49944, y: 0.05589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99f39994fb46347c39ebc36d591e13d5
+      internalID: 158140856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Summon_013
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 772
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49944, y: 0.05589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdf04bd6bb2fb46b89b9beaea5395c7b
+      internalID: -634907699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Summon_014
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 772
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49944, y: 0.05589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 819545dfc1fc4417893df8e008e7f688
+      internalID: 2127919708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Summon_015
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 772
+        width: 180
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49944, y: 0.05589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9f8758539b3f4256ae783a600145df5
+      internalID: 940627054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Ultimate_000
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 753
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.55377, y: 0.05276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5c470aba26414d2a96019a47055b166
+      internalID: 1008956712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Ultimate_001
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 753
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.55377, y: 0.05276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dcb6f06f05574e3cb3b6dd940f96a78
+      internalID: 461246269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Ultimate_002
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 753
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.55377, y: 0.05276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7974366be1b0d43cf93a92999e4c784b
+      internalID: 630323263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Ultimate_003
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 753
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.55377, y: 0.05276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be19820d5c62f44bbad8fc8be9da3dbe
+      internalID: -1945918101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Ultimate_004
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 753
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.55377, y: 0.05276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5f0cddd32b3d4a91bfd13034f874249
+      internalID: -659430163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Ultimate_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 554
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.55377, y: 0.05276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dafa728eae0604835bb40023f9e89d99
+      internalID: -902423979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Ultimate_006
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 554
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.55377, y: 0.05276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2903165d6b1ff4b65b8e45c4f6a1ef8e
+      internalID: -917877974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Ultimate_007
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 554
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.55377, y: 0.05276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 186ed50d538004ca8911dd639eeeb740
+      internalID: -374652247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Ultimate_008
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 554
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.55377, y: 0.05276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11732a15a924e4f76bf4ebf3033e4934
+      internalID: 359352057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Ultimate_009
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 554
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.55377, y: 0.05276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6be62b13910244fb3afc1103048c8dde
+      internalID: -892666440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Ultimate_010
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 554
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.55377, y: 0.05276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8feec3f081e7b4f09934f0911f0ccb8d
+      internalID: -2124361932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Ultimate_011
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 554
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.55377, y: 0.05276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29faa19c435ab45e980384997a115e0b
+      internalID: -1134111196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Ultimate_012
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 554
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.55377, y: 0.05276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4792747f5a113451d913656978f96d30
+      internalID: 853175191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Ultimate_013
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 554
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.55377, y: 0.05276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee72c22840b3c448d9ecd3a024bef777
+      internalID: 2083032009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Ultimate_014
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 554
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.55377, y: 0.05276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46db806ff09bc42128ef7a5d6fd3cfa5
+      internalID: 1340436943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Ultimate_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 355
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.55377, y: 0.05276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f063a0b4705a4810a8c065be746d9a1
+      internalID: -409059387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_SpecialAttack_000
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 380
+        width: 183
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56732, y: 0.01667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a742643a58d34f71a3e7439a1473325
+      internalID: -655897579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_SpecialAttack_001
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 380
+        width: 183
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56732, y: 0.01667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d17b43a851cd4de6b654ccad95e3e47
+      internalID: -1791292591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_SpecialAttack_002
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 380
+        width: 183
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56732, y: 0.01667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e1083f0af45947febd732f27bf3fca4
+      internalID: 1449949850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_SpecialAttack_003
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 380
+        width: 183
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56732, y: 0.01667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21269b0a2f49c43d6b066761ddd04a0d
+      internalID: 213060587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_SpecialAttack_004
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 380
+        width: 183
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56732, y: 0.01667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0287e3ca5f6004d8b8aae54051704147
+      internalID: 999833735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_SpecialAttack_005
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 380
+        width: 183
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56732, y: 0.01667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 419019d08e91344d1bad67d011ed017c
+      internalID: -1678406280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_SpecialAttack_006
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 380
+        width: 183
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56732, y: 0.01667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78515861fc0b743ef9a8201ad37b8554
+      internalID: 1857052130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_SpecialAttack_007
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 380
+        width: 183
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56732, y: 0.01667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a102b8fcf8fb74d0eb143f59812eeced
+      internalID: 838715587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_SpecialAttack_008
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 380
+        width: 183
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56732, y: 0.01667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c1046cdf47b142f582872c654790668
+      internalID: 1607115723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_SpecialAttack_009
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 380
+        width: 183
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56732, y: 0.01667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 765d911462664466da5195b055dabda1
+      internalID: 1222726033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_SpecialAttack_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 181
+        width: 183
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56732, y: 0.01667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 162a68eff79424f669375b85c3d44894
+      internalID: -1319667088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_SpecialAttack_011
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 181
+        width: 183
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56732, y: 0.01667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 389825a00b06a44139045dcd97c8ac20
+      internalID: -952970463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_SpecialAttack_012
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 181
+        width: 183
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56732, y: 0.01667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f50922589071f46d2bbb856d5f6e9c8c
+      internalID: 927699797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_SpecialAttack_013
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 181
+        width: 183
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56732, y: 0.01667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 819e4b534b9ca46cb80366b205f91553
+      internalID: -1314998917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_SpecialAttack_014
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 181
+        width: 183
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56732, y: 0.01667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccb8529cb45a94ff5b801cd811b72bbc
+      internalID: 63164567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_SpecialAttack_015
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 181
+        width: 183
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56732, y: 0.01667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1769ee85b7f1949b3b252a004dac01f9
+      internalID: -866936755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Revive_000
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 179
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.61126, y: 0.01466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c947b659882e4dfd875c11a983ff0a6
+      internalID: 1801009101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Revive_001
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 179
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.61126, y: 0.01466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: decdac64cf30b4f1f9b387febfec3d8e
+      internalID: -780795411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Revive_002
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 179
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.61126, y: 0.01466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b34b17a84b694c8491a25c3e9acb700
+      internalID: -330242474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Revive_003
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 179
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.61126, y: 0.01466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56165c43c148445c4a6ca9138c0a6b84
+      internalID: 816852433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Revive_004
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 179
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.61126, y: 0.01466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71717627af1dc4b5688d85cd471acdc9
+      internalID: -2120912725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Revive_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.61126, y: 0.01466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a641c0e499b34abb9590b8c114edf0b
+      internalID: -1876779230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Revive_006
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 3
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.61126, y: 0.01466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ad06dd2c8ccb43af8e47e62e1bf75d5
+      internalID: 275641097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Revive_007
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 3
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.61126, y: 0.01466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f63782ff480d84d8e9e410f98c88d620
+      internalID: -162353303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Revive_008
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 3
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.61126, y: 0.01466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92b35921d56074839a593477506b66d5
+      internalID: 570822920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Revive_009
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 3
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.61126, y: 0.01466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44cfe6230761340f1b6a8908acd43770
+      internalID: -1460506485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Revive_010
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 3
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.61126, y: 0.01466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5e8b0a5359f7477cb5c1c8d18aeaa64
+      internalID: -1507967475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Revive_011
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 3
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.61126, y: 0.01466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 842d9c81852be434a9bcfc51de7362aa
+      internalID: -1080002481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Revive_012
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 3
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.61126, y: 0.01466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 671e606ea17204e12b12ae7b0af9ce18
+      internalID: 1213677902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Revive_013
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 3
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.61126, y: 0.01466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7d14a6a5000a413aad8acbabda59a22
+      internalID: 376929567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Revive_014
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 3
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.61126, y: 0.01466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e854adf7a04374adbb2d2916a4b476cc
+      internalID: 925741185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hades_Revive_015
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 3
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.61126, y: 0.01466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56fe7a1454494485297733406c316fae
+      internalID: 579819400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 371a753e2369e4eb58e76d9dd8e12b8b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hades_Revive_000: 1801009101
+      Hades_Revive_001: -780795411
+      Hades_Revive_002: -330242474
+      Hades_Revive_003: 816852433
+      Hades_Revive_004: -2120912725
+      Hades_Revive_005: -1876779230
+      Hades_Revive_006: 275641097
+      Hades_Revive_007: -162353303
+      Hades_Revive_008: 570822920
+      Hades_Revive_009: -1460506485
+      Hades_Revive_010: -1507967475
+      Hades_Revive_011: -1080002481
+      Hades_Revive_012: 1213677902
+      Hades_Revive_013: 376929567
+      Hades_Revive_014: 925741185
+      Hades_Revive_015: 579819400
+      Hades_SpecialAttack_000: -655897579
+      Hades_SpecialAttack_001: -1791292591
+      Hades_SpecialAttack_002: 1449949850
+      Hades_SpecialAttack_003: 213060587
+      Hades_SpecialAttack_004: 999833735
+      Hades_SpecialAttack_005: -1678406280
+      Hades_SpecialAttack_006: 1857052130
+      Hades_SpecialAttack_007: 838715587
+      Hades_SpecialAttack_008: 1607115723
+      Hades_SpecialAttack_009: 1222726033
+      Hades_SpecialAttack_010: -1319667088
+      Hades_SpecialAttack_011: -952970463
+      Hades_SpecialAttack_012: 927699797
+      Hades_SpecialAttack_013: -1314998917
+      Hades_SpecialAttack_014: 63164567
+      Hades_SpecialAttack_015: -866936755
+      Hades_Summon_000: -1259899109
+      Hades_Summon_001: -1902491065
+      Hades_Summon_002: -70496147
+      Hades_Summon_003: -935125519
+      Hades_Summon_004: 320762090
+      Hades_Summon_005: 956499874
+      Hades_Summon_006: -886618750
+      Hades_Summon_007: 220678938
+      Hades_Summon_008: 292899196
+      Hades_Summon_009: 1187154636
+      Hades_Summon_010: -290582096
+      Hades_Summon_011: -110482324
+      Hades_Summon_012: 158140856
+      Hades_Summon_013: -634907699
+      Hades_Summon_014: 2127919708
+      Hades_Summon_015: 940627054
+      Hades_Ultimate_000: 1008956712
+      Hades_Ultimate_001: 461246269
+      Hades_Ultimate_002: 630323263
+      Hades_Ultimate_003: -1945918101
+      Hades_Ultimate_004: -659430163
+      Hades_Ultimate_005: -902423979
+      Hades_Ultimate_006: -917877974
+      Hades_Ultimate_007: -374652247
+      Hades_Ultimate_008: 359352057
+      Hades_Ultimate_009: -892666440
+      Hades_Ultimate_010: -2124361932
+      Hades_Ultimate_011: -1134111196
+      Hades_Ultimate_012: 853175191
+      Hades_Ultimate_013: 2083032009
+      Hades_Ultimate_014: 1340436943
+      Hades_Ultimate_015: -409059387
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -149,8 +149,20 @@ namespace OneGodArmy
             var v = g.visual.Clone();
             if (gp.unlocked && Profile.Stage(gp) >= EvolutionStage.Ascended) v.wings = true;
             Component portrait;
-            var epic = SpriteAnimSet.Load(g.visual.animSet);
-            if (epic != null && epic.portrait != null)
+            var selArt = GodSelectionArt.Load(g.visual.animSet);
+            var epic = selArt != null ? null : SpriteAnimSet.Load(g.visual.animSet);
+            if (selArt != null && selArt.portrait != null)
+            {
+                // Hades: realistic Epic Fantasy portrait; the approved loop moves only the souls (static fallback).
+                var frame = UI.Panel(preview, Color.Lerp(Palette.Gold, g.themeColor, 0.25f), "epicFrame", true, 26);
+                frame.rectTransform.Place(new Vector2(0.5f, 0), new Vector2(0, 0), new Vector2(532, 560), new Vector2(0.5f, 0));
+                var inner = UI.Rect(frame.transform, "inner");
+                inner.Stretch(10, 10, 10, 10);
+                inner.gameObject.AddComponent<RectMask2D>();
+                GodSelectionVideo.Create(inner, selArt, new Vector2(512, 540));
+                portrait = frame;
+            }
+            else if (epic != null && epic.portrait != null)
             {
                 // Epic Fantasy portrait: the frame and painted sky stay put, only the god moves (shader).
                 var frame = UI.Panel(preview, Color.Lerp(Palette.Gold, g.themeColor, 0.25f), "epicFrame", true, 26);

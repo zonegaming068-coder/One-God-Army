@@ -61,6 +61,7 @@ namespace OneGodArmy
             if (!CanSummon(card)) return false;
             var h = setup.deck[card];
             mana -= h.manaCost;
+            GodGesture("summon"); // Hades: summoning cast while the minion's spawn VFX plays at the deploy point
             cardCooldowns[card] = h.summonCooldown;
             int count = h.unitsPerSummon;
             if (Random.value < blessings.Sum(BlessingEffect.ExtraSummonChance) / 100f) count++;
@@ -102,6 +103,12 @@ namespace OneGodArmy
             u.rebirthAvailable = h.ability == HeroAbility.Rebirth || h.secondary == HeroAbility.Rebirth;
             u.AttachBar(HealthBar.Create(unitRoot));
             players.Add(u);
+            if (setup.god == GodId.Hades && HadesFx.Ready)
+            {
+                HadesMinionSpawn(u);
+                if (h.ability == HeroAbility.Dash || h.secondary == HeroAbility.Dash) Schedule(HadesFx.SwapDelay + 0.3f, () => Dash(u));
+                return u;
+            }
             // summon effect
             u.view.PlaySpawn();
             HeroFx.Portal(u.Pos, h.god, h.rarity);
@@ -111,6 +118,33 @@ namespace OneGodArmy
             if (h.rarity == Rarity.Legendary) { Fx.Shake(0.12f, 0.25f); SkyBolt(u.view.CenterWorld, Palette.Legendary, 0.8f); }
             if (h.ability == HeroAbility.Dash || h.secondary == HeroAbility.Dash) Schedule(0.3f, () => Dash(u));
             return u;
+        }
+
+        /// <summary>
+        /// Universal Hades minion spawn (every hero / summon fighting for Hades): the ground cracks, an unarmoured
+        /// skeleton rises and dense fog hides it; behind the fog the skeleton becomes the real hero, which then
+        /// shows through MinionFogReveal in its own Idle / Walk / Hover. The unit already exists (one spawn, one
+        /// mana charge: callers are unchanged) but stays hidden and inactive until the swap frame.
+        /// </summary>
+        void HadesMinionSpawn(Unit u)
+        {
+            u.spawning = true;
+            u.view.gameObject.SetActive(false);
+            if (u.bar != null) u.bar.gameObject.SetActive(false);
+            float hgt = u.view.Height * u.view.transform.localScale.y;
+            int order = Mathf.RoundToInt(-u.Pos.y * 100f) + 10 + (u.Flying ? 3000 : 0);
+            HadesFx.MinionSpawn(u.transform.position, hgt, hgt * 0.8f, u.Flying, order);
+            Schedule(HadesFx.SwapDelay, () =>
+            {
+                if (u == null || u.dead || !u.spawning) return;
+                u.spawning = false;
+                if (HadesFx.LogTimings) Debug.Log($"[Hades] minion {u.hero?.id} revealed t={Time.time:0.000}");
+                u.view.gameObject.SetActive(true);
+                if (u.bar != null) u.bar.gameObject.SetActive(true);
+                u.spawnedTime = simTime;
+                u.revealHoldUntil = simTime + 0.5f; // stays in place while MinionFogReveal thins (no visible slide out of the fog)
+                u.RefreshBar();
+            });
         }
 
         /// <summary>Applies level, battle stars and blessings to a hero's stats. Keeps the health fraction.</summary>
@@ -231,6 +265,7 @@ namespace OneGodArmy
         {
             if (u == null) return;
             if (u.dead) { if (u.view && u.view.Dying) u.view.Tick(dt, false); return; }
+            if (u.spawning) return; // Hades minion still inside its spawn fog
 
             TickStatuses(u, dt);
             if (u.dead) return;
@@ -246,6 +281,7 @@ namespace OneGodArmy
             if (u.Disabled) { u.view.Tick(dt, false, tint, tintCol); return; }
             // Summon / boss-arrival clip: the unit materialises in place before it acts.
             if (u.view.InIntro) { u.view.Tick(dt, false, tint, tintCol); u.view.SetSortingByY(u.Pos.y); return; }
+            if (u.revealHoldUntil > simTime) { u.view.Tick(dt, false, tint, tintCol); u.view.SetSortingByY(u.Pos.y); return; }
 
             if (u.attackCooldown > 0) u.attackCooldown -= dt;
 
@@ -470,6 +506,17 @@ namespace OneGodArmy
                     }
                     default:
                     {
+                        if (u.isGod && godDef.id == GodId.Hades && HadesFx.Ready)
+                        {
+                            // Soul Drain: the same single hit as the old orb (same damage call and on-hit effects),
+                            // resolved when the soul is torn out; the soul then flies from the enemy to Hades' hand.
+                            float dealt = DealDamage(u, tt, u.damage, u.element, true, false);
+                            OnHitEffects(u, tt, dealt, proc);
+                            var caster = u;
+                            HadesFx.SoulDrain(tt, () => caster.view != null ? caster.view.MuzzleWorld : (Vector3)caster.Pos, new Color(1f, 1f, 1f, 0.95f),
+                                () => { if (caster.view != null) Fx.Flash(caster.view.MuzzleWorld, new Color(0.75f, 0.45f, 1f), 0.7f, 0.18f); });
+                            break;
+                        }
                         var p = GetProjectile();
                         int pierce = u.ability == HeroAbility.Pierce ? Mathf.RoundToInt(u.abilityV1) : 0;
                         p.Launch(u, tt, u.view.MuzzleWorld, u.damage, u.projectile, ElementColor(u), pierce, (proj, hitUnit) =>
@@ -781,6 +828,7 @@ namespace OneGodArmy
                 u.hp = u.maxHp * 0.5f;
                 u.statuses.Clear();
                 Banner?.Invoke("IMMORTALITY!", new Color(1f, 0.9f, 0.4f));
+                GodGesture("revive"); // Hades: purple souls orbit him and restore his energy (standing heal, no corpse)
                 Fx.Flash(u.view.CenterWorld, new Color(1f, 0.9f, 0.5f), 6f, 0.8f);
                 Fx.Burst(u.view.CenterWorld, new Color(1f, 0.9f, 0.5f), 30, 5f, 0.3f, 1f, 1f);
                 u.RefreshBar();

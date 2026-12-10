@@ -374,6 +374,7 @@ namespace OneGodArmy
             if (victory)
             {
                 Fx.Shake(0.15f, 0.4f);
+                if (god != null && god.Alive) god.view.PlayMechanic("victory"); // Hades: victory pose, holds its last frame
                 foreach (var u in players) if (u.Alive) Fx.Burst(u.view.CenterWorld, new Color(1f, 0.85f, 0.3f), 8, 3f, 0.2f, 1f, 2f);
                 Sfx.Play("victory");
             }
@@ -390,7 +391,7 @@ namespace OneGodArmy
 
         // ------------------------------------------------------------ helpers for UI
 
-        public int FieldHeroes => players.Count(p => p.Alive && !p.isGod && !p.isSummon);
+        public int FieldHeroes => players.Count(p => (p.Alive || p.spawning) && !p.isGod && !p.isSummon);
         public bool ArmyFull => FieldHeroes >= Cfg.maxFieldHeroes;
         public int Minions => players.Count(p => p.Alive && p.isSummon);
 

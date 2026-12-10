@@ -12,6 +12,7 @@ namespace OneGodArmy
         SpriteAnimSet set;
         RectTransform art;
         Image[] glows;
+        Image frameImg;
         float t;
         public bool animate = true;
 
@@ -35,6 +36,14 @@ namespace OneGodArmy
             art.pivot = s.pivot;
             art.sizeDelta = new Vector2(w, h);
             art.anchoredPosition = new Vector2(0, box * 0.02f);
+            if (!s.godIdleEffects)
+            {
+                // frame-animated idle (Hades: approved 240-frame / 60 fps loop), no Zeus glows or breathing
+                glows = new Image[0];
+                frameImg = img;
+                t = Random.value * Mathf.Max(0.1f, s.idle.Length);
+                return;
+            }
             float px = h / s.cellPixels.y; // UI px per source pixel
             var pts = new[] { s.fistPoint, s.boltPoint, s.eyesPoint };
             var sizes = new[] { 0.75f, 0.9f, 0.45f };
@@ -56,6 +65,14 @@ namespace OneGodArmy
         {
             if (!animate || art == null) return;
             t += Time.unscaledDeltaTime;
+            if (frameImg != null)
+            {
+                var c = set.idle;
+                float len = Mathf.Max(0.01f, c.Length);
+                int f = Mathf.Min(FrameFx.FrameAt(c, t % len), c.frames.Length - 1);
+                if (frameImg.sprite != c.frames[f]) frameImg.sprite = c.frames[f];
+                return;
+            }
             float breath = Mathf.Sin(t * Mathf.PI * 2f / Mathf.Max(0.5f, set.breathPeriod)) * set.breathAmount;
             art.localScale = new Vector3(1f, 1f + breath, 1f);
             for (int i = 0; i < glows.Length; i++)
