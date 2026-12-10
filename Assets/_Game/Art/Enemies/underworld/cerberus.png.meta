@@ -1,0 +1,1068 @@
+fileFormatVersion: 2
+guid: fa9eb0761cf8741d1a75843499595798
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8807298715340173140
+    second: cerberus_0
+  - first:
+      213: -2550311159941440532
+    second: cerberus_1
+  - first:
+      213: 8670179349800884628
+    second: cerberus_2
+  - first:
+      213: -2100163920724603001
+    second: cerberus_3
+  - first:
+      213: 3275932459725866059
+    second: cerberus_4
+  - first:
+      213: 5160089945833880912
+    second: cerberus_5
+  - first:
+      213: -376307920834969650
+    second: cerberus_6
+  - first:
+      213: -3274385736037079937
+    second: cerberus_7
+  - first:
+      213: 1402848031715930111
+    second: cerberus_8
+  - first:
+      213: 1973204607903498268
+    second: cerberus_9
+  - first:
+      213: 5467104181848429805
+    second: cerberus_10
+  - first:
+      213: -5310276801116084652
+    second: cerberus_11
+  - first:
+      213: 6000808531173584381
+    second: cerberus_12
+  - first:
+      213: 4242313398000628344
+    second: cerberus_13
+  - first:
+      213: 7172095193628079441
+    second: cerberus_14
+  - first:
+      213: -8709430385705040755
+    second: cerberus_15
+  - first:
+      213: -1374656184278083599
+    second: cerberus_16
+  - first:
+      213: 4849629324011638241
+    second: cerberus_17
+  - first:
+      213: -1042228257970289466
+    second: cerberus_18
+  - first:
+      213: 2651016862985076572
+    second: cerberus_19
+  - first:
+      213: -1037694682482648268
+    second: cerberus_20
+  - first:
+      213: -6513797852219203094
+    second: cerberus_21
+  - first:
+      213: -8589941400050160639
+    second: cerberus_22
+  - first:
+      213: 4129131446829910963
+    second: cerberus_23
+  - first:
+      213: 8469773062728526555
+    second: cerberus_24
+  - first:
+      213: -7238419864149994754
+    second: cerberus_25
+  - first:
+      213: -8845041646932261551
+    second: cerberus_26
+  - first:
+      213: 7965976555606228528
+    second: cerberus_27
+  - first:
+      213: 8354570290430740026
+    second: cerberus_28
+  - first:
+      213: 5063471065891046968
+    second: cerberus_29
+  - first:
+      213: -6899528868989768819
+    second: cerberus_30
+  - first:
+      213: 8018645220840756515
+    second: cerberus_31
+  - first:
+      213: -4346265965755246819
+    second: cerberus_32
+  - first:
+      213: -3832828638104320363
+    second: cerberus_33
+  - first:
+      213: -6576323039896712436
+    second: cerberus_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 240
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cerberus_10
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 1048
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4d025994e0fdb40800000000000000
+      internalID: 5467104181848429805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_11
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 1048
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4566a7a626b1e46b0800000000000000
+      internalID: -5310276801116084652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 786
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd2cb1c097274350800000000000000
+      internalID: 6000808531173584381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_13
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 786
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87235b90f89bfda30800000000000000
+      internalID: 4242313398000628344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_14
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 786
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155fc774496688360800000000000000
+      internalID: 7172095193628079441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_15
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 786
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84ce007533e12780800000000000000
+      internalID: -8709430385705040755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_16
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 786
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f79fcfcb7d3cece0800000000000000
+      internalID: -1374656184278083599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_17
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 786
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed080efc285d4340800000000000000
+      internalID: 4849629324011638241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 524
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c48eccdbe24981f0800000000000000
+      internalID: -1042228257970289466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_19
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 524
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5fbbcb8acd4ac420800000000000000
+      internalID: 2651016862985076572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_20
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 524
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b5f492f2e5991f0800000000000000
+      internalID: -1037694682482648268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_21
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 524
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1a5cf6d575a95a0800000000000000
+      internalID: -6513797852219203094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_22
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 524
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ca690eec56ac880800000000000000
+      internalID: -8589941400050160639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_23
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 524
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb013f7c2f9d4930800000000000000
+      internalID: 4129131446829910963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 262
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda2b1cc9bdaa8570800000000000000
+      internalID: 8469773062728526555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_25
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 262
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2553efb77fb8b90800000000000000
+      internalID: -7238419864149994754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_26
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 262
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15501133c79104580800000000000000
+      internalID: -8845041646932261551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_27
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 262
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ebff5c875dc8e60800000000000000
+      internalID: 7965976555606228528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_28
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 262
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36082c2a6561f370800000000000000
+      internalID: 8354570290430740026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_29
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 262
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83687e46b10154640800000000000000
+      internalID: 5063471065891046968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bef468c03ff30a0800000000000000
+      internalID: -6899528868989768819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_31
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 0
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325d8100853f74f60800000000000000
+      internalID: 8018645220840756515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_32
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 0
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17d9c3b126fea3c0800000000000000
+      internalID: -4346265965755246819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_33
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 0
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59609dc29ae0fcac0800000000000000
+      internalID: -3832828638104320363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_34
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 0
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b4dbeb9053cb4a0800000000000000
+      internalID: -6576323039896712436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1310
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbab99da67e064df7865e137f84574db
+      internalID: 1899618369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_01
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1310
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 445a98f37b06f4b219dc122705345941
+      internalID: -871320274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_02
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1310
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfbff9fa5015943eba63508c17bce9e3
+      internalID: -582484620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_03
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 1310
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 981dc4e2cdb1c48e3829c3ce0b15d4b5
+      internalID: 772819758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_04
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 1310
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dd546b3d2dbb4485aecc970b247946e
+      internalID: -1357624710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_05
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 1310
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6687c1a73c9b54dc98b656988bb62eee
+      internalID: -1528762696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1048
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b50f21210ca6423dad55be289366204
+      internalID: 638634014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_07
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1048
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f9fb8dfd10cb49d68b33107bcc18c45
+      internalID: 530348940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_08
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1048
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdf15425deee24d24afd5d98f3e3de49
+      internalID: -740267670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_09
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 1048
+        width: 274
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018292682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86db15b6cb9334a2d8667a4e1e530ad2
+      internalID: -1304677964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 48cfd98a90e0144d0a2e1383eabc3df3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cerberus_00: 1899618369
+      cerberus_01: -871320274
+      cerberus_02: -582484620
+      cerberus_03: 772819758
+      cerberus_04: -1357624710
+      cerberus_05: -1528762696
+      cerberus_06: 638634014
+      cerberus_07: 530348940
+      cerberus_08: -740267670
+      cerberus_09: -1304677964
+      cerberus_10: 5467104181848429805
+      cerberus_11: -5310276801116084652
+      cerberus_12: 6000808531173584381
+      cerberus_13: 4242313398000628344
+      cerberus_14: 7172095193628079441
+      cerberus_15: -8709430385705040755
+      cerberus_16: -1374656184278083599
+      cerberus_17: 4849629324011638241
+      cerberus_18: -1042228257970289466
+      cerberus_19: 2651016862985076572
+      cerberus_20: -1037694682482648268
+      cerberus_21: -6513797852219203094
+      cerberus_22: -8589941400050160639
+      cerberus_23: 4129131446829910963
+      cerberus_24: 8469773062728526555
+      cerberus_25: -7238419864149994754
+      cerberus_26: -8845041646932261551
+      cerberus_27: 7965976555606228528
+      cerberus_28: 8354570290430740026
+      cerberus_29: 5063471065891046968
+      cerberus_30: -6899528868989768819
+      cerberus_31: 8018645220840756515
+      cerberus_32: -4346265965755246819
+      cerberus_33: -3832828638104320363
+      cerberus_34: -6576323039896712436
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

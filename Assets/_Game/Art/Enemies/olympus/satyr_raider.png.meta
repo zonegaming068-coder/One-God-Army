@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: 867215156c008413ca1f0a4b542f8ccc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2317164499255355566
+    second: satyr_raider_0
+  - first:
+      213: -2924100694994300983
+    second: satyr_raider_1
+  - first:
+      213: -750557748859440540
+    second: satyr_raider_2
+  - first:
+      213: 1399902799973703258
+    second: satyr_raider_3
+  - first:
+      213: -5995254379619631366
+    second: satyr_raider_4
+  - first:
+      213: -7476418750478253686
+    second: satyr_raider_5
+  - first:
+      213: 1785949971792623176
+    second: satyr_raider_6
+  - first:
+      213: -3947241950967065927
+    second: satyr_raider_7
+  - first:
+      213: -277102139123742977
+    second: satyr_raider_8
+  - first:
+      213: 152376185490500639
+    second: satyr_raider_9
+  - first:
+      213: -3564758202501598048
+    second: satyr_raider_10
+  - first:
+      213: -215362769530209794
+    second: satyr_raider_11
+  - first:
+      213: -7819706001084223454
+    second: satyr_raider_12
+  - first:
+      213: -4534305213819793170
+    second: satyr_raider_13
+  - first:
+      213: -1874060561879929398
+    second: satyr_raider_14
+  - first:
+      213: 1816191047023574888
+    second: satyr_raider_15
+  - first:
+      213: 6231619430360628661
+    second: satyr_raider_16
+  - first:
+      213: 6201354151278382960
+    second: satyr_raider_17
+  - first:
+      213: 4713761541394505441
+    second: satyr_raider_18
+  - first:
+      213: -825128712005747949
+    second: satyr_raider_19
+  - first:
+      213: 4032100600730933327
+    second: satyr_raider_20
+  - first:
+      213: -8071951878304607398
+    second: satyr_raider_21
+  - first:
+      213: 9081526626360732838
+    second: satyr_raider_22
+  - first:
+      213: -2394785852388681377
+    second: satyr_raider_23
+  - first:
+      213: -978085339584076533
+    second: satyr_raider_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: satyr_raider_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 294
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a47bbd3d4f678ec0800000000000000
+      internalID: -3564758202501598048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_11
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 294
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9be40c3b0e20df0800000000000000
+      internalID: -215362769530209794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_12
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 294
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220726592d2da7390800000000000000
+      internalID: -7819706001084223454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_13
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 294
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0d11b8e69e211c0800000000000000
+      internalID: -4534305213819793170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_14
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 294
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acde39129dffdf5e0800000000000000
+      internalID: -1874060561879929398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 148
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86fb51a7228643910800000000000000
+      internalID: 1816191047023574888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_16
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 148
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd311afad82b7650800000000000000
+      internalID: 6231619430360628661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_17
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 148
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f87519eb2af0650800000000000000
+      internalID: 6201354151278382960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_18
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 148
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee97b6b525aa6140800000000000000
+      internalID: 4713761541394505441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_19
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 148
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31bfbe2eecd8c84f0800000000000000
+      internalID: -825128712005747949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48d4352226e4f730800000000000000
+      internalID: 4032100600730933327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_21
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 2
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a535b91a88aaaff80800000000000000
+      internalID: -8071951878304607398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_22
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 2
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6acab76c950180e70800000000000000
+      internalID: 9081526626360732838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_23
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 2
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59dd3394f204ced0800000000000000
+      internalID: -2394785852388681377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_24
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 2
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05e216d0942d62f0800000000000000
+      internalID: -978085339584076533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 586
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ad10f12265644220abf5e4af40cd93b
+      internalID: -1035418604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_01
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 586
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7faf8d0502c724a58b0fb3ee3060fea2
+      internalID: -1509604184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_02
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 586
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4c675e429c234d058978d235716a461
+      internalID: -2061620217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_03
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 586
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60e263f4e2457418ba4694a454ced189
+      internalID: -202185974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_04
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 586
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fc6a619975a042e3b0033be14e72170
+      internalID: 508168018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1835e823a4a70461986b096b3ec5a917
+      internalID: 1620016009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_06
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 440
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c665d1237faa24ad595411d72e810102
+      internalID: -1894972496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_07
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 440
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ce1e68c4bb8b4a5394a448db97258ab
+      internalID: 492638554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_08
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 440
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd9ca97f3606342cfa6fad6852df6778
+      internalID: 413768473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: satyr_raider_09
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 440
+        width: 164
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030927835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18e7293fbced746d0bfbb360e0957fbf
+      internalID: 1701055400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 61b15977390594c439bd0c2191dfece4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      satyr_raider_00: -1035418604
+      satyr_raider_01: -1509604184
+      satyr_raider_02: -2061620217
+      satyr_raider_03: -202185974
+      satyr_raider_04: 508168018
+      satyr_raider_05: 1620016009
+      satyr_raider_06: -1894972496
+      satyr_raider_07: 492638554
+      satyr_raider_08: 413768473
+      satyr_raider_09: 1701055400
+      satyr_raider_10: -3564758202501598048
+      satyr_raider_11: -215362769530209794
+      satyr_raider_12: -7819706001084223454
+      satyr_raider_13: -4534305213819793170
+      satyr_raider_14: -1874060561879929398
+      satyr_raider_15: 1816191047023574888
+      satyr_raider_16: 6231619430360628661
+      satyr_raider_17: 6201354151278382960
+      satyr_raider_18: 4713761541394505441
+      satyr_raider_19: -825128712005747949
+      satyr_raider_20: 4032100600730933327
+      satyr_raider_21: -8071951878304607398
+      satyr_raider_22: 9081526626360732838
+      satyr_raider_23: -2394785852388681377
+      satyr_raider_24: -978085339584076533
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

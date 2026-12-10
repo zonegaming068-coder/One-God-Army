@@ -1,0 +1,1025 @@
+fileFormatVersion: 2
+guid: 59a79a958ba7640cb8dcb2ff93e83c5b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2979824497738477903
+    second: eel_lancer_0
+  - first:
+      213: 7096442473224728675
+    second: eel_lancer_1
+  - first:
+      213: -179322143980391327
+    second: eel_lancer_2
+  - first:
+      213: -9057791096791280979
+    second: eel_lancer_3
+  - first:
+      213: 2277637587692310012
+    second: eel_lancer_4
+  - first:
+      213: -4998641809302691360
+    second: eel_lancer_5
+  - first:
+      213: 6883429096497831206
+    second: eel_lancer_6
+  - first:
+      213: -2429229450224906203
+    second: eel_lancer_7
+  - first:
+      213: -8035163802626170172
+    second: eel_lancer_8
+  - first:
+      213: 6133644668830110174
+    second: eel_lancer_9
+  - first:
+      213: -2790049666832860525
+    second: eel_lancer_10
+  - first:
+      213: 1748746449055734177
+    second: eel_lancer_11
+  - first:
+      213: -6835506849120987714
+    second: eel_lancer_12
+  - first:
+      213: 6622153251407166035
+    second: eel_lancer_13
+  - first:
+      213: -8684532831337038982
+    second: eel_lancer_14
+  - first:
+      213: -5735208718248960663
+    second: eel_lancer_15
+  - first:
+      213: 1903136406082604414
+    second: eel_lancer_16
+  - first:
+      213: 140384811049218351
+    second: eel_lancer_17
+  - first:
+      213: 7953412309041002841
+    second: eel_lancer_18
+  - first:
+      213: 7933640429492818185
+    second: eel_lancer_19
+  - first:
+      213: 3729752811428092720
+    second: eel_lancer_20
+  - first:
+      213: 2676948924881984875
+    second: eel_lancer_21
+  - first:
+      213: 1204023823426919853
+    second: eel_lancer_22
+  - first:
+      213: -5970554229274349879
+    second: eel_lancer_23
+  - first:
+      213: -4575341295559447218
+    second: eel_lancer_24
+  - first:
+      213: 4971878581106001104
+    second: eel_lancer_25
+  - first:
+      213: 6421361858789262010
+    second: eel_lancer_26
+  - first:
+      213: 2692715613618782392
+    second: eel_lancer_27
+  - first:
+      213: 7856551878549073382
+    second: eel_lancer_28
+  - first:
+      213: 87093654578256049
+    second: eel_lancer_29
+  - first:
+      213: 5160710047044544043
+    second: eel_lancer_30
+  - first:
+      213: 6546372051120645388
+    second: eel_lancer_31
+  - first:
+      213: 4397532996198407139
+    second: eel_lancer_32
+  - first:
+      213: -741331087089995905
+    second: eel_lancer_33
+  - first:
+      213: -4095498957749219389
+    second: eel_lancer_34
+  - first:
+      213: -2614062912533441489
+    second: eel_lancer_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: eel_lancer_10
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 462
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39afabe3c90c749d0800000000000000
+      internalID: -2790049666832860525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_11
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 462
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9513251abc44810800000000000000
+      internalID: 1748746449055734177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 347
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5d46e9cb66321a0800000000000000
+      internalID: -6835506849120987714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_13
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 347
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a7256eb4d96eb50800000000000000
+      internalID: 6622153251407166035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_14
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 347
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b30fb07675a7780800000000000000
+      internalID: -8684532831337038982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_15
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 347
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d1c04ae027860b0800000000000000
+      internalID: -5735208718248960663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_16
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 347
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7dcaa36a7c496a10800000000000000
+      internalID: 1903136406082604414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_17
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 347
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21f27aed3fb2f100800000000000000
+      internalID: 140384811049218351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959bb982b52306e60800000000000000
+      internalID: 7953412309041002841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_19
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 232
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901d897bfe3f91e60800000000000000
+      internalID: 7933640429492818185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_20
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 232
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b9f21cb6eb2c330800000000000000
+      internalID: 3729752811428092720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_21
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 232
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d54753dde662520800000000000000
+      internalID: 2676948924881984875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_22
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 232
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad1878c94d85b010800000000000000
+      internalID: 1204023823426919853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_23
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 232
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce65e3df84542da0800000000000000
+      internalID: -5970554229274349879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 117
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4de008355f1180c0800000000000000
+      internalID: -4575341295559447218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_25
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 117
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d442353a39aff440800000000000000
+      internalID: 4971878581106001104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_26
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 117
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab24067b6924d1950800000000000000
+      internalID: 6421361858789262010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_27
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 117
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b045ee75927e5520800000000000000
+      internalID: 2692715613618782392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_28
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 117
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed6858ce44180d60800000000000000
+      internalID: 7856551878549073382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_29
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 117
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8d357a73b653100800000000000000
+      internalID: 87093654578256049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2621e6f1768e9740800000000000000
+      internalID: 5160710047044544043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_31
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 2
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05679242b269da50800000000000000
+      internalID: 6546372051120645388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_32
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 2
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb177ef5fc270d30800000000000000
+      internalID: 4397532996198407139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 577
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96bfb16bd1596428b9248e454250bdcd
+      internalID: -583038797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_01
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 577
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a79ded712a0b4007a5802322b1deffe
+      internalID: 423192976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_02
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 577
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0e111df0bb5d41cd911b4db8f6c68da
+      internalID: -1738974406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_03
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 577
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f8be227c87304222a24a6733cf9673d
+      internalID: -2029553515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_04
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 577
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2466aaa70fef345cf8ffa8b769d57838
+      internalID: 1500626527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_05
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 577
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0118d4c3f51b146aaafbdd5f60b82401
+      internalID: -18521133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 462
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d441409e02dc44c9a39c0b639c85d2f
+      internalID: 975559926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_07
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 462
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 283349dc571b9497b9925037c2b6e3c0
+      internalID: 994127860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_08
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 462
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83cb4f87b38ed41f4b58a0a3f3fccf65
+      internalID: 686038952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eel_lancer_09
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 462
+        width: 146
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39f351c693388493e8d3ec8d971bfd4e
+      internalID: -178734879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 85eee292c75ed483295116f9902aa5cc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      eel_lancer_00: -583038797
+      eel_lancer_01: 423192976
+      eel_lancer_02: -1738974406
+      eel_lancer_03: -2029553515
+      eel_lancer_04: 1500626527
+      eel_lancer_05: -18521133
+      eel_lancer_06: 975559926
+      eel_lancer_07: 994127860
+      eel_lancer_08: 686038952
+      eel_lancer_09: -178734879
+      eel_lancer_10: -2790049666832860525
+      eel_lancer_11: 1748746449055734177
+      eel_lancer_12: -6835506849120987714
+      eel_lancer_13: 6622153251407166035
+      eel_lancer_14: -8684532831337038982
+      eel_lancer_15: -5735208718248960663
+      eel_lancer_16: 1903136406082604414
+      eel_lancer_17: 140384811049218351
+      eel_lancer_18: 7953412309041002841
+      eel_lancer_19: 7933640429492818185
+      eel_lancer_20: 3729752811428092720
+      eel_lancer_21: 2676948924881984875
+      eel_lancer_22: 1204023823426919853
+      eel_lancer_23: -5970554229274349879
+      eel_lancer_24: -4575341295559447218
+      eel_lancer_25: 4971878581106001104
+      eel_lancer_26: 6421361858789262010
+      eel_lancer_27: 2692715613618782392
+      eel_lancer_28: 7856551878549073382
+      eel_lancer_29: 87093654578256049
+      eel_lancer_30: 5160710047044544043
+      eel_lancer_31: 6546372051120645388
+      eel_lancer_32: 4397532996198407139
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

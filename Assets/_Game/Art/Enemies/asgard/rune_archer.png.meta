@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 7a5e49c62664c4219a31953d358528fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 637402676791655726
+    second: rune_archer_0
+  - first:
+      213: -3599068501047010125
+    second: rune_archer_1
+  - first:
+      213: 9210727469913453756
+    second: rune_archer_2
+  - first:
+      213: 5533255922010195982
+    second: rune_archer_3
+  - first:
+      213: 570736666170304668
+    second: rune_archer_4
+  - first:
+      213: -7758017907319918110
+    second: rune_archer_5
+  - first:
+      213: 8140085018218812695
+    second: rune_archer_6
+  - first:
+      213: -4494809222455550672
+    second: rune_archer_7
+  - first:
+      213: -5500761138461904983
+    second: rune_archer_8
+  - first:
+      213: 5054538340096845488
+    second: rune_archer_9
+  - first:
+      213: -2357142865494171219
+    second: rune_archer_10
+  - first:
+      213: 7323266243655840803
+    second: rune_archer_11
+  - first:
+      213: 282498569872469651
+    second: rune_archer_12
+  - first:
+      213: -6087767538505087668
+    second: rune_archer_13
+  - first:
+      213: -161838826697191190
+    second: rune_archer_14
+  - first:
+      213: 1892928224442282728
+    second: rune_archer_15
+  - first:
+      213: 7245741934315547191
+    second: rune_archer_16
+  - first:
+      213: 6588145829751719245
+    second: rune_archer_17
+  - first:
+      213: -5913136713335739825
+    second: rune_archer_18
+  - first:
+      213: -566275268952639302
+    second: rune_archer_19
+  - first:
+      213: -3878504017023232301
+    second: rune_archer_20
+  - first:
+      213: 7368666322499723046
+    second: rune_archer_21
+  - first:
+      213: -6536091571120450948
+    second: rune_archer_22
+  - first:
+      213: -6353435299593897460
+    second: rune_archer_23
+  - first:
+      213: 8881660367730289119
+    second: rune_archer_24
+  - first:
+      213: -6447238286193945674
+    second: rune_archer_25
+  - first:
+      213: -4481228777995584344
+    second: rune_archer_26
+  - first:
+      213: 8290693657024532454
+    second: rune_archer_27
+  - first:
+      213: 1388956733983348493
+    second: rune_archer_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rune_archer_10
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1af517d0fb94fd0800000000000000
+      internalID: -2357142865494171219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_11
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32437b829d771a560800000000000000
+      internalID: 7323266243655840803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39eedcad3f2abe300800000000000000
+      internalID: 282498569872469651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_13
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4500489da7e38ba0800000000000000
+      internalID: -6087767538505087668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_14
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae019dfc17801cdf0800000000000000
+      internalID: -161838826697191190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_15
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e27133e038054a10800000000000000
+      internalID: 1892928224442282728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_16
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73aa70156eb0e8460800000000000000
+      internalID: 7245741934315547191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_17
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4582d60abbcd6b50800000000000000
+      internalID: 6588145829751719245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a6d450d7150fda0800000000000000
+      internalID: -5913136713335739825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_19
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab83df4a4af2428f0800000000000000
+      internalID: -566275268952639302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_20
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6976d4529cc2ac0800000000000000
+      internalID: -3878504017023232301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_21
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fdafcbaf2c24660800000000000000
+      internalID: 7368666322499723046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_22
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72d0f388532b45a0800000000000000
+      internalID: -6536091571120450948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_23
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a3748c14014d7a0800000000000000
+      internalID: -6353435299593897460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9aa322c0ff14b70800000000000000
+      internalID: 8881660367730289119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_25
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 2
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b39c1900fec686a0800000000000000
+      internalID: -6447238286193945674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_26
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8acb0524b2a7fc1c0800000000000000
+      internalID: -4481228777995584344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_27
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 2
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef088084f57e0370800000000000000
+      internalID: 8290693657024532454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_28
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 2
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07d6716ac0964310800000000000000
+      internalID: 1388956733983348493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d87f7ea0837ca465ca20d67aef605640
+      internalID: 154231235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_01
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eda0e70fc2b74038baa1c0758d7b70e
+      internalID: -1511667344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_02
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bfef66a09c4f4862836c5a1147dda43
+      internalID: 932560952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_03
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d8fea6e746934415864d2ce6b2527ec
+      internalID: 285696745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_04
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b826b930e1be4d3784301ab42cb1dc0
+      internalID: 685446003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_05
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7ec1ed04365f42aa84d3f549f2c2631
+      internalID: 1604786835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 644ce0cc9b3744f43bfe1143fefca7e9
+      internalID: 314509431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_07
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fd7d63dc16a94478be85a16559011cf
+      internalID: 1792437473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_08
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1f06508c3276477b805209815c0a39c
+      internalID: 1941248845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_archer_09
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e93a4914984fa4d20b508d005d4f1082
+      internalID: 470009474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5821d6d277712400395301b630c63203
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rune_archer_00: 154231235
+      rune_archer_01: -1511667344
+      rune_archer_02: 932560952
+      rune_archer_03: 285696745
+      rune_archer_04: 685446003
+      rune_archer_05: 1604786835
+      rune_archer_06: 314509431
+      rune_archer_07: 1792437473
+      rune_archer_08: 1941248845
+      rune_archer_09: 470009474
+      rune_archer_10: -2357142865494171219
+      rune_archer_11: 7323266243655840803
+      rune_archer_12: 282498569872469651
+      rune_archer_13: -6087767538505087668
+      rune_archer_14: -161838826697191190
+      rune_archer_15: 1892928224442282728
+      rune_archer_16: 7245741934315547191
+      rune_archer_17: 6588145829751719245
+      rune_archer_18: -5913136713335739825
+      rune_archer_19: -566275268952639302
+      rune_archer_20: -3878504017023232301
+      rune_archer_21: 7368666322499723046
+      rune_archer_22: -6536091571120450948
+      rune_archer_23: -6353435299593897460
+      rune_archer_24: 8881660367730289119
+      rune_archer_25: -6447238286193945674
+      rune_archer_26: -4481228777995584344
+      rune_archer_27: 8290693657024532454
+      rune_archer_28: 1388956733983348493
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

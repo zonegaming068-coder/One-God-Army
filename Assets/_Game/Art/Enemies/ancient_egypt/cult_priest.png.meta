@@ -1,0 +1,886 @@
+fileFormatVersion: 2
+guid: 82512308af5324783b5b8cb9a592555a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7128987597100349926
+    second: cult_priest_0
+  - first:
+      213: 7246762003619833730
+    second: cult_priest_1
+  - first:
+      213: 3871768024869607567
+    second: cult_priest_2
+  - first:
+      213: -2749444343336216363
+    second: cult_priest_3
+  - first:
+      213: 818297302435455963
+    second: cult_priest_4
+  - first:
+      213: 3189936969524987763
+    second: cult_priest_5
+  - first:
+      213: -8386584116117013880
+    second: cult_priest_6
+  - first:
+      213: 9194249217881343729
+    second: cult_priest_7
+  - first:
+      213: 2641019145578100258
+    second: cult_priest_8
+  - first:
+      213: 8290600646390825156
+    second: cult_priest_9
+  - first:
+      213: -9180572128693914796
+    second: cult_priest_10
+  - first:
+      213: 8502607233497103893
+    second: cult_priest_11
+  - first:
+      213: -644116846801172990
+    second: cult_priest_12
+  - first:
+      213: -3051610924105511367
+    second: cult_priest_13
+  - first:
+      213: -8079855066432325865
+    second: cult_priest_14
+  - first:
+      213: 3456059851584607666
+    second: cult_priest_15
+  - first:
+      213: 7859477873226131019
+    second: cult_priest_16
+  - first:
+      213: -2005516866800319867
+    second: cult_priest_17
+  - first:
+      213: 7381064616272582693
+    second: cult_priest_18
+  - first:
+      213: 727179959770785139
+    second: cult_priest_19
+  - first:
+      213: 5401114186964434139
+    second: cult_priest_20
+  - first:
+      213: -7641998352109883062
+    second: cult_priest_21
+  - first:
+      213: -9054378330549177801
+    second: cult_priest_22
+  - first:
+      213: 8332701427541307147
+    second: cult_priest_23
+  - first:
+      213: 1992609159472190541
+    second: cult_priest_24
+  - first:
+      213: -7189715365938454097
+    second: cult_priest_25
+  - first:
+      213: -4859416188882963426
+    second: cult_priest_26
+  - first:
+      213: 4178734172074516609
+    second: cult_priest_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cult_priest_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 438
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453f85a2a4e089080800000000000000
+      internalID: -9180572128693914796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_11
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 438
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ef249ea345ff570800000000000000
+      internalID: 8502607233497103893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_12
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 438
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2064298f323af07f0800000000000000
+      internalID: -644116846801172990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_13
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 438
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e4dfb580086a5d0800000000000000
+      internalID: -3051610924105511367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_14
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 438
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71739a040a69edf80800000000000000
+      internalID: -8079855066432325865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 292
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b59030cf1466ff20800000000000000
+      internalID: 3456059851584607666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_16
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 292
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46afa10c79721d60800000000000000
+      internalID: 7859477873226131019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 292
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582005b0909fa24e0800000000000000
+      internalID: -2005516866800319867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_18
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 292
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528d125792fce6660800000000000000
+      internalID: 7381064616272582693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_19
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 292
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375abe51256771a00800000000000000
+      internalID: 727179959770785139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 146
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc76599cbc94fa40800000000000000
+      internalID: 5401114186964434139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_21
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 146
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41be50ecfa22f590800000000000000
+      internalID: -7641998352109883062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_22
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 146
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7323f9961e2685280800000000000000
+      internalID: -9054378330549177801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_23
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 146
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f6dffbcc3b3a370800000000000000
+      internalID: 8332701427541307147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_24
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 146
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d449786297b27ab10800000000000000
+      internalID: 1992609159472190541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa12219a7fff83c90800000000000000
+      internalID: -7189715365938454097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_26
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1439d5f8b2ef8cb0800000000000000
+      internalID: -4859416188882963426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_27
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180a941f698ddf930800000000000000
+      internalID: 4178734172074516609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 730
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36aa54c70e02e4826807757e027c8545
+      internalID: 1968755641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_01
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 730
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f11c076ab1314597b84e08b9e07951d
+      internalID: -2081357653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_02
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 730
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9768c4b17eab249249c6074449abd4b0
+      internalID: 1323378402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_03
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 730
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf6f7e1821e8e4c228ca6f2bdd8fe71f
+      internalID: -219138414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_04
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 730
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7ba2dd0f2b834554a160942d6c5b1e4
+      internalID: 1428043696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 584
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3025e7fd6ff948f69c01a80eb7123f9
+      internalID: -171208204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_06
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 584
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05b9e444af1084a589d17ee531b76ccf
+      internalID: 147542305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_07
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 584
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5d1c9ba6a3b141bbbc204d726d58969
+      internalID: 1207620000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_08
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 584
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a07bbd441500141ba8217b6c4dc96368
+      internalID: 1155590349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cult_priest_09
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 584
+        width: 176
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5339588476194a7cb19289e93b8974b
+      internalID: 1558753954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d877c32d2b47e44ecbb3508f1294ff07
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cult_priest_00: 1968755641
+      cult_priest_01: -2081357653
+      cult_priest_02: 1323378402
+      cult_priest_03: -219138414
+      cult_priest_04: 1428043696
+      cult_priest_05: -171208204
+      cult_priest_06: 147542305
+      cult_priest_07: 1207620000
+      cult_priest_08: 1155590349
+      cult_priest_09: 1558753954
+      cult_priest_10: -9180572128693914796
+      cult_priest_11: 8502607233497103893
+      cult_priest_12: -644116846801172990
+      cult_priest_13: -3051610924105511367
+      cult_priest_14: -8079855066432325865
+      cult_priest_15: 3456059851584607666
+      cult_priest_16: 7859477873226131019
+      cult_priest_17: -2005516866800319867
+      cult_priest_18: 7381064616272582693
+      cult_priest_19: 727179959770785139
+      cult_priest_20: 5401114186964434139
+      cult_priest_21: -7641998352109883062
+      cult_priest_22: -9054378330549177801
+      cult_priest_23: 8332701427541307147
+      cult_priest_24: 1992609159472190541
+      cult_priest_25: -7189715365938454097
+      cult_priest_26: -4859416188882963426
+      cult_priest_27: 4178734172074516609
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

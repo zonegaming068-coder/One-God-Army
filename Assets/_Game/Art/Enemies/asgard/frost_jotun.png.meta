@@ -1,0 +1,938 @@
+fileFormatVersion: 2
+guid: 7afd8af1ee15241e0bcfffb935f2a126
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5021096424589127736
+    second: frost_jotun_0
+  - first:
+      213: 5894721406936777734
+    second: frost_jotun_1
+  - first:
+      213: -7792189080380446341
+    second: frost_jotun_2
+  - first:
+      213: 5468819666036197421
+    second: frost_jotun_3
+  - first:
+      213: -4539913796646112300
+    second: frost_jotun_4
+  - first:
+      213: -4863246422697699379
+    second: frost_jotun_5
+  - first:
+      213: -8278306907786276664
+    second: frost_jotun_6
+  - first:
+      213: 3791005156103642148
+    second: frost_jotun_7
+  - first:
+      213: 8708155505601331697
+    second: frost_jotun_8
+  - first:
+      213: -8206024786273461246
+    second: frost_jotun_9
+  - first:
+      213: 6614067797379073298
+    second: frost_jotun_10
+  - first:
+      213: 3169705525262153515
+    second: frost_jotun_11
+  - first:
+      213: 4913457768051720680
+    second: frost_jotun_12
+  - first:
+      213: 8407564301765399671
+    second: frost_jotun_13
+  - first:
+      213: 7810139383880447784
+    second: frost_jotun_14
+  - first:
+      213: 4849428807648652362
+    second: frost_jotun_15
+  - first:
+      213: 5327209467876221085
+    second: frost_jotun_16
+  - first:
+      213: 7508060809165756279
+    second: frost_jotun_17
+  - first:
+      213: -1912097107491720227
+    second: frost_jotun_18
+  - first:
+      213: 708777231323439590
+    second: frost_jotun_19
+  - first:
+      213: -168553481389678228
+    second: frost_jotun_20
+  - first:
+      213: -2572516143645311669
+    second: frost_jotun_21
+  - first:
+      213: 4656004682702227985
+    second: frost_jotun_22
+  - first:
+      213: 8866533243226043904
+    second: frost_jotun_23
+  - first:
+      213: 1470042621970373732
+    second: frost_jotun_24
+  - first:
+      213: -5896810022016405220
+    second: frost_jotun_25
+  - first:
+      213: 1587365912882462617
+    second: frost_jotun_26
+  - first:
+      213: 5651363890179614845
+    second: frost_jotun_27
+  - first:
+      213: 4264701760234078583
+    second: frost_jotun_28
+  - first:
+      213: -1637060299173565377
+    second: frost_jotun_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 240
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: frost_jotun_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 966
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215412f6e93e9cb50800000000000000
+      internalID: 6614067797379073298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_11
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 966
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27f7d3a16e0dfb20800000000000000
+      internalID: 3169705525262153515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_12
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 966
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e14b93becb103440800000000000000
+      internalID: 4913457768051720680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_13
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 966
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7745bf0ff2bada470800000000000000
+      internalID: 8407564301765399671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_14
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 966
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8277b76c360336c60800000000000000
+      internalID: 7810139383880447784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 644
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ca173aec1ac4340800000000000000
+      internalID: 4849428807648652362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_16
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 644
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d902cd849cc0ee940800000000000000
+      internalID: 5327209467876221085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_17
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 644
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7775b5ac68df13860800000000000000
+      internalID: 7508060809165756279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_18
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 644
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd377ebbfcdd675e0800000000000000
+      internalID: -1912097107491720227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_19
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 644
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e12be9f22516d900800000000000000
+      internalID: 708777231323439590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 322
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61ec10708d29adf0800000000000000
+      internalID: -168553481389678228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_21
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 322
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d301772369c4cd0800000000000000
+      internalID: -2572516143645311669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_22
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 322
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a850127937d9040800000000000000
+      internalID: 4656004682702227985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_23
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 322
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0063eaff1014c0b70800000000000000
+      internalID: 8866533243226043904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_24
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 322
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c5a3fd9f3a66410800000000000000
+      internalID: 1470042621970373732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11bfb117825a2ea0800000000000000
+      internalID: -5896810022016405220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_26
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 0
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f3ce533e4770610800000000000000
+      internalID: 1587365912882462617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_27
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 0
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7820a2148dad6e40800000000000000
+      internalID: 5651363890179614845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_28
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 0
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7714cb3d7a34f2b30800000000000000
+      internalID: 4264701760234078583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_29
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 0
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c6dd7d45ef749e0800000000000000
+      internalID: -1637060299173565377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1610
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d49489dac2434f2b8f2dca1c6d24f03
+      internalID: 1636242956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_01
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1610
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95816ae8e00174aa1ac6717cfdfb40d9
+      internalID: -19871991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_02
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 1610
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95677e37680ec423dad128a643683589
+      internalID: 554371638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_03
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 1610
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95fd5d29a05234f4d9f6c5cfa882bffe
+      internalID: -380522292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_04
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 1610
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00c3c94f56a9f4897b650dd733096684
+      internalID: -142340563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1288
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9be854534d20d44eeabce9fbc94306db
+      internalID: -76394965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_06
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1288
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 655ee0fdfefc7490da37ed20a1f68972
+      internalID: 1546234250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_07
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 1288
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99e8ab4688c48466497388af66449a65
+      internalID: -1909528385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_08
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 1288
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f9de2cff56584be2847a7e427aaded3
+      internalID: 1341210422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_jotun_09
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 1288
+        width: 342
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b3bcff012519441dab650c88093dabd
+      internalID: 1252673784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8e9e4db2554fb4d1fbd7526f9e7d4c40
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      frost_jotun_00: 1636242956
+      frost_jotun_01: -19871991
+      frost_jotun_02: 554371638
+      frost_jotun_03: -380522292
+      frost_jotun_04: -142340563
+      frost_jotun_05: -76394965
+      frost_jotun_06: 1546234250
+      frost_jotun_07: -1909528385
+      frost_jotun_08: 1341210422
+      frost_jotun_09: 1252673784
+      frost_jotun_10: 6614067797379073298
+      frost_jotun_11: 3169705525262153515
+      frost_jotun_12: 4913457768051720680
+      frost_jotun_13: 8407564301765399671
+      frost_jotun_14: 7810139383880447784
+      frost_jotun_15: 4849428807648652362
+      frost_jotun_16: 5327209467876221085
+      frost_jotun_17: 7508060809165756279
+      frost_jotun_18: -1912097107491720227
+      frost_jotun_19: 708777231323439590
+      frost_jotun_20: -168553481389678228
+      frost_jotun_21: -2572516143645311669
+      frost_jotun_22: 4656004682702227985
+      frost_jotun_23: 8866533243226043904
+      frost_jotun_24: 1470042621970373732
+      frost_jotun_25: -5896810022016405220
+      frost_jotun_26: 1587365912882462617
+      frost_jotun_27: 5651363890179614845
+      frost_jotun_28: 4264701760234078583
+      frost_jotun_29: -1637060299173565377
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,898 @@
+fileFormatVersion: 2
+guid: 0221c750e859446bea23dd6668591095
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5249131416094916980
+    second: restless_shade_0
+  - first:
+      213: 1347447593755596716
+    second: restless_shade_1
+  - first:
+      213: -6741949183133315337
+    second: restless_shade_2
+  - first:
+      213: 2199420476944770126
+    second: restless_shade_3
+  - first:
+      213: 918214488723947329
+    second: restless_shade_4
+  - first:
+      213: -455530918459460229
+    second: restless_shade_5
+  - first:
+      213: -6986850977371142438
+    second: restless_shade_6
+  - first:
+      213: -444867224089598205
+    second: restless_shade_7
+  - first:
+      213: -6771331822042969771
+    second: restless_shade_8
+  - first:
+      213: 4941611001990162923
+    second: restless_shade_9
+  - first:
+      213: -4181456286096929002
+    second: restless_shade_10
+  - first:
+      213: 1779456630793779449
+    second: restless_shade_11
+  - first:
+      213: 1529268152842473991
+    second: restless_shade_12
+  - first:
+      213: 197697979894676474
+    second: restless_shade_13
+  - first:
+      213: 6482224429537537848
+    second: restless_shade_14
+  - first:
+      213: 2969247255945051315
+    second: restless_shade_15
+  - first:
+      213: 351884650054877871
+    second: restless_shade_16
+  - first:
+      213: 4470599643571786845
+    second: restless_shade_17
+  - first:
+      213: -674719441872261060
+    second: restless_shade_18
+  - first:
+      213: 7769065718798247251
+    second: restless_shade_19
+  - first:
+      213: 3502339293771955557
+    second: restless_shade_20
+  - first:
+      213: -123978261680251556
+    second: restless_shade_21
+  - first:
+      213: -9078548435278756757
+    second: restless_shade_22
+  - first:
+      213: -8977639074645208863
+    second: restless_shade_23
+  - first:
+      213: 5576251426478205800
+    second: restless_shade_24
+  - first:
+      213: 8327514373349354183
+    second: restless_shade_25
+  - first:
+      213: 337817652031136291
+    second: restless_shade_26
+  - first:
+      213: -1261834016410615442
+    second: restless_shade_27
+  - first:
+      213: 7476703220587495581
+    second: restless_shade_28
+  - first:
+      213: 6164829000346046790
+    second: restless_shade_29
+  - first:
+      213: 9127756727959453629
+    second: restless_shade_30
+  - first:
+      213: -7666659669152490737
+    second: restless_shade_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: restless_shade_10
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 406
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f4e5f79ab78f5c0800000000000000
+      internalID: -4181456286096929002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_11
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 406
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f83da3b066e1b810800000000000000
+      internalID: 1779456630793779449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 271
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7025e78584d093510800000000000000
+      internalID: 1529268152842473991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_13
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 271
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb3f68e34d5eb200800000000000000
+      internalID: 197697979894676474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_14
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 271
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fa1fc36cc75f950800000000000000
+      internalID: 6482224429537537848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_15
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 271
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc78e4c5a2e43920800000000000000
+      internalID: 2969247255945051315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_16
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 271
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa20f60993522e400800000000000000
+      internalID: 351884650054877871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_17
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 271
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54951880b2ca0e30800000000000000
+      internalID: 4470599643571786845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3077201e3ae2a6f0800000000000000
+      internalID: -674719441872261060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_19
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 136
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35562a5eb1441db60800000000000000
+      internalID: 7769065718798247251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_20
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 136
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d7b20180fca9030800000000000000
+      internalID: 3502339293771955557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_21
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 136
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d9da88d6a874ef0800000000000000
+      internalID: -123978261680251556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_22
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 136
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64080f5c44820280800000000000000
+      internalID: -9078548435278756757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_23
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 136
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e01b12c3d4096380800000000000000
+      internalID: -8977639074645208863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86baf7dc023d26d40800000000000000
+      internalID: 5576251426478205800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_25
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 1
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7caa2759336419370800000000000000
+      internalID: 8327514373349354183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_26
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3222c2c5d5b20b400800000000000000
+      internalID: 337817652031136291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_27
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 1
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e614756c5a01d7ee0800000000000000
+      internalID: -1261834016410615442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 541
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8915ccb8ea3b49869295bdf0167b61c
+      internalID: 1867273562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_01
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 541
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f48760e6c77b948518aae2a81a812124
+      internalID: -1995366933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_02
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 541
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d374b3b7674c345d985d34cea3d57dc2
+      internalID: -1391306216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_03
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 541
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0eb546c0b30664918a073221591d5489
+      internalID: 1088859998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_04
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 541
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae0b984dd434d435db5c596c7dc4d436
+      internalID: -55903855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_05
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 541
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02be4a1e9e79b44f996375881ecac86d
+      internalID: -1478320035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 406
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc3af796f6d1e4cab8a18570ea268ada
+      internalID: 1566491567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_07
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 406
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3ba1b1f07f284abc835a339603cfa26
+      internalID: -1618987671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_08
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 406
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffcf5a689367f489c92b9c2f9705b5c1
+      internalID: 810879679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: restless_shade_09
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 406
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5506410a282d34d6eaf1cae7a00532cb
+      internalID: -949620529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 538b339ce529a4bbb8d5f25c49509c0b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      restless_shade_00: 1867273562
+      restless_shade_01: -1995366933
+      restless_shade_02: -1391306216
+      restless_shade_03: 1088859998
+      restless_shade_04: -55903855
+      restless_shade_05: -1478320035
+      restless_shade_06: 1566491567
+      restless_shade_07: -1618987671
+      restless_shade_08: 810879679
+      restless_shade_09: -949620529
+      restless_shade_10: -4181456286096929002
+      restless_shade_11: 1779456630793779449
+      restless_shade_12: 1529268152842473991
+      restless_shade_13: 197697979894676474
+      restless_shade_14: 6482224429537537848
+      restless_shade_15: 2969247255945051315
+      restless_shade_16: 351884650054877871
+      restless_shade_17: 4470599643571786845
+      restless_shade_18: -674719441872261060
+      restless_shade_19: 7769065718798247251
+      restless_shade_20: 3502339293771955557
+      restless_shade_21: -123978261680251556
+      restless_shade_22: -9078548435278756757
+      restless_shade_23: -8977639074645208863
+      restless_shade_24: 5576251426478205800
+      restless_shade_25: 8327514373349354183
+      restless_shade_26: 337817652031136291
+      restless_shade_27: -1261834016410615442
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

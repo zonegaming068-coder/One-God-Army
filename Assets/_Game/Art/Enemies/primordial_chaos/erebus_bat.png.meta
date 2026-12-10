@@ -1,0 +1,886 @@
+fileFormatVersion: 2
+guid: 7648dcdf12ca6411ea7243c4b1a7d52e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1676040921189249555
+    second: erebus_bat_0
+  - first:
+      213: -4912704505032973809
+    second: erebus_bat_1
+  - first:
+      213: 4592935975459238255
+    second: erebus_bat_2
+  - first:
+      213: -7550807822426708574
+    second: erebus_bat_3
+  - first:
+      213: 1530332029189492500
+    second: erebus_bat_4
+  - first:
+      213: 480476477584410779
+    second: erebus_bat_5
+  - first:
+      213: -8517751684486430420
+    second: erebus_bat_6
+  - first:
+      213: 1633781515543449362
+    second: erebus_bat_7
+  - first:
+      213: 7367973090191609813
+    second: erebus_bat_8
+  - first:
+      213: 7127420435961183237
+    second: erebus_bat_9
+  - first:
+      213: -7241747837790658369
+    second: erebus_bat_10
+  - first:
+      213: -1487115741547832522
+    second: erebus_bat_11
+  - first:
+      213: -3350382914105835002
+    second: erebus_bat_12
+  - first:
+      213: 6847221719346229724
+    second: erebus_bat_13
+  - first:
+      213: 123152509033694929
+    second: erebus_bat_14
+  - first:
+      213: -954942841419914006
+    second: erebus_bat_15
+  - first:
+      213: -7962308316309306961
+    second: erebus_bat_16
+  - first:
+      213: 8495601605917083526
+    second: erebus_bat_17
+  - first:
+      213: -4165746366076706018
+    second: erebus_bat_18
+  - first:
+      213: 3722473665609878186
+    second: erebus_bat_19
+  - first:
+      213: 8574626384230870573
+    second: erebus_bat_20
+  - first:
+      213: 8155109752469394437
+    second: erebus_bat_21
+  - first:
+      213: 645623397878241392
+    second: erebus_bat_22
+  - first:
+      213: 8435709595417665635
+    second: erebus_bat_23
+  - first:
+      213: -2720579280762274335
+    second: erebus_bat_24
+  - first:
+      213: -3219083756058552240
+    second: erebus_bat_25
+  - first:
+      213: 5582006021653852613
+    second: erebus_bat_26
+  - first:
+      213: -6854240869185162329
+    second: erebus_bat_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: erebus_bat_10
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 378
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0e88fb5b4208b90800000000000000
+      internalID: -7241747837790658369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_11
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 378
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b5625bc14bc5be0800000000000000
+      internalID: -1487115741547832522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 253
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6020f2f9d7c0181d0800000000000000
+      internalID: -3350382914105835002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_13
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 253
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1b8f720e7360f50800000000000000
+      internalID: 6847221719346229724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_14
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 253
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6c622fd8685b100800000000000000
+      internalID: 123152509033694929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_15
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 253
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae42d549b8c5fb2f0800000000000000
+      internalID: -954942841419914006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_16
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 253
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1ce3eb5c2308190800000000000000
+      internalID: -7962308316309306961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_17
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 253
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6870de126a076e570800000000000000
+      internalID: 8495601605917083526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13af9940cb4036c0800000000000000
+      internalID: -4165746366076706018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_19
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 128
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa4c6c8312e8a330800000000000000
+      internalID: 3722473665609878186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_20
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 128
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ee5c124413ff670800000000000000
+      internalID: 8574626384230870573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_21
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 128
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504134cbc15cc2170800000000000000
+      internalID: 8155109752469394437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_22
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 128
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07896394f07b5f800800000000000000
+      internalID: 645623397878241392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_23
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 128
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3606937ce29a11570800000000000000
+      internalID: 8435709595417665635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed70e2fe8f8e3ad0800000000000000
+      internalID: -2720579280762274335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_25
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 3
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05856e911648353d0800000000000000
+      internalID: -3219083756058552240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_26
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 3
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1f4c6e6e4477d40800000000000000
+      internalID: 5582006021653852613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_27
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 3
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3f04bae38d0e0a0800000000000000
+      internalID: -6854240869185162329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 503
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f15975abb8c0f4ca9941d39e91577d79
+      internalID: -1838676428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_01
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 503
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaac6630b5aa64a2a820717a5f8bc24d
+      internalID: 1114956722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_02
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 503
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21077deead01f44ffaa846be7b6de4d4
+      internalID: -295553436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_03
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 503
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7af938531476e45f1b99deddda23b872
+      internalID: 1368405962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_04
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 503
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8fcfa8e5b64c417490b982da8993aef
+      internalID: 896446952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_05
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 503
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65faefcb71baf44b79a68c854a32956b
+      internalID: -2141084002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 378
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65c19cfedc69d4169bc931dfbfdf8f6b
+      internalID: -1219662067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_07
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 378
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4143f3648369482086a7c5b40d75bd3
+      internalID: 694736923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_08
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 378
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d351f990527674605af921e5d8520546
+      internalID: -1336416744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: erebus_bat_09
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 378
+        width: 129
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029940119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 581fe1e53fcf044ce9e9b5248cd3a276
+      internalID: -761114804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0ccb3bcd0a629437c9f12b8301a9cd3d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      erebus_bat_00: -1838676428
+      erebus_bat_01: 1114956722
+      erebus_bat_02: -295553436
+      erebus_bat_03: 1368405962
+      erebus_bat_04: 896446952
+      erebus_bat_05: -2141084002
+      erebus_bat_06: -1219662067
+      erebus_bat_07: 694736923
+      erebus_bat_08: -1336416744
+      erebus_bat_09: -761114804
+      erebus_bat_10: -7241747837790658369
+      erebus_bat_11: -1487115741547832522
+      erebus_bat_12: -3350382914105835002
+      erebus_bat_13: 6847221719346229724
+      erebus_bat_14: 123152509033694929
+      erebus_bat_15: -954942841419914006
+      erebus_bat_16: -7962308316309306961
+      erebus_bat_17: 8495601605917083526
+      erebus_bat_18: -4165746366076706018
+      erebus_bat_19: 3722473665609878186
+      erebus_bat_20: 8574626384230870573
+      erebus_bat_21: 8155109752469394437
+      erebus_bat_22: 645623397878241392
+      erebus_bat_23: 8435709595417665635
+      erebus_bat_24: -2720579280762274335
+      erebus_bat_25: -3219083756058552240
+      erebus_bat_26: 5582006021653852613
+      erebus_bat_27: -6854240869185162329
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -50,7 +50,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/void_spawn
   - id: chaos_hound
     displayName: Chaos Hound
     archetype: 4
@@ -76,7 +76,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/chaos_hound
   - id: nyx_archer
     displayName: Nyx Archer
     archetype: 2
@@ -102,7 +102,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/nyx_archer
   - id: chaos_behemoth
     displayName: Chaos Behemoth
     archetype: 1
@@ -128,7 +128,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/chaos_behemoth
   - id: erebus_bat
     displayName: Erebus Bat
     archetype: 3
@@ -154,7 +154,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/erebus_bat
   boss:
     displayName: Chaos Primordial
     health: 45000
@@ -177,7 +177,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/chaos_primordial
   completionGold: 6600
   completionCrystals: 380
   completionShards: 52

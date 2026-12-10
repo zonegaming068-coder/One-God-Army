@@ -1,0 +1,820 @@
+fileFormatVersion: 2
+guid: bb05197009f8b4d56adb0c2a62b86e60
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2183798224174018629
+    second: scarab_swarm_0
+  - first:
+      213: 6064236322044224095
+    second: scarab_swarm_1
+  - first:
+      213: 9125431117917895877
+    second: scarab_swarm_2
+  - first:
+      213: 8483218988186387839
+    second: scarab_swarm_3
+  - first:
+      213: -6886203928115201338
+    second: scarab_swarm_4
+  - first:
+      213: -2165649457601729439
+    second: scarab_swarm_5
+  - first:
+      213: 6772452965002244153
+    second: scarab_swarm_6
+  - first:
+      213: 2252556236168758890
+    second: scarab_swarm_7
+  - first:
+      213: 8292809437640783332
+    second: scarab_swarm_8
+  - first:
+      213: 5221157363474497800
+    second: scarab_swarm_9
+  - first:
+      213: -3891640633350170295
+    second: scarab_swarm_10
+  - first:
+      213: 9198812210932488204
+    second: scarab_swarm_11
+  - first:
+      213: -3010237274838348450
+    second: scarab_swarm_12
+  - first:
+      213: 5451100752254681153
+    second: scarab_swarm_13
+  - first:
+      213: -4427267904809404450
+    second: scarab_swarm_14
+  - first:
+      213: -3451622083791795436
+    second: scarab_swarm_15
+  - first:
+      213: -166606417106125951
+    second: scarab_swarm_16
+  - first:
+      213: 8221578361175118663
+    second: scarab_swarm_17
+  - first:
+      213: -9052617610612659789
+    second: scarab_swarm_18
+  - first:
+      213: -4130887691697241
+    second: scarab_swarm_19
+  - first:
+      213: -2692909714207681885
+    second: scarab_swarm_20
+  - first:
+      213: -3595972021242164293
+    second: scarab_swarm_21
+  - first:
+      213: 4243028877781390362
+    second: scarab_swarm_22
+  - first:
+      213: 7204971821393994180
+    second: scarab_swarm_23
+  - first:
+      213: -8157109066971501567
+    second: scarab_swarm_24
+  - first:
+      213: 1743314602815599918
+    second: scarab_swarm_25
+  - first:
+      213: -4650862116840284280
+    second: scarab_swarm_26
+  - first:
+      213: 4065167442151584736
+    second: scarab_swarm_27
+  - first:
+      213: -4748686643085990405
+    second: scarab_swarm_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: scarab_swarm_10
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 346
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949dfa7767d1ef9c0800000000000000
+      internalID: -3891640633350170295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_11
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 346
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08182ce7feb8af70800000000000000
+      internalID: 9198812210932488204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 231
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5dce9fb52d7936d0800000000000000
+      internalID: -3010237274838348450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_13
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 231
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1404105c04336ab40800000000000000
+      internalID: 5451100752254681153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_14
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 231
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7f8581c4f2f82c0800000000000000
+      internalID: -4427267904809404450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_15
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 231
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b42b490006910d0800000000000000
+      internalID: -3451622083791795436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_16
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 231
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18bb61ba85810bdf0800000000000000
+      internalID: -166606417106125951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_17
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 231
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74391eea5f9e81270800000000000000
+      internalID: 8221578361175118663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b9acf7fe34ae5280800000000000000
+      internalID: -9052617610612659789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_19
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 116
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a38782caf251fff0800000000000000
+      internalID: -4130887691697241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_20
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 116
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2d370f1ecd0aad0800000000000000
+      internalID: -2692909714207681885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_21
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 116
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb0e9bbf7a881ec0800000000000000
+      internalID: -3595972021242164293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_22
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 116
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1452e7a84442ea30800000000000000
+      internalID: 4243028877781390362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_23
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 116
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c163eea2b33df360800000000000000
+      internalID: 7204971821393994180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cab0595802cce80800000000000000
+      internalID: -8157109066971501567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 461
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 671182ec54cdc42c492c4446439b8e92
+      internalID: 511371995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_01
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 461
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26e89c8f158c5425092cda9e6cc211e5
+      internalID: -76825355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_02
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 461
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4300dc0c7e664f418c4ba6b43a78e7f
+      internalID: 395863059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_03
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 461
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a4f7e8ab13554b3a9978076f55cd5cd
+      internalID: 1497914238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_04
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 461
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 359a653acbce7431481a6e74595d4f82
+      internalID: -78883046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_05
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 461
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9d631fab28d14f939fd8894c519661e
+      internalID: -446163250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 346
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cc440ab8dcba40f48eb0a892c742b83
+      internalID: 2112912836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_07
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 346
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d79edab210a5417da064158d628b924
+      internalID: -793989574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_08
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 346
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd4a766ed3d974e53a165866d0f84867
+      internalID: 487838699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_09
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 346
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4efc6b93563864498b92488ec44112bf
+      internalID: -41199475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 696bb1a70cca8488892fc61f272960d3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      scarab_swarm_00: 511371995
+      scarab_swarm_01: -76825355
+      scarab_swarm_02: 395863059
+      scarab_swarm_03: 1497914238
+      scarab_swarm_04: -78883046
+      scarab_swarm_05: -446163250
+      scarab_swarm_06: 2112912836
+      scarab_swarm_07: -793989574
+      scarab_swarm_08: 487838699
+      scarab_swarm_09: -41199475
+      scarab_swarm_10: -3891640633350170295
+      scarab_swarm_11: 9198812210932488204
+      scarab_swarm_12: -3010237274838348450
+      scarab_swarm_13: 5451100752254681153
+      scarab_swarm_14: -4427267904809404450
+      scarab_swarm_15: -3451622083791795436
+      scarab_swarm_16: -166606417106125951
+      scarab_swarm_17: 8221578361175118663
+      scarab_swarm_18: -9052617610612659789
+      scarab_swarm_19: -4130887691697241
+      scarab_swarm_20: -2692909714207681885
+      scarab_swarm_21: -3595972021242164293
+      scarab_swarm_22: 4243028877781390362
+      scarab_swarm_23: 7204971821393994180
+      scarab_swarm_24: -8157109066971501567
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

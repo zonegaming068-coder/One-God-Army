@@ -1,0 +1,886 @@
+fileFormatVersion: 2
+guid: 4e5c3fa493ca34f33b1eda542e469424
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8475803159554990867
+    second: rogue_hoplite_0
+  - first:
+      213: 2595825312597373077
+    second: rogue_hoplite_1
+  - first:
+      213: -7350089429726863387
+    second: rogue_hoplite_2
+  - first:
+      213: -6749331195575082153
+    second: rogue_hoplite_3
+  - first:
+      213: -410406822019017560
+    second: rogue_hoplite_4
+  - first:
+      213: 3425304144500094751
+    second: rogue_hoplite_5
+  - first:
+      213: 1581144747415665810
+    second: rogue_hoplite_6
+  - first:
+      213: 2888000217292754112
+    second: rogue_hoplite_7
+  - first:
+      213: -8573430221376574682
+    second: rogue_hoplite_8
+  - first:
+      213: 7335638395441641602
+    second: rogue_hoplite_9
+  - first:
+      213: 6865956411386677285
+    second: rogue_hoplite_10
+  - first:
+      213: 4631282855102966887
+    second: rogue_hoplite_11
+  - first:
+      213: -8824288954833689734
+    second: rogue_hoplite_12
+  - first:
+      213: 2276218810212324436
+    second: rogue_hoplite_13
+  - first:
+      213: -6019338031783887518
+    second: rogue_hoplite_14
+  - first:
+      213: 515981210968953691
+    second: rogue_hoplite_15
+  - first:
+      213: -1616223231850603146
+    second: rogue_hoplite_16
+  - first:
+      213: -3597539899000584775
+    second: rogue_hoplite_17
+  - first:
+      213: 2307410400276263274
+    second: rogue_hoplite_18
+  - first:
+      213: -6361523973437120659
+    second: rogue_hoplite_19
+  - first:
+      213: 4110884751235485176
+    second: rogue_hoplite_20
+  - first:
+      213: -1029820688825340652
+    second: rogue_hoplite_21
+  - first:
+      213: -841280729341797022
+    second: rogue_hoplite_22
+  - first:
+      213: 545540671090473795
+    second: rogue_hoplite_23
+  - first:
+      213: 4074086578494872223
+    second: rogue_hoplite_24
+  - first:
+      213: 1018238316624346113
+    second: rogue_hoplite_25
+  - first:
+      213: -7355285564495166864
+    second: rogue_hoplite_26
+  - first:
+      213: 6816658508827883491
+    second: rogue_hoplite_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rogue_hoplite_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 461
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528c4009af6c84f50800000000000000
+      internalID: 6865956411386677285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_11
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 461
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ce4c8183f954040800000000000000
+      internalID: 4631282855102966887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_12
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 461
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a732cbbd2f3d98580800000000000000
+      internalID: -8824288954833689734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_13
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 461
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45494cda2f0c69f10800000000000000
+      internalID: 2276218810212324436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_14
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 461
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26db580b3f3077ca0800000000000000
+      internalID: -6019338031783887518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 308
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5394967d22292700800000000000000
+      internalID: 515981210968953691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_16
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 308
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d9fc3a8850299e0800000000000000
+      internalID: -1616223231850603146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_17
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 308
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b586ceb588f21ec0800000000000000
+      internalID: -3597539899000584775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_18
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 308
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61328ba881950020800000000000000
+      internalID: 2307410400276263274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_19
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 308
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f1625a6a357b7a0800000000000000
+      internalID: -6361523973437120659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 155
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd06fd96ebcc0930800000000000000
+      internalID: 4110884751235485176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_21
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 155
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41da73c2a8755b1f0800000000000000
+      internalID: -1029820688825340652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_22
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 155
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d533b42ab2354f0800000000000000
+      internalID: -841280729341797022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_23
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 155
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b30e69956229700800000000000000
+      internalID: 545540671090473795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_24
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 155
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a9f5f58201a8830800000000000000
+      internalID: 4074086578494872223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cf517aa52812e00800000000000000
+      internalID: 1018238316624346113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_26
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 2
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07205b2cfb6cce990800000000000000
+      internalID: -7355285564495166864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_27
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e774dd2cc2a99e50800000000000000
+      internalID: 6816658508827883491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 767
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd8ce32fcde514d878731cffa32fb3b7
+      internalID: 1039123953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_01
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 767
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9967ed79f7dee460c89e30dff9973c38
+      internalID: -1350319879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_02
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 767
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f43697d9516c4f17ad39ce89e44aacd
+      internalID: -729510860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_03
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 767
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 239285d1d2d334b80a8583b727fd74de
+      internalID: 1945037165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_04
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 767
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5a7ba45659614a8f8caca629988ce49
+      internalID: 709667402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 614
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3575e1b5e2e8446ea97c47db5532cd48
+      internalID: 253635974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_06
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 614
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9a8071f6724d4969a9049bbb7449b33
+      internalID: -30409532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_07
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 614
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8602378afa32e4a938af4c57da6b698f
+      internalID: -309765643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_08
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 614
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1c8660b83a0c47d9bbd000a756e36b6
+      internalID: 1681530382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogue_hoplite_09
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 614
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e08ba719f7c714876b5c607b469c9ed7
+      internalID: 16869571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ca85d331aaa214e0d93865de148f7cbc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rogue_hoplite_00: 1039123953
+      rogue_hoplite_01: -1350319879
+      rogue_hoplite_02: -729510860
+      rogue_hoplite_03: 1945037165
+      rogue_hoplite_04: 709667402
+      rogue_hoplite_05: 253635974
+      rogue_hoplite_06: -30409532
+      rogue_hoplite_07: -309765643
+      rogue_hoplite_08: 1681530382
+      rogue_hoplite_09: 16869571
+      rogue_hoplite_10: 6865956411386677285
+      rogue_hoplite_11: 4631282855102966887
+      rogue_hoplite_12: -8824288954833689734
+      rogue_hoplite_13: 2276218810212324436
+      rogue_hoplite_14: -6019338031783887518
+      rogue_hoplite_15: 515981210968953691
+      rogue_hoplite_16: -1616223231850603146
+      rogue_hoplite_17: -3597539899000584775
+      rogue_hoplite_18: 2307410400276263274
+      rogue_hoplite_19: -6361523973437120659
+      rogue_hoplite_20: 4110884751235485176
+      rogue_hoplite_21: -1029820688825340652
+      rogue_hoplite_22: -841280729341797022
+      rogue_hoplite_23: 545540671090473795
+      rogue_hoplite_24: 4074086578494872223
+      rogue_hoplite_25: 1018238316624346113
+      rogue_hoplite_26: -7355285564495166864
+      rogue_hoplite_27: 6816658508827883491
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

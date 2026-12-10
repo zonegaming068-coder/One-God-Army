@@ -1,0 +1,1016 @@
+fileFormatVersion: 2
+guid: 93f0a7069de684912a5b374d71f19a00
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4742326114169636613
+    second: chrono_wisp_0
+  - first:
+      213: 1262703802508946160
+    second: chrono_wisp_1
+  - first:
+      213: 8972062803936602410
+    second: chrono_wisp_2
+  - first:
+      213: 469827020258532434
+    second: chrono_wisp_3
+  - first:
+      213: 3408238436699268549
+    second: chrono_wisp_4
+  - first:
+      213: -6157523806767663764
+    second: chrono_wisp_5
+  - first:
+      213: 3029231305852913139
+    second: chrono_wisp_6
+  - first:
+      213: 824661292286739853
+    second: chrono_wisp_7
+  - first:
+      213: -3342085928994695511
+    second: chrono_wisp_8
+  - first:
+      213: 7043389202317755544
+    second: chrono_wisp_9
+  - first:
+      213: 7105674353394405419
+    second: chrono_wisp_10
+  - first:
+      213: 8249173954335843460
+    second: chrono_wisp_11
+  - first:
+      213: -5029471142550715737
+    second: chrono_wisp_12
+  - first:
+      213: 5939893765232240751
+    second: chrono_wisp_13
+  - first:
+      213: -118728688987230607
+    second: chrono_wisp_14
+  - first:
+      213: 8682333165201327468
+    second: chrono_wisp_15
+  - first:
+      213: 6213046077348226
+    second: chrono_wisp_16
+  - first:
+      213: 4449751533768753826
+    second: chrono_wisp_17
+  - first:
+      213: -8489223675583232136
+    second: chrono_wisp_18
+  - first:
+      213: 4743014341135302838
+    second: chrono_wisp_19
+  - first:
+      213: -4312968820438816350
+    second: chrono_wisp_20
+  - first:
+      213: 7588596234223509597
+    second: chrono_wisp_21
+  - first:
+      213: 2365439103358050707
+    second: chrono_wisp_22
+  - first:
+      213: 1924251900892758865
+    second: chrono_wisp_23
+  - first:
+      213: 1874361950269642700
+    second: chrono_wisp_24
+  - first:
+      213: 6205244827245593926
+    second: chrono_wisp_25
+  - first:
+      213: -7409591080851260067
+    second: chrono_wisp_26
+  - first:
+      213: 6318363251862109547
+    second: chrono_wisp_27
+  - first:
+      213: -4489730236229394966
+    second: chrono_wisp_28
+  - first:
+      213: -6685184578366976146
+    second: chrono_wisp_29
+  - first:
+      213: -6496447233470906313
+    second: chrono_wisp_30
+  - first:
+      213: -2446832421506382608
+    second: chrono_wisp_31
+  - first:
+      213: 2513013880618083092
+    second: chrono_wisp_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: chrono_wisp_10
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 346
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b205dab4d2d6c9260800000000000000
+      internalID: 7105674353394405419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_11
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 346
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484a7966104fa7270800000000000000
+      internalID: 8249173954335843460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_12
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 346
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2cf24a4aab33ab0800000000000000
+      internalID: -5029471142550715737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_13
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 346
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68a93898edbe6250800000000000000
+      internalID: 5939893765232240751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 231
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ea44ce2e03a5ef0800000000000000
+      internalID: -118728688987230607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_15
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 231
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c650b654308dd7870800000000000000
+      internalID: 8682333165201327468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_16
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 231
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289d9648bb2161000800000000000000
+      internalID: 6213046077348226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_17
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 231
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a24905b171b0cd30800000000000000
+      internalID: 4449751533768753826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_18
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 231
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877860e7b08303a80800000000000000
+      internalID: -8489223675583232136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_19
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 231
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b004f7e96292d140800000000000000
+      internalID: 4743014341135302838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_20
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 231
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9a86a75b14524c0800000000000000
+      internalID: -4312968820438816350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5062c4a11c105960800000000000000
+      internalID: 7588596234223509597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_22
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 116
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391a975f45ab3d020800000000000000
+      internalID: 2365439103358050707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_23
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 116
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1534513a8e054ba10800000000000000
+      internalID: 1924251900892758865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_24
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 116
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc794525342130a10800000000000000
+      internalID: 1874361950269642700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_25
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 116
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645cd482b457d1650800000000000000
+      internalID: 6205244827245593926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_26
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 116
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d35fe6b28db2990800000000000000
+      internalID: -7409591080851260067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_27
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 116
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d7f15c6e55fa750800000000000000
+      internalID: 6318363251862109547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed5734432641b1c0800000000000000
+      internalID: -4489730236229394966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_29
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 1
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f448cab047933a0800000000000000
+      internalID: -6685184578366976146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_30
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730c5ea29abf7d5a0800000000000000
+      internalID: -6496447233470906313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_31
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4043360ea1b0ed0800000000000000
+      internalID: -2446832421506382608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_32
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 1
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413edd55fc400e220800000000000000
+      internalID: 2513013880618083092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 461
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de802e6cad14c4ea29bfb6441fc292d2
+      internalID: -927762800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_01
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 461
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 269078b797fff434aba912eb10a87271
+      internalID: 884588920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_02
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 461
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3723fa0521d14133843262a7e4d8a54
+      internalID: 1390041374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_03
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 461
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd5cdcb14e434479e903c93e9bec61cc
+      internalID: -45594732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_04
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 461
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96b20ed50fa134a17a442e6d9b45b9fa
+      internalID: -1067394121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_05
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 461
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b70e9779e6cc4db3aff82de6461d2b5
+      internalID: -1441138727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_06
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 461
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f99299d3d00f94f39b3525704d464342
+      internalID: -139982873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_07
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 346
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56e7cee16f24f4f529419dd250160c15
+      internalID: 2105083040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_08
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 346
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e8ea0b3559de4e7d90b0a89d860ac4a
+      internalID: -1901603605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chrono_wisp_09
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 346
+        width: 105
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03267974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8a40b73932a546bb95e345458fb7e54
+      internalID: -1018039196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 09012007f411342b6b3fbe49b4a078a0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      chrono_wisp_00: -927762800
+      chrono_wisp_01: 884588920
+      chrono_wisp_02: 1390041374
+      chrono_wisp_03: -45594732
+      chrono_wisp_04: -1067394121
+      chrono_wisp_05: -1441138727
+      chrono_wisp_06: -139982873
+      chrono_wisp_07: 2105083040
+      chrono_wisp_08: -1901603605
+      chrono_wisp_09: -1018039196
+      chrono_wisp_10: 7105674353394405419
+      chrono_wisp_11: 8249173954335843460
+      chrono_wisp_12: -5029471142550715737
+      chrono_wisp_13: 5939893765232240751
+      chrono_wisp_14: -118728688987230607
+      chrono_wisp_15: 8682333165201327468
+      chrono_wisp_16: 6213046077348226
+      chrono_wisp_17: 4449751533768753826
+      chrono_wisp_18: -8489223675583232136
+      chrono_wisp_19: 4743014341135302838
+      chrono_wisp_20: -4312968820438816350
+      chrono_wisp_21: 7588596234223509597
+      chrono_wisp_22: 2365439103358050707
+      chrono_wisp_23: 1924251900892758865
+      chrono_wisp_24: 1874361950269642700
+      chrono_wisp_25: 6205244827245593926
+      chrono_wisp_26: -7409591080851260067
+      chrono_wisp_27: 6318363251862109547
+      chrono_wisp_28: -4489730236229394966
+      chrono_wisp_29: -6685184578366976146
+      chrono_wisp_30: -6496447233470906313
+      chrono_wisp_31: -2446832421506382608
+      chrono_wisp_32: 2513013880618083092
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

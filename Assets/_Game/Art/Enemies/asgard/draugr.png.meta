@@ -1,0 +1,886 @@
+fileFormatVersion: 2
+guid: f171e8e5d1e9a4c128bfe07fd4b10c5b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3525026535029530323
+    second: draugr_0
+  - first:
+      213: -4644871353148215185
+    second: draugr_1
+  - first:
+      213: -7121255237243512201
+    second: draugr_2
+  - first:
+      213: -4105804337196209050
+    second: draugr_3
+  - first:
+      213: 6171193286615666031
+    second: draugr_4
+  - first:
+      213: -1180209948137575573
+    second: draugr_5
+  - first:
+      213: 4178514306985596735
+    second: draugr_6
+  - first:
+      213: -253609278765709698
+    second: draugr_7
+  - first:
+      213: -647415450905065679
+    second: draugr_8
+  - first:
+      213: 7350516115248334949
+    second: draugr_9
+  - first:
+      213: -8350562000634981541
+    second: draugr_10
+  - first:
+      213: 3381474079968109909
+    second: draugr_11
+  - first:
+      213: 3220715447330816301
+    second: draugr_12
+  - first:
+      213: 9038002571977701185
+    second: draugr_13
+  - first:
+      213: 1635132667316092664
+    second: draugr_14
+  - first:
+      213: 6602378741537856951
+    second: draugr_15
+  - first:
+      213: -5800997343284977736
+    second: draugr_16
+  - first:
+      213: -3217117888517298906
+    second: draugr_17
+  - first:
+      213: 6305726817249436731
+    second: draugr_18
+  - first:
+      213: -5752306104165804366
+    second: draugr_19
+  - first:
+      213: 3113447705466644171
+    second: draugr_20
+  - first:
+      213: 6593402958452677852
+    second: draugr_21
+  - first:
+      213: 6063926449671241605
+    second: draugr_22
+  - first:
+      213: -6340407057427200471
+    second: draugr_23
+  - first:
+      213: 3306838215156731868
+    second: draugr_24
+  - first:
+      213: -7774263329143363210
+    second: draugr_25
+  - first:
+      213: 441759249198404866
+    second: draugr_26
+  - first:
+      213: 1478347153387381262
+    second: draugr_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: draugr_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 425
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53d6458a18dc1c80800000000000000
+      internalID: -8350562000634981541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_11
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 425
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555a0b982c86dee20800000000000000
+      internalID: 3381474079968109909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_12
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 425
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2144c0a2a742bc20800000000000000
+      internalID: 3220715447330816301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_13
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 425
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1473ccd247f6d6d70800000000000000
+      internalID: 9038002571977701185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_14
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 425
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe33046f7821b610800000000000000
+      internalID: 1635132667316092664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 284
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd54f90c7c50ab50800000000000000
+      internalID: 6602378741537856951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_16
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 284
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf938ab6a7be7fa0800000000000000
+      internalID: -5800997343284977736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_17
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 284
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6252f5e43508a53d0800000000000000
+      internalID: -3217117888517298906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_18
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 284
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34aec09121728750800000000000000
+      internalID: 6305726817249436731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_19
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 284
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6d2e54314bb20b0800000000000000
+      internalID: -5752306104165804366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 143
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6281f3130353b20800000000000000
+      internalID: 3113447705466644171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_21
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 143
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcd49fae09708b50800000000000000
+      internalID: 6593402958452677852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_22
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 143
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58fffb85af4672450800000000000000
+      internalID: 6063926449671241605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_23
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 143
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9260caacf595208a0800000000000000
+      internalID: -6340407057427200471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_24
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 143
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf8a1816df34ed20800000000000000
+      internalID: 3306838215156731868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679601421b44c1490800000000000000
+      internalID: -7774263329143363210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_26
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 2
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205d6b452b1712600800000000000000
+      internalID: 441759249198404866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_27
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 2
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e026d5447e4248410800000000000000
+      internalID: 1478347153387381262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 707
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeef623fdacfb490cb62d0049369d1c4
+      internalID: 31585246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_01
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 707
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78f4e38156eb3403c90b927babba29fb
+      internalID: -230243896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_02
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 707
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd53dac71a5414b50b6ffb2267c00b4a
+      internalID: 319867806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_03
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 707
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfdcf8971c8114e10894ea856b069807
+      internalID: 934573208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_04
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 707
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d767e3a1630cd40d39c26a8b93c2c6c8
+      internalID: -2029169847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 566
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baf655cc89e5a4ffa81561f41a7586b6
+      internalID: 2090262380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_06
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 566
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48637725b9e8f4e09a6ee7ad063058a1
+      internalID: -781039710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_07
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 566
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a9158d27ee7e4fcc9e415a882d45ce8
+      internalID: 941043325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_08
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 566
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aef529805f8da4d959dd386f49ddff30
+      internalID: 1341257906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: draugr_09
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 566
+        width: 164
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031914894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48347a4160a0e421285ea3cd57038d31
+      internalID: 1192103581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 90bf8b611022c45c6916782b992fb9f8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      draugr_00: 31585246
+      draugr_01: -230243896
+      draugr_02: 319867806
+      draugr_03: 934573208
+      draugr_04: -2029169847
+      draugr_05: 2090262380
+      draugr_06: -781039710
+      draugr_07: 941043325
+      draugr_08: 1341257906
+      draugr_09: 1192103581
+      draugr_10: -8350562000634981541
+      draugr_11: 3381474079968109909
+      draugr_12: 3220715447330816301
+      draugr_13: 9038002571977701185
+      draugr_14: 1635132667316092664
+      draugr_15: 6602378741537856951
+      draugr_16: -5800997343284977736
+      draugr_17: -3217117888517298906
+      draugr_18: 6305726817249436731
+      draugr_19: -5752306104165804366
+      draugr_20: 3113447705466644171
+      draugr_21: 6593402958452677852
+      draugr_22: 6063926449671241605
+      draugr_23: -6340407057427200471
+      draugr_24: 3306838215156731868
+      draugr_25: -7774263329143363210
+      draugr_26: 441759249198404866
+      draugr_27: 1478347153387381262
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

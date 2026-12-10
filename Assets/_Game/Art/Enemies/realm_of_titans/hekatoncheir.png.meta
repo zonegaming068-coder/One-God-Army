@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: 974b00024e36941fbbc72320ab35de9b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6572335155784007127
+    second: hekatoncheir_0
+  - first:
+      213: -5952658232518219866
+    second: hekatoncheir_1
+  - first:
+      213: 6442280815683822547
+    second: hekatoncheir_2
+  - first:
+      213: -8079774765376039117
+    second: hekatoncheir_3
+  - first:
+      213: 6189765366866703271
+    second: hekatoncheir_4
+  - first:
+      213: 5909535608350939194
+    second: hekatoncheir_5
+  - first:
+      213: -5131271467479390081
+    second: hekatoncheir_6
+  - first:
+      213: -5724194809964701138
+    second: hekatoncheir_7
+  - first:
+      213: -505174685870320481
+    second: hekatoncheir_8
+  - first:
+      213: 5791819679429846322
+    second: hekatoncheir_9
+  - first:
+      213: -2061666389294839580
+    second: hekatoncheir_10
+  - first:
+      213: 1513613238558662817
+    second: hekatoncheir_11
+  - first:
+      213: 1555169161272922457
+    second: hekatoncheir_12
+  - first:
+      213: 6581104589871404086
+    second: hekatoncheir_13
+  - first:
+      213: 6144140566117428467
+    second: hekatoncheir_14
+  - first:
+      213: 62951709565339480
+    second: hekatoncheir_15
+  - first:
+      213: -6838071313080666208
+    second: hekatoncheir_16
+  - first:
+      213: 8012712239801418395
+    second: hekatoncheir_17
+  - first:
+      213: -8684940093417765412
+    second: hekatoncheir_18
+  - first:
+      213: 905456126096032086
+    second: hekatoncheir_19
+  - first:
+      213: -970963078938523345
+    second: hekatoncheir_20
+  - first:
+      213: 5092034804601549999
+    second: hekatoncheir_21
+  - first:
+      213: 7842945059543581088
+    second: hekatoncheir_22
+  - first:
+      213: -1805808432392811280
+    second: hekatoncheir_23
+  - first:
+      213: 4371677106012628845
+    second: hekatoncheir_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hekatoncheir_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e808b4975d7363e0800000000000000
+      internalID: -2061666389294839580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_11
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 272
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a02e93983f610510800000000000000
+      internalID: 1513613238558662817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_12
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 272
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951905fcc12159510800000000000000
+      internalID: 1555169161272922457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_13
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 272
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6345afc91c7c45b50800000000000000
+      internalID: 6581104589871404086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_14
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 272
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc2f75ba4f544550800000000000000
+      internalID: 6144140566117428467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85745ae0f36afd000800000000000000
+      internalID: 62951709565339480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_16
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 136
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7b903de5a4a11a0800000000000000
+      internalID: -6838071313080666208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_17
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 136
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92c9c4345fd23f60800000000000000
+      internalID: 8012712239801418395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_18
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 136
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd54944fff4e87780800000000000000
+      internalID: -8684940093417765412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_19
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 136
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651c7a3ac83d09c00800000000000000
+      internalID: 905456126096032086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2989dd59327682f0800000000000000
+      internalID: -970963078938523345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_21
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 0
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa473301daa8aa640800000000000000
+      internalID: 5092034804601549999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_22
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 0
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1000b5afcb7dc60800000000000000
+      internalID: 7842945059543581088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_23
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 0
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc42de5cca70f6e0800000000000000
+      internalID: -1805808432392811280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_24
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 0
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6727907a215bac30800000000000000
+      internalID: 4371677106012628845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5551b8cff3c0b40e0812900d339f2a3d
+      internalID: -403887699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_01
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 544
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 364e52e300cf04e7f81692fd09f08216
+      internalID: 1896940628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_02
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 544
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0d68c3cdbbed46079122df755be1364
+      internalID: 190824296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_03
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 544
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67024c6685e3f482cb0ec73bc5865f9c
+      internalID: 904082166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_04
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 544
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be04d1c79f41a40a1a6089b4b30094ba
+      internalID: 1396764552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d7837a274cd44bbf970cffa2d9fbb5e
+      internalID: 1310618560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_06
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 408
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c62ae11e1a1840bc83bd70b0105903e
+      internalID: 464117658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_07
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 408
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e42e1cb166ab74472b683b0918e33f8d
+      internalID: -836315653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_08
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 408
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 704333779c3e74ed39b90c000bba0e0c
+      internalID: -1149541099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hekatoncheir_09
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 408
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 217f006b99672450681fd5473acc0605
+      internalID: -2137483330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 07c56eb66474c4824baab34c0cb77f46
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hekatoncheir_00: -403887699
+      hekatoncheir_01: 1896940628
+      hekatoncheir_02: 190824296
+      hekatoncheir_03: 904082166
+      hekatoncheir_04: 1396764552
+      hekatoncheir_05: 1310618560
+      hekatoncheir_06: 464117658
+      hekatoncheir_07: -836315653
+      hekatoncheir_08: -1149541099
+      hekatoncheir_09: -2137483330
+      hekatoncheir_10: -2061666389294839580
+      hekatoncheir_11: 1513613238558662817
+      hekatoncheir_12: 1555169161272922457
+      hekatoncheir_13: 6581104589871404086
+      hekatoncheir_14: 6144140566117428467
+      hekatoncheir_15: 62951709565339480
+      hekatoncheir_16: -6838071313080666208
+      hekatoncheir_17: 8012712239801418395
+      hekatoncheir_18: -8684940093417765412
+      hekatoncheir_19: 905456126096032086
+      hekatoncheir_20: -970963078938523345
+      hekatoncheir_21: 5092034804601549999
+      hekatoncheir_22: 7842945059543581088
+      hekatoncheir_23: -1805808432392811280
+      hekatoncheir_24: 4371677106012628845
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

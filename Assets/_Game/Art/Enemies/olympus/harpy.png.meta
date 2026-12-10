@@ -1,0 +1,886 @@
+fileFormatVersion: 2
+guid: 2808fc13867474586a3a76a7a280655d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9169546244495886031
+    second: harpy_0
+  - first:
+      213: -8520308429130739930
+    second: harpy_1
+  - first:
+      213: -6126333663203758174
+    second: harpy_2
+  - first:
+      213: 1024644056282431190
+    second: harpy_3
+  - first:
+      213: -5829223055316905866
+    second: harpy_4
+  - first:
+      213: -2420051633221195918
+    second: harpy_5
+  - first:
+      213: -7136349836626552966
+    second: harpy_6
+  - first:
+      213: 1290804340048418209
+    second: harpy_7
+  - first:
+      213: 572905403047833331
+    second: harpy_8
+  - first:
+      213: -640881421666535782
+    second: harpy_9
+  - first:
+      213: -5876444232247144808
+    second: harpy_10
+  - first:
+      213: -5831197388305094867
+    second: harpy_11
+  - first:
+      213: -3328995464083532012
+    second: harpy_12
+  - first:
+      213: -6471406758698615954
+    second: harpy_13
+  - first:
+      213: -978844721619231519
+    second: harpy_14
+  - first:
+      213: 7725916009435197746
+    second: harpy_15
+  - first:
+      213: 5399433331703223709
+    second: harpy_16
+  - first:
+      213: 1704130861141489257
+    second: harpy_17
+  - first:
+      213: 4397513142062175561
+    second: harpy_18
+  - first:
+      213: -1503724867398048455
+    second: harpy_19
+  - first:
+      213: 2848647495170794237
+    second: harpy_20
+  - first:
+      213: -5756516344524443949
+    second: harpy_21
+  - first:
+      213: -5420216665740282738
+    second: harpy_22
+  - first:
+      213: -2542960733562676627
+    second: harpy_23
+  - first:
+      213: 178826380958410211
+    second: harpy_24
+  - first:
+      213: -8433635529707980714
+    second: harpy_25
+  - first:
+      213: -5998397781653630050
+    second: harpy_26
+  - first:
+      213: -8063049467928014237
+    second: harpy_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: harpy_10
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 360
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e04820b1da27ea0800000000000000
+      internalID: -5876444232247144808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_11
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 360
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27a3eecedc631fa0800000000000000
+      internalID: -5831197388305094867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4171a6063480dc1d0800000000000000
+      internalID: -3328995464083532012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_13
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 240
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bf4b607d1f036a0800000000000000
+      internalID: -6471406758698615954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_14
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 240
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec9e9d69e17a62f0800000000000000
+      internalID: -978844721619231519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_15
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 240
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23173ea4da7f73b60800000000000000
+      internalID: 7725916009435197746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_16
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 240
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95139cf104aeea40800000000000000
+      internalID: 5399433331703223709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_17
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 240
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9667e154df946a710800000000000000
+      internalID: 1704130861141489257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9455ab757ea170d30800000000000000
+      internalID: 4397513142062175561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_19
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 120
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93561de3332b12be0800000000000000
+      internalID: -1503724867398048455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_20
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 120
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df226f7ddcd688720800000000000000
+      internalID: 2848647495170794237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_21
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 120
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dee3ec42eebc10b0800000000000000
+      internalID: -5756516344524443949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_22
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 120
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84f5e8f8a587c4b0800000000000000
+      internalID: -5420216665740282738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_23
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 120
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ada3e9fa695bcd0800000000000000
+      internalID: -2542960733562676627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5ae7165a15b7200800000000000000
+      internalID: 178826380958410211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_25
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 0
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65874a64b25b5fa80800000000000000
+      internalID: -8433635529707980714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_26
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 0
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e935b0b9ff861cca0800000000000000
+      internalID: -5998397781653630050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_27
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 0
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3629fb19a3b4a1090800000000000000
+      internalID: -8063049467928014237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90ec29d98141748fba15cc6a346f6a77
+      internalID: 1753413113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_01
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 480
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aae49f3801a6d43eb81fae7a1c4012f6
+      internalID: -280413492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_02
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 480
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55153800bddf5488f89703548e03b4c7
+      internalID: 1655415233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_03
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 480
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c60cdc2fe9f104f3ba488165636010bf
+      internalID: 31164459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_04
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 480
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 453b89c0b61654853a216b1ad94860ba
+      internalID: -366827043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_05
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 480
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ad97e05bafa7440bab7fd1876e49969
+      internalID: 432482373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 771d4565078d6433baab3472d3b8ff6e
+      internalID: 1253597881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_07
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 360
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0f0d00e5d4c24aa8b2a2621e27bb9cf
+      internalID: -249011833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_08
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 360
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13f04832e355f404c9578c65a14999b3
+      internalID: 1514621221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: harpy_09
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 360
+        width: 129
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e632f57861814da9bc98a7911bd2a91
+      internalID: 1170053809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ced29f6cc98784adc88e88eafcfb9531
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      harpy_00: 1753413113
+      harpy_01: -280413492
+      harpy_02: 1655415233
+      harpy_03: 31164459
+      harpy_04: -366827043
+      harpy_05: 432482373
+      harpy_06: 1253597881
+      harpy_07: -249011833
+      harpy_08: 1514621221
+      harpy_09: 1170053809
+      harpy_10: -5876444232247144808
+      harpy_11: -5831197388305094867
+      harpy_12: -3328995464083532012
+      harpy_13: -6471406758698615954
+      harpy_14: -978844721619231519
+      harpy_15: 7725916009435197746
+      harpy_16: 5399433331703223709
+      harpy_17: 1704130861141489257
+      harpy_18: 4397513142062175561
+      harpy_19: -1503724867398048455
+      harpy_20: 2848647495170794237
+      harpy_21: -5756516344524443949
+      harpy_22: -5420216665740282738
+      harpy_23: -2542960733562676627
+      harpy_24: 178826380958410211
+      harpy_25: -8433635529707980714
+      harpy_26: -5998397781653630050
+      harpy_27: -8063049467928014237
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 8e3c468ccff9c47a2a7accf0c57b52c4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6256952904956498251
+    second: styx_archer_0
+  - first:
+      213: -8839421696617259383
+    second: styx_archer_1
+  - first:
+      213: 3654648036700689698
+    second: styx_archer_2
+  - first:
+      213: -8520596004797587195
+    second: styx_archer_3
+  - first:
+      213: 5373079146946676695
+    second: styx_archer_4
+  - first:
+      213: -8175106689819457777
+    second: styx_archer_5
+  - first:
+      213: -471856961271249787
+    second: styx_archer_6
+  - first:
+      213: 5068056498910382143
+    second: styx_archer_7
+  - first:
+      213: -1747030237899858649
+    second: styx_archer_8
+  - first:
+      213: -3907762571308885581
+    second: styx_archer_9
+  - first:
+      213: -2340448525997652923
+    second: styx_archer_10
+  - first:
+      213: 2994388991605133005
+    second: styx_archer_11
+  - first:
+      213: 2500026601067162827
+    second: styx_archer_12
+  - first:
+      213: -5978193130290832492
+    second: styx_archer_13
+  - first:
+      213: 763706130660484691
+    second: styx_archer_14
+  - first:
+      213: 277735691739399869
+    second: styx_archer_15
+  - first:
+      213: -2571211020920721016
+    second: styx_archer_16
+  - first:
+      213: -6564264178337731499
+    second: styx_archer_17
+  - first:
+      213: 729790546074132865
+    second: styx_archer_18
+  - first:
+      213: -2999185676116593727
+    second: styx_archer_19
+  - first:
+      213: -3769849444290203379
+    second: styx_archer_20
+  - first:
+      213: -5617403537820547552
+    second: styx_archer_21
+  - first:
+      213: 4047314990944610480
+    second: styx_archer_22
+  - first:
+      213: -280511672440100353
+    second: styx_archer_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: styx_archer_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 269
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544c2d0477e058fd0800000000000000
+      internalID: -2340448525997652923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_11
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 269
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcec6f34ce43e8920800000000000000
+      internalID: 2994388991605133005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_12
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 269
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcca2ada2f0e1b220800000000000000
+      internalID: 2500026601067162827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_13
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 269
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b95569501390da0800000000000000
+      internalID: -5978193130290832492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_14
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 269
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3566ec6fdaa399a00800000000000000
+      internalID: 763706130660484691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6039fd327bad300800000000000000
+      internalID: 277735691739399869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_16
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 136
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88173770339315cd0800000000000000
+      internalID: -2571211020920721016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_17
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 136
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cab5e328c07e4a0800000000000000
+      internalID: -6564264178337731499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_18
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 136
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181ef2392acb02a00800000000000000
+      internalID: 729790546074132865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_19
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 136
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c371a79480c066d0800000000000000
+      internalID: -2999185676116593727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01f06867edceabc0800000000000000
+      internalID: -3769849444290203379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_21
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 3
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0260f20ae39fa02b0800000000000000
+      internalID: -5617403537820547552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_22
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 3
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8ed596a83fa2830800000000000000
+      internalID: 4047314990944610480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_23
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 3
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff96bd0ce1c6b1cf0800000000000000
+      internalID: -280511672440100353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 535
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a48bbcb56df7f4a2ea7c6b3f85d3b210
+      internalID: 1775407098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_01
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 535
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bb04e1157a4d4c4ba82258515ce482a
+      internalID: -1354982161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_02
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 535
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c24df51f339894c94988be8fafa6eb6f
+      internalID: 585655185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_03
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 535
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0425247f82e3145dc909324232d891ff
+      internalID: 2073517543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_04
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 535
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a613b383bd024f1f9646269ca6aff8f
+      internalID: 2143660829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 402
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3d5bc66bade44f1ea7a2a79923fd35f
+      internalID: 1885888695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_06
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 402
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c03a1b86479844dfaa298c9baa55af8e
+      internalID: -715920048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_07
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 402
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e705df60207244ba4bf83ff42e075c07
+      internalID: 331864258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_08
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 402
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fb30144580274ac68d7372f52fa9229
+      internalID: 1456657856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: styx_archer_09
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 402
+        width: 140
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2479850ce4b1d4a80bb780a5e787f52e
+      internalID: 391565658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2c9574e11cdac457aac00ce237654ae7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      styx_archer_00: 1775407098
+      styx_archer_01: -1354982161
+      styx_archer_02: 585655185
+      styx_archer_03: 2073517543
+      styx_archer_04: 2143660829
+      styx_archer_05: 1885888695
+      styx_archer_06: -715920048
+      styx_archer_07: 331864258
+      styx_archer_08: 1456657856
+      styx_archer_09: 391565658
+      styx_archer_10: -2340448525997652923
+      styx_archer_11: 2994388991605133005
+      styx_archer_12: 2500026601067162827
+      styx_archer_13: -5978193130290832492
+      styx_archer_14: 763706130660484691
+      styx_archer_15: 277735691739399869
+      styx_archer_16: -2571211020920721016
+      styx_archer_17: -6564264178337731499
+      styx_archer_18: 729790546074132865
+      styx_archer_19: -2999185676116593727
+      styx_archer_20: -3769849444290203379
+      styx_archer_21: -5617403537820547552
+      styx_archer_22: 4047314990944610480
+      styx_archer_23: -280511672440100353
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

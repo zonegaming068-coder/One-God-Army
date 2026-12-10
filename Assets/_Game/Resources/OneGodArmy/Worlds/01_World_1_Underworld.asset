@@ -50,7 +50,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/restless_shade
   - id: bone_bat
     displayName: Bone Bat
     archetype: 3
@@ -76,7 +76,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/bone_bat
   - id: styx_archer
     displayName: Styx Archer
     archetype: 2
@@ -102,7 +102,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/styx_archer
   - id: ghoul_brute
     displayName: Ghoul Brute
     archetype: 1
@@ -128,7 +128,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/ghoul_brute
   - id: fury
     displayName: Fury
     archetype: 4
@@ -154,7 +154,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/fury
   boss:
     displayName: Cerberus
     health: 8000
@@ -177,7 +177,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/cerberus
   completionGold: 1800
   completionCrystals: 140
   completionShards: 16

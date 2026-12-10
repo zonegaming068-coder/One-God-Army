@@ -249,6 +249,9 @@ namespace OneGodArmy
             var options = b.boss.mechanics.Where(m => m != BossMechanic.Enrage).ToList();
             if (options.Count == 0) return;
             var mech = options[Random.Range(0, options.Count)];
+            // Sprite bosses play their Special clip for every mechanic; the ground slam's impact frame is
+            // stretched onto the slam's existing 0.8 s damage timing (damage rules are unchanged).
+            bool special = b.view.PlaySpecial(mech == BossMechanic.GroundSlam ? 0.8f : 0f);
             switch (mech)
             {
                 case BossMechanic.GroundSlam:
@@ -260,7 +263,7 @@ namespace OneGodArmy
                     Schedule(0.8f, () =>
                     {
                         if (!b.Alive) return;
-                        b.view.PlayAttack(false, 0.6f);
+                        if (!special) b.view.PlayAttack(false, 0.6f);
                         Fx.Shake(0.35f, 0.4f);
                         Fx.Smoke(c, new Color(0.8f, 0.7f, 0.6f, 0.7f), 8, 1.2f);
                         Fx.Ring(c, new Color(1f, 0.8f, 0.5f), r * 2.2f, 0.4f);

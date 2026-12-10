@@ -24,6 +24,19 @@ namespace OneGodArmy
 
         public RuntimeAnimatorController controller;
         public Clip idle, attack, hit, death;
+        [Tooltip("Optional locomotion loop (enemies). Empty = the character idles while moving.")]
+        public Clip walk;
+        [Tooltip("Optional one-shot for boss mechanics.")]
+        public Clip special;
+        public int specialImpactFrame = 6;
+
+        [Header("Kind")]
+        [Tooltip("Zeus-style idle extras: breathing stretch, lightning glows, bolt hand-swap sparks.")]
+        public bool godIdleEffects = true;
+        [Tooltip("VisualSpec.size at which the art shows at worldScale (gods 1.6; enemies 1 = their relative size applies once).")]
+        public float referenceSize = 1.6f;
+        [Tooltip("Ground shadow width in world units at scale 1.")]
+        public float shadowWidth = 1.25f;
 
         [Header("Placement (cell space: 0..1, y from the bottom)")]
         public Vector2 pivot = new Vector2(0.5f, 0.05f);
@@ -60,6 +73,8 @@ namespace OneGodArmy
         public Vector4 portraitBolt = new Vector4(0.79f, 0.30f, 0.97f, 0.98f);
         public Vector2 portraitEyes = new Vector2(0.455f, 0.905f);
 
+        public bool HasWalk => walk != null && walk.frames != null && walk.frames.Length > 0;
+        public bool HasSpecial => special != null && special.frames != null && special.frames.Length > 0;
         public float ImpactTime => attack != null ? attack.TimeOfFrame(impactFrame) : 0f;
 
         /// <summary>Cell-space point (0..1) to local units relative to the ground pivot, at scale 1.</summary>

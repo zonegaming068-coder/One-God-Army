@@ -1,0 +1,886 @@
+fileFormatVersion: 2
+guid: bdca7b56de6514101bcf67626169cb85
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4079980043638078134
+    second: javelin_thrower_0
+  - first:
+      213: 4965849825909767176
+    second: javelin_thrower_1
+  - first:
+      213: -8985371800821931069
+    second: javelin_thrower_2
+  - first:
+      213: 1401284262125238097
+    second: javelin_thrower_3
+  - first:
+      213: -5811925931738738056
+    second: javelin_thrower_4
+  - first:
+      213: 8356562562030716039
+    second: javelin_thrower_5
+  - first:
+      213: 4103676345910584928
+    second: javelin_thrower_6
+  - first:
+      213: -14322576857902273
+    second: javelin_thrower_7
+  - first:
+      213: -6125764063037495492
+    second: javelin_thrower_8
+  - first:
+      213: -1169414161195734290
+    second: javelin_thrower_9
+  - first:
+      213: -1959654823300962746
+    second: javelin_thrower_10
+  - first:
+      213: 2526006193404257748
+    second: javelin_thrower_11
+  - first:
+      213: -5712665085277922613
+    second: javelin_thrower_12
+  - first:
+      213: 8154407669550214894
+    second: javelin_thrower_13
+  - first:
+      213: -5340377060231826674
+    second: javelin_thrower_14
+  - first:
+      213: 5677888216531091634
+    second: javelin_thrower_15
+  - first:
+      213: 41848654993759341
+    second: javelin_thrower_16
+  - first:
+      213: 5324747862857063540
+    second: javelin_thrower_17
+  - first:
+      213: -768403863940786829
+    second: javelin_thrower_18
+  - first:
+      213: 1551704631592069037
+    second: javelin_thrower_19
+  - first:
+      213: -4276679801270272999
+    second: javelin_thrower_20
+  - first:
+      213: 6567962086622397984
+    second: javelin_thrower_21
+  - first:
+      213: 4191297564798762507
+    second: javelin_thrower_22
+  - first:
+      213: -906006826972360054
+    second: javelin_thrower_23
+  - first:
+      213: 2525575517423318300
+    second: javelin_thrower_24
+  - first:
+      213: -2588933152182373929
+    second: javelin_thrower_25
+  - first:
+      213: -7508001513310045592
+    second: javelin_thrower_26
+  - first:
+      213: -3081340080784058727
+    second: javelin_thrower_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: javelin_thrower_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 461
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646e3c62258edc4e0800000000000000
+      internalID: -1959654823300962746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_11
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 461
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d52c42ef3d2e0320800000000000000
+      internalID: 2526006193404257748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_12
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 461
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca9b373f5988b0b0800000000000000
+      internalID: -5712665085277922613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_13
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 461
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeee24152964a2170800000000000000
+      internalID: 8154407669550214894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_14
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 461
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03bc36bb5b23e5b0800000000000000
+      internalID: -5340377060231826674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 308
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b046bc0049ebce40800000000000000
+      internalID: 5677888216531091634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_16
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 308
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c1b37412da49000800000000000000
+      internalID: 41848654993759341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_17
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 308
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c9d1438fd45e940800000000000000
+      internalID: 5324747862857063540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_18
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 308
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37595c5c1c41655f0800000000000000
+      internalID: -768403863940786829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_19
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 308
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7af522423c88510800000000000000
+      internalID: 1551704631592069037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 155
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c723b216e26a4c0800000000000000
+      internalID: -4276679801270272999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_21
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 155
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0268c5f18b6162b50800000000000000
+      internalID: 6567962086622397984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_22
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 155
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e3ac1cdea7a2a30800000000000000
+      internalID: 4191297564798762507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_23
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 155
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a82db3257973d63f0800000000000000
+      internalID: -906006826972360054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_24
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 155
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15b0715d85ac0320800000000000000
+      internalID: 2525575517423318300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1ffecc303421cd0800000000000000
+      internalID: -2588933152182373929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_26
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 2
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a3f0a17683ec790800000000000000
+      internalID: -7508001513310045592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_27
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99651bca581ec35d0800000000000000
+      internalID: -3081340080784058727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 767
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82df48d32c8a74815aacc03fb29b222c
+      internalID: -785912560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_01
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 767
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93412f9f703194f19ae282fa236d873a
+      internalID: 1846604421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_02
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 767
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6936c858393664ccf88d2288b797066d
+      internalID: 1910648853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_03
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 767
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39bea21663d4e42c3a361fa675c95bb0
+      internalID: -1344195007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_04
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 767
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 877e1f5dae62e427bb843d871c0e6abc
+      internalID: 346473340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 614
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1876c1e77285042f29761fba8e2de76d
+      internalID: -211371752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_06
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 614
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ba50decedcc64a28aee8512108266f9
+      internalID: 2045457277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_07
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 614
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b656eb11c7c64c01bd0670304ec4d7a
+      internalID: 1723437092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_08
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 614
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7a2284516b514a6e8af2800c7d262ae
+      internalID: -1249679187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: javelin_thrower_09
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 614
+        width: 174
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c01c7005e30b4c438d411c6205cfec3
+      internalID: 1866071648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a452ce316d05a445ea636ed6693efab4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      javelin_thrower_00: -785912560
+      javelin_thrower_01: 1846604421
+      javelin_thrower_02: 1910648853
+      javelin_thrower_03: -1344195007
+      javelin_thrower_04: 346473340
+      javelin_thrower_05: -211371752
+      javelin_thrower_06: 2045457277
+      javelin_thrower_07: 1723437092
+      javelin_thrower_08: -1249679187
+      javelin_thrower_09: 1866071648
+      javelin_thrower_10: -1959654823300962746
+      javelin_thrower_11: 2526006193404257748
+      javelin_thrower_12: -5712665085277922613
+      javelin_thrower_13: 8154407669550214894
+      javelin_thrower_14: -5340377060231826674
+      javelin_thrower_15: 5677888216531091634
+      javelin_thrower_16: 41848654993759341
+      javelin_thrower_17: 5324747862857063540
+      javelin_thrower_18: -768403863940786829
+      javelin_thrower_19: 1551704631592069037
+      javelin_thrower_20: -4276679801270272999
+      javelin_thrower_21: 6567962086622397984
+      javelin_thrower_22: 4191297564798762507
+      javelin_thrower_23: -906006826972360054
+      javelin_thrower_24: 2525575517423318300
+      javelin_thrower_25: -2588933152182373929
+      javelin_thrower_26: -7508001513310045592
+      javelin_thrower_27: -3081340080784058727
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

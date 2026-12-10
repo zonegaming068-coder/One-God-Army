@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: aeb7f103a1c614fa2b47b316f6472fd8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2816796699767817281
+    second: star_archer_0
+  - first:
+      213: 4974093088781419504
+    second: star_archer_1
+  - first:
+      213: -4331404641339962210
+    second: star_archer_2
+  - first:
+      213: 6059714297271901426
+    second: star_archer_3
+  - first:
+      213: -3151313502957927977
+    second: star_archer_4
+  - first:
+      213: -7325418551113479134
+    second: star_archer_5
+  - first:
+      213: -1186449898206359798
+    second: star_archer_6
+  - first:
+      213: 6586861565051380695
+    second: star_archer_7
+  - first:
+      213: -2762861643416600271
+    second: star_archer_8
+  - first:
+      213: -7563107501518862638
+    second: star_archer_9
+  - first:
+      213: -3207277695845572967
+    second: star_archer_10
+  - first:
+      213: -6801349262595542962
+    second: star_archer_11
+  - first:
+      213: -5386343417767470935
+    second: star_archer_12
+  - first:
+      213: 5318400779563507196
+    second: star_archer_13
+  - first:
+      213: -6140982245432963556
+    second: star_archer_14
+  - first:
+      213: 8962836810123860577
+    second: star_archer_15
+  - first:
+      213: 1914823496927263518
+    second: star_archer_16
+  - first:
+      213: -8303629203439408866
+    second: star_archer_17
+  - first:
+      213: 1178722130541117123
+    second: star_archer_18
+  - first:
+      213: 6551498159323013986
+    second: star_archer_19
+  - first:
+      213: 2563970408905110076
+    second: star_archer_20
+  - first:
+      213: 3256535035432424140
+    second: star_archer_21
+  - first:
+      213: -853578216319603959
+    second: star_archer_22
+  - first:
+      213: 6291993604883084454
+    second: star_archer_23
+  - first:
+      213: -1076452440882491490
+    second: star_archer_24
+  - first:
+      213: -1759311400659717112
+    second: star_archer_25
+  - first:
+      213: 8622880359851693286
+    second: star_archer_26
+  - first:
+      213: -3682389441444612579
+    second: star_archer_27
+  - first:
+      213: 758139290234677820
+    second: star_archer_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: star_archer_10
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e5713bde57d73d0800000000000000
+      internalID: -3207277695845572967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_11
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40b0a971e0cc91a0800000000000000
+      internalID: -6801349262595542962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8d4b9133ddf35b0800000000000000
+      internalID: -5386343417767470935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_13
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd1b07b451cec940800000000000000
+      internalID: 5318400779563507196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_14
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1eccf02f29d6caa0800000000000000
+      internalID: -6140982245432963556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_15
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a5a377794626c70800000000000000
+      internalID: 8962836810123860577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_16
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1bbbe543d1d29a10800000000000000
+      internalID: 1914823496927263518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_17
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e192f66eb3593cc80800000000000000
+      internalID: -8303629203439408866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce7bc75889ab5010800000000000000
+      internalID: 1178722130541117123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_19
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263e2155dd89bea50800000000000000
+      internalID: 6551498159323013986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_20
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32f66d908d059320800000000000000
+      internalID: 2563970408905110076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_21
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc250916c59813d20800000000000000
+      internalID: 3256535035432424140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_22
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b224c722b7724f0800000000000000
+      internalID: -853578216319603959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_23
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4f514e8d6a15750800000000000000
+      internalID: 6291993604883084454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9fc893553caf01f0800000000000000
+      internalID: -1076452440882491490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_25
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 2
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804f1623a9ba597e0800000000000000
+      internalID: -1759311400659717112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_26
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e417a55000aaa770800000000000000
+      internalID: 8622880359851693286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_27
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 2
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d167b0a205685ecc0800000000000000
+      internalID: -3682389441444612579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_28
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 2
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a64bceaa3758a00800000000000000
+      internalID: 758139290234677820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d0648de340e543748735bc821104933
+      internalID: 487116481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_01
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ac0940b2c95c479ca2bb4cb2a07b7a5
+      internalID: -198998926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_02
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa9d3d99857804f34882b6528623a956
+      internalID: 2049439702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_03
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fe991efa2f884351a373f15943c9402
+      internalID: -1574437423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_04
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd34750069e7c47df9d76a83e483e3d5
+      internalID: -598773049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_05
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 768871df88db4436ca0fa6f7192dd543
+      internalID: -77837202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed24a75a67af544ab8efb4f739231c5e
+      internalID: -10153044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_07
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4434a8d06687240f898428f5fa01d9bf
+      internalID: -1928884379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_08
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7d67c34e3a864b52af5856f48ec0830
+      internalID: 566577558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_archer_09
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd2f2ca67996c444794363d0bfad387f
+      internalID: 1229294006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 641c224d22e7d488ba1c43b9825ecf11
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      star_archer_00: 487116481
+      star_archer_01: -198998926
+      star_archer_02: 2049439702
+      star_archer_03: -1574437423
+      star_archer_04: -598773049
+      star_archer_05: -77837202
+      star_archer_06: -10153044
+      star_archer_07: -1928884379
+      star_archer_08: 566577558
+      star_archer_09: 1229294006
+      star_archer_10: -3207277695845572967
+      star_archer_11: -6801349262595542962
+      star_archer_12: -5386343417767470935
+      star_archer_13: 5318400779563507196
+      star_archer_14: -6140982245432963556
+      star_archer_15: 8962836810123860577
+      star_archer_16: 1914823496927263518
+      star_archer_17: -8303629203439408866
+      star_archer_18: 1178722130541117123
+      star_archer_19: 6551498159323013986
+      star_archer_20: 2563970408905110076
+      star_archer_21: 3256535035432424140
+      star_archer_22: -853578216319603959
+      star_archer_23: 6291993604883084454
+      star_archer_24: -1076452440882491490
+      star_archer_25: -1759311400659717112
+      star_archer_26: 8622880359851693286
+      star_archer_27: -3682389441444612579
+      star_archer_28: 758139290234677820
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

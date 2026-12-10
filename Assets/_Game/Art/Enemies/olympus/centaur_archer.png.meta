@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 7cc6d39cf41d0474785940ba29c54179
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3160884106802216503
+    second: centaur_archer_0
+  - first:
+      213: 8275192836569938682
+    second: centaur_archer_1
+  - first:
+      213: 761526538433756592
+    second: centaur_archer_2
+  - first:
+      213: -5444689893424469742
+    second: centaur_archer_3
+  - first:
+      213: 4680308623049251274
+    second: centaur_archer_4
+  - first:
+      213: -8818625469403048545
+    second: centaur_archer_5
+  - first:
+      213: -1161294697212921033
+    second: centaur_archer_6
+  - first:
+      213: 3932262149960386128
+    second: centaur_archer_7
+  - first:
+      213: -2506684457619632302
+    second: centaur_archer_8
+  - first:
+      213: -1874699867425581560
+    second: centaur_archer_9
+  - first:
+      213: -7500105710688532494
+    second: centaur_archer_10
+  - first:
+      213: -9195576326969318094
+    second: centaur_archer_11
+  - first:
+      213: -7174258460097971476
+    second: centaur_archer_12
+  - first:
+      213: 2819243973174450649
+    second: centaur_archer_13
+  - first:
+      213: 6596841948824285479
+    second: centaur_archer_14
+  - first:
+      213: -4228864177704287662
+    second: centaur_archer_15
+  - first:
+      213: -7393457406586410361
+    second: centaur_archer_16
+  - first:
+      213: 2119216370014195927
+    second: centaur_archer_17
+  - first:
+      213: 1606213075533338498
+    second: centaur_archer_18
+  - first:
+      213: 125556039781861762
+    second: centaur_archer_19
+  - first:
+      213: 5818361161565004486
+    second: centaur_archer_20
+  - first:
+      213: -3803902116361546038
+    second: centaur_archer_21
+  - first:
+      213: 767579477490951051
+    second: centaur_archer_22
+  - first:
+      213: -1372328612423149965
+    second: centaur_archer_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: centaur_archer_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 287
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f70888e7954ae790800000000000000
+      internalID: -7500105710688532494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_11
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 287
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235a0060d00c26080800000000000000
+      internalID: -9195576326969318094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_12
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 287
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceaf40ff0f9ef6c90800000000000000
+      internalID: -7174258460097971476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_13
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 287
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d95934e477ff1720800000000000000
+      internalID: 2819243973174450649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_14
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 287
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72131170dc0bc8b50800000000000000
+      internalID: 6596841948824285479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252cf849f6e0055c0800000000000000
+      internalID: -4228864177704287662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_16
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 144
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78aaf6239a9256990800000000000000
+      internalID: -7393457406586410361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_17
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 144
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d093e87f08f86d10800000000000000
+      internalID: 2119216370014195927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_18
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 144
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28790c8384a6a4610800000000000000
+      internalID: 1606213075533338498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_19
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 144
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2894a9e8d801eb100800000000000000
+      internalID: 125556039781861762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2e20246a8feb050800000000000000
+      internalID: 5818361161565004486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_21
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6d9e9dd23d53bc0800000000000000
+      internalID: -3803902116361546038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_22
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b836abcc77df6aa00800000000000000
+      internalID: 767579477490951051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_23
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 1
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376d96dd56284fce0800000000000000
+      internalID: -1372328612423149965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 573
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1075bd9561974158a76d5ea8eb6cfd5
+      internalID: 412840913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_01
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 573
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32b4dfffa285a4c1e9efe41a1e472f13
+      internalID: 1917625034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_02
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 573
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b4998741dcc34a6f8738812fa74212f
+      internalID: -607430378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_03
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 573
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 350d8f10673cb4f2985158f49a53366c
+      internalID: 1104252765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_04
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 573
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6105b03fb6164612bd12a86aff83805
+      internalID: -525159253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 430
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d7b1f01286644c208fb002d482f31f1
+      internalID: 2131409487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_06
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 430
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3fd92a1e9dc84fe7bcadc0c3860b984
+      internalID: 1136187365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_07
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 430
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e497544a77904adbaf9e461cae78581
+      internalID: 1698735746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_08
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 430
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c26ccce2c6ee04a2ebb2c38e9c93990d
+      internalID: -40932065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: centaur_archer_09
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 430
+        width: 146
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.036649216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc56ef754f1604ce7b3986d791e80112
+      internalID: 1948026538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 78ba3669cf38f49c895dd5b881b4f374
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      centaur_archer_00: 412840913
+      centaur_archer_01: 1917625034
+      centaur_archer_02: -607430378
+      centaur_archer_03: 1104252765
+      centaur_archer_04: -525159253
+      centaur_archer_05: 2131409487
+      centaur_archer_06: 1136187365
+      centaur_archer_07: 1698735746
+      centaur_archer_08: -40932065
+      centaur_archer_09: 1948026538
+      centaur_archer_10: -7500105710688532494
+      centaur_archer_11: -9195576326969318094
+      centaur_archer_12: -7174258460097971476
+      centaur_archer_13: 2819243973174450649
+      centaur_archer_14: 6596841948824285479
+      centaur_archer_15: -4228864177704287662
+      centaur_archer_16: -7393457406586410361
+      centaur_archer_17: 2119216370014195927
+      centaur_archer_18: 1606213075533338498
+      centaur_archer_19: 125556039781861762
+      centaur_archer_20: 5818361161565004486
+      centaur_archer_21: -3803902116361546038
+      centaur_archer_22: 767579477490951051
+      centaur_archer_23: -1372328612423149965
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

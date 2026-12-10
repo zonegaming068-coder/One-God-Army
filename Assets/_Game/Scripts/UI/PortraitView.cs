@@ -25,7 +25,20 @@ namespace OneGodArmy
         void Build(VisualSpec v, Color glow, bool isGod, float size, bool enemy)
         {
             spec = v;
-            var set = SpriteAnimSet.Load(v.animSet);
+            if (!string.IsNullOrEmpty(v.animSet) && v.animSet.StartsWith("Enemies/"))
+            {
+                // Enemy art pack: a small static portrait, so menus never load the battle atlases.
+                var pic = Resources.Load<Sprite>("Characters/Portraits/" + v.animSet.Substring(8));
+                if (pic != null)
+                {
+                    var img = UI.Img(transform, pic, Color.white, "portrait");
+                    img.preserveAspect = true;
+                    img.raycastTarget = false;
+                    img.rectTransform.Stretch();
+                    return;
+                }
+            }
+            var set = v.animSet != null && v.animSet.StartsWith("Enemies/") ? null : SpriteAnimSet.Load(v.animSet);
             if (set != null && set.idle?.frames?.Length > 0)
             {
                 // Imported character art (e.g. Zeus): approved idle pose with breathing + lightning glow.

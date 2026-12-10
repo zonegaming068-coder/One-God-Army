@@ -415,6 +415,9 @@ namespace OneGodArmy
             w.index = index; w.name = "World_" + index + "_" + name.Replace(' ', '_'); w.displayName = name; w.description = desc; w.difficulty = diff;
             w.skyTop = C(top); w.skyBottom = C(bottom); w.groundA = C(ga); w.groundB = C(gb); w.accent = C(acc); w.fog = C(fog); w.environmentEffect = fx;
             w.enemies = enemies; w.boss = boss; w.stageCount = 10;
+            // Prototype enemy art pack (Resources/Characters/Enemies/<id>_AnimSet); missing sets fall back to the procedural rig.
+            foreach (var e in enemies) e.visual.animSet = "Enemies/" + e.id;
+            boss.visual.animSet = "Enemies/" + boss.displayName.ToLowerInvariant().Replace(' ', '_');
             w.completionGold = 1000 + index * 800; w.completionCrystals = 100 + index * 40; w.completionShards = 10 + index * 6;
             return w;
         }

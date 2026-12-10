@@ -50,7 +50,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/satyr_raider
   - id: harpy
     displayName: Harpy
     archetype: 3
@@ -76,7 +76,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/harpy
   - id: centaur_archer
     displayName: Centaur Archer
     archetype: 2
@@ -102,7 +102,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/centaur_archer
   - id: cyclops_brute
     displayName: Cyclops Brute
     archetype: 1
@@ -128,7 +128,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/cyclops_brute
   - id: oracle_of_rebellion
     displayName: Oracle of Rebellion
     archetype: 5
@@ -154,7 +154,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/oracle_of_rebellion
   boss:
     displayName: Minotaur King
     health: 5200
@@ -177,7 +177,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/minotaur_king
   completionGold: 1000
   completionCrystals: 100
   completionShards: 10

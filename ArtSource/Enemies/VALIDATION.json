@@ -1,0 +1,814 @@
+{
+  "enemyCount": 48,
+  "ordinaryEnemies": 40,
+  "bosses": 8,
+  "worldCount": 8,
+  "animationSheets": 248,
+  "populatedFrameCells": 1920,
+  "portraits": 48,
+  "allPNGSheetsRGBA": true,
+  "allGridDimensionsCorrect": true,
+  "allPopulatedCellsNonemptyAndTransparentAtOuterBorder": true,
+  "unusedCellsTransparent": true,
+  "repeatedFrameSequences": [
+    {
+      "enemy": "Satyr Raider",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Satyr Raider",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Satyr Raider",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Satyr Raider",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Harpy",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Harpy",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Centaur Archer",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Centaur Archer",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Centaur Archer",
+      "animation": "attack",
+      "unique_frames": 4,
+      "frames": 8
+    },
+    {
+      "enemy": "Centaur Archer",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Cyclops Brute",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Cyclops Brute",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Cyclops Brute",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Cyclops Brute",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Oracle of Rebellion",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Oracle of Rebellion",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Minotaur King",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Minotaur King",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Restless Shade",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Restless Shade",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Bone Bat",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Bone Bat",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Styx Archer",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Styx Archer",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Styx Archer",
+      "animation": "attack",
+      "unique_frames": 4,
+      "frames": 8
+    },
+    {
+      "enemy": "Styx Archer",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Ghoul Brute",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Ghoul Brute",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Ghoul Brute",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Ghoul Brute",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Fury",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Fury",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Fury",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Fury",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Cerberus",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Cerberus",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Cerberus",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Cerberus",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Cerberus",
+      "animation": "special",
+      "unique_frames": 11,
+      "frames": 12
+    },
+    {
+      "enemy": "Fishman Raider",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Fishman Raider",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Fishman Raider",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Fishman Raider",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Siren",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Siren",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Crab Knight",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Crab Knight",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Crab Knight",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Crab Knight",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Abyss Archer",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Abyss Archer",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Rogue Hoplite",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Rogue Hoplite",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Javelin Thrower",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Javelin Thrower",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Bronze Automaton",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Bronze Automaton",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Bronze Automaton",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Bronze Automaton",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Stymphalian Bird",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Stymphalian Bird",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Berserker",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Berserker",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Fallen Titan",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Fallen Titan",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Fallen Titan",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Fallen Titan",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Fallen Titan",
+      "animation": "special",
+      "unique_frames": 11,
+      "frames": 12
+    },
+    {
+      "enemy": "Mummy",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Mummy",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Mummy",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Mummy",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Scarab Swarm",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Scarab Swarm",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Scarab Swarm",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Scarab Swarm",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Tomb Archer",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Tomb Archer",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Sand Golem",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Sand Golem",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Sand Golem",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Sand Golem",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Cult Priest",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Cult Priest",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Sphinx Pharaoh",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Sphinx Pharaoh",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Sphinx Pharaoh",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Sphinx Pharaoh",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Sphinx Pharaoh",
+      "animation": "special",
+      "unique_frames": 11,
+      "frames": 12
+    },
+    {
+      "enemy": "Draugr",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Draugr",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Frost Wolf",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Frost Wolf",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Frost Wolf",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Frost Wolf",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Rune Archer",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Rune Archer",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Frost Giant",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Frost Giant",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Frost Giant",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Frost Giant",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Ice Wraith",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Ice Wraith",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Frost Jotun",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Frost Jotun",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Titan Spawn",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Titan Spawn",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Titan Spawn",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Titan Spawn",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Star Archer",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Star Archer",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Hekatoncheir",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Hekatoncheir",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Hekatoncheir",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Hekatoncheir",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Time Priest",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Time Priest",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Kronos",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Kronos",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Void Spawn",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Void Spawn",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Chaos Hound",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Chaos Hound",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Chaos Hound",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Chaos Hound",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Nyx Archer",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Nyx Archer",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Chaos Behemoth",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Chaos Behemoth",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Chaos Behemoth",
+      "animation": "attack",
+      "unique_frames": 6,
+      "frames": 8
+    },
+    {
+      "enemy": "Chaos Behemoth",
+      "animation": "hit",
+      "unique_frames": 5,
+      "frames": 6
+    },
+    {
+      "enemy": "Erebus Bat",
+      "animation": "idle",
+      "unique_frames": 5,
+      "frames": 8
+    },
+    {
+      "enemy": "Erebus Bat",
+      "animation": "walk",
+      "unique_frames": 5,
+      "frames": 8
+    }
+  ],
+  "visualLimitations": "Simplified procedural artwork; internal geometry and precise motion not exhaustively reviewed. Border padding check does not prove original art was not clipped before padding. No Unity runtime test."
+}

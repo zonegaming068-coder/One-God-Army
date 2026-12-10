@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: 0e20bf906fc9c4da2b997c7ab641e5b6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8470065733329881137
+    second: ghoul_brute_0
+  - first:
+      213: 876841719121524143
+    second: ghoul_brute_1
+  - first:
+      213: -992104166763374310
+    second: ghoul_brute_2
+  - first:
+      213: 1671251312518286605
+    second: ghoul_brute_3
+  - first:
+      213: 3678081248361972165
+    second: ghoul_brute_4
+  - first:
+      213: 672176032788573917
+    second: ghoul_brute_5
+  - first:
+      213: -2797165181988486196
+    second: ghoul_brute_6
+  - first:
+      213: -4517129612785079040
+    second: ghoul_brute_7
+  - first:
+      213: -7565411174522807407
+    second: ghoul_brute_8
+  - first:
+      213: 7115936324615278378
+    second: ghoul_brute_9
+  - first:
+      213: 5502226985178709666
+    second: ghoul_brute_10
+  - first:
+      213: -4350663981604647815
+    second: ghoul_brute_11
+  - first:
+      213: 2280415977734923202
+    second: ghoul_brute_12
+  - first:
+      213: -2639850968133979549
+    second: ghoul_brute_13
+  - first:
+      213: 5392517236607051982
+    second: ghoul_brute_14
+  - first:
+      213: 8914698642338874846
+    second: ghoul_brute_15
+  - first:
+      213: -3354875251133709088
+    second: ghoul_brute_16
+  - first:
+      213: 3596217454541661142
+    second: ghoul_brute_17
+  - first:
+      213: -3626761140430045279
+    second: ghoul_brute_18
+  - first:
+      213: 4348036950307451226
+    second: ghoul_brute_19
+  - first:
+      213: -6479127572330539651
+    second: ghoul_brute_20
+  - first:
+      213: -1211348432368754171
+    second: ghoul_brute_21
+  - first:
+      213: -5493433843626335888
+    second: ghoul_brute_22
+  - first:
+      213: 1355281308458003337
+    second: ghoul_brute_23
+  - first:
+      213: 6692054480724369855
+    second: ghoul_brute_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ghoul_brute_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 311
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae352d7a46db5c40800000000000000
+      internalID: 5502226985178709666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_11
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 311
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c4e57d8265f93c0800000000000000
+      internalID: -4350663981604647815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_12
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 311
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3e305ef3aa5af10800000000000000
+      internalID: 2280415977734923202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_13
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 311
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3623760f78d5d5bd0800000000000000
+      internalID: -2639850968133979549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_14
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 311
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8622d1bd116da40800000000000000
+      internalID: 5392517236607051982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 156
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed50440ee2f57bb70800000000000000
+      internalID: 8914698642338874846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_16
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 156
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e40d66ebb61171d0800000000000000
+      internalID: -3354875251133709088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_17
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 156
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3e309a8b458e130800000000000000
+      internalID: 3596217454541661142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_18
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 156
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aff97b45f72badc0800000000000000
+      internalID: -3626761140430045279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_19
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 156
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a513955c194575c30800000000000000
+      internalID: 4348036950307451226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d759cc40dc38516a0800000000000000
+      internalID: -6479127572330539651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_21
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5022f6dc40d603fe0800000000000000
+      internalID: -1211348432368754171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_22
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0712b81560763c3b0800000000000000
+      internalID: -5493433843626335888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_23
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 1
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98bad516b2deec210800000000000000
+      internalID: 1355281308458003337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_24
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 1
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1232d1814fedc50800000000000000
+      internalID: 6692054480724369855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 621
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b89eb5a945e64cc8b98bf9d9c887288
+      internalID: -1771379532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_01
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 621
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78da19e5eefce408da14eba8f1bf32ce
+      internalID: -1891055501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_02
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 621
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4ee9c967a9794a8cb44aec29c6e57d7
+      internalID: 1964060545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_03
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 621
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00ee27db1e630423d8afefcee5e598bc
+      internalID: -1849312066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_04
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 621
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 997ce784026a54c2f83f00a2c8539d54
+      internalID: -1586241062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 466
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 317a8674288a343d4a9319415c445cbf
+      internalID: -869537516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_06
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 466
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33b1bbedb8d894a718f3377b2acd8dba
+      internalID: -1653548885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_07
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 466
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 803a39498e8b34036b050b6d0e70958e
+      internalID: 1728607070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_08
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 466
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d447d8baec6aa49f7bdb3844fa6f02e6
+      internalID: 454088051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghoul_brute_09
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 466
+        width: 159
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.028985508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3847f397539740a6a2109c63e43d1eb
+      internalID: 707291324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0d4afac590a5544b4a2d11d63a803363
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ghoul_brute_00: -1771379532
+      ghoul_brute_01: -1891055501
+      ghoul_brute_02: 1964060545
+      ghoul_brute_03: -1849312066
+      ghoul_brute_04: -1586241062
+      ghoul_brute_05: -869537516
+      ghoul_brute_06: -1653548885
+      ghoul_brute_07: 1728607070
+      ghoul_brute_08: 454088051
+      ghoul_brute_09: 707291324
+      ghoul_brute_10: 5502226985178709666
+      ghoul_brute_11: -4350663981604647815
+      ghoul_brute_12: 2280415977734923202
+      ghoul_brute_13: -2639850968133979549
+      ghoul_brute_14: 5392517236607051982
+      ghoul_brute_15: 8914698642338874846
+      ghoul_brute_16: -3354875251133709088
+      ghoul_brute_17: 3596217454541661142
+      ghoul_brute_18: -3626761140430045279
+      ghoul_brute_19: 4348036950307451226
+      ghoul_brute_20: -6479127572330539651
+      ghoul_brute_21: -1211348432368754171
+      ghoul_brute_22: -5493433843626335888
+      ghoul_brute_23: 1355281308458003337
+      ghoul_brute_24: 6692054480724369855
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: 4f80a133fba2b4fac9af1cb702dccc35
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9213750832804933016
+    second: cyclops_brute_0
+  - first:
+      213: 4797862993070044959
+    second: cyclops_brute_1
+  - first:
+      213: 2589733125909925080
+    second: cyclops_brute_2
+  - first:
+      213: -8493733728035118326
+    second: cyclops_brute_3
+  - first:
+      213: -4884152939700582044
+    second: cyclops_brute_4
+  - first:
+      213: -8430761010084738757
+    second: cyclops_brute_5
+  - first:
+      213: -1423393251455641526
+    second: cyclops_brute_6
+  - first:
+      213: -4805560650876505352
+    second: cyclops_brute_7
+  - first:
+      213: -7645305499742565537
+    second: cyclops_brute_8
+  - first:
+      213: 6390879163722684286
+    second: cyclops_brute_9
+  - first:
+      213: -1397678955838908020
+    second: cyclops_brute_10
+  - first:
+      213: 1724605090729985183
+    second: cyclops_brute_11
+  - first:
+      213: -5417517330351967964
+    second: cyclops_brute_12
+  - first:
+      213: 6861990134356186814
+    second: cyclops_brute_13
+  - first:
+      213: -1027522904958486215
+    second: cyclops_brute_14
+  - first:
+      213: -3280571815965685253
+    second: cyclops_brute_15
+  - first:
+      213: 4075457391348109202
+    second: cyclops_brute_16
+  - first:
+      213: 4551519131153837589
+    second: cyclops_brute_17
+  - first:
+      213: -8179969346360591821
+    second: cyclops_brute_18
+  - first:
+      213: -9164408224456960023
+    second: cyclops_brute_19
+  - first:
+      213: 608649296046102296
+    second: cyclops_brute_20
+  - first:
+      213: -6830065710503710813
+    second: cyclops_brute_21
+  - first:
+      213: -7226008282134464165
+    second: cyclops_brute_22
+  - first:
+      213: 6811226229290094104
+    second: cyclops_brute_23
+  - first:
+      213: 4285325763313449574
+    second: cyclops_brute_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cyclops_brute_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89de2715627a9ce0800000000000000
+      internalID: -1397678955838908020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_11
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 272
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f948ac251370fe710800000000000000
+      internalID: 1724605090729985183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_12
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 272
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42139d7f0bc11d4b0800000000000000
+      internalID: -5417517330351967964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_13
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 272
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6198abbafaa3f50800000000000000
+      internalID: 6861990134356186814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_14
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 272
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9393f5bac518db1f0800000000000000
+      internalID: -1027522904958486215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9053980511972d0800000000000000
+      internalID: -3280571815965685253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_16
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 136
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f4b8c97eeee8830800000000000000
+      internalID: 4075457391348109202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_17
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 136
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ea1d8e88e3a2f30800000000000000
+      internalID: 4551519131153837589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_18
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 136
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ab7940839ea7e80800000000000000
+      internalID: -8179969346360591821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_19
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 136
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e71394664b71d080800000000000000
+      internalID: -9164408224456960023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8179e9b5f4b527800800000000000000
+      internalID: 608649296046102296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_21
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 0
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afa9dc6c6bb631a0800000000000000
+      internalID: -6830065710503710813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_22
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 0
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59385f90cf08bb90800000000000000
+      internalID: -7226008282134464165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_23
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 0
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ec8a90b26568e50800000000000000
+      internalID: 6811226229290094104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_24
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 0
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ab02db319887b30800000000000000
+      internalID: 4285325763313449574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e39dc697dcf348bd9c035622cf52152
+      internalID: 297293300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_01
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 544
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b556e084fa5b64c8bb180c58d1ed48e1
+      internalID: -1555082158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_02
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 544
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66be2f6964453441ba1e5b9925c3dbdc
+      internalID: 2066958165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_03
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 544
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbc0f41d0855547dfb15b2257f964c18
+      internalID: -1413527765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_04
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 544
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c995d47c47dd4eb99b57e2739cd0f96
+      internalID: 2144460845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ded56a6bd225642299305107a565b145
+      internalID: -1032224077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_06
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 408
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dd6d07e852764700b381cb986c05bc9
+      internalID: 1159889348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_07
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 408
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c4089c688bdf497cbaae168803772d2
+      internalID: 1709720893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_08
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 408
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8143ce4a84826422e9cbb145a940e5e8
+      internalID: -1972293172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclops_brute_09
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 408
+        width: 162
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6be2897588024dadb22059b3e7cfe6a
+      internalID: 1261926049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 38eca31fed3db4c34b7c9bf7ce500d7a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cyclops_brute_00: 297293300
+      cyclops_brute_01: -1555082158
+      cyclops_brute_02: 2066958165
+      cyclops_brute_03: -1413527765
+      cyclops_brute_04: 2144460845
+      cyclops_brute_05: -1032224077
+      cyclops_brute_06: 1159889348
+      cyclops_brute_07: 1709720893
+      cyclops_brute_08: -1972293172
+      cyclops_brute_09: 1261926049
+      cyclops_brute_10: -1397678955838908020
+      cyclops_brute_11: 1724605090729985183
+      cyclops_brute_12: -5417517330351967964
+      cyclops_brute_13: 6861990134356186814
+      cyclops_brute_14: -1027522904958486215
+      cyclops_brute_15: -3280571815965685253
+      cyclops_brute_16: 4075457391348109202
+      cyclops_brute_17: 4551519131153837589
+      cyclops_brute_18: -8179969346360591821
+      cyclops_brute_19: -9164408224456960023
+      cyclops_brute_20: 608649296046102296
+      cyclops_brute_21: -6830065710503710813
+      cyclops_brute_22: -7226008282134464165
+      cyclops_brute_23: 6811226229290094104
+      cyclops_brute_24: 4285325763313449574
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

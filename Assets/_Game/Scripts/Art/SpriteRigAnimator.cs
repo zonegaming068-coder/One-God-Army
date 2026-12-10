@@ -4,7 +4,8 @@ using UnityEngine;
 namespace OneGodArmy
 {
     /// <summary>
-    /// Drives a frame-by-frame character through its Animator controller (Idle / Attack / Hit / Death).
+    /// Drives a frame-by-frame character through its Animator controller (Idle / Walk / Attack / Hit /
+    /// Special / Death; Walk and Special only when the set has them, e.g. enemies and bosses).
     /// The Animator is ticked manually with the battle's delta time so pause, 2x speed and the
     /// blessing freeze all apply. Animation events from the clips arrive in <see cref="OnAnimEvent"/>.
     /// State rules: Death beats everything and holds its last frame until <see cref="ResetToIdle"/>;
@@ -17,6 +18,11 @@ namespace OneGodArmy
         public static readonly int AttackHash = Animator.StringToHash("Attack");
         public static readonly int HitHash = Animator.StringToHash("Hit");
         public static readonly int DeathHash = Animator.StringToHash("Death");
+        public static readonly int WalkHash = Animator.StringToHash("Walk");
+        public static readonly int SpecialHash = Animator.StringToHash("Special");
+        static readonly int SpecialTrig = Animator.StringToHash("Special");
+        static readonly int MovingId = Animator.StringToHash("Moving");
+        static readonly int SpecialSpeedId = Animator.StringToHash("SpecialSpeed");
         static readonly int AttackTrig = Animator.StringToHash("Attack");
         static readonly int HitTrig = Animator.StringToHash("Hit");
         static readonly int DeathTrig = Animator.StringToHash("Death");
@@ -32,6 +38,8 @@ namespace OneGodArmy
         /// <summary>Raised on the frames where the bolt changes hands (masked with a spark).</summary>
         public event Action<int> BoltSwap;
         public event Action DeathFinished;
+        /// <summary>Boss special's impact frame (visual sync only; mechanics keep their own damage timing).</summary>
+        public event Action SpecialImpact;
 
         public bool IsDead { get; private set; }
         public bool PastImpact { get; private set; } = true;
@@ -64,6 +72,36 @@ namespace OneGodArmy
             if (animator.runtimeAnimatorController != null) animator.Update(dt);
         }
 
+        /// <summary>Walk / Idle locomotion (only for sets with a walk clip).</summary>
+        public void SetMoving(bool moving)
+        {
+            if (set.HasWalk) animator.SetBool(MovingId, moving && !IsDead);
+        }
+
+        /// <summary>True while a boss special is playing (normal attacks then resolve without their own swing).</summary>
+        public bool InSpecial => set.HasSpecial && InState(SpecialHash);
+
+        /// <summary>Plays the boss special. impactAt &gt; 0 stretches the clip so its impact frame lands at that
+        /// many seconds (the mechanic's own damage timing); 0 plays at the authored rate.</summary>
+        public bool PlaySpecial(float impactAt = 0f)
+        {
+            if (IsDead || !set.HasSpecial) return false;
+            float speed = 1f;
+            if (impactAt > 0f)
+            {
+                float natural = set.special.TimeOfFrame(set.specialImpactFrame) + set.special.durations[Mathf.Min(set.specialImpactFrame, set.special.durations.Length - 1)] * 0.35f;
+                speed = Mathf.Clamp(natural / impactAt, 0.4f, 3f);
+            }
+            animator.SetFloat(SpecialSpeedId, speed);
+            animator.ResetTrigger(AttackTrig);
+            animator.ResetTrigger(HitTrig);
+            if (InState(SpecialHash)) animator.Play(SpecialHash, 0, 0f);
+            else animator.SetTrigger(SpecialTrig);
+            PastImpact = true; // a pending normal swing is resolved by the caller
+            animator.Update(0f);
+            return true;
+        }
+
         bool InState(int hash) => animator.GetCurrentAnimatorStateInfo(0).shortNameHash == hash || (animator.IsInTransition(0) && animator.GetNextAnimatorStateInfo(0).shortNameHash == hash);
 
         /// <summary>Starts an attack whose clip is time-fitted to the attack interval.</summary>
@@ -87,6 +125,7 @@ namespace OneGodArmy
             if (IsDead || hitCooldown > 0f) return false;
             if (InState(AttackHash) && !PastImpact) return false;
             if (InState(HitHash)) return false;
+            if (set.HasSpecial && InState(SpecialHash)) return false;
             hitCooldown = 2.2f;
             animator.ResetTrigger(AttackTrig);
             animator.SetTrigger(HitTrig);
@@ -100,6 +139,8 @@ namespace OneGodArmy
             IsDead = true;
             animator.ResetTrigger(AttackTrig);
             animator.ResetTrigger(HitTrig);
+            if (set.HasSpecial) animator.ResetTrigger(SpecialTrig);
+            if (set.HasWalk) animator.SetBool(MovingId, false);
             animator.SetTrigger(DeathTrig);
             animator.Update(0f);
         }
@@ -122,7 +163,7 @@ namespace OneGodArmy
             get
             {
                 int h = animator.GetCurrentAnimatorStateInfo(0).shortNameHash;
-                return h == IdleHash ? "Idle" : h == AttackHash ? "Attack" : h == HitHash ? "Hit" : h == DeathHash ? "Death" : "?";
+                return h == IdleHash ? "Idle" : h == AttackHash ? "Attack" : h == HitHash ? "Hit" : h == DeathHash ? "Death" : h == WalkHash ? "Walk" : h == SpecialHash ? "Special" : "?";
             }
         }
 
@@ -141,6 +182,9 @@ namespace OneGodArmy
                     break;
                 case "Swap1":
                     BoltSwap?.Invoke(1);
+                    break;
+                case "SpecialImpact":
+                    SpecialImpact?.Invoke();
                     break;
                 case "DeathEnd":
                     DeathFinished?.Invoke();

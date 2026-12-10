@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: 8af36445cd5c24b0fbd99b7280186912
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6619506500867919269
+    second: bronze_automaton_0
+  - first:
+      213: 5167483433194279182
+    second: bronze_automaton_1
+  - first:
+      213: 9000551981191244257
+    second: bronze_automaton_2
+  - first:
+      213: -173997371139071093
+    second: bronze_automaton_3
+  - first:
+      213: -3085383411251595176
+    second: bronze_automaton_4
+  - first:
+      213: 95923914741629148
+    second: bronze_automaton_5
+  - first:
+      213: 4465935880144908078
+    second: bronze_automaton_6
+  - first:
+      213: -678771808588586378
+    second: bronze_automaton_7
+  - first:
+      213: 7593682360808593759
+    second: bronze_automaton_8
+  - first:
+      213: -121929180384833234
+    second: bronze_automaton_9
+  - first:
+      213: -804375920554514439
+    second: bronze_automaton_10
+  - first:
+      213: 2043031617011292808
+    second: bronze_automaton_11
+  - first:
+      213: 8792218203791108596
+    second: bronze_automaton_12
+  - first:
+      213: 6176798366292956871
+    second: bronze_automaton_13
+  - first:
+      213: 4197752830820472674
+    second: bronze_automaton_14
+  - first:
+      213: 2124775391521638788
+    second: bronze_automaton_15
+  - first:
+      213: 3676311260048459883
+    second: bronze_automaton_16
+  - first:
+      213: -8730048600561494882
+    second: bronze_automaton_17
+  - first:
+      213: -4907595507055653543
+    second: bronze_automaton_18
+  - first:
+      213: -2038229562190285476
+    second: bronze_automaton_19
+  - first:
+      213: 7962228830153173130
+    second: bronze_automaton_20
+  - first:
+      213: 181480161478370019
+    second: bronze_automaton_21
+  - first:
+      213: 7476925442518902362
+    second: bronze_automaton_22
+  - first:
+      213: -6475350871505163056
+    second: bronze_automaton_23
+  - first:
+      213: 2964456479927873124
+    second: bronze_automaton_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bronze_automaton_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 287
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7687dac5846d4f0800000000000000
+      internalID: -804375920554514439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_11
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 287
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a99d46e6e4a5c10800000000000000
+      internalID: 2043031617011292808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_12
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 287
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f921b88fdb340a70800000000000000
+      internalID: 8792218203791108596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_13
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 287
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6da18536568b550800000000000000
+      internalID: 6176798366292956871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_14
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 287
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267d1ff75f9614a30800000000000000
+      internalID: 4197752830820472674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489832706f7bc7d10800000000000000
+      internalID: 2124775391521638788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_16
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 144
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6805f2fc91e40330800000000000000
+      internalID: 3676311260048459883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_17
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 144
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94d2a33d03a8d680800000000000000
+      internalID: -8730048600561494882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_18
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 144
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d05ac43e7b4ebb0800000000000000
+      internalID: -4907595507055653543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_19
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 144
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55b2fe1301c6b3e0800000000000000
+      internalID: -2038229562190285476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8867a17fe48f7e60800000000000000
+      internalID: 7962228830153173130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_21
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2e2bece3fb48200800000000000000
+      internalID: 181480161478370019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_22
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 1
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a566b65531063c760800000000000000
+      internalID: 7476925442518902362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_23
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 1
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc2be3b0bee226a0800000000000000
+      internalID: -6475350871505163056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_24
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 1
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ea43e467dd32920800000000000000
+      internalID: 2964456479927873124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 573
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c10a6cd99262a4c2d82cc040be6e23b5
+      internalID: 1805840887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_01
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 573
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a8d3af5cd1384089b4d1f6cb363586b
+      internalID: 1755919248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_02
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 573
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcb4906daad864e0e8d0c4c32e58cf07
+      internalID: 977486391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_03
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 573
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38ef777b975f1435aad75a8a1d3f2cda
+      internalID: -1811198803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_04
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 573
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aab93afc4c92d4e079e304b2dfd9664e
+      internalID: -318002152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 430
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 809668943f81b4e04b16128465d52d01
+      internalID: 439225657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_06
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 430
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f601be9ca85b4a258b7376345faa034
+      internalID: 1572718508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_07
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 430
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4e9899d6186940cf8ea644abdf17492
+      internalID: -2142453128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_08
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 430
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db3a89ac27628447aa281974156ace06
+      internalID: -777475504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_09
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 430
+        width: 162
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03141361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a386748cf7e18483a8ec15b5d20e03be
+      internalID: 862616938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bcc20181ffe3149788bf1fef015bd52d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bronze_automaton_00: 1805840887
+      bronze_automaton_01: 1755919248
+      bronze_automaton_02: 977486391
+      bronze_automaton_03: -1811198803
+      bronze_automaton_04: -318002152
+      bronze_automaton_05: 439225657
+      bronze_automaton_06: 1572718508
+      bronze_automaton_07: -2142453128
+      bronze_automaton_08: -777475504
+      bronze_automaton_09: 862616938
+      bronze_automaton_10: -804375920554514439
+      bronze_automaton_11: 2043031617011292808
+      bronze_automaton_12: 8792218203791108596
+      bronze_automaton_13: 6176798366292956871
+      bronze_automaton_14: 4197752830820472674
+      bronze_automaton_15: 2124775391521638788
+      bronze_automaton_16: 3676311260048459883
+      bronze_automaton_17: -8730048600561494882
+      bronze_automaton_18: -4907595507055653543
+      bronze_automaton_19: -2038229562190285476
+      bronze_automaton_20: 7962228830153173130
+      bronze_automaton_21: 181480161478370019
+      bronze_automaton_22: 7476925442518902362
+      bronze_automaton_23: -6475350871505163056
+      bronze_automaton_24: 2964456479927873124
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

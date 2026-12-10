@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6724079934037269377
+    second: nyx_archer_0
+  - first:
+      213: -8889282429083316104
+    second: nyx_archer_1
+  - first:
+      213: 5053746522624905257
+    second: nyx_archer_2
+  - first:
+      213: -2078534652687424681
+    second: nyx_archer_3
+  - first:
+      213: -151235785332377503
+    second: nyx_archer_4
+  - first:
+      213: -5020688820452645704
+    second: nyx_archer_5
+  - first:
+      213: 3262419232468713910
+    second: nyx_archer_6
+  - first:
+      213: 3661970478088977504
+    second: nyx_archer_7
+  - first:
+      213: -3272174138065874445
+    second: nyx_archer_8
+  - first:
+      213: 2576342809768098079
+    second: nyx_archer_9
+  - first:
+      213: -327884675650171940
+    second: nyx_archer_10
+  - first:
+      213: -6132642070902977115
+    second: nyx_archer_11
+  - first:
+      213: 6831726096557333324
+    second: nyx_archer_12
+  - first:
+      213: 6037148122948662579
+    second: nyx_archer_13
+  - first:
+      213: -5255719747702183888
+    second: nyx_archer_14
+  - first:
+      213: -1759482132207216588
+    second: nyx_archer_15
+  - first:
+      213: 4410309156658882611
+    second: nyx_archer_16
+  - first:
+      213: 5470224732317119891
+    second: nyx_archer_17
+  - first:
+      213: 8333874042631128154
+    second: nyx_archer_18
+  - first:
+      213: 7615197709645597188
+    second: nyx_archer_19
+  - first:
+      213: 6858770853496207926
+    second: nyx_archer_20
+  - first:
+      213: -8692568083613260888
+    second: nyx_archer_21
+  - first:
+      213: -5104029024161737480
+    second: nyx_archer_22
+  - first:
+      213: 1082732957289706750
+    second: nyx_archer_23
+  - first:
+      213: 7212350793135898455
+    second: nyx_archer_24
+  - first:
+      213: 5243155822824862009
+    second: nyx_archer_25
+  - first:
+      213: 528678305590246343
+    second: nyx_archer_26
+  - first:
+      213: -5289754830776641066
+    second: nyx_archer_27
+  - first:
+      213: -8021925693041543158
+    second: nyx_archer_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: nyx_archer_10
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdbc39cef9e137bf0800000000000000
+      internalID: -327884675650171940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_11
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad4635578a74eaa0800000000000000
+      internalID: -6132642070902977115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4bd01450ba2fce50800000000000000
+      internalID: 6831726096557333324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_13
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33575cc4b3248c350800000000000000
+      internalID: 6037148122948662579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_14
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038a4374cbeef07b0800000000000000
+      internalID: -5255719747702183888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_15
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4385429a2501597e0800000000000000
+      internalID: -1759482132207216588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_16
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3382e48afc0943d30800000000000000
+      internalID: 4410309156658882611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_17
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 286
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395715b59642aeb40800000000000000
+      internalID: 5470224732317119891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5480e9794ed7a370800000000000000
+      internalID: 8333874042631128154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_19
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a4bc948fd9ea960800000000000000
+      internalID: 7615197709645597188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_20
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ab17e70cf3f2f50800000000000000
+      internalID: 6858770853496207926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_21
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a36556126bcd5780800000000000000
+      internalID: -8692568083613260888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_22
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f45e8315a8da29b0800000000000000
+      internalID: -5104029024161737480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_23
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 144
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef47cd953e3a60f00800000000000000
+      internalID: 1082732957289706750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f3f5c65da671460800000000000000
+      internalID: 7212350793135898455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_25
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 2
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9313f71017e63c840800000000000000
+      internalID: 5243155822824862009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_26
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb792d2e1e365700800000000000000
+      internalID: 528678305590246343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_27
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 2
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9d6aaf1040796b0800000000000000
+      internalID: -5289754830776641066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_28
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 2
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08fdab85156ca090800000000000000
+      internalID: -8021925693041543158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4326ec2ce66c44a6b90a3f334168f24f
+      internalID: -1987065967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_01
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f980e9a18530f4f38a176b2dc677b88f
+      internalID: -1340485929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_02
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68fa2d604268a407ab06b937267d6138
+      internalID: -104969958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_03
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 559c1666a9c444b25b840eb4d31a7ae4
+      internalID: 1916859023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_04
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05fa81c67b4b74d5bb58479a8de56f59
+      internalID: -844621416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_05
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 570
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89eb8a75ba0a6496a8f9cb7bbee013bc
+      internalID: 972670898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce452fa9cdd0f4dfa8d6f0c86a3af58f
+      internalID: -149720444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_07
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4ecf288f3e3141a0923af1c9cf91977
+      internalID: 541647996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_08
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb794bc95191d4f3fa35727cf63c1001
+      internalID: 725122054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nyx_archer_09
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 428
+        width: 142
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.031746034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 267d93da779d34a1b9e664ce92c1603f
+      internalID: -1426332509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dcdb3e8dbbe744ae29a02a94bfb3ba03
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      nyx_archer_00: -1987065967
+      nyx_archer_01: -1340485929
+      nyx_archer_02: -104969958
+      nyx_archer_03: 1916859023
+      nyx_archer_04: -844621416
+      nyx_archer_05: 972670898
+      nyx_archer_06: -149720444
+      nyx_archer_07: 541647996
+      nyx_archer_08: 725122054
+      nyx_archer_09: -1426332509
+      nyx_archer_10: -327884675650171940
+      nyx_archer_11: -6132642070902977115
+      nyx_archer_12: 6831726096557333324
+      nyx_archer_13: 6037148122948662579
+      nyx_archer_14: -5255719747702183888
+      nyx_archer_15: -1759482132207216588
+      nyx_archer_16: 4410309156658882611
+      nyx_archer_17: 5470224732317119891
+      nyx_archer_18: 8333874042631128154
+      nyx_archer_19: 7615197709645597188
+      nyx_archer_20: 6858770853496207926
+      nyx_archer_21: -8692568083613260888
+      nyx_archer_22: -5104029024161737480
+      nyx_archer_23: 1082732957289706750
+      nyx_archer_24: 7212350793135898455
+      nyx_archer_25: 5243155822824862009
+      nyx_archer_26: 528678305590246343
+      nyx_archer_27: -5289754830776641066
+      nyx_archer_28: -8021925693041543158
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

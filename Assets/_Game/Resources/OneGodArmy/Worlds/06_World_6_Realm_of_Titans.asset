@@ -50,7 +50,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/titan_spawn
   - id: chrono_wisp
     displayName: Chrono Wisp
     archetype: 3
@@ -76,7 +76,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/chrono_wisp
   - id: star_archer
     displayName: Star Archer
     archetype: 2
@@ -102,7 +102,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/star_archer
   - id: hekatoncheir
     displayName: Hekatoncheir
     archetype: 1
@@ -128,7 +128,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/hekatoncheir
   - id: time_priest
     displayName: Time Priest
     archetype: 5
@@ -154,7 +154,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/time_priest
   boss:
     displayName: Kronos
     health: 34000
@@ -177,7 +177,7 @@ MonoBehaviour:
       cape: 0
       wings: 0
       overrideSprite: {fileID: 0}
-      animSet: 
+      animSet: Enemies/kronos
   completionGold: 5800
   completionCrystals: 340
   completionShards: 46

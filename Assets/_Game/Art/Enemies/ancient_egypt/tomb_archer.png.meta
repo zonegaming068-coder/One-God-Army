@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 9e6c722072f43459593f444d2945d898
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6758188355435615417
+    second: tomb_archer_0
+  - first:
+      213: 8473964912950867524
+    second: tomb_archer_1
+  - first:
+      213: 8154037048959003914
+    second: tomb_archer_2
+  - first:
+      213: -3669398893616307270
+    second: tomb_archer_3
+  - first:
+      213: 7447753532351967431
+    second: tomb_archer_4
+  - first:
+      213: 46524637753389062
+    second: tomb_archer_5
+  - first:
+      213: 1597998267950183271
+    second: tomb_archer_6
+  - first:
+      213: -7351723222299353988
+    second: tomb_archer_7
+  - first:
+      213: 3809379418770750055
+    second: tomb_archer_8
+  - first:
+      213: -4750766037975452255
+    second: tomb_archer_9
+  - first:
+      213: 5303591140415516376
+    second: tomb_archer_10
+  - first:
+      213: -7072901714496815171
+    second: tomb_archer_11
+  - first:
+      213: -7627773683159596226
+    second: tomb_archer_12
+  - first:
+      213: 996034074552602371
+    second: tomb_archer_13
+  - first:
+      213: -7550956696854375461
+    second: tomb_archer_14
+  - first:
+      213: 8753792469709212812
+    second: tomb_archer_15
+  - first:
+      213: 5466196605443457366
+    second: tomb_archer_16
+  - first:
+      213: 2834483614867993631
+    second: tomb_archer_17
+  - first:
+      213: 1628219190922159383
+    second: tomb_archer_18
+  - first:
+      213: 4572934747687390664
+    second: tomb_archer_19
+  - first:
+      213: -530596995772679926
+    second: tomb_archer_20
+  - first:
+      213: -9177122230032368391
+    second: tomb_archer_21
+  - first:
+      213: 257493404114187495
+    second: tomb_archer_22
+  - first:
+      213: -4098011268157963460
+    second: tomb_archer_23
+  - first:
+      213: 6834027960093969348
+    second: tomb_archer_24
+  - first:
+      213: -3815039826875743795
+    second: tomb_archer_25
+  - first:
+      213: 7120891584239663897
+    second: tomb_archer_26
+  - first:
+      213: 7621324383610228316
+    second: tomb_archer_27
+  - first:
+      213: 6433724464669787482
+    second: tomb_archer_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tomb_archer_10
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 440
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de2066ea042a9940800000000000000
+      internalID: 5303591140415516376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_11
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 440
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf7a205d5108dd90800000000000000
+      internalID: -7072901714496815171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 294
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e330334bf34b42690800000000000000
+      internalID: -7627773683159596226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_13
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 294
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f84eda6bf92dd00800000000000000
+      internalID: 996034074552602371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_14
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 294
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd353a114ec953790800000000000000
+      internalID: -7550956696854375461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_15
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 294
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8cc1822fd7bb7970800000000000000
+      internalID: 8753792469709212812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_16
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 294
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65147ebf9d4dbdb40800000000000000
+      internalID: 5466196605443457366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_17
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 294
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f143fd974db165720800000000000000
+      internalID: 2834483614867993631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 148
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715a36b3ab8989610800000000000000
+      internalID: 1628219190922159383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_19
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 148
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd82f0bce3567f30800000000000000
+      internalID: 4572934747687390664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_20
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 148
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a097414f7d0f2a8f0800000000000000
+      internalID: -530596995772679926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_21
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 148
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc749a44ff44a080800000000000000
+      internalID: -9177122230032368391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_22
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 148
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e47b3403ecc29300800000000000000
+      internalID: 257493404114187495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_23
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 148
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3385ebb670f027c0800000000000000
+      internalID: -4098011268157963460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb0d72b83857de50800000000000000
+      internalID: 6834027960093969348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_25
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc18a1b8d714e0bc0800000000000000
+      internalID: -3815039826875743795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_26
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 2
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b7ca2fa2d72d260800000000000000
+      internalID: 7120891584239663897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_27
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 2
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e4c1bb52264c960800000000000000
+      internalID: 7621324383610228316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_28
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 2
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a550263305e294950800000000000000
+      internalID: 6433724464669787482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 586
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 182be72ec192c48358f07909d2b8c99c
+      internalID: -1445582891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_01
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 586
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 611ad1c1bd71343e986b5736ec0fba30
+      internalID: 266694566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_02
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 586
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d38d54abc218a43a2960fa161620a84a
+      internalID: 1000043814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_03
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 586
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5509ff50977734a258ff50eeeac25b18
+      internalID: -490921081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_04
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 586
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b88799f153839420386483528691398c
+      internalID: 552617941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_05
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 586
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2e4373f4e870433e9f542e31f9f61a0
+      internalID: 100401136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26fd8a4dac3284efcb02e103aaaf940d
+      internalID: 1274312182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_07
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 440
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4e087d58c15a4f4a8f92d3584c1f281
+      internalID: -402501069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_08
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 440
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0da19185217304f38a2d74996bbe3e8c
+      internalID: 1460227132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomb_archer_09
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 440
+        width: 148
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5c07c9767a704ec1902bfe534679716
+      internalID: 1665234999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e2760fe07412b4dac916fa7a52bda7b2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tomb_archer_00: -1445582891
+      tomb_archer_01: 266694566
+      tomb_archer_02: 1000043814
+      tomb_archer_03: -490921081
+      tomb_archer_04: 552617941
+      tomb_archer_05: 100401136
+      tomb_archer_06: 1274312182
+      tomb_archer_07: -402501069
+      tomb_archer_08: 1460227132
+      tomb_archer_09: 1665234999
+      tomb_archer_10: 5303591140415516376
+      tomb_archer_11: -7072901714496815171
+      tomb_archer_12: -7627773683159596226
+      tomb_archer_13: 996034074552602371
+      tomb_archer_14: -7550956696854375461
+      tomb_archer_15: 8753792469709212812
+      tomb_archer_16: 5466196605443457366
+      tomb_archer_17: 2834483614867993631
+      tomb_archer_18: 1628219190922159383
+      tomb_archer_19: 4572934747687390664
+      tomb_archer_20: -530596995772679926
+      tomb_archer_21: -9177122230032368391
+      tomb_archer_22: 257493404114187495
+      tomb_archer_23: -4098011268157963460
+      tomb_archer_24: 6834027960093969348
+      tomb_archer_25: -3815039826875743795
+      tomb_archer_26: 7120891584239663897
+      tomb_archer_27: 7621324383610228316
+      tomb_archer_28: 6433724464669787482
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1068 @@
+fileFormatVersion: 2
+guid: a22cadbcd4fa64fe8abbd6508d5c2f1a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5611474920698731346
+    second: fallen_titan_0
+  - first:
+      213: -6082560688905651669
+    second: fallen_titan_1
+  - first:
+      213: 7684284843323231554
+    second: fallen_titan_2
+  - first:
+      213: 7747187181951856373
+    second: fallen_titan_3
+  - first:
+      213: -7124057101121703991
+    second: fallen_titan_4
+  - first:
+      213: 7073138133146643212
+    second: fallen_titan_5
+  - first:
+      213: -1616498054404207511
+    second: fallen_titan_6
+  - first:
+      213: -477644862039371826
+    second: fallen_titan_7
+  - first:
+      213: -2882501222293015580
+    second: fallen_titan_8
+  - first:
+      213: -3381993047958662892
+    second: fallen_titan_9
+  - first:
+      213: -1352177532658019214
+    second: fallen_titan_10
+  - first:
+      213: -8032030559553154732
+    second: fallen_titan_11
+  - first:
+      213: 6923815924117164387
+    second: fallen_titan_12
+  - first:
+      213: 6809972799493975119
+    second: fallen_titan_13
+  - first:
+      213: -2707024328102130824
+    second: fallen_titan_14
+  - first:
+      213: 5311315625191229662
+    second: fallen_titan_15
+  - first:
+      213: 9043122053382933212
+    second: fallen_titan_16
+  - first:
+      213: 3223389695185330654
+    second: fallen_titan_17
+  - first:
+      213: -1064189058059943768
+    second: fallen_titan_18
+  - first:
+      213: -6097525246340895375
+    second: fallen_titan_19
+  - first:
+      213: 4130479403606303637
+    second: fallen_titan_20
+  - first:
+      213: 6621666384771534154
+    second: fallen_titan_21
+  - first:
+      213: -894249348916997467
+    second: fallen_titan_22
+  - first:
+      213: 2025930082342803328
+    second: fallen_titan_23
+  - first:
+      213: 7071669930632283761
+    second: fallen_titan_24
+  - first:
+      213: -7622987540722899567
+    second: fallen_titan_25
+  - first:
+      213: 7082403331804202984
+    second: fallen_titan_26
+  - first:
+      213: 7111890370441543840
+    second: fallen_titan_27
+  - first:
+      213: -7361085952304782715
+    second: fallen_titan_28
+  - first:
+      213: -1058139694190670735
+    second: fallen_titan_29
+  - first:
+      213: 5712370375343264065
+    second: fallen_titan_30
+  - first:
+      213: 4331142869902936301
+    second: fallen_titan_31
+  - first:
+      213: 5982921063853000523
+    second: fallen_titan_32
+  - first:
+      213: 547306071270179783
+    second: fallen_titan_33
+  - first:
+      213: 521863919368350158
+    second: fallen_titan_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 240
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fallen_titan_10
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 1288
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27497acb2b91c3de0800000000000000
+      internalID: -1352177532658019214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_11
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 1288
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45190c8f2ce788090800000000000000
+      internalID: -8032030559553154732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 966
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361523726e5561060800000000000000
+      internalID: 6923815924117164387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_13
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 966
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c29eb2e22e18e50800000000000000
+      internalID: 6809972799493975119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_14
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 966
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87bc12d47b7be6ad0800000000000000
+      internalID: -2707024328102130824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_15
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 966
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed84189ab6595b940800000000000000
+      internalID: 5311315625191229662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_16
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 966
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda0464589f9f7d70800000000000000
+      internalID: 9043122053382933212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_17
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 966
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed12d2a79d7cbbc20800000000000000
+      internalID: 3223389695185330654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 644
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0ca74a0bd3b31f0800000000000000
+      internalID: -1064189058059943768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_19
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 644
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17defd2381d316ba0800000000000000
+      internalID: -6097525246340895375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_20
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 644
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59365042229625930800000000000000
+      internalID: 4130479403606303637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_21
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 644
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4dc37d6e72e4eb50800000000000000
+      internalID: 6621666384771534154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_22
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 644
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a29d2184fcf693f0800000000000000
+      internalID: -894249348916997467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_23
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 644
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08712d11dac8d1c10800000000000000
+      internalID: 2025930082342803328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 322
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1760628a55e932260800000000000000
+      internalID: 7071669930632283761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_25
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 322
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195abf35835b53690800000000000000
+      internalID: -7622987540722899567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_26
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 322
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e78b3c5e40c94260800000000000000
+      internalID: 7082403331804202984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_27
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 322
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a080bb8c9282b260800000000000000
+      internalID: 7111890370441543840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_28
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 322
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58261cbb35b28d990800000000000000
+      internalID: -7361085952304782715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_29
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 322
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c460ded8bb051f0800000000000000
+      internalID: -1058139694190670735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141dcc7479a664f40800000000000000
+      internalID: 5712370375343264065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_31
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 0
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8c7082e7f4b1c30800000000000000
+      internalID: 4331142869902936301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_32
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 0
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47092a320b970350800000000000000
+      internalID: 5982921063853000523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_33
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 0
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c34979d8fb689700800000000000000
+      internalID: 547306071270179783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_34
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 0
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec92b0f38780e3700800000000000000
+      internalID: 521863919368350158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1610
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97fa8c5a6e4a744589e1b54860ea7cc5
+      internalID: 35320309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_01
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1610
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6152b471c08b54c58a6ccc1ef56e7c1e
+      internalID: 649131013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_02
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 1610
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 682196084a5524e92891f8287c1a3edf
+      internalID: -104734297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_03
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 1610
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd15e7a59cb1d433c8bc7c46faabf5a6
+      internalID: 1672430085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_04
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 1610
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ab8dde85e50b469183291ca5f7c401e
+      internalID: -535114695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_05
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 1610
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c4e329cda23f45a4b78833e6fc1888b
+      internalID: -1866222220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1288
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67bd962384cd5423f84b864d3a49b9a3
+      internalID: 576325086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_07
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1288
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0422c04d7678b4d9ca9dc69c61db8828
+      internalID: -1709243011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_08
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 1288
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 882dff864b1ae4f81ba9cd5a8ec78fc4
+      internalID: 1426364689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_09
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 1288
+        width: 339
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014888338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25e7109c452eb43c492f86fbb54575e5
+      internalID: -1978292463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0e8a0bd4ab8c243629ba11445e7d4660
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fallen_titan_00: 35320309
+      fallen_titan_01: 649131013
+      fallen_titan_02: -104734297
+      fallen_titan_03: 1672430085
+      fallen_titan_04: -535114695
+      fallen_titan_05: -1866222220
+      fallen_titan_06: 576325086
+      fallen_titan_07: -1709243011
+      fallen_titan_08: 1426364689
+      fallen_titan_09: -1978292463
+      fallen_titan_10: -1352177532658019214
+      fallen_titan_11: -8032030559553154732
+      fallen_titan_12: 6923815924117164387
+      fallen_titan_13: 6809972799493975119
+      fallen_titan_14: -2707024328102130824
+      fallen_titan_15: 5311315625191229662
+      fallen_titan_16: 9043122053382933212
+      fallen_titan_17: 3223389695185330654
+      fallen_titan_18: -1064189058059943768
+      fallen_titan_19: -6097525246340895375
+      fallen_titan_20: 4130479403606303637
+      fallen_titan_21: 6621666384771534154
+      fallen_titan_22: -894249348916997467
+      fallen_titan_23: 2025930082342803328
+      fallen_titan_24: 7071669930632283761
+      fallen_titan_25: -7622987540722899567
+      fallen_titan_26: 7082403331804202984
+      fallen_titan_27: 7111890370441543840
+      fallen_titan_28: -7361085952304782715
+      fallen_titan_29: -1058139694190670735
+      fallen_titan_30: 5712370375343264065
+      fallen_titan_31: 4331142869902936301
+      fallen_titan_32: 5982921063853000523
+      fallen_titan_33: 547306071270179783
+      fallen_titan_34: 521863919368350158
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

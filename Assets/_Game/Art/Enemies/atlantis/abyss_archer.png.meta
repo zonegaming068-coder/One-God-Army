@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 349e47202a18941eaa48c21feff213b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8792371575772650174
+    second: abyss_archer_0
+  - first:
+      213: 4361247458794863131
+    second: abyss_archer_1
+  - first:
+      213: 6643097465848370597
+    second: abyss_archer_2
+  - first:
+      213: 2653363675066615851
+    second: abyss_archer_3
+  - first:
+      213: 1212994117442338046
+    second: abyss_archer_4
+  - first:
+      213: 2929915813785827420
+    second: abyss_archer_5
+  - first:
+      213: 6381920010401402610
+    second: abyss_archer_6
+  - first:
+      213: -6502379333438456066
+    second: abyss_archer_7
+  - first:
+      213: 4225389113055669821
+    second: abyss_archer_8
+  - first:
+      213: -6977735065160759239
+    second: abyss_archer_9
+  - first:
+      213: -6208276575777778533
+    second: abyss_archer_10
+  - first:
+      213: 4051018739223293911
+    second: abyss_archer_11
+  - first:
+      213: -8061603127109347805
+    second: abyss_archer_12
+  - first:
+      213: 5314607413034173003
+    second: abyss_archer_13
+  - first:
+      213: -2932808813578087989
+    second: abyss_archer_14
+  - first:
+      213: 4637141313325567050
+    second: abyss_archer_15
+  - first:
+      213: -6865109592124673065
+    second: abyss_archer_16
+  - first:
+      213: -8812121397503470
+    second: abyss_archer_17
+  - first:
+      213: 802766136431771917
+    second: abyss_archer_18
+  - first:
+      213: -5223117058869162759
+    second: abyss_archer_19
+  - first:
+      213: -956957653776902232
+    second: abyss_archer_20
+  - first:
+      213: -3375738853997857472
+    second: abyss_archer_21
+  - first:
+      213: -8362811860993141134
+    second: abyss_archer_22
+  - first:
+      213: 980213322598129927
+    second: abyss_archer_23
+  - first:
+      213: 6386139088851447254
+    second: abyss_archer_24
+  - first:
+      213: 516692264986964334
+    second: abyss_archer_25
+  - first:
+      213: -655257343874905323
+    second: abyss_archer_26
+  - first:
+      213: 2558279623709477701
+    second: abyss_archer_27
+  - first:
+      213: -955690612435636070
+    second: abyss_archer_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: abyss_archer_10
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 402
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b941361e855c7d9a0800000000000000
+      internalID: -6208276575777778533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_11
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 402
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dfead1841c183830800000000000000
+      internalID: 4051018739223293911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 269
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32618780bae6f1090800000000000000
+      internalID: -8061603127109347805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_13
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 269
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b424f8eb84741c940800000000000000
+      internalID: 5314607413034173003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_14
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 269
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc11b883ce19c47d0800000000000000
+      internalID: -2932808813578087989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_15
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 269
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c0f02b47f6a5040800000000000000
+      internalID: 4637141313325567050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_16
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 269
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d33849e23b3ab0a0800000000000000
+      internalID: -6865109592124673065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_17
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 269
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a526a1c61b0eff0800000000000000
+      internalID: -8812121397503470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d018abf3c8ff32b00800000000000000
+      internalID: 802766136431771917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_19
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 136
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc02dd45b2c387b0800000000000000
+      internalID: -5223117058869162759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_20
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 136
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a75985851438b2f0800000000000000
+      internalID: -956957653776902232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_21
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 136
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04539f0d567f621d0800000000000000
+      internalID: -3375738853997857472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_22
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 136
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2769416abe251fb80800000000000000
+      internalID: -8362811860993141134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_23
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 136
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7012191d2da6a9d00800000000000000
+      internalID: 980213322598129927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd2a358aaf10a850800000000000000
+      internalID: 6386139088851447254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_25
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 3
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e617db0a0e8ab2700800000000000000
+      internalID: 516692264986964334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_26
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 3
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51bcedddaee08e6f0800000000000000
+      internalID: -655257343874905323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_27
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 3
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bc25f63c5d08320800000000000000
+      internalID: 2558279623709477701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_28
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 3
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9039929374bcb2f0800000000000000
+      internalID: -955690612435636070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 535
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34b50a31d89f34b0797c4d1ad19041cc
+      internalID: 668238572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_01
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 535
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef737e5426fbd470b9fda43a926ca1ef
+      internalID: 1950980810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_02
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 535
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98f13e0d3cd514aa9a18f4768da73b1f
+      internalID: -1265210893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_03
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 535
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 941a22cd508a54f109d06e64df9bb319
+      internalID: -1879628387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 535
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7773d8e057814398a0b6ef289028d1f
+      internalID: -536061306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_05
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 535
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77dfb3906abf64958a028c217356acce
+      internalID: -1981148070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 402
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1f33756361d14b86b27c5676b1e114f
+      internalID: -988913081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_07
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 402
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e236e83a4d7d485788b909c047590a0
+      internalID: -929794547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_08
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 402
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ae48efa3e95340c98f0e90321e1c7ed
+      internalID: -1296008405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_09
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 402
+        width: 144
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.033898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f605694e01fd474c8546a4ff96717a7
+      internalID: 1558648693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 80c276135ca2e4030b03332811a10319
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      abyss_archer_00: 668238572
+      abyss_archer_01: 1950980810
+      abyss_archer_02: -1265210893
+      abyss_archer_03: -1879628387
+      abyss_archer_04: -536061306
+      abyss_archer_05: -1981148070
+      abyss_archer_06: -988913081
+      abyss_archer_07: -929794547
+      abyss_archer_08: -1296008405
+      abyss_archer_09: 1558648693
+      abyss_archer_10: -6208276575777778533
+      abyss_archer_11: 4051018739223293911
+      abyss_archer_12: -8061603127109347805
+      abyss_archer_13: 5314607413034173003
+      abyss_archer_14: -2932808813578087989
+      abyss_archer_15: 4637141313325567050
+      abyss_archer_16: -6865109592124673065
+      abyss_archer_17: -8812121397503470
+      abyss_archer_18: 802766136431771917
+      abyss_archer_19: -5223117058869162759
+      abyss_archer_20: -956957653776902232
+      abyss_archer_21: -3375738853997857472
+      abyss_archer_22: -8362811860993141134
+      abyss_archer_23: 980213322598129927
+      abyss_archer_24: 6386139088851447254
+      abyss_archer_25: 516692264986964334
+      abyss_archer_26: -655257343874905323
+      abyss_archer_27: 2558279623709477701
+      abyss_archer_28: -955690612435636070
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

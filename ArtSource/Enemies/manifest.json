@@ -1,0 +1,5146 @@
+{
+  "project": "ONE GOD ARMY",
+  "version": "1.0-procedural",
+  "artStatus": "Prototype cartoon artwork; not final Zeus-matched art. No Unity runtime test performed.",
+  "enemyCount": 48,
+  "animationCount": 248,
+  "coordinateSystem": "PNG rows top-down; Unity pivot normalized bottom-up",
+  "enemies": [
+    {
+      "name": "Satyr Raider",
+      "id": "satyr_raider",
+      "world": "Olympus",
+      "worldId": "olympus",
+      "type": "infantry",
+      "weapon": "axe",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/olympus/satyr_raider/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/olympus/satyr_raider/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/olympus/satyr_raider/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/olympus/satyr_raider/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/olympus/satyr_raider/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/olympus/satyr_raider/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Harpy",
+      "id": "harpy",
+      "world": "Olympus",
+      "worldId": "olympus",
+      "type": "flying",
+      "weapon": "claws",
+      "relativeSize": 0.85,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/olympus/harpy/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/olympus/harpy/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/olympus/harpy/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/olympus/harpy/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/olympus/harpy/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/olympus/harpy/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Centaur Archer",
+      "id": "centaur_archer",
+      "world": "Olympus",
+      "worldId": "olympus",
+      "type": "ranged",
+      "weapon": "bow",
+      "relativeSize": 1.05,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/olympus/centaur_archer/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/olympus/centaur_archer/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/olympus/centaur_archer/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/olympus/centaur_archer/attack.png",
+          "frames": 8,
+          "unique_frames": 4,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/olympus/centaur_archer/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/olympus/centaur_archer/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Cyclops Brute",
+      "id": "cyclops_brute",
+      "world": "Olympus",
+      "worldId": "olympus",
+      "type": "brute",
+      "weapon": "hammer",
+      "relativeSize": 1.45,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/olympus/cyclops_brute/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/olympus/cyclops_brute/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/olympus/cyclops_brute/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/olympus/cyclops_brute/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/olympus/cyclops_brute/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/olympus/cyclops_brute/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Oracle of Rebellion",
+      "id": "oracle_of_rebellion",
+      "world": "Olympus",
+      "worldId": "olympus",
+      "type": "shaman",
+      "weapon": "staff",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/olympus/oracle_of_rebellion/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/olympus/oracle_of_rebellion/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/olympus/oracle_of_rebellion/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/olympus/oracle_of_rebellion/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/olympus/oracle_of_rebellion/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/olympus/oracle_of_rebellion/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Minotaur King",
+      "id": "minotaur_king",
+      "world": "Olympus",
+      "worldId": "olympus",
+      "type": "boss",
+      "weapon": "axe",
+      "relativeSize": 2.3,
+      "boss": true,
+      "facing": "right",
+      "portrait": "Sprites/olympus/minotaur_king/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/olympus/minotaur_king/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/olympus/minotaur_king/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/olympus/minotaur_king/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/olympus/minotaur_king/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/olympus/minotaur_king/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "special",
+          "path": "Sprites/olympus/minotaur_king/special.png",
+          "frames": 12,
+          "unique_frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6
+        }
+      ]
+    },
+    {
+      "name": "Restless Shade",
+      "id": "restless_shade",
+      "world": "Underworld",
+      "worldId": "underworld",
+      "type": "infantry",
+      "weapon": "claws",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/underworld/restless_shade/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/underworld/restless_shade/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/underworld/restless_shade/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/underworld/restless_shade/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/underworld/restless_shade/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/underworld/restless_shade/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Bone Bat",
+      "id": "bone_bat",
+      "world": "Underworld",
+      "worldId": "underworld",
+      "type": "flying",
+      "weapon": "claws",
+      "relativeSize": 0.8,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/underworld/bone_bat/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/underworld/bone_bat/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/underworld/bone_bat/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/underworld/bone_bat/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/underworld/bone_bat/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/underworld/bone_bat/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Styx Archer",
+      "id": "styx_archer",
+      "world": "Underworld",
+      "worldId": "underworld",
+      "type": "ranged",
+      "weapon": "bow",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/underworld/styx_archer/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/underworld/styx_archer/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/underworld/styx_archer/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/underworld/styx_archer/attack.png",
+          "frames": 8,
+          "unique_frames": 4,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/underworld/styx_archer/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/underworld/styx_archer/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Ghoul Brute",
+      "id": "ghoul_brute",
+      "world": "Underworld",
+      "worldId": "underworld",
+      "type": "brute",
+      "weapon": "claws",
+      "relativeSize": 1.45,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/underworld/ghoul_brute/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/underworld/ghoul_brute/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/underworld/ghoul_brute/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/underworld/ghoul_brute/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/underworld/ghoul_brute/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/underworld/ghoul_brute/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Fury",
+      "id": "fury",
+      "world": "Underworld",
+      "worldId": "underworld",
+      "type": "runner",
+      "weapon": "claws",
+      "relativeSize": 0.95,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/underworld/fury/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/underworld/fury/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/underworld/fury/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/underworld/fury/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/underworld/fury/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/underworld/fury/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Cerberus",
+      "id": "cerberus",
+      "world": "Underworld",
+      "worldId": "underworld",
+      "type": "boss",
+      "weapon": "teeth/claws",
+      "relativeSize": 2.4,
+      "boss": true,
+      "facing": "right",
+      "portrait": "Sprites/underworld/cerberus/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/underworld/cerberus/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/underworld/cerberus/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/underworld/cerberus/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/underworld/cerberus/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/underworld/cerberus/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "special",
+          "path": "Sprites/underworld/cerberus/special.png",
+          "frames": 12,
+          "unique_frames": 11,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6
+        }
+      ]
+    },
+    {
+      "name": "Fishman Raider",
+      "id": "fishman_raider",
+      "world": "Atlantis",
+      "worldId": "atlantis",
+      "type": "infantry",
+      "weapon": "spear",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/atlantis/fishman_raider/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/atlantis/fishman_raider/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/atlantis/fishman_raider/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/atlantis/fishman_raider/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/atlantis/fishman_raider/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/atlantis/fishman_raider/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Siren",
+      "id": "siren",
+      "world": "Atlantis",
+      "worldId": "atlantis",
+      "type": "shaman",
+      "weapon": "orb",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/atlantis/siren/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/atlantis/siren/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/atlantis/siren/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/atlantis/siren/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/atlantis/siren/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/atlantis/siren/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Crab Knight",
+      "id": "crab_knight",
+      "world": "Atlantis",
+      "worldId": "atlantis",
+      "type": "brute",
+      "weapon": "claws",
+      "relativeSize": 1.4,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/atlantis/crab_knight/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/atlantis/crab_knight/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/atlantis/crab_knight/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/atlantis/crab_knight/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/atlantis/crab_knight/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/atlantis/crab_knight/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Eel Lancer",
+      "id": "eel_lancer",
+      "world": "Atlantis",
+      "worldId": "atlantis",
+      "type": "runner",
+      "weapon": "none",
+      "relativeSize": 0.95,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/atlantis/eel_lancer/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/atlantis/eel_lancer/idle.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/atlantis/eel_lancer/walk.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/atlantis/eel_lancer/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/atlantis/eel_lancer/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/atlantis/eel_lancer/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Abyss Archer",
+      "id": "abyss_archer",
+      "world": "Atlantis",
+      "worldId": "atlantis",
+      "type": "ranged",
+      "weapon": "bow",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/atlantis/abyss_archer/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/atlantis/abyss_archer/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/atlantis/abyss_archer/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/atlantis/abyss_archer/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/atlantis/abyss_archer/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/atlantis/abyss_archer/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Kraken",
+      "id": "kraken",
+      "world": "Atlantis",
+      "worldId": "atlantis",
+      "type": "boss",
+      "weapon": "tentacles",
+      "relativeSize": 2.6,
+      "boss": true,
+      "facing": "right",
+      "portrait": "Sprites/atlantis/kraken/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/atlantis/kraken/idle.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/atlantis/kraken/walk.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/atlantis/kraken/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/atlantis/kraken/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/atlantis/kraken/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "special",
+          "path": "Sprites/atlantis/kraken/special.png",
+          "frames": 12,
+          "unique_frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6
+        }
+      ]
+    },
+    {
+      "name": "Rogue Hoplite",
+      "id": "rogue_hoplite",
+      "world": "Spartan Kingdom",
+      "worldId": "spartan_kingdom",
+      "type": "infantry",
+      "weapon": "spear",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/spartan_kingdom/rogue_hoplite/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/spartan_kingdom/rogue_hoplite/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/spartan_kingdom/rogue_hoplite/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/spartan_kingdom/rogue_hoplite/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/spartan_kingdom/rogue_hoplite/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/spartan_kingdom/rogue_hoplite/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Javelin Thrower",
+      "id": "javelin_thrower",
+      "world": "Spartan Kingdom",
+      "worldId": "spartan_kingdom",
+      "type": "ranged",
+      "weapon": "javelin",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/spartan_kingdom/javelin_thrower/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/spartan_kingdom/javelin_thrower/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/spartan_kingdom/javelin_thrower/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/spartan_kingdom/javelin_thrower/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/spartan_kingdom/javelin_thrower/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/spartan_kingdom/javelin_thrower/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Bronze Automaton",
+      "id": "bronze_automaton",
+      "world": "Spartan Kingdom",
+      "worldId": "spartan_kingdom",
+      "type": "brute",
+      "weapon": "hammer",
+      "relativeSize": 1.45,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/spartan_kingdom/bronze_automaton/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/spartan_kingdom/bronze_automaton/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/spartan_kingdom/bronze_automaton/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/spartan_kingdom/bronze_automaton/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/spartan_kingdom/bronze_automaton/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/spartan_kingdom/bronze_automaton/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Stymphalian Bird",
+      "id": "stymphalian_bird",
+      "world": "Spartan Kingdom",
+      "worldId": "spartan_kingdom",
+      "type": "flying",
+      "weapon": "claws",
+      "relativeSize": 0.9,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/spartan_kingdom/stymphalian_bird/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/spartan_kingdom/stymphalian_bird/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/spartan_kingdom/stymphalian_bird/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/spartan_kingdom/stymphalian_bird/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/spartan_kingdom/stymphalian_bird/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/spartan_kingdom/stymphalian_bird/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Berserker",
+      "id": "berserker",
+      "world": "Spartan Kingdom",
+      "worldId": "spartan_kingdom",
+      "type": "runner",
+      "weapon": "axe",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/spartan_kingdom/berserker/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/spartan_kingdom/berserker/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/spartan_kingdom/berserker/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/spartan_kingdom/berserker/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/spartan_kingdom/berserker/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/spartan_kingdom/berserker/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Fallen Titan",
+      "id": "fallen_titan",
+      "world": "Spartan Kingdom",
+      "worldId": "spartan_kingdom",
+      "type": "boss",
+      "weapon": "hammer",
+      "relativeSize": 2.7,
+      "boss": true,
+      "facing": "right",
+      "portrait": "Sprites/spartan_kingdom/fallen_titan/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/spartan_kingdom/fallen_titan/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/spartan_kingdom/fallen_titan/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/spartan_kingdom/fallen_titan/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/spartan_kingdom/fallen_titan/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/spartan_kingdom/fallen_titan/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "special",
+          "path": "Sprites/spartan_kingdom/fallen_titan/special.png",
+          "frames": 12,
+          "unique_frames": 11,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6
+        }
+      ]
+    },
+    {
+      "name": "Mummy",
+      "id": "mummy",
+      "world": "Ancient Egypt",
+      "worldId": "ancient_egypt",
+      "type": "infantry",
+      "weapon": "claws",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/ancient_egypt/mummy/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/ancient_egypt/mummy/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/ancient_egypt/mummy/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/ancient_egypt/mummy/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/ancient_egypt/mummy/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/ancient_egypt/mummy/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Scarab Swarm",
+      "id": "scarab_swarm",
+      "world": "Ancient Egypt",
+      "worldId": "ancient_egypt",
+      "type": "runner",
+      "weapon": "claws",
+      "relativeSize": 0.8,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/ancient_egypt/scarab_swarm/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/ancient_egypt/scarab_swarm/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/ancient_egypt/scarab_swarm/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/ancient_egypt/scarab_swarm/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/ancient_egypt/scarab_swarm/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/ancient_egypt/scarab_swarm/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Tomb Archer",
+      "id": "tomb_archer",
+      "world": "Ancient Egypt",
+      "worldId": "ancient_egypt",
+      "type": "ranged",
+      "weapon": "bow",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/ancient_egypt/tomb_archer/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/ancient_egypt/tomb_archer/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/ancient_egypt/tomb_archer/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/ancient_egypt/tomb_archer/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/ancient_egypt/tomb_archer/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/ancient_egypt/tomb_archer/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Sand Golem",
+      "id": "sand_golem",
+      "world": "Ancient Egypt",
+      "worldId": "ancient_egypt",
+      "type": "brute",
+      "weapon": "none",
+      "relativeSize": 1.5,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/ancient_egypt/sand_golem/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/ancient_egypt/sand_golem/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/ancient_egypt/sand_golem/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/ancient_egypt/sand_golem/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/ancient_egypt/sand_golem/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/ancient_egypt/sand_golem/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Cult Priest",
+      "id": "cult_priest",
+      "world": "Ancient Egypt",
+      "worldId": "ancient_egypt",
+      "type": "shaman",
+      "weapon": "staff",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/ancient_egypt/cult_priest/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/ancient_egypt/cult_priest/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/ancient_egypt/cult_priest/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/ancient_egypt/cult_priest/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/ancient_egypt/cult_priest/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/ancient_egypt/cult_priest/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Sphinx Pharaoh",
+      "id": "sphinx_pharaoh",
+      "world": "Ancient Egypt",
+      "worldId": "ancient_egypt",
+      "type": "boss",
+      "weapon": "paws",
+      "relativeSize": 2.6,
+      "boss": true,
+      "facing": "right",
+      "portrait": "Sprites/ancient_egypt/sphinx_pharaoh/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/ancient_egypt/sphinx_pharaoh/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/ancient_egypt/sphinx_pharaoh/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/ancient_egypt/sphinx_pharaoh/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/ancient_egypt/sphinx_pharaoh/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/ancient_egypt/sphinx_pharaoh/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "special",
+          "path": "Sprites/ancient_egypt/sphinx_pharaoh/special.png",
+          "frames": 12,
+          "unique_frames": 11,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6
+        }
+      ]
+    },
+    {
+      "name": "Draugr",
+      "id": "draugr",
+      "world": "Asgard",
+      "worldId": "asgard",
+      "type": "infantry",
+      "weapon": "axe",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/asgard/draugr/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/asgard/draugr/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/asgard/draugr/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/asgard/draugr/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/asgard/draugr/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/asgard/draugr/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Frost Wolf",
+      "id": "frost_wolf",
+      "world": "Asgard",
+      "worldId": "asgard",
+      "type": "runner",
+      "weapon": "teeth",
+      "relativeSize": 0.95,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/asgard/frost_wolf/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/asgard/frost_wolf/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/asgard/frost_wolf/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/asgard/frost_wolf/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/asgard/frost_wolf/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/asgard/frost_wolf/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Rune Archer",
+      "id": "rune_archer",
+      "world": "Asgard",
+      "worldId": "asgard",
+      "type": "ranged",
+      "weapon": "bow",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/asgard/rune_archer/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/asgard/rune_archer/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/asgard/rune_archer/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/asgard/rune_archer/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/asgard/rune_archer/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/asgard/rune_archer/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Frost Giant",
+      "id": "frost_giant",
+      "world": "Asgard",
+      "worldId": "asgard",
+      "type": "brute",
+      "weapon": "hammer",
+      "relativeSize": 1.6,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/asgard/frost_giant/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/asgard/frost_giant/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/asgard/frost_giant/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/asgard/frost_giant/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/asgard/frost_giant/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/asgard/frost_giant/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Ice Wraith",
+      "id": "ice_wraith",
+      "world": "Asgard",
+      "worldId": "asgard",
+      "type": "flying",
+      "weapon": "claws",
+      "relativeSize": 0.9,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/asgard/ice_wraith/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/asgard/ice_wraith/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/asgard/ice_wraith/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/asgard/ice_wraith/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/asgard/ice_wraith/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/asgard/ice_wraith/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Frost Jotun",
+      "id": "frost_jotun",
+      "world": "Asgard",
+      "worldId": "asgard",
+      "type": "boss",
+      "weapon": "axe",
+      "relativeSize": 2.8,
+      "boss": true,
+      "facing": "right",
+      "portrait": "Sprites/asgard/frost_jotun/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/asgard/frost_jotun/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/asgard/frost_jotun/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/asgard/frost_jotun/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/asgard/frost_jotun/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/asgard/frost_jotun/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "special",
+          "path": "Sprites/asgard/frost_jotun/special.png",
+          "frames": 12,
+          "unique_frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6
+        }
+      ]
+    },
+    {
+      "name": "Titan Spawn",
+      "id": "titan_spawn",
+      "world": "Realm of Titans",
+      "worldId": "realm_of_titans",
+      "type": "infantry",
+      "weapon": "fists",
+      "relativeSize": 1.1,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/realm_of_titans/titan_spawn/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/realm_of_titans/titan_spawn/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/realm_of_titans/titan_spawn/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/realm_of_titans/titan_spawn/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/realm_of_titans/titan_spawn/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/realm_of_titans/titan_spawn/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Chrono Wisp",
+      "id": "chrono_wisp",
+      "world": "Realm of Titans",
+      "worldId": "realm_of_titans",
+      "type": "flying",
+      "weapon": "orb",
+      "relativeSize": 0.85,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/realm_of_titans/chrono_wisp/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/realm_of_titans/chrono_wisp/idle.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/realm_of_titans/chrono_wisp/walk.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/realm_of_titans/chrono_wisp/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/realm_of_titans/chrono_wisp/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/realm_of_titans/chrono_wisp/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Star Archer",
+      "id": "star_archer",
+      "world": "Realm of Titans",
+      "worldId": "realm_of_titans",
+      "type": "ranged",
+      "weapon": "bow",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/realm_of_titans/star_archer/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/realm_of_titans/star_archer/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/realm_of_titans/star_archer/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/realm_of_titans/star_archer/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/realm_of_titans/star_archer/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/realm_of_titans/star_archer/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Hekatoncheir",
+      "id": "hekatoncheir",
+      "world": "Realm of Titans",
+      "worldId": "realm_of_titans",
+      "type": "brute",
+      "weapon": "hammer",
+      "relativeSize": 1.65,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/realm_of_titans/hekatoncheir/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/realm_of_titans/hekatoncheir/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/realm_of_titans/hekatoncheir/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/realm_of_titans/hekatoncheir/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/realm_of_titans/hekatoncheir/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/realm_of_titans/hekatoncheir/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Time Priest",
+      "id": "time_priest",
+      "world": "Realm of Titans",
+      "worldId": "realm_of_titans",
+      "type": "shaman",
+      "weapon": "staff",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/realm_of_titans/time_priest/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/realm_of_titans/time_priest/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/realm_of_titans/time_priest/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/realm_of_titans/time_priest/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/realm_of_titans/time_priest/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/realm_of_titans/time_priest/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Kronos",
+      "id": "kronos",
+      "world": "Realm of Titans",
+      "worldId": "realm_of_titans",
+      "type": "boss",
+      "weapon": "scythe",
+      "relativeSize": 2.7,
+      "boss": true,
+      "facing": "right",
+      "portrait": "Sprites/realm_of_titans/kronos/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/realm_of_titans/kronos/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/realm_of_titans/kronos/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/realm_of_titans/kronos/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/realm_of_titans/kronos/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/realm_of_titans/kronos/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "special",
+          "path": "Sprites/realm_of_titans/kronos/special.png",
+          "frames": 12,
+          "unique_frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6
+        }
+      ]
+    },
+    {
+      "name": "Void Spawn",
+      "id": "void_spawn",
+      "world": "Primordial Chaos",
+      "worldId": "primordial_chaos",
+      "type": "infantry",
+      "weapon": "claws",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/primordial_chaos/void_spawn/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/primordial_chaos/void_spawn/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/primordial_chaos/void_spawn/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/primordial_chaos/void_spawn/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/primordial_chaos/void_spawn/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/primordial_chaos/void_spawn/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Chaos Hound",
+      "id": "chaos_hound",
+      "world": "Primordial Chaos",
+      "worldId": "primordial_chaos",
+      "type": "runner",
+      "weapon": "teeth",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/primordial_chaos/chaos_hound/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/primordial_chaos/chaos_hound/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/primordial_chaos/chaos_hound/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/primordial_chaos/chaos_hound/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/primordial_chaos/chaos_hound/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/primordial_chaos/chaos_hound/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Nyx Archer",
+      "id": "nyx_archer",
+      "world": "Primordial Chaos",
+      "worldId": "primordial_chaos",
+      "type": "ranged",
+      "weapon": "bow",
+      "relativeSize": 1.0,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/primordial_chaos/nyx_archer/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/primordial_chaos/nyx_archer/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/primordial_chaos/nyx_archer/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/primordial_chaos/nyx_archer/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/primordial_chaos/nyx_archer/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/primordial_chaos/nyx_archer/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Chaos Behemoth",
+      "id": "chaos_behemoth",
+      "world": "Primordial Chaos",
+      "worldId": "primordial_chaos",
+      "type": "brute",
+      "weapon": "none",
+      "relativeSize": 1.7,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/primordial_chaos/chaos_behemoth/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/primordial_chaos/chaos_behemoth/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/primordial_chaos/chaos_behemoth/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/primordial_chaos/chaos_behemoth/attack.png",
+          "frames": 8,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/primordial_chaos/chaos_behemoth/hit.png",
+          "frames": 6,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/primordial_chaos/chaos_behemoth/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Erebus Bat",
+      "id": "erebus_bat",
+      "world": "Primordial Chaos",
+      "worldId": "primordial_chaos",
+      "type": "flying",
+      "weapon": "claws",
+      "relativeSize": 0.9,
+      "boss": false,
+      "facing": "right",
+      "portrait": "Sprites/primordial_chaos/erebus_bat/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/primordial_chaos/erebus_bat/idle.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/primordial_chaos/erebus_bat/walk.png",
+          "frames": 8,
+          "unique_frames": 5,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/primordial_chaos/erebus_bat/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/primordial_chaos/erebus_bat/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/primordial_chaos/erebus_bat/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        }
+      ]
+    },
+    {
+      "name": "Chaos Primordial",
+      "id": "chaos_primordial",
+      "world": "Primordial Chaos",
+      "worldId": "primordial_chaos",
+      "type": "boss",
+      "weapon": "tentacles",
+      "relativeSize": 3.0,
+      "boss": true,
+      "facing": "right",
+      "portrait": "Sprites/primordial_chaos/chaos_primordial/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Sprites/primordial_chaos/chaos_primordial/idle.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "walk",
+          "path": "Sprites/primordial_chaos/chaos_primordial/walk.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "attack",
+          "path": "Sprites/primordial_chaos/chaos_primordial/attack.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 3
+        },
+        {
+          "animation": "hit",
+          "path": "Sprites/primordial_chaos/chaos_primordial/hit.png",
+          "frames": 6,
+          "unique_frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "death",
+          "path": "Sprites/primordial_chaos/chaos_primordial/death.png",
+          "frames": 8,
+          "unique_frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null
+        },
+        {
+          "animation": "special",
+          "path": "Sprites/primordial_chaos/chaos_primordial/special.png",
+          "frames": 12,
+          "unique_frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6
+        }
+      ]
+    }
+  ]
+}

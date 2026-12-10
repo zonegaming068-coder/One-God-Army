@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: fc5c82846736547db8f24aac35e19988
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5496477860981464345
+    second: fishman_raider_0
+  - first:
+      213: -8487972025768519958
+    second: fishman_raider_1
+  - first:
+      213: 3119859356490868801
+    second: fishman_raider_2
+  - first:
+      213: -5539520970456047874
+    second: fishman_raider_3
+  - first:
+      213: -6054021343847412744
+    second: fishman_raider_4
+  - first:
+      213: 9063860984577892963
+    second: fishman_raider_5
+  - first:
+      213: -1916218679061259219
+    second: fishman_raider_6
+  - first:
+      213: -7378253285061271038
+    second: fishman_raider_7
+  - first:
+      213: 8609225058113207735
+    second: fishman_raider_8
+  - first:
+      213: 5886849838315879438
+    second: fishman_raider_9
+  - first:
+      213: -9090584098516878766
+    second: fishman_raider_10
+  - first:
+      213: 5345394373607105692
+    second: fishman_raider_11
+  - first:
+      213: -7739675100764417628
+    second: fishman_raider_12
+  - first:
+      213: -279916384809553225
+    second: fishman_raider_13
+  - first:
+      213: -8203596758639620633
+    second: fishman_raider_14
+  - first:
+      213: -3772153954554383373
+    second: fishman_raider_15
+  - first:
+      213: -8973832357746810562
+    second: fishman_raider_16
+  - first:
+      213: -8214776754954315881
+    second: fishman_raider_17
+  - first:
+      213: 5753406877464770394
+    second: fishman_raider_18
+  - first:
+      213: 7013078082859917607
+    second: fishman_raider_19
+  - first:
+      213: -4887743769698013821
+    second: fishman_raider_20
+  - first:
+      213: 3884740915517637324
+    second: fishman_raider_21
+  - first:
+      213: 992968266479006409
+    second: fishman_raider_22
+  - first:
+      213: 5076860599936617371
+    second: fishman_raider_23
+  - first:
+      213: 3582986802790432491
+    second: fishman_raider_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fishman_raider_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a36172de1c7d180800000000000000
+      internalID: -9090584098516878766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_11
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 272
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9429379cd7ae2a40800000000000000
+      internalID: 5345394373607105692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_12
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 272
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1500e9086279490800000000000000
+      internalID: -7739675100764417628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_13
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 272
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b27d94f7898d1cf0800000000000000
+      internalID: -279916384809553225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_14
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 272
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed4db86638f62e80800000000000000
+      internalID: -8203596758639620633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f373bcc6fd96abc0800000000000000
+      internalID: -3772153954554383373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_16
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 136
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31689a140b867380800000000000000
+      internalID: -8973832357746810562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_17
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 136
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797dfcba0104ffd80800000000000000
+      internalID: -8214776754954315881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_18
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 136
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57b39b721538df40800000000000000
+      internalID: 5753406877464770394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_19
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 136
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72161f60c55735160800000000000000
+      internalID: 7013078082859917607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d650610fe3b2cb0800000000000000
+      internalID: -4887743769698013821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_21
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 0
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2cad9c74f59e530800000000000000
+      internalID: 3884740915517637324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_22
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 0
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c277bc906bb7cd00800000000000000
+      internalID: 992968266479006409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_23
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 0
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b066931d1a47640800000000000000
+      internalID: 5076860599936617371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_24
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 0
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee7c3f738359b130800000000000000
+      internalID: 3582986802790432491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a935af40640e34c8cb5dec9b27a347af
+      internalID: 1137989546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_01
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 544
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a26590b05f80a40dca8031baa5372998
+      internalID: -1966827583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_02
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 544
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 072d031fc7b374d9aa29372cfbead049
+      internalID: -1217580607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_03
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 544
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a32dbd4b884b442ebc2816a0c03d515
+      internalID: -739343664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_04
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 544
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe5802a710bdc42adab33b801a693abb
+      internalID: -739339126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4efa85f08fa4244e49c5b10d7b13b19a
+      internalID: -611236481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_06
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 408
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3360c28c0a09449b9fb93b52ae2799d
+      internalID: -1617056901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_07
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 408
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 143e19861d69947adb8f601438db7c57
+      internalID: -840684130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_08
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 408
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9010df957bc29487b98648181b68ef0e
+      internalID: -1221590532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fishman_raider_09
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 408
+        width: 174
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03314917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c636b25d9f3f6453a868ee608f39f824
+      internalID: 1483297847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6ebd751a9c9f846708b17f2a8823e03f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fishman_raider_00: 1137989546
+      fishman_raider_01: -1966827583
+      fishman_raider_02: -1217580607
+      fishman_raider_03: -739343664
+      fishman_raider_04: -739339126
+      fishman_raider_05: -611236481
+      fishman_raider_06: -1617056901
+      fishman_raider_07: -840684130
+      fishman_raider_08: -1221590532
+      fishman_raider_09: 1483297847
+      fishman_raider_10: -9090584098516878766
+      fishman_raider_11: 5345394373607105692
+      fishman_raider_12: -7739675100764417628
+      fishman_raider_13: -279916384809553225
+      fishman_raider_14: -8203596758639620633
+      fishman_raider_15: -3772153954554383373
+      fishman_raider_16: -8973832357746810562
+      fishman_raider_17: -8214776754954315881
+      fishman_raider_18: 5753406877464770394
+      fishman_raider_19: 7013078082859917607
+      fishman_raider_20: -4887743769698013821
+      fishman_raider_21: 3884740915517637324
+      fishman_raider_22: 992968266479006409
+      fishman_raider_23: 5076860599936617371
+      fishman_raider_24: 3582986802790432491
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

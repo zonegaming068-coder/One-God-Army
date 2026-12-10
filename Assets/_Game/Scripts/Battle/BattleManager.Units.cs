@@ -19,7 +19,7 @@ namespace OneGodArmy
             u.view = CharacterView.Create(go.transform, visual, rarityGlow, isGod, enemyLook, sizeMul);
             u.view.SetFacing(team == Team.Player ? 1 : -1);
             u.spawnedTime = simTime;
-            if (u.view.SpriteAnim != null)
+            if (u.view.SpriteAnim != null && !u.view.SpriteAnim.InSpecial)
             {
                 // Frame-animated characters deal their damage on the clip's impact frame.
                 u.view.SpriteAnim.Impact += () =>
@@ -398,7 +398,7 @@ namespace OneGodArmy
         void Attack(Unit u, Unit target)
         {
             bool ranged = u.attackStyle != AttackStyle.Melee;
-            if (u.view.SpriteAnim != null)
+            if (u.view.SpriteAnim != null && !u.view.SpriteAnim.InSpecial)
             {
                 // A previous swing that never reached its impact frame resolves now: damage is never lost or doubled.
                 if (u.pendingImpact != null) { var prev = u.pendingImpact; u.pendingImpact = null; prev(); }
@@ -411,7 +411,9 @@ namespace OneGodArmy
                 };
                 return;
             }
-            u.view.PlayAttack(ranged, u.AttackSpeedNow);
+            // Procedural rig, or a boss mid-special (its special animation stands in for the swing).
+            if (u.view.SpriteAnim == null) u.view.PlayAttack(ranged, u.AttackSpeedNow);
+            else if (u.pendingImpact != null) { var prev = u.pendingImpact; u.pendingImpact = null; prev(); }
             ResolveAttack(u, target, ranged);
         }
 
