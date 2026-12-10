@@ -658,8 +658,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 182be72ec192c48358f07909d2b8c99c
-      internalID: -1445582891
+      spriteID: 1444721fe11c84cbba98bc885a995752
+      internalID: 1439148873
       vertices: []
       indices: 
       edges: []
@@ -680,8 +680,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 611ad1c1bd71343e986b5736ec0fba30
-      internalID: 266694566
+      spriteID: 4c3ead30454594ca8940be56eb755014
+      internalID: 300862694
       vertices: []
       indices: 
       edges: []
@@ -702,8 +702,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d38d54abc218a43a2960fa161620a84a
-      internalID: 1000043814
+      spriteID: 7fb77dff106c746ceb04aa38d8ee6b9d
+      internalID: 1601336961
       vertices: []
       indices: 
       edges: []
@@ -724,8 +724,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5509ff50977734a258ff50eeeac25b18
-      internalID: -490921081
+      spriteID: a3134e410f07743bdb76ab2a1bc7e0bb
+      internalID: 2124602442
       vertices: []
       indices: 
       edges: []
@@ -746,8 +746,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b88799f153839420386483528691398c
-      internalID: 552617941
+      spriteID: 501326a64a43347048a747a56ab2ce1e
+      internalID: -668787513
       vertices: []
       indices: 
       edges: []
@@ -768,8 +768,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f2e4373f4e870433e9f542e31f9f61a0
-      internalID: 100401136
+      spriteID: 052bfbe16e7c94932b26b1a5438ab263
+      internalID: 389147752
       vertices: []
       indices: 
       edges: []
@@ -790,8 +790,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 26fd8a4dac3284efcb02e103aaaf940d
-      internalID: 1274312182
+      spriteID: 046376a2dd23c464a9cd6c896b100b78
+      internalID: 1681039281
       vertices: []
       indices: 
       edges: []
@@ -812,8 +812,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d4e087d58c15a4f4a8f92d3584c1f281
-      internalID: -402501069
+      spriteID: ecec7c31a4e5a460ab0f245262908514
+      internalID: -13291752
       vertices: []
       indices: 
       edges: []
@@ -834,8 +834,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0da19185217304f38a2d74996bbe3e8c
-      internalID: 1460227132
+      spriteID: 00aa5a7d98d4344e2be27555f9a359ff
+      internalID: -873921788
       vertices: []
       indices: 
       edges: []
@@ -856,8 +856,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b5c07c9767a704ec1902bfe534679716
-      internalID: 1665234999
+      spriteID: 54d70c3bf1b2f4854a37e8820f4dc5de
+      internalID: -1269876150
       vertices: []
       indices: 
       edges: []
@@ -866,7 +866,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: e2760fe07412b4dac916fa7a52bda7b2
+    spriteID: becd3a7cab2cf4d07bdf6e439bcc5996
     internalID: 0
     vertices: []
     indices: 
@@ -876,16 +876,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      tomb_archer_00: -1445582891
-      tomb_archer_01: 266694566
-      tomb_archer_02: 1000043814
-      tomb_archer_03: -490921081
-      tomb_archer_04: 552617941
-      tomb_archer_05: 100401136
-      tomb_archer_06: 1274312182
-      tomb_archer_07: -402501069
-      tomb_archer_08: 1460227132
-      tomb_archer_09: 1665234999
+      tomb_archer_00: 1439148873
+      tomb_archer_01: 300862694
+      tomb_archer_02: 1601336961
+      tomb_archer_03: 2124602442
+      tomb_archer_04: -668787513
+      tomb_archer_05: 389147752
+      tomb_archer_06: 1681039281
+      tomb_archer_07: -13291752
+      tomb_archer_08: -873921788
+      tomb_archer_09: -1269876150
       tomb_archer_10: 5303591140415516376
       tomb_archer_11: -7072901714496815171
       tomb_archer_12: -7627773683159596226

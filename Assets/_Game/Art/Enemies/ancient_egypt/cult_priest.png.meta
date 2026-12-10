@@ -633,8 +633,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 36aa54c70e02e4826807757e027c8545
-      internalID: 1968755641
+      spriteID: b2eed1870e51b4096a7e0702bd327b78
+      internalID: -1031975238
       vertices: []
       indices: 
       edges: []
@@ -655,8 +655,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7f11c076ab1314597b84e08b9e07951d
-      internalID: -2081357653
+      spriteID: e2cef637454754537a839a380c9dbcfe
+      internalID: 2103704281
       vertices: []
       indices: 
       edges: []
@@ -677,8 +677,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9768c4b17eab249249c6074449abd4b0
-      internalID: 1323378402
+      spriteID: 7b95f88665c1b4e289a2911e2bd79403
+      internalID: -646983585
       vertices: []
       indices: 
       edges: []
@@ -699,8 +699,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bf6f7e1821e8e4c228ca6f2bdd8fe71f
-      internalID: -219138414
+      spriteID: 8cd18ee7eaab64a59a211215adc75c5a
+      internalID: 573609313
       vertices: []
       indices: 
       edges: []
@@ -721,8 +721,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e7ba2dd0f2b834554a160942d6c5b1e4
-      internalID: 1428043696
+      spriteID: 8b38b0e8760b847448ef8d4b863f96fe
+      internalID: 1276716835
       vertices: []
       indices: 
       edges: []
@@ -743,8 +743,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d3025e7fd6ff948f69c01a80eb7123f9
-      internalID: -171208204
+      spriteID: b7c9f8dd5f3b84947bca0cb611e4f2a4
+      internalID: 253647456
       vertices: []
       indices: 
       edges: []
@@ -765,8 +765,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 05b9e444af1084a589d17ee531b76ccf
-      internalID: 147542305
+      spriteID: f539423cc736941c0b0c64273e84aaeb
+      internalID: -1495600812
       vertices: []
       indices: 
       edges: []
@@ -787,8 +787,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f5d1c9ba6a3b141bbbc204d726d58969
-      internalID: 1207620000
+      spriteID: 4b58fdd56a75848b690e8883aef6efc0
+      internalID: -741973642
       vertices: []
       indices: 
       edges: []
@@ -809,8 +809,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a07bbd441500141ba8217b6c4dc96368
-      internalID: 1155590349
+      spriteID: 22c3d06f69daa484896f423421848cfe
+      internalID: -516475578
       vertices: []
       indices: 
       edges: []
@@ -831,8 +831,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f5339588476194a7cb19289e93b8974b
-      internalID: 1558753954
+      spriteID: 3a53fc83d47c3482d9b010f0ba70d801
+      internalID: -152925640
       vertices: []
       indices: 
       edges: []
@@ -841,7 +841,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: d877c32d2b47e44ecbb3508f1294ff07
+    spriteID: 2d093ce1fd89344169383098a121916c
     internalID: 0
     vertices: []
     indices: 
@@ -851,16 +851,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      cult_priest_00: 1968755641
-      cult_priest_01: -2081357653
-      cult_priest_02: 1323378402
-      cult_priest_03: -219138414
-      cult_priest_04: 1428043696
-      cult_priest_05: -171208204
-      cult_priest_06: 147542305
-      cult_priest_07: 1207620000
-      cult_priest_08: 1155590349
-      cult_priest_09: 1558753954
+      cult_priest_00: -1031975238
+      cult_priest_01: 2103704281
+      cult_priest_02: -646983585
+      cult_priest_03: 573609313
+      cult_priest_04: 1276716835
+      cult_priest_05: 253647456
+      cult_priest_06: -1495600812
+      cult_priest_07: -741973642
+      cult_priest_08: -516475578
+      cult_priest_09: -152925640
       cult_priest_10: -9180572128693914796
       cult_priest_11: 8502607233497103893
       cult_priest_12: -644116846801172990

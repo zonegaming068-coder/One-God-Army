@@ -1,0 +1,1126 @@
+fileFormatVersion: 2
+guid: 282da2e5c221f4bc3bafb29bf385b42b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8220457101238138326
+    second: poseidon_sea_serpent_0
+  - first:
+      213: 8631537431405500761
+    second: poseidon_sea_serpent_1
+  - first:
+      213: -987999429555875550
+    second: poseidon_sea_serpent_2
+  - first:
+      213: -7295379878054378712
+    second: poseidon_sea_serpent_3
+  - first:
+      213: 7922695005990133457
+    second: poseidon_sea_serpent_4
+  - first:
+      213: 5786506371175589488
+    second: poseidon_sea_serpent_5
+  - first:
+      213: -6746378620922407747
+    second: poseidon_sea_serpent_6
+  - first:
+      213: -2706027324277097334
+    second: poseidon_sea_serpent_7
+  - first:
+      213: 4337495938422619990
+    second: poseidon_sea_serpent_8
+  - first:
+      213: 7468985823237580390
+    second: poseidon_sea_serpent_9
+  - first:
+      213: 7484016843021399234
+    second: poseidon_sea_serpent_10
+  - first:
+      213: -3892672513824596160
+    second: poseidon_sea_serpent_11
+  - first:
+      213: 8097791827247576172
+    second: poseidon_sea_serpent_12
+  - first:
+      213: 1397324192240936830
+    second: poseidon_sea_serpent_13
+  - first:
+      213: -4674369432208461085
+    second: poseidon_sea_serpent_14
+  - first:
+      213: -3378246871418489657
+    second: poseidon_sea_serpent_15
+  - first:
+      213: -4828673719242787661
+    second: poseidon_sea_serpent_16
+  - first:
+      213: -7115628377720557985
+    second: poseidon_sea_serpent_17
+  - first:
+      213: 6729155781964197868
+    second: poseidon_sea_serpent_18
+  - first:
+      213: -839583108601246886
+    second: poseidon_sea_serpent_19
+  - first:
+      213: 5042932767887926256
+    second: poseidon_sea_serpent_20
+  - first:
+      213: -7770488852725921106
+    second: poseidon_sea_serpent_21
+  - first:
+      213: 6691995027837250088
+    second: poseidon_sea_serpent_22
+  - first:
+      213: 268803616676407904
+    second: poseidon_sea_serpent_23
+  - first:
+      213: -5102978324713077054
+    second: poseidon_sea_serpent_24
+  - first:
+      213: -54913552448428480
+    second: poseidon_sea_serpent_25
+  - first:
+      213: 611534445497778583
+    second: poseidon_sea_serpent_26
+  - first:
+      213: -3002792469179563227
+    second: poseidon_sea_serpent_27
+  - first:
+      213: -7584628878360661035
+    second: poseidon_sea_serpent_28
+  - first:
+      213: 4985761405496362845
+    second: poseidon_sea_serpent_29
+  - first:
+      213: -4048160269154480034
+    second: poseidon_sea_serpent_30
+  - first:
+      213: 8397362983482172756
+    second: poseidon_sea_serpent_31
+  - first:
+      213: -8128366287528340581
+    second: poseidon_sea_serpent_32
+  - first:
+      213: -6608415035814561321
+    second: poseidon_sea_serpent_33
+  - first:
+      213: -8780456688689282730
+    second: poseidon_sea_serpent_34
+  - first:
+      213: -4880521376229363808
+    second: poseidon_sea_serpent_35
+  - first:
+      213: 1725786124677659644
+    second: poseidon_sea_serpent_36
+  - first:
+      213: 3653851128820700768
+    second: poseidon_sea_serpent_37
+  - first:
+      213: 3549107469112912734
+    second: poseidon_sea_serpent_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_10
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 772
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4b45daaa19cd760800000000000000
+      internalID: 7484016843021399234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_11
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 772
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04fde8219f27af9c0800000000000000
+      internalID: -3892672513824596160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 618
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64372053c2216070800000000000000
+      internalID: 8097791827247576172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_13
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 618
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77a49213fa446310800000000000000
+      internalID: 1397324192240936830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_14
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 618
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2354c64cd412fb0800000000000000
+      internalID: -4674369432208461085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_15
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 618
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4b6818e5e0e11d0800000000000000
+      internalID: -3378246871418489657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_16
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 618
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4f444f5da1dfcb0800000000000000
+      internalID: -4828673719242787661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_17
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 618
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ee640d0b5304d90800000000000000
+      internalID: -7115628377720557985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cefed36f783c26d50800000000000000
+      internalID: 6729155781964197868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_19
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 464
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b876c6c933954f0800000000000000
+      internalID: -839583108601246886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_20
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 464
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3232042a81cf540800000000000000
+      internalID: 5042932767887926256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_21
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 464
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa832aee8da92490800000000000000
+      internalID: -7770488852725921106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_22
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 464
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a6be8a50ebedc50800000000000000
+      internalID: 6691995027837250088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_23
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 464
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a6656177bfab300800000000000000
+      internalID: 268803616676407904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 310
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c685fa10449e29b0800000000000000
+      internalID: -5102978324713077054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_25
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 310
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046e4fc3a68ec3ff0800000000000000
+      internalID: -54913552448428480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_26
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 310
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7918fcf865b9c7800800000000000000
+      internalID: 611534445497778583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_27
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 310
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5238554a820f356d0800000000000000
+      internalID: -3002792469179563227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_28
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 310
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3b420683cfdb690800000000000000
+      internalID: -7584628878360661035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_29
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 310
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d578675259bf03540800000000000000
+      internalID: 4985761405496362845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 156
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50923beeab02d7c0800000000000000
+      internalID: -4048160269154480034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_31
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 156
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4552870742d698470800000000000000
+      internalID: 8397362983482172756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_32
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 156
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93dc9b6ded323f80800000000000000
+      internalID: -8128366287528340581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_33
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 156
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d93ceda9813a44a0800000000000000
+      internalID: -6608415035814561321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_34
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 156
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65109f8992d852680800000000000000
+      internalID: -8780456688689282730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_35
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 156
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0afe52b9aa7e44cb0800000000000000
+      internalID: -4880521376229363808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfbb5b7365933f710800000000000000
+      internalID: 1725786124677659644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 926
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5761bacd4899f4526a28ce0aa894c0d9
+      internalID: 1951068257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_01
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 926
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2932fb8dba008461aa466f66e46f2c29
+      internalID: 89738357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_02
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 926
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b400d8f67ed5b456dae547629e809af7
+      internalID: -821830520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_03
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 926
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76fa9734f0a3b48c18a5fbd016b113ec
+      internalID: 1619176320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_04
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 926
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96833e218e69942c2bb2510a21492d22
+      internalID: 2124016573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_05
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 926
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd055bfbfc994490288b3c2268db32f4
+      internalID: -1151799353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 772
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4388e9e5688fc47bfa299ee74a080ad0
+      internalID: -193606091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_07
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 772
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9405d6582f9604f49aa2380fbcd14b92
+      internalID: -2061879743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_08
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 772
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f1576af510804a869736ff950b3a3bd
+      internalID: 51465910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_sea_serpent_09
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 772
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dff0741c300b41efa89b71e10b7eecf
+      internalID: -1998119050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0776c84ecabb4414abae6c1fdd8b24cf
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      poseidon_sea_serpent_00: 1951068257
+      poseidon_sea_serpent_01: 89738357
+      poseidon_sea_serpent_02: -821830520
+      poseidon_sea_serpent_03: 1619176320
+      poseidon_sea_serpent_04: 2124016573
+      poseidon_sea_serpent_05: -1151799353
+      poseidon_sea_serpent_06: -193606091
+      poseidon_sea_serpent_07: -2061879743
+      poseidon_sea_serpent_08: 51465910
+      poseidon_sea_serpent_09: -1998119050
+      poseidon_sea_serpent_10: 7484016843021399234
+      poseidon_sea_serpent_11: -3892672513824596160
+      poseidon_sea_serpent_12: 8097791827247576172
+      poseidon_sea_serpent_13: 1397324192240936830
+      poseidon_sea_serpent_14: -4674369432208461085
+      poseidon_sea_serpent_15: -3378246871418489657
+      poseidon_sea_serpent_16: -4828673719242787661
+      poseidon_sea_serpent_17: -7115628377720557985
+      poseidon_sea_serpent_18: 6729155781964197868
+      poseidon_sea_serpent_19: -839583108601246886
+      poseidon_sea_serpent_20: 5042932767887926256
+      poseidon_sea_serpent_21: -7770488852725921106
+      poseidon_sea_serpent_22: 6691995027837250088
+      poseidon_sea_serpent_23: 268803616676407904
+      poseidon_sea_serpent_24: -5102978324713077054
+      poseidon_sea_serpent_25: -54913552448428480
+      poseidon_sea_serpent_26: 611534445497778583
+      poseidon_sea_serpent_27: -3002792469179563227
+      poseidon_sea_serpent_28: -7584628878360661035
+      poseidon_sea_serpent_29: 4985761405496362845
+      poseidon_sea_serpent_30: -4048160269154480034
+      poseidon_sea_serpent_31: 8397362983482172756
+      poseidon_sea_serpent_32: -8128366287528340581
+      poseidon_sea_serpent_33: -6608415035814561321
+      poseidon_sea_serpent_34: -8780456688689282730
+      poseidon_sea_serpent_35: -4880521376229363808
+      poseidon_sea_serpent_36: 1725786124677659644
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -133,6 +133,7 @@ namespace OneGodArmy
 
         public static void ClearAll()
         {
+            SheetFx.ClearAll();
             if (inst == null) return;
             foreach (var s in inst.sprites) { s.active = false; if (s.r) s.r.gameObject.SetActive(false); }
             foreach (var b in inst.bolts) { b.active = false; if (b.lr) b.lr.gameObject.SetActive(false); }

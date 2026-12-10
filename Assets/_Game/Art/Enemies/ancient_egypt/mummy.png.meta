@@ -570,8 +570,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 28d66948c7a4245658401e08d0f8b2be
-      internalID: -243010142
+      spriteID: 432f71ccf99fc4f3a987a206d9c335c4
+      internalID: 1239550396
       vertices: []
       indices: 
       edges: []
@@ -592,8 +592,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 589aef2adfb464372ba80c8279555690
-      internalID: -678700879
+      spriteID: 5a39b92a404234ee196c2186822b77f3
+      internalID: 1484484056
       vertices: []
       indices: 
       edges: []
@@ -614,8 +614,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7be80b59de94445bf90ff621a211f1c7
-      internalID: 2040813591
+      spriteID: ce094cb3e162e44a9aa50aa83e8dad3f
+      internalID: -1925948716
       vertices: []
       indices: 
       edges: []
@@ -636,8 +636,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d93896a9ab3f045f68afffb52498c2c7
-      internalID: 979994799
+      spriteID: 68453e80079d04e46b1c731cdceb4d1a
+      internalID: -1954442467
       vertices: []
       indices: 
       edges: []
@@ -658,8 +658,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 837b00cc7c33340328167173cddffbd3
-      internalID: -731356671
+      spriteID: 24c21f93a5ec848cd8043a1a9479fcab
+      internalID: 1084191200
       vertices: []
       indices: 
       edges: []
@@ -680,8 +680,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6b6911fd2986240b6b97338b7b4782fa
-      internalID: 1962697269
+      spriteID: fca16d940564f43138ffa29ddcbf6884
+      internalID: -1095148183
       vertices: []
       indices: 
       edges: []
@@ -702,8 +702,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a6b56d22af32d4808a37852c563596d7
-      internalID: -248929355
+      spriteID: be730798afee84c8d98b5b4c8ea38ef9
+      internalID: 358361076
       vertices: []
       indices: 
       edges: []
@@ -724,8 +724,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 12ae792c6066f4c27a527a9adda12206
-      internalID: 1129415349
+      spriteID: e2177d1471fd24b768ece0b8b46343ef
+      internalID: 1974659844
       vertices: []
       indices: 
       edges: []
@@ -746,8 +746,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 063fde8251650475c9334588b852b94f
-      internalID: -506986110
+      spriteID: 9df849c7cb59d4398af417d90079760a
+      internalID: 1877509609
       vertices: []
       indices: 
       edges: []
@@ -768,8 +768,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d8d947d545e4b4445a2d98d0b399051d
-      internalID: -1100045065
+      spriteID: 8e2f6c04ca6d54f78a880ea4b66ab878
+      internalID: -870330393
       vertices: []
       indices: 
       edges: []
@@ -778,7 +778,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 83821fb03675f44ca913cda3b6101b78
+    spriteID: d87af3f18183c4cd4b87116d245e04ad
     internalID: 0
     vertices: []
     indices: 
@@ -788,16 +788,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      mummy_00: -243010142
-      mummy_01: -678700879
-      mummy_02: 2040813591
-      mummy_03: 979994799
-      mummy_04: -731356671
-      mummy_05: 1962697269
-      mummy_06: -248929355
-      mummy_07: 1129415349
-      mummy_08: -506986110
-      mummy_09: -1100045065
+      mummy_00: 1239550396
+      mummy_01: 1484484056
+      mummy_02: -1925948716
+      mummy_03: -1954442467
+      mummy_04: 1084191200
+      mummy_05: -1095148183
+      mummy_06: 358361076
+      mummy_07: 1974659844
+      mummy_08: 1877509609
+      mummy_09: -870330393
       mummy_10: 6968891245351450137
       mummy_11: -4953222524812920268
       mummy_12: 7136828225935889191

@@ -1,0 +1,1120 @@
+fileFormatVersion: 2
+guid: 1333def665ebd4214bdd723c8c85bb2f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3956537768934696693
+    second: poseidon_trident_guardian_0
+  - first:
+      213: -1695115811260270446
+    second: poseidon_trident_guardian_1
+  - first:
+      213: 1904735633519196845
+    second: poseidon_trident_guardian_2
+  - first:
+      213: 5464191711437772336
+    second: poseidon_trident_guardian_3
+  - first:
+      213: 8452881091572700686
+    second: poseidon_trident_guardian_4
+  - first:
+      213: -2275177450077944973
+    second: poseidon_trident_guardian_5
+  - first:
+      213: 2012832759488500042
+    second: poseidon_trident_guardian_6
+  - first:
+      213: -4670409723650723549
+    second: poseidon_trident_guardian_7
+  - first:
+      213: 4701003697296165105
+    second: poseidon_trident_guardian_8
+  - first:
+      213: -2954083164164807000
+    second: poseidon_trident_guardian_9
+  - first:
+      213: -6181820058234282527
+    second: poseidon_trident_guardian_10
+  - first:
+      213: -7211212039011381256
+    second: poseidon_trident_guardian_11
+  - first:
+      213: 419901044605757854
+    second: poseidon_trident_guardian_12
+  - first:
+      213: 3523605159310093029
+    second: poseidon_trident_guardian_13
+  - first:
+      213: 6525639339879042982
+    second: poseidon_trident_guardian_14
+  - first:
+      213: -5983651544480646027
+    second: poseidon_trident_guardian_15
+  - first:
+      213: 7283903463451009949
+    second: poseidon_trident_guardian_16
+  - first:
+      213: 6315323271359111169
+    second: poseidon_trident_guardian_17
+  - first:
+      213: 5748868944353857901
+    second: poseidon_trident_guardian_18
+  - first:
+      213: -1098147207412737265
+    second: poseidon_trident_guardian_19
+  - first:
+      213: 6875773703646457856
+    second: poseidon_trident_guardian_20
+  - first:
+      213: 5375898398717368240
+    second: poseidon_trident_guardian_21
+  - first:
+      213: 7865495052852550299
+    second: poseidon_trident_guardian_22
+  - first:
+      213: 560867762658550677
+    second: poseidon_trident_guardian_23
+  - first:
+      213: 4085285008915829483
+    second: poseidon_trident_guardian_24
+  - first:
+      213: -8360841219270978257
+    second: poseidon_trident_guardian_25
+  - first:
+      213: -7584391606500359710
+    second: poseidon_trident_guardian_26
+  - first:
+      213: -4544780497833802573
+    second: poseidon_trident_guardian_27
+  - first:
+      213: -4590458095499983847
+    second: poseidon_trident_guardian_28
+  - first:
+      213: 3746798445007596063
+    second: poseidon_trident_guardian_29
+  - first:
+      213: -503922724274926337
+    second: poseidon_trident_guardian_30
+  - first:
+      213: 2011651594536884615
+    second: poseidon_trident_guardian_31
+  - first:
+      213: 686686253779033124
+    second: poseidon_trident_guardian_32
+  - first:
+      213: 1526864148497071056
+    second: poseidon_trident_guardian_33
+  - first:
+      213: -4099808263626918056
+    second: poseidon_trident_guardian_34
+  - first:
+      213: 6704333557918133049
+    second: poseidon_trident_guardian_35
+  - first:
+      213: -6878901544495524997
+    second: poseidon_trident_guardian_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_10
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed9f83e863c53aa0800000000000000
+      internalID: -6181820058234282527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_11
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffc4be6bd0aceb90800000000000000
+      internalID: -7211212039011381256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99aa8c76c9c3d500800000000000000
+      internalID: 419901044605757854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_13
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea6969393c56e030800000000000000
+      internalID: 3523605159310093029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af0ec1c76abf8a50800000000000000
+      internalID: 6525639339879042982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_15
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c738f7f9cc5fca0800000000000000
+      internalID: -5983651544480646027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_16
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d932c35bb9f951560800000000000000
+      internalID: 7283903463451009949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_17
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1002e172e0984a750800000000000000
+      internalID: 6315323271359111169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d619c7898d518cf40800000000000000
+      internalID: 5748868944353857901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b931fdee892c0f0800000000000000
+      internalID: -1098147207412737265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_20
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000b1d901c7ab6f50800000000000000
+      internalID: 6875773703646457856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_21
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7d3246c170b9a40800000000000000
+      internalID: 5375898398717368240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_22
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a5edfc31ad72d60800000000000000
+      internalID: 7865495052852550299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5932b3f224a98c700800000000000000
+      internalID: 560867762658550677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be218a22219d1b830800000000000000
+      internalID: 4085285008915829483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_25
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25d8ed653358fb80800000000000000
+      internalID: -8360841219270978257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_26
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e187198404deb690800000000000000
+      internalID: -7584391606500359710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_27
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b44e7c6732bde0c0800000000000000
+      internalID: -4544780497833802573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_28
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9144865feaa6b40c0800000000000000
+      internalID: -4590458095499983847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_29
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ae9a7955d4ff330800000000000000
+      internalID: 3746798445007596063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc8851c3f4b109f0800000000000000
+      internalID: -503922724274926337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78918309772daeb10800000000000000
+      internalID: 2011651594536884615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_32
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c94a47289978900800000000000000
+      internalID: 686686253779033124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_33
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db72777ad2803510800000000000000
+      internalID: 1526864148497071056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_34
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8577e4f1b1e8a17c0800000000000000
+      internalID: -4099808263626918056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_35
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93be07f89d39a0d50800000000000000
+      internalID: 6704333557918133049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b735573cd7b3980a0800000000000000
+      internalID: -6878901544495524997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfc96ec0653e24f7d8826a62812c06d2
+      internalID: -890215570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_01
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d0be9960f0b24472abc57c88ff216e7
+      internalID: -251743537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_02
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aebc815532c56453fbe56862a270cf48
+      internalID: 879552096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_03
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f61cdae75437e49b1adc77dcec83a9eb
+      internalID: 2068241933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_04
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbb4a1f6e2d2342ae9cb9c5b54c79803
+      internalID: -1005833199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_05
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ba637d687da44e61bab1eaf428a13d3
+      internalID: -1261172837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac2782098251c479fb8ef70a7aac2819
+      internalID: 1167569438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_07
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 261a848e2ce2945dbb9404783983dfcf
+      internalID: 1137733140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_08
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25f4684707fe1453297caf236ec7a260
+      internalID: 942361574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_trident_guardian_09
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c8c2983512624b6da19de745e31b900
+      internalID: -1575696052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b17b248615971492db2c72078a7c7d62
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      poseidon_trident_guardian_00: -890215570
+      poseidon_trident_guardian_01: -251743537
+      poseidon_trident_guardian_02: 879552096
+      poseidon_trident_guardian_03: 2068241933
+      poseidon_trident_guardian_04: -1005833199
+      poseidon_trident_guardian_05: -1261172837
+      poseidon_trident_guardian_06: 1167569438
+      poseidon_trident_guardian_07: 1137733140
+      poseidon_trident_guardian_08: 942361574
+      poseidon_trident_guardian_09: -1575696052
+      poseidon_trident_guardian_10: -6181820058234282527
+      poseidon_trident_guardian_11: -7211212039011381256
+      poseidon_trident_guardian_12: 419901044605757854
+      poseidon_trident_guardian_13: 3523605159310093029
+      poseidon_trident_guardian_14: 6525639339879042982
+      poseidon_trident_guardian_15: -5983651544480646027
+      poseidon_trident_guardian_16: 7283903463451009949
+      poseidon_trident_guardian_17: 6315323271359111169
+      poseidon_trident_guardian_18: 5748868944353857901
+      poseidon_trident_guardian_19: -1098147207412737265
+      poseidon_trident_guardian_20: 6875773703646457856
+      poseidon_trident_guardian_21: 5375898398717368240
+      poseidon_trident_guardian_22: 7865495052852550299
+      poseidon_trident_guardian_23: 560867762658550677
+      poseidon_trident_guardian_24: 4085285008915829483
+      poseidon_trident_guardian_25: -8360841219270978257
+      poseidon_trident_guardian_26: -7584391606500359710
+      poseidon_trident_guardian_27: -4544780497833802573
+      poseidon_trident_guardian_28: -4590458095499983847
+      poseidon_trident_guardian_29: 3746798445007596063
+      poseidon_trident_guardian_30: -503922724274926337
+      poseidon_trident_guardian_31: 2011651594536884615
+      poseidon_trident_guardian_32: 686686253779033124
+      poseidon_trident_guardian_33: 1526864148497071056
+      poseidon_trident_guardian_34: -4099808263626918056
+      poseidon_trident_guardian_35: 6704333557918133049
+      poseidon_trident_guardian_36: -6878901544495524997
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

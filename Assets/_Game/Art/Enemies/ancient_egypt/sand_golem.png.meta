@@ -558,8 +558,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b2145f8bb64bb48bda25da0469c2fdaf
-      internalID: 266533523
+      spriteID: 08ade2fc0c7af442db0da16edd8b2623
+      internalID: -1757286780
       vertices: []
       indices: 
       edges: []
@@ -580,8 +580,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a8e4a4736d11049f7bf996201eb48bc6
-      internalID: 635696054
+      spriteID: 5723919d0a5c149c5922ed4991114823
+      internalID: 1836943345
       vertices: []
       indices: 
       edges: []
@@ -602,8 +602,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e7968cdcd1d824473b6b1cb98a3c34db
-      internalID: -1120996300
+      spriteID: 168617796918b42b291a37e54ed640a1
+      internalID: -1818305363
       vertices: []
       indices: 
       edges: []
@@ -624,8 +624,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 114bbc9be179946ac823c5578a95dd11
-      internalID: -1871199673
+      spriteID: 50706aebb1558405caa12114e2e579bd
+      internalID: 2047369096
       vertices: []
       indices: 
       edges: []
@@ -646,8 +646,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c739856a25e4d439d934a33f9b721455
-      internalID: -629612954
+      spriteID: fdafa77dbcf2448e797b1863e322a61f
+      internalID: -11065507
       vertices: []
       indices: 
       edges: []
@@ -668,8 +668,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 73a00e25422d54f2ba1cf11004c50f02
-      internalID: -305343832
+      spriteID: 3f0d09928fa424fae8a60ec0bc0e7910
+      internalID: 673001922
       vertices: []
       indices: 
       edges: []
@@ -690,8 +690,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f14ed3dedcd774fd2a55cfc00b337524
-      internalID: 1232378404
+      spriteID: 42d1bca9240624705ad2ed13759771b2
+      internalID: 1208079656
       vertices: []
       indices: 
       edges: []
@@ -712,8 +712,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1c33299b9f2a54f0e87c039f40374c22
-      internalID: -683637594
+      spriteID: af053357d3a5f4ad8b54ca1e2aa79b63
+      internalID: -306949347
       vertices: []
       indices: 
       edges: []
@@ -734,8 +734,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bf80c8077f0ed482dac261899de9627a
-      internalID: 1430305688
+      spriteID: 14e2673bb82104d4ea32ee915456888d
+      internalID: 1500838373
       vertices: []
       indices: 
       edges: []
@@ -756,8 +756,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7efa419ba75dc4424bc7df118d379efd
-      internalID: 959972477
+      spriteID: c0e4c3907147e4e769b8bc20577c6511
+      internalID: -294295120
       vertices: []
       indices: 
       edges: []
@@ -766,7 +766,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: dbb4d41a5f942497bb4e7f6acf0c8c01
+    spriteID: 5de65d01c4e6549d1ba149e1012c2f7f
     internalID: 0
     vertices: []
     indices: 
@@ -776,16 +776,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      sand_golem_00: 266533523
-      sand_golem_01: 635696054
-      sand_golem_02: -1120996300
-      sand_golem_03: -1871199673
-      sand_golem_04: -629612954
-      sand_golem_05: -305343832
-      sand_golem_06: 1232378404
-      sand_golem_07: -683637594
-      sand_golem_08: 1430305688
-      sand_golem_09: 959972477
+      sand_golem_00: -1757286780
+      sand_golem_01: 1836943345
+      sand_golem_02: -1818305363
+      sand_golem_03: 2047369096
+      sand_golem_04: -11065507
+      sand_golem_05: 673001922
+      sand_golem_06: 1208079656
+      sand_golem_07: -306949347
+      sand_golem_08: 1500838373
+      sand_golem_09: -294295120
       sand_golem_10: 4373990805594666986
       sand_golem_11: 3773670056247065787
       sand_golem_12: -3517316640249535809

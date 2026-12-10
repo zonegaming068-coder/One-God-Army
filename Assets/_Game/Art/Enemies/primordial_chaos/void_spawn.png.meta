@@ -645,8 +645,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c9858f505fdad418dbf3b3dcac16704a
-      internalID: 1617066706
+      spriteID: d4475e5e4c4154d219c4d222635cc034
+      internalID: 13725902
       vertices: []
       indices: 
       edges: []
@@ -667,8 +667,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3cc69da208b304d49bed87171f9fe201
-      internalID: -1698317461
+      spriteID: 500b91b5f9bfa45a0a6cfd12a089db21
+      internalID: -72379100
       vertices: []
       indices: 
       edges: []
@@ -689,8 +689,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: eef9c352d0fad4f9fb3db69ec26b19c6
-      internalID: -1355246132
+      spriteID: 976efb4da116043d88cb1e6815de89bf
+      internalID: -1019105106
       vertices: []
       indices: 
       edges: []
@@ -711,8 +711,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6815513f8592e4ad891642a351145802
-      internalID: -1380208549
+      spriteID: 320902d62c0644786b16ffb2bd485d46
+      internalID: -170328880
       vertices: []
       indices: 
       edges: []
@@ -733,8 +733,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f5a631accd98049c8bfe1b58a7b10fe8
-      internalID: 1998641093
+      spriteID: 57597176abae4448b870472686f08727
+      internalID: 249735452
       vertices: []
       indices: 
       edges: []
@@ -755,8 +755,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: da4e2c99066c143739a8e596f532f66b
-      internalID: -644585711
+      spriteID: 38da0f6e93528424f900a1ba2e52f2fd
+      internalID: -1491931097
       vertices: []
       indices: 
       edges: []
@@ -777,8 +777,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 12c0e7452d5a442d8b168dbefa9f2d86
-      internalID: -864178336
+      spriteID: 3a26aab6f098e423c932feb4a25aa545
+      internalID: -2058666994
       vertices: []
       indices: 
       edges: []
@@ -799,8 +799,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 02e6af38beb50489daac4854b8c41d48
-      internalID: 634014961
+      spriteID: cc86991ff9e574493bc302db7d993c81
+      internalID: -1548022509
       vertices: []
       indices: 
       edges: []
@@ -821,8 +821,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3c813635170674e168709f99cea7857e
-      internalID: -1493496748
+      spriteID: cde32d97131db457688e75e0df40c6a6
+      internalID: 1197979150
       vertices: []
       indices: 
       edges: []
@@ -843,8 +843,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a0f1e1071788b4d4085d9cd255566da0
-      internalID: 1504111806
+      spriteID: 9ab810f02e5874525b5e71fc7911f4be
+      internalID: 622909745
       vertices: []
       indices: 
       edges: []
@@ -853,7 +853,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: f856472c1441d4a32958408b999b4a0b
+    spriteID: cf564d32d93ca4671af9b2452e4ed343
     internalID: 0
     vertices: []
     indices: 
@@ -863,16 +863,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      void_spawn_00: 1617066706
-      void_spawn_01: -1698317461
-      void_spawn_02: -1355246132
-      void_spawn_03: -1380208549
-      void_spawn_04: 1998641093
-      void_spawn_05: -644585711
-      void_spawn_06: -864178336
-      void_spawn_07: 634014961
-      void_spawn_08: -1493496748
-      void_spawn_09: 1504111806
+      void_spawn_00: 13725902
+      void_spawn_01: -72379100
+      void_spawn_02: -1019105106
+      void_spawn_03: -170328880
+      void_spawn_04: 249735452
+      void_spawn_05: -1491931097
+      void_spawn_06: -2058666994
+      void_spawn_07: -1548022509
+      void_spawn_08: 1197979150
+      void_spawn_09: 622909745
       void_spawn_10: -2384568968281310311
       void_spawn_11: -2429942837116155970
       void_spawn_12: -677737614652513909

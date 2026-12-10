@@ -115,6 +115,8 @@ namespace OneGodArmy
         public Currency currency;
         TextMeshProUGUI text;
         float shown = -1;
+        int lastTarget;
+        float lastFly = -10f;
 
         public static CurrencyCounter Create(Transform parent, Currency c, float w, float h, Action onPlus = null)
         {
@@ -138,7 +140,14 @@ namespace OneGodArmy
         void Update()
         {
             int target = Profile.Get(currency);
-            if (shown < 0) shown = target;
+            if (shown < 0) { shown = target; lastTarget = target; }
+            if (target > lastTarget && gameObject.activeInHierarchy && Time.unscaledTime - lastFly > 0.5f)
+            {
+                // rewards arriving: coins / crystals fly into this counter (display only)
+                lastFly = Time.unscaledTime;
+                UIFx.FlyTo((RectTransform)transform, currency, Mathf.Clamp((target - lastTarget) / 20, 4, 10));
+            }
+            lastTarget = target;
             if (Mathf.Abs(shown - target) > 0.5f)
             {
                 shown = Mathf.Lerp(shown, target, Time.unscaledDeltaTime * 8f);

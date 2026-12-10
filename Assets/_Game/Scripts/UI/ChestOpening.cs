@@ -156,6 +156,10 @@ namespace OneGodArmy
                 // burst
                 if (!skip)
                 {
+                    // Hero & Effects pack: chest-opening sheet for the best rarity inside (replaces the lid tween when present)
+                    var crt2 = (RectTransform)chest.transform;
+                    var sheet = UISheet.Play(stage, UIFx.ChestKey(best), new Vector2(0.5f, 0.5f), crt2.anchoredPosition, new Vector2(560, 560), Color.white);
+                    if (sheet != null) chest.gameObject.SetActive(false);
                     var lid = chest.lid;
                     var start = lid.anchoredPosition;
                     Tweener.Add(lid, 0.5f, 0, k =>

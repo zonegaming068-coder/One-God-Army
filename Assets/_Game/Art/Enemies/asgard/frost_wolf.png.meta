@@ -558,8 +558,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1ca1b27fb29164946a3af4b745c9890b
-      internalID: 732541884
+      spriteID: 2a8a97176775648d6a41e48b9c9872c8
+      internalID: 1769082875
       vertices: []
       indices: 
       edges: []
@@ -580,8 +580,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 88e54d067f1674a85b6ba88e1af825a3
-      internalID: 1029736399
+      spriteID: 25ea80bdcac0e42a2a63e94456668a7e
+      internalID: 1518552857
       vertices: []
       indices: 
       edges: []
@@ -602,8 +602,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c2844fe5ae0de4b3fbc5dbb2fd223f4f
-      internalID: 494962610
+      spriteID: a3be35912eacc4ff5b7df42c8fa71ac1
+      internalID: -1365653671
       vertices: []
       indices: 
       edges: []
@@ -624,8 +624,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: fc66e1a4eff3b4c01b74987a2f68adbd
-      internalID: 1828174906
+      spriteID: 84a19393ceb63469dacfe2a699b6cf30
+      internalID: -1116983268
       vertices: []
       indices: 
       edges: []
@@ -646,8 +646,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 98d1cba1e593245e696563ea34771fa4
-      internalID: -1111032026
+      spriteID: 5df78fda1aa554e21ae23e37d1b93799
+      internalID: 469432000
       vertices: []
       indices: 
       edges: []
@@ -668,8 +668,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ffc770048055648bb97febfea73135af
-      internalID: 1566214574
+      spriteID: badeb1a46421d4a758c511dc985714a3
+      internalID: 1102223257
       vertices: []
       indices: 
       edges: []
@@ -690,8 +690,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 12f877f44478849fcb07b43992df64da
-      internalID: 167966972
+      spriteID: c12f51852c1e844acb03a530a49718c8
+      internalID: -1161353176
       vertices: []
       indices: 
       edges: []
@@ -712,8 +712,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f1420e7d4c90542d9b2705da23cdf32c
-      internalID: -1036868200
+      spriteID: 90a8685c9ec9d40cab1488d1d7120ec2
+      internalID: -1980238941
       vertices: []
       indices: 
       edges: []
@@ -734,8 +734,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3e4aa184c7dcc44fd97a190d016382c7
-      internalID: -2094260566
+      spriteID: 4c3cb7136825d4dbaacaa16f4bab93ae
+      internalID: 1370244692
       vertices: []
       indices: 
       edges: []
@@ -756,8 +756,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3f8f48e275820470e8d21a38f6be9c7f
-      internalID: -1548728359
+      spriteID: 206c1b9536e114569b769b8521f16e91
+      internalID: -569348226
       vertices: []
       indices: 
       edges: []
@@ -766,7 +766,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 7c6d6db2b98e94f0e96c3982afd51feb
+    spriteID: 5340205af348d47b1b00f5ce2a642e3b
     internalID: 0
     vertices: []
     indices: 
@@ -776,16 +776,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      frost_wolf_00: 732541884
-      frost_wolf_01: 1029736399
-      frost_wolf_02: 494962610
-      frost_wolf_03: 1828174906
-      frost_wolf_04: -1111032026
-      frost_wolf_05: 1566214574
-      frost_wolf_06: 167966972
-      frost_wolf_07: -1036868200
-      frost_wolf_08: -2094260566
-      frost_wolf_09: -1548728359
+      frost_wolf_00: 1769082875
+      frost_wolf_01: 1518552857
+      frost_wolf_02: -1365653671
+      frost_wolf_03: -1116983268
+      frost_wolf_04: 469432000
+      frost_wolf_05: 1102223257
+      frost_wolf_06: -1161353176
+      frost_wolf_07: -1980238941
+      frost_wolf_08: 1370244692
+      frost_wolf_09: -569348226
       frost_wolf_10: 9020527762462968558
       frost_wolf_11: -1830051446885068633
       frost_wolf_12: -7463868872271166595

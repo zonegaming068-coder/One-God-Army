@@ -570,8 +570,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 279ccbbef2f1c42a6bbaa59c45899929
-      internalID: -558593921
+      spriteID: 71be94d4ad1c848e59dcf6c008a43efd
+      internalID: -468944632
       vertices: []
       indices: 
       edges: []
@@ -592,8 +592,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4ed04e3053b7d4fb8961c4f421530111
-      internalID: -879343837
+      spriteID: dd6ec02b9cc994add9de237699a68262
+      internalID: -488618160
       vertices: []
       indices: 
       edges: []
@@ -614,8 +614,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: da0d46c64f29143adade4ac90304f683
-      internalID: -1060399852
+      spriteID: 753618147ea7840c098096e7a51bd6b6
+      internalID: 723292870
       vertices: []
       indices: 
       edges: []
@@ -636,8 +636,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cc95fe3475c4b4eb6bfb8ca92dc037c7
-      internalID: 417026871
+      spriteID: dead454954250408dbf63f64f12a5d2b
+      internalID: -1262916878
       vertices: []
       indices: 
       edges: []
@@ -658,8 +658,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3647c00c47f08494cb4d20e0ce535357
-      internalID: -125536765
+      spriteID: 495b27e4388a7408d8dd23c0b0d79fad
+      internalID: -1731759275
       vertices: []
       indices: 
       edges: []
@@ -680,8 +680,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8c693f046e21f4d2284535219aefaeb8
-      internalID: 630637005
+      spriteID: 9458feceb62234a159e9aaf6d5fe1da1
+      internalID: -1510105878
       vertices: []
       indices: 
       edges: []
@@ -702,8 +702,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 23874aa7655c64c538191bcf00f93998
-      internalID: -761185181
+      spriteID: 40f5873d9d7f54651b3cd810d1b9437a
+      internalID: 644661189
       vertices: []
       indices: 
       edges: []
@@ -724,8 +724,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 65f2f8faadabb41dcb3ea46dfddb9785
-      internalID: 1089446071
+      spriteID: b3f8c76905338499783029064fd4fbc9
+      internalID: -814102304
       vertices: []
       indices: 
       edges: []
@@ -746,8 +746,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8420bc26b53bd43cdb2ccde54b1082fb
-      internalID: 514272726
+      spriteID: 24d46ebbeb56a4c6091c2a697f48d668
+      internalID: -2112920381
       vertices: []
       indices: 
       edges: []
@@ -768,8 +768,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d35ec05c18ab14ba0a925cb3ba512473
-      internalID: 1049279251
+      spriteID: 907af8c6a5d594b38bae86a2d97fdf62
+      internalID: -1827790334
       vertices: []
       indices: 
       edges: []
@@ -778,7 +778,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: ad590c5cd0fe4470c8171543cf9705bc
+    spriteID: 65652aab677f44ef18064348421ea3de
     internalID: 0
     vertices: []
     indices: 
@@ -788,16 +788,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      fury_00: -558593921
-      fury_01: -879343837
-      fury_02: -1060399852
-      fury_03: 417026871
-      fury_04: -125536765
-      fury_05: 630637005
-      fury_06: -761185181
-      fury_07: 1089446071
-      fury_08: 514272726
-      fury_09: 1049279251
+      fury_00: -468944632
+      fury_01: -488618160
+      fury_02: 723292870
+      fury_03: -1262916878
+      fury_04: -1731759275
+      fury_05: -1510105878
+      fury_06: 644661189
+      fury_07: -814102304
+      fury_08: -2112920381
+      fury_09: -1827790334
       fury_10: 651427515442018991
       fury_11: -3794208021824822550
       fury_12: 453066828151175658

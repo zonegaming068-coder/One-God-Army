@@ -1,0 +1,1120 @@
+fileFormatVersion: 2
+guid: 4f86e45feda17408fa12fced3190ce1b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8265862283625428349
+    second: zeus_lightning_golem_0
+  - first:
+      213: 7162003839436114272
+    second: zeus_lightning_golem_1
+  - first:
+      213: 2298169808023124107
+    second: zeus_lightning_golem_2
+  - first:
+      213: 7093892559136521533
+    second: zeus_lightning_golem_3
+  - first:
+      213: -3201470123101775143
+    second: zeus_lightning_golem_4
+  - first:
+      213: -1294565744767100668
+    second: zeus_lightning_golem_5
+  - first:
+      213: -6481563419834581087
+    second: zeus_lightning_golem_6
+  - first:
+      213: -1220667017080467217
+    second: zeus_lightning_golem_7
+  - first:
+      213: -8103576763646134759
+    second: zeus_lightning_golem_8
+  - first:
+      213: -8380035488869187972
+    second: zeus_lightning_golem_9
+  - first:
+      213: -6205717452918682049
+    second: zeus_lightning_golem_10
+  - first:
+      213: 5868148891860283830
+    second: zeus_lightning_golem_11
+  - first:
+      213: 6340073127823044954
+    second: zeus_lightning_golem_12
+  - first:
+      213: -35339641703548404
+    second: zeus_lightning_golem_13
+  - first:
+      213: 718044485801930300
+    second: zeus_lightning_golem_14
+  - first:
+      213: -2706677411302358184
+    second: zeus_lightning_golem_15
+  - first:
+      213: 8410882916449946958
+    second: zeus_lightning_golem_16
+  - first:
+      213: -1953229617436817529
+    second: zeus_lightning_golem_17
+  - first:
+      213: 8715146956860240968
+    second: zeus_lightning_golem_18
+  - first:
+      213: 7328199577001186726
+    second: zeus_lightning_golem_19
+  - first:
+      213: 3035530029679518348
+    second: zeus_lightning_golem_20
+  - first:
+      213: 4410920622802478646
+    second: zeus_lightning_golem_21
+  - first:
+      213: -3787629441174005769
+    second: zeus_lightning_golem_22
+  - first:
+      213: -1009176209900300207
+    second: zeus_lightning_golem_23
+  - first:
+      213: -5698847680154849666
+    second: zeus_lightning_golem_24
+  - first:
+      213: -3837115932741393804
+    second: zeus_lightning_golem_25
+  - first:
+      213: -7334139145603329147
+    second: zeus_lightning_golem_26
+  - first:
+      213: -505833005620038884
+    second: zeus_lightning_golem_27
+  - first:
+      213: -1907681994484897646
+    second: zeus_lightning_golem_28
+  - first:
+      213: -2488999892255871307
+    second: zeus_lightning_golem_29
+  - first:
+      213: 4696087267235507290
+    second: zeus_lightning_golem_30
+  - first:
+      213: 2324640905380186692
+    second: zeus_lightning_golem_31
+  - first:
+      213: 3439081158741909002
+    second: zeus_lightning_golem_32
+  - first:
+      213: -5244874381167349829
+    second: zeus_lightning_golem_33
+  - first:
+      213: -2985252343457064198
+    second: zeus_lightning_golem_34
+  - first:
+      213: 8499543076621235991
+    second: zeus_lightning_golem_35
+  - first:
+      213: 7593778527684413175
+    second: zeus_lightning_golem_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zeus_lightning_golem_10
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 832
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e075a1bdcd0e9a0800000000000000
+      internalID: -6205717452918682049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_11
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 832
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b13f6c835adf6150800000000000000
+      internalID: 5868148891860283830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 666
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5174e92be67cf750800000000000000
+      internalID: 6340073127823044954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_13
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 666
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a35c978c2728ff0800000000000000
+      internalID: -35339641703548404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 666
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ee62dc7a107f900800000000000000
+      internalID: 718044485801930300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_15
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 666
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853cfb92c33ff6ad0800000000000000
+      internalID: -2706677411302358184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_16
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 666
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d8662237579b470800000000000000
+      internalID: 8410882916449946958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_17
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 666
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78708e7f20cb4e4e0800000000000000
+      internalID: -1953229617436817529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 500
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8443bf08bfb62f870800000000000000
+      internalID: 8715146956860240968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 500
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5d25650bef2b560800000000000000
+      internalID: 7328199577001186726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_20
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 500
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c822414aa7e502a20800000000000000
+      internalID: 3035530029679518348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_21
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 500
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6362696bfecb63d30800000000000000
+      internalID: 4410920622802478646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_22
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 500
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7130a4713af6bc0800000000000000
+      internalID: -3787629441174005769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 500
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1581e1d759faef1f0800000000000000
+      internalID: -1009176209900300207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 334
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7eaf4b8a30a9e0b0800000000000000
+      internalID: -5698847680154849666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_25
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 334
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47225fa9363dfbac0800000000000000
+      internalID: -3837115932741393804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_26
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 334
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583d6051e47e73a90800000000000000
+      internalID: -7334139145603329147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_27
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 334
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c137958bf8beaf8f0800000000000000
+      internalID: -505833005620038884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_28
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 334
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298a156555d8685e0800000000000000
+      internalID: -1907681994484897646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_29
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 334
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be6a1809cb457dd0800000000000000
+      internalID: -2488999892255871307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 168
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5caec51d7adb2140800000000000000
+      internalID: 4696087267235507290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 168
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a47834698c24020800000000000000
+      internalID: 2324640905380186692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_32
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 168
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0edc84c7121abf20800000000000000
+      internalID: 3439081158741909002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_33
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 168
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf29f2f9867637b0800000000000000
+      internalID: -5244874381167349829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_34
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 168
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afad6576fc04296d0800000000000000
+      internalID: -2985252343457064198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_35
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 168
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717b32b456174f570800000000000000
+      internalID: 8499543076621235991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f64e9d5655826960800000000000000
+      internalID: 7593778527684413175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 998
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8b19e7f3bbe244a98be8f2b63354fee
+      internalID: -1825835913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_01
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 998
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c15834eb8a294c2f8ed662339050188
+      internalID: -122988352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_02
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 998
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57b866605bfaf4c1098a773680524bbb
+      internalID: -1659798500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_03
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 998
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8f6d5b744f15468689a4babcece2848
+      internalID: -1077561808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_04
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 998
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd5813b19c14d49a59ba52d972ff07cf
+      internalID: 1811803368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_05
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 998
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1408a68fc1b2842ec9437ddfb63e8775
+      internalID: 1474100326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd58552168a4a4f078f4ac0562f774d3
+      internalID: -753115518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_07
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 832
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38c5a7faaff654598b2a877d5abd2eb1
+      internalID: -2036537816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_08
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 832
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ba874e8bced44326a8ae9ad4747607d
+      internalID: -893184015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_lightning_golem_09
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 832
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b6d57514230544119190fc740522912
+      internalID: 1243360957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 071eb09a79b9d4cb4972508193490c1f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zeus_lightning_golem_00: -1825835913
+      zeus_lightning_golem_01: -122988352
+      zeus_lightning_golem_02: -1659798500
+      zeus_lightning_golem_03: -1077561808
+      zeus_lightning_golem_04: 1811803368
+      zeus_lightning_golem_05: 1474100326
+      zeus_lightning_golem_06: -753115518
+      zeus_lightning_golem_07: -2036537816
+      zeus_lightning_golem_08: -893184015
+      zeus_lightning_golem_09: 1243360957
+      zeus_lightning_golem_10: -6205717452918682049
+      zeus_lightning_golem_11: 5868148891860283830
+      zeus_lightning_golem_12: 6340073127823044954
+      zeus_lightning_golem_13: -35339641703548404
+      zeus_lightning_golem_14: 718044485801930300
+      zeus_lightning_golem_15: -2706677411302358184
+      zeus_lightning_golem_16: 8410882916449946958
+      zeus_lightning_golem_17: -1953229617436817529
+      zeus_lightning_golem_18: 8715146956860240968
+      zeus_lightning_golem_19: 7328199577001186726
+      zeus_lightning_golem_20: 3035530029679518348
+      zeus_lightning_golem_21: 4410920622802478646
+      zeus_lightning_golem_22: -3787629441174005769
+      zeus_lightning_golem_23: -1009176209900300207
+      zeus_lightning_golem_24: -5698847680154849666
+      zeus_lightning_golem_25: -3837115932741393804
+      zeus_lightning_golem_26: -7334139145603329147
+      zeus_lightning_golem_27: -505833005620038884
+      zeus_lightning_golem_28: -1907681994484897646
+      zeus_lightning_golem_29: -2488999892255871307
+      zeus_lightning_golem_30: 4696087267235507290
+      zeus_lightning_golem_31: 2324640905380186692
+      zeus_lightning_golem_32: 3439081158741909002
+      zeus_lightning_golem_33: -5244874381167349829
+      zeus_lightning_golem_34: -2985252343457064198
+      zeus_lightning_golem_35: 8499543076621235991
+      zeus_lightning_golem_36: 7593778527684413175
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

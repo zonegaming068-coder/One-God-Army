@@ -633,8 +633,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0788621c19ae2400ab9bbab392795b80
-      internalID: 1604839938
+      spriteID: d839bc457b6e04101a41df26f3f9638e
+      internalID: -1242506684
       vertices: []
       indices: 
       edges: []
@@ -655,8 +655,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f3654ca446c484796b4ba54bd96e4b27
-      internalID: -1440923612
+      spriteID: 87ebb5c635e4b42c7b3b0efcc099d598
+      internalID: 1045478548
       vertices: []
       indices: 
       edges: []
@@ -677,8 +677,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e813188a86e034610b41d2f7ed428372
-      internalID: 441080352
+      spriteID: f247b2aa35fd04584830e111c519b4ef
+      internalID: 1508103864
       vertices: []
       indices: 
       edges: []
@@ -699,8 +699,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bb869ca5d6f864eee808da69d03cd9a4
-      internalID: 463532697
+      spriteID: a13c6b32d38654b1c846014a2587e37c
+      internalID: -49983951
       vertices: []
       indices: 
       edges: []
@@ -721,8 +721,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 33c0616271e164fa28e2bb3bc0df9ec3
-      internalID: -1696767594
+      spriteID: 479799d47b8a644b3bedb6913bd564ad
+      internalID: 1601749383
       vertices: []
       indices: 
       edges: []
@@ -743,8 +743,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e3b66cc100a98481e82a30d7f562273f
-      internalID: -710733889
+      spriteID: 55a0bdf5f92704391bbc7eba13890c4a
+      internalID: -1024127446
       vertices: []
       indices: 
       edges: []
@@ -765,8 +765,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 86b8743ecfed24fc49ab3c86bd1adaf6
-      internalID: -1584752085
+      spriteID: 217b3c87be276401b9790f1b6d3ba22f
+      internalID: 328974280
       vertices: []
       indices: 
       edges: []
@@ -787,8 +787,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bcab39d38395b4f1ba4ec08db93d978f
-      internalID: 1523036091
+      spriteID: 5c119f0d7312b4c6f9b3fd598666e628
+      internalID: 826532293
       vertices: []
       indices: 
       edges: []
@@ -809,8 +809,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0ba71eb0eff2649bb8d9e3f50e0b9698
-      internalID: -1878116999
+      spriteID: 394371959e43a441f9794dfeea8d8f27
+      internalID: -1960671125
       vertices: []
       indices: 
       edges: []
@@ -831,8 +831,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6a45fb40417174fd68bab667bd723a6c
-      internalID: 818074879
+      spriteID: 1909e973fd6334f54822fc0841d17897
+      internalID: -577548014
       vertices: []
       indices: 
       edges: []
@@ -841,7 +841,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 989f3c55897ac4e1293267068b74b131
+    spriteID: 6f84219e7fd1b407484480e71ea5cd92
     internalID: 0
     vertices: []
     indices: 
@@ -851,16 +851,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      bone_bat_00: 1604839938
-      bone_bat_01: -1440923612
-      bone_bat_02: 441080352
-      bone_bat_03: 463532697
-      bone_bat_04: -1696767594
-      bone_bat_05: -710733889
-      bone_bat_06: -1584752085
-      bone_bat_07: 1523036091
-      bone_bat_08: -1878116999
-      bone_bat_09: 818074879
+      bone_bat_00: -1242506684
+      bone_bat_01: 1045478548
+      bone_bat_02: 1508103864
+      bone_bat_03: -49983951
+      bone_bat_04: 1601749383
+      bone_bat_05: -1024127446
+      bone_bat_06: 328974280
+      bone_bat_07: 826532293
+      bone_bat_08: -1960671125
+      bone_bat_09: -577548014
       bone_bat_10: -618606840492888525
       bone_bat_11: 5346151706194779644
       bone_bat_12: 2237967054176328733

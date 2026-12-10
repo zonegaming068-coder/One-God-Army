@@ -558,8 +558,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 694a5ad50b2ce409d96d96c4fdc03814
-      internalID: 385381648
+      spriteID: 4311e2709588b4881a4f3454f3dace40
+      internalID: -552807257
       vertices: []
       indices: 
       edges: []
@@ -580,8 +580,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e9d99aa2f9b154e79bf12abafc79a49b
-      internalID: 899466243
+      spriteID: 9691503f57ea84d968ad1b8764fff539
+      internalID: -1320062168
       vertices: []
       indices: 
       edges: []
@@ -602,8 +602,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: eb0d1a66981f54bab8bbb81017348b96
-      internalID: -630465991
+      spriteID: f402c0e3d335f4fbfa577aea0ed41941
+      internalID: -324129259
       vertices: []
       indices: 
       edges: []
@@ -624,8 +624,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: aca14b24e5dc84d199a43fddad3fd984
-      internalID: 375234859
+      spriteID: 24a9915298e66492bae88f53f148cb00
+      internalID: -1678301965
       vertices: []
       indices: 
       edges: []
@@ -646,8 +646,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d6aaa6a988ee745cd9cb1584fe8460d3
-      internalID: 517945535
+      spriteID: 95e82c8eca5bf48a09ceed9459303c20
+      internalID: 1349594836
       vertices: []
       indices: 
       edges: []
@@ -668,8 +668,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d1a566033ea804760b5dce95831edf31
-      internalID: -1332690366
+      spriteID: f19df7958500744ccb5981cb594e3f82
+      internalID: 705727554
       vertices: []
       indices: 
       edges: []
@@ -690,8 +690,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4d61ac086646248e891376be1d801534
-      internalID: -333330453
+      spriteID: dd653610da83549159b640e39c03e043
+      internalID: 1655947284
       vertices: []
       indices: 
       edges: []
@@ -712,8 +712,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3ca6f5d1b049f4a7581a998a7ad42c73
-      internalID: 1520761218
+      spriteID: beea2b120b6514bd5b221980bb83932d
+      internalID: 1568909717
       vertices: []
       indices: 
       edges: []
@@ -734,8 +734,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 920da65e5da8745e2ac0fe10ec00abe6
-      internalID: 211920564
+      spriteID: 0af574fda79f949b38d21588f67059ac
+      internalID: -1669237454
       vertices: []
       indices: 
       edges: []
@@ -756,8 +756,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3aa583980f8ba4654bc700e44d5070d4
-      internalID: -1102533721
+      spriteID: 7effff47a81e24f7c89c5c74563e9b01
+      internalID: -346988584
       vertices: []
       indices: 
       edges: []
@@ -766,7 +766,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: a823311d341f949f484b41281ab2044e
+    spriteID: b5013ead38ba94c3a83adaf49879df8b
     internalID: 0
     vertices: []
     indices: 
@@ -776,16 +776,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      chaos_hound_00: 385381648
-      chaos_hound_01: 899466243
-      chaos_hound_02: -630465991
-      chaos_hound_03: 375234859
-      chaos_hound_04: 517945535
-      chaos_hound_05: -1332690366
-      chaos_hound_06: -333330453
-      chaos_hound_07: 1520761218
-      chaos_hound_08: 211920564
-      chaos_hound_09: -1102533721
+      chaos_hound_00: -552807257
+      chaos_hound_01: -1320062168
+      chaos_hound_02: -324129259
+      chaos_hound_03: -1678301965
+      chaos_hound_04: 1349594836
+      chaos_hound_05: 705727554
+      chaos_hound_06: 1655947284
+      chaos_hound_07: 1568909717
+      chaos_hound_08: -1669237454
+      chaos_hound_09: -346988584
       chaos_hound_10: 3180949957035501791
       chaos_hound_11: 8456742111001007787
       chaos_hound_12: 3875204125117681090

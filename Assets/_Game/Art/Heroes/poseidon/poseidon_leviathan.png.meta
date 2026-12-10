@@ -1,0 +1,1135 @@
+fileFormatVersion: 2
+guid: 64b0620e225774c098960d38e9e51049
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 989896455992311566
+    second: poseidon_leviathan_0
+  - first:
+      213: 1378417008476384395
+    second: poseidon_leviathan_1
+  - first:
+      213: 7695797576484994153
+    second: poseidon_leviathan_2
+  - first:
+      213: 3529011247438814039
+    second: poseidon_leviathan_3
+  - first:
+      213: 1595091809837899558
+    second: poseidon_leviathan_4
+  - first:
+      213: 1790854008918145778
+    second: poseidon_leviathan_5
+  - first:
+      213: 8643068454524796446
+    second: poseidon_leviathan_6
+  - first:
+      213: -1889121817990773613
+    second: poseidon_leviathan_7
+  - first:
+      213: 1374703998570106494
+    second: poseidon_leviathan_8
+  - first:
+      213: 1941458443201767239
+    second: poseidon_leviathan_9
+  - first:
+      213: 2857602367730479966
+    second: poseidon_leviathan_10
+  - first:
+      213: -6145513674987006848
+    second: poseidon_leviathan_11
+  - first:
+      213: 5061688960417119782
+    second: poseidon_leviathan_12
+  - first:
+      213: 5136338390075599660
+    second: poseidon_leviathan_13
+  - first:
+      213: -3660345747938958322
+    second: poseidon_leviathan_14
+  - first:
+      213: -3774720541861156673
+    second: poseidon_leviathan_15
+  - first:
+      213: 4541392937817257783
+    second: poseidon_leviathan_16
+  - first:
+      213: -1770451222087721819
+    second: poseidon_leviathan_17
+  - first:
+      213: -4583391475973945945
+    second: poseidon_leviathan_18
+  - first:
+      213: 4002965061341186930
+    second: poseidon_leviathan_19
+  - first:
+      213: -7145439264028415588
+    second: poseidon_leviathan_20
+  - first:
+      213: 5061793464038489172
+    second: poseidon_leviathan_21
+  - first:
+      213: 3764961464733385909
+    second: poseidon_leviathan_22
+  - first:
+      213: -8341323194410418810
+    second: poseidon_leviathan_23
+  - first:
+      213: -5475190731688445031
+    second: poseidon_leviathan_24
+  - first:
+      213: -6402405307390663533
+    second: poseidon_leviathan_25
+  - first:
+      213: -3232116836445858185
+    second: poseidon_leviathan_26
+  - first:
+      213: 7309629488921062482
+    second: poseidon_leviathan_27
+  - first:
+      213: -5646244344111397363
+    second: poseidon_leviathan_28
+  - first:
+      213: -8500357087984671367
+    second: poseidon_leviathan_29
+  - first:
+      213: 143126730204277866
+    second: poseidon_leviathan_30
+  - first:
+      213: 1884102846763568485
+    second: poseidon_leviathan_31
+  - first:
+      213: -5454606623026407793
+    second: poseidon_leviathan_32
+  - first:
+      213: 8478731073814836933
+    second: poseidon_leviathan_33
+  - first:
+      213: -7825881694788812871
+    second: poseidon_leviathan_34
+  - first:
+      213: -986149547649698140
+    second: poseidon_leviathan_35
+  - first:
+      213: 1520129561726105485
+    second: poseidon_leviathan_36
+  - first:
+      213: -8333100013266607651
+    second: poseidon_leviathan_37
+  - first:
+      213: -8984412771275271445
+    second: poseidon_leviathan_38
+  - first:
+      213: 5630792876515150981
+    second: poseidon_leviathan_39
+  - first:
+      213: -2151839353940947557
+    second: poseidon_leviathan_40
+  - first:
+      213: -3420970398204269278
+    second: poseidon_leviathan_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: poseidon_leviathan_10
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1240
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53f3e5963e38a720800000000000000
+      internalID: 2857602367730479966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_11
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 1240
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08418187fdfb6baa0800000000000000
+      internalID: -6145513674987006848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ebd21aa4bbe3640800000000000000
+      internalID: 5061688960417119782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_13
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 992
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b68a26d80f74740800000000000000
+      internalID: 5136338390075599660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_14
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 992
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04acf28fe6d33dc0800000000000000
+      internalID: -3660345747938958322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_15
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 992
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8eeff9aaf7d9bc0800000000000000
+      internalID: -3774720541861156673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_16
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 992
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737b01cc0d4460f30800000000000000
+      internalID: 4541392937817257783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_17
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 992
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac1e476ef71e67e0800000000000000
+      internalID: -1770451222087721819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 744
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a505088cb58460c0800000000000000
+      internalID: -4583391475973945945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_19
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 744
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b8a81c3836d8730800000000000000
+      internalID: 4002965061341186930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_20
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 744
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c992577f8dc46dc90800000000000000
+      internalID: -7145439264028415588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_21
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 744
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c7866465a1f3640800000000000000
+      internalID: 5061793464038489172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_22
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 744
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4c77a2184df3430800000000000000
+      internalID: 3764961464733385909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_23
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 744
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68db078bfbaad3c80800000000000000
+      internalID: -8341323194410418810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 496
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bf230d9073404b0800000000000000
+      internalID: -5475190731688445031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_25
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 496
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39467e85b461627a0800000000000000
+      internalID: -6402405307390663533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_26
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 496
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776d51b9cd63523d0800000000000000
+      internalID: -3232116836445858185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_27
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 496
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c2cd6ca45017560800000000000000
+      internalID: 7309629488921062482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_28
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 496
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d068e222fa284a1b0800000000000000
+      internalID: -5646244344111397363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_29
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 496
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97523bae34aa80a80800000000000000
+      internalID: -8500357087984671367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c60b7b00d7cf100800000000000000
+      internalID: 143126730204277866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_31
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 248
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d05a58e8da52a10800000000000000
+      internalID: 1884102846763568485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_32
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 248
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8694051d285d44b0800000000000000
+      internalID: -5454606623026407793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_33
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 248
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6bcc84df08aa570800000000000000
+      internalID: 8478731073814836933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_34
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 248
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf71e7df02e46390800000000000000
+      internalID: -7825881694788812871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_35
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 248
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a67de4163e7052f0800000000000000
+      internalID: -986149547649698140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87314b48c5981510800000000000000
+      internalID: 1520129561726105485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1488
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55661e139c38d4ac59f83f35670d8c6c
+      internalID: 1383234623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_01
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1488
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fb3bbe4346b54206aa698e1663a278c
+      internalID: 1399740625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_02
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1488
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb336d304b9bf405f9a9d3408ff006a5
+      internalID: -990695832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_03
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 1488
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6385317899554b05acea5c8f4988848
+      internalID: 1013385181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_04
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1488
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ad2b6a241ca74336902784e1a962c57
+      internalID: 35431669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_05
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 1488
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90abf0375694c45629b92bd5670d1807
+      internalID: 483044012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1240
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 263907840d19b4d52a14f4ed2855485e
+      internalID: -1518796286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_07
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1240
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdc778066fd574e2495a5e4f248838de
+      internalID: -790208113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_08
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1240
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a3dd98f53c9c49a89e224748696f598
+      internalID: -1278422025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_leviathan_09
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 1240
+        width: 293
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13317192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0def23df14a8644ac96c38774fabd59b
+      internalID: 349412089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 90f61dfa8fb404afb8e599eb99ec1020
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      poseidon_leviathan_00: 1383234623
+      poseidon_leviathan_01: 1399740625
+      poseidon_leviathan_02: -990695832
+      poseidon_leviathan_03: 1013385181
+      poseidon_leviathan_04: 35431669
+      poseidon_leviathan_05: 483044012
+      poseidon_leviathan_06: -1518796286
+      poseidon_leviathan_07: -790208113
+      poseidon_leviathan_08: -1278422025
+      poseidon_leviathan_09: 349412089
+      poseidon_leviathan_10: 2857602367730479966
+      poseidon_leviathan_11: -6145513674987006848
+      poseidon_leviathan_12: 5061688960417119782
+      poseidon_leviathan_13: 5136338390075599660
+      poseidon_leviathan_14: -3660345747938958322
+      poseidon_leviathan_15: -3774720541861156673
+      poseidon_leviathan_16: 4541392937817257783
+      poseidon_leviathan_17: -1770451222087721819
+      poseidon_leviathan_18: -4583391475973945945
+      poseidon_leviathan_19: 4002965061341186930
+      poseidon_leviathan_20: -7145439264028415588
+      poseidon_leviathan_21: 5061793464038489172
+      poseidon_leviathan_22: 3764961464733385909
+      poseidon_leviathan_23: -8341323194410418810
+      poseidon_leviathan_24: -5475190731688445031
+      poseidon_leviathan_25: -6402405307390663533
+      poseidon_leviathan_26: -3232116836445858185
+      poseidon_leviathan_27: 7309629488921062482
+      poseidon_leviathan_28: -5646244344111397363
+      poseidon_leviathan_29: -8500357087984671367
+      poseidon_leviathan_30: 143126730204277866
+      poseidon_leviathan_31: 1884102846763568485
+      poseidon_leviathan_32: -5454606623026407793
+      poseidon_leviathan_33: 8478731073814836933
+      poseidon_leviathan_34: -7825881694788812871
+      poseidon_leviathan_35: -986149547649698140
+      poseidon_leviathan_36: 1520129561726105485
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

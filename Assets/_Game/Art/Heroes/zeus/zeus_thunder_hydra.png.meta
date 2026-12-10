@@ -1,0 +1,1135 @@
+fileFormatVersion: 2
+guid: 4f1a047eac6eb4d17a56142a8754114c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5481371474834795519
+    second: zeus_thunder_hydra_0
+  - first:
+      213: 2220609502111951622
+    second: zeus_thunder_hydra_1
+  - first:
+      213: 4590433618900908460
+    second: zeus_thunder_hydra_2
+  - first:
+      213: -8838038338079528529
+    second: zeus_thunder_hydra_3
+  - first:
+      213: -8563378020837120109
+    second: zeus_thunder_hydra_4
+  - first:
+      213: -5175272164437316974
+    second: zeus_thunder_hydra_5
+  - first:
+      213: -7670235349938378960
+    second: zeus_thunder_hydra_6
+  - first:
+      213: -5203129789411940152
+    second: zeus_thunder_hydra_7
+  - first:
+      213: 7822449036141853431
+    second: zeus_thunder_hydra_8
+  - first:
+      213: -9046534034402177297
+    second: zeus_thunder_hydra_9
+  - first:
+      213: -5304604812859455007
+    second: zeus_thunder_hydra_10
+  - first:
+      213: -7351008067338334144
+    second: zeus_thunder_hydra_11
+  - first:
+      213: -4838652788249140985
+    second: zeus_thunder_hydra_12
+  - first:
+      213: 1928810581997758366
+    second: zeus_thunder_hydra_13
+  - first:
+      213: -8307909828846224279
+    second: zeus_thunder_hydra_14
+  - first:
+      213: -4617004707363715361
+    second: zeus_thunder_hydra_15
+  - first:
+      213: -6662684966467498266
+    second: zeus_thunder_hydra_16
+  - first:
+      213: -6014071430365928056
+    second: zeus_thunder_hydra_17
+  - first:
+      213: 2743716809067789186
+    second: zeus_thunder_hydra_18
+  - first:
+      213: 1021375947172028885
+    second: zeus_thunder_hydra_19
+  - first:
+      213: -5788354398451529752
+    second: zeus_thunder_hydra_20
+  - first:
+      213: -3378515625335156682
+    second: zeus_thunder_hydra_21
+  - first:
+      213: 339111420033387921
+    second: zeus_thunder_hydra_22
+  - first:
+      213: -3624383153904108139
+    second: zeus_thunder_hydra_23
+  - first:
+      213: 454541340269583431
+    second: zeus_thunder_hydra_24
+  - first:
+      213: 8825162340854370261
+    second: zeus_thunder_hydra_25
+  - first:
+      213: 6013833437602239401
+    second: zeus_thunder_hydra_26
+  - first:
+      213: -4188956267865776690
+    second: zeus_thunder_hydra_27
+  - first:
+      213: -9148635344020181821
+    second: zeus_thunder_hydra_28
+  - first:
+      213: -2155515408985016718
+    second: zeus_thunder_hydra_29
+  - first:
+      213: -3037051720667772563
+    second: zeus_thunder_hydra_30
+  - first:
+      213: -464117170447988428
+    second: zeus_thunder_hydra_31
+  - first:
+      213: 4862565225494408187
+    second: zeus_thunder_hydra_32
+  - first:
+      213: -4423080091614388456
+    second: zeus_thunder_hydra_33
+  - first:
+      213: 5087039833939318693
+    second: zeus_thunder_hydra_34
+  - first:
+      213: 3939880528318985460
+    second: zeus_thunder_hydra_35
+  - first:
+      213: 1208936332419902558
+    second: zeus_thunder_hydra_36
+  - first:
+      213: -305242299265044454
+    second: zeus_thunder_hydra_37
+  - first:
+      213: 6975613554159177002
+    second: zeus_thunder_hydra_38
+  - first:
+      213: -7342931262272902295
+    second: zeus_thunder_hydra_39
+  - first:
+      213: 1988279393038158195
+    second: zeus_thunder_hydra_40
+  - first:
+      213: -6750400179841947180
+    second: zeus_thunder_hydra_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_10
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1272
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e94fa717024266b0800000000000000
+      internalID: -5304604812859455007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_11
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1272
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040944d2c19fbf990800000000000000
+      internalID: -7351008067338334144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1018
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701e4f4ece6a9dcb0800000000000000
+      internalID: -4838652788249140985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_13
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1018
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97adfa410384ca10800000000000000
+      internalID: 1928810581997758366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_14
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1018
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cf4a1270064bc80800000000000000
+      internalID: -8307909828846224279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_15
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1018
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6874b3eaa1defb0800000000000000
+      internalID: -4617004707363715361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_16
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1018
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee8e5bc2536983a0800000000000000
+      internalID: -6662684966467498266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_17
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1018
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885a633e5e9b98ca0800000000000000
+      internalID: -6014071430365928056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 764
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28bf0c8a6e3a31620800000000000000
+      internalID: 2743716809067789186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_19
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 764
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d121513308ac2e00800000000000000
+      internalID: 1021375947172028885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_20
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 764
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e70a36b752abafa0800000000000000
+      internalID: -5788354398451529752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_21
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 764
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6309acb50f91d11d0800000000000000
+      internalID: -3378515625335156682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_22
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 764
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d4e523a04c4b400800000000000000
+      internalID: 339111420033387921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_23
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 764
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59db2ad69ba93bdc0800000000000000
+      internalID: -3624383153904108139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 510
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c9f72d0fade4600800000000000000
+      internalID: 454541340269583431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_25
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 510
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df87cb2466497a70800000000000000
+      internalID: 8825162340854370261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_26
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 510
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3d5aa16ad657350800000000000000
+      internalID: 6013833437602239401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_27
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 510
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecdd63ae776ddd5c0800000000000000
+      internalID: -4188956267865776690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_28
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 510
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cce71c40a4890180800000000000000
+      internalID: -9148635344020181821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_29
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 510
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276319be7221612e0800000000000000
+      internalID: -2155515408985016718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69cb111d893ad5d0800000000000000
+      internalID: -3037051720667772563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_31
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 256
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439c94974ef1f89f0800000000000000
+      internalID: -464117170447988428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_32
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 256
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbe2c24f4d4b7340800000000000000
+      internalID: 4862565225494408187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_33
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 256
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81fd83657101e92c0800000000000000
+      internalID: -4423080091614388456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_34
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 256
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a71734d6cbc89640800000000000000
+      internalID: 5087039833939318693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_35
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 256
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f47ee357744da630800000000000000
+      internalID: 3939880528318985460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ca3f9603107c010800000000000000
+      internalID: 1208936332419902558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1526
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18842401f10854a998b0eab15534f6ac
+      internalID: -1480090926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_01
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1526
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7173fde8c5c8b4a84a3d512da5878420
+      internalID: -1655617223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_02
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1526
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f041620503ddf4d4baa32b0cca5a9cc3
+      internalID: -386818720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_03
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1526
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c9256087119c4968895a08685d58f7e
+      internalID: 677394442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_04
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1526
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7fccd73fbfaf49e1bc7d5793bb0d96d
+      internalID: 296508951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_05
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1526
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a948bc5a96024adc8b1636edab6a334
+      internalID: 685565998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1272
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adfa854713b2940d8bec4ddbcd8b047f
+      internalID: 1968598447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_07
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1272
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4093852d820d4431cb7d32b3664acc68
+      internalID: 1359364086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_08
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1272
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 627a7d8188189402e8eea1bd4c95f0d2
+      internalID: -1373475356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_hydra_09
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1272
+        width: 311
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14622642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4585e4e245698415b94627924005d379
+      internalID: -350030773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0348fa8161c3c4286b5ab9c1ee5646ea
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zeus_thunder_hydra_00: -1480090926
+      zeus_thunder_hydra_01: -1655617223
+      zeus_thunder_hydra_02: -386818720
+      zeus_thunder_hydra_03: 677394442
+      zeus_thunder_hydra_04: 296508951
+      zeus_thunder_hydra_05: 685565998
+      zeus_thunder_hydra_06: 1968598447
+      zeus_thunder_hydra_07: 1359364086
+      zeus_thunder_hydra_08: -1373475356
+      zeus_thunder_hydra_09: -350030773
+      zeus_thunder_hydra_10: -5304604812859455007
+      zeus_thunder_hydra_11: -7351008067338334144
+      zeus_thunder_hydra_12: -4838652788249140985
+      zeus_thunder_hydra_13: 1928810581997758366
+      zeus_thunder_hydra_14: -8307909828846224279
+      zeus_thunder_hydra_15: -4617004707363715361
+      zeus_thunder_hydra_16: -6662684966467498266
+      zeus_thunder_hydra_17: -6014071430365928056
+      zeus_thunder_hydra_18: 2743716809067789186
+      zeus_thunder_hydra_19: 1021375947172028885
+      zeus_thunder_hydra_20: -5788354398451529752
+      zeus_thunder_hydra_21: -3378515625335156682
+      zeus_thunder_hydra_22: 339111420033387921
+      zeus_thunder_hydra_23: -3624383153904108139
+      zeus_thunder_hydra_24: 454541340269583431
+      zeus_thunder_hydra_25: 8825162340854370261
+      zeus_thunder_hydra_26: 6013833437602239401
+      zeus_thunder_hydra_27: -4188956267865776690
+      zeus_thunder_hydra_28: -9148635344020181821
+      zeus_thunder_hydra_29: -2155515408985016718
+      zeus_thunder_hydra_30: -3037051720667772563
+      zeus_thunder_hydra_31: -464117170447988428
+      zeus_thunder_hydra_32: 4862565225494408187
+      zeus_thunder_hydra_33: -4423080091614388456
+      zeus_thunder_hydra_34: 5087039833939318693
+      zeus_thunder_hydra_35: 3939880528318985460
+      zeus_thunder_hydra_36: 1208936332419902558
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

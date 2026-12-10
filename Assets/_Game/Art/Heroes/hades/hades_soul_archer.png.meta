@@ -1,0 +1,1250 @@
+fileFormatVersion: 2
+guid: 466b25c5281ca48968fc4393276415be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 846051783480865405
+    second: hades_soul_archer_0
+  - first:
+      213: -434448943391414665
+    second: hades_soul_archer_1
+  - first:
+      213: -4181920008247222468
+    second: hades_soul_archer_2
+  - first:
+      213: -1270265565523084908
+    second: hades_soul_archer_3
+  - first:
+      213: -1731404862478068689
+    second: hades_soul_archer_4
+  - first:
+      213: -4550745252859575761
+    second: hades_soul_archer_5
+  - first:
+      213: -8859714435823465724
+    second: hades_soul_archer_6
+  - first:
+      213: 7174956501249346901
+    second: hades_soul_archer_7
+  - first:
+      213: -6278692885462301681
+    second: hades_soul_archer_8
+  - first:
+      213: 4142025260698021877
+    second: hades_soul_archer_9
+  - first:
+      213: 1568646551814686807
+    second: hades_soul_archer_10
+  - first:
+      213: -8724588134422294980
+    second: hades_soul_archer_11
+  - first:
+      213: 6629700177233030432
+    second: hades_soul_archer_12
+  - first:
+      213: -7979441602084117566
+    second: hades_soul_archer_13
+  - first:
+      213: -1239998135647146931
+    second: hades_soul_archer_14
+  - first:
+      213: 5027825255112880656
+    second: hades_soul_archer_15
+  - first:
+      213: 7674332737687248749
+    second: hades_soul_archer_16
+  - first:
+      213: -2444871893928488381
+    second: hades_soul_archer_17
+  - first:
+      213: 8118656898203445197
+    second: hades_soul_archer_18
+  - first:
+      213: -5750191354100665677
+    second: hades_soul_archer_19
+  - first:
+      213: -342508381788119195
+    second: hades_soul_archer_20
+  - first:
+      213: 7460868662782210202
+    second: hades_soul_archer_21
+  - first:
+      213: -4541715353244742966
+    second: hades_soul_archer_22
+  - first:
+      213: 1273372208567192668
+    second: hades_soul_archer_23
+  - first:
+      213: 3093966063670261408
+    second: hades_soul_archer_24
+  - first:
+      213: 2328164064654106386
+    second: hades_soul_archer_25
+  - first:
+      213: -2335684727638219661
+    second: hades_soul_archer_26
+  - first:
+      213: 523824480385393740
+    second: hades_soul_archer_27
+  - first:
+      213: -2109046850866581307
+    second: hades_soul_archer_28
+  - first:
+      213: -6899025739356154467
+    second: hades_soul_archer_29
+  - first:
+      213: -1704296344590013345
+    second: hades_soul_archer_30
+  - first:
+      213: 1909770044078765108
+    second: hades_soul_archer_31
+  - first:
+      213: 680368975545113392
+    second: hades_soul_archer_32
+  - first:
+      213: 3059910072207254734
+    second: hades_soul_archer_33
+  - first:
+      213: -4692972383218038451
+    second: hades_soul_archer_34
+  - first:
+      213: 6390498083673702676
+    second: hades_soul_archer_35
+  - first:
+      213: 2664775229704065294
+    second: hades_soul_archer_36
+  - first:
+      213: -7448697414503029853
+    second: hades_soul_archer_37
+  - first:
+      213: -161060227717768431
+    second: hades_soul_archer_38
+  - first:
+      213: 7565938635068816162
+    second: hades_soul_archer_39
+  - first:
+      213: 8262597117402791664
+    second: hades_soul_archer_40
+  - first:
+      213: -6385360212897590790
+    second: hades_soul_archer_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hades_soul_archer_10
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 696
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7584e035ab3f4c510800000000000000
+      internalID: 1568646551814686807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_11
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 696
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ecb2c01590ce680800000000000000
+      internalID: -8724588134422294980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_12
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 696
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02da15f7f2d610c50800000000000000
+      internalID: 6629700177233030432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_13
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 696
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c36dc9c324534190800000000000000
+      internalID: -7979441602084117566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 522
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4cea92f344aacee0800000000000000
+      internalID: -1239998135647146931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_15
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 522
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012bdb35e6c66c540800000000000000
+      internalID: 5027825255112880656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_16
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 522
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fdffde6f4b08a60800000000000000
+      internalID: 7674332737687248749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_17
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 522
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3425e0947f1121ed0800000000000000
+      internalID: -2444871893928488381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_18
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 522
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7e0b63f634ba070800000000000000
+      internalID: 8118656898203445197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_19
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 522
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2be44ed673330b0800000000000000
+      internalID: -5750191354100665677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_20
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 522
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fdce2017a2f3bf0800000000000000
+      internalID: -342508381788119195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 348
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a903af8f4845a8760800000000000000
+      internalID: 7460868662782210202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_22
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 348
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acac8e203f598f0c0800000000000000
+      internalID: -4541715353244742966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_23
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 348
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c808ee64deba110800000000000000
+      internalID: 1273372208567192668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_24
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 348
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6fd2c0eb9ffea20800000000000000
+      internalID: 3093966063670261408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_25
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 348
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f9984b1ec4f4020800000000000000
+      internalID: 2328164064654106386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_26
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 348
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374a1dd7d1bf59fd0800000000000000
+      internalID: -2335684727638219661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_27
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 348
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44660ee69ff44700800000000000000
+      internalID: 523824480385393740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 174
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0f07730192bb2e0800000000000000
+      internalID: -2109046850866581307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_29
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 174
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95566584acb140a0800000000000000
+      internalID: -6899025739356154467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_30
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 174
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c27bc118f1958e0800000000000000
+      internalID: -1704296344590013345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_31
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 174
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4343ff79cbdd08a10800000000000000
+      internalID: 1909770044078765108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_32
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 174
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b109f7af7217900800000000000000
+      internalID: 680368975545113392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_33
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 174
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4ad82affbf67a20800000000000000
+      internalID: 3059910072207254734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_34
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 174
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49029d5b763fdeb0800000000000000
+      internalID: -4692972383218038451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4118f27162c9fa850800000000000000
+      internalID: 6390498083673702676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_36
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 0
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0155cce3fe2bf420800000000000000
+      internalID: 2664775229704065294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_37
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 0
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a32d299a29e0a890800000000000000
+      internalID: -7448697414503029853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_38
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 0
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b5073839cc3cdf0800000000000000
+      internalID: -161060227717768431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_39
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 0
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b3eaf3a1d9ff860800000000000000
+      internalID: 7565938635068816162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_40
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 0
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0feb5f81d44aaa270800000000000000
+      internalID: 8262597117402791664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_41
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 0
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1935ba7b4a267a0800000000000000
+      internalID: -6385360212897590790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 870
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca3097e4aa2ff44528800d0ad9a91052
+      internalID: 2064049265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_01
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 870
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2b9e57c502a84009b5b94751e0aa78a
+      internalID: 318477115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_02
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 870
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 297b9ab57718f49f9912eca36fa4c42f
+      internalID: -1513520362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_03
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 870
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28d4db29d899d4188ba1c0b3ac201f12
+      internalID: -2111453251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_04
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 870
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21f1091a8fd2847ae8f3f6e4d31795d3
+      internalID: -1523153623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_05
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 870
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 959d3b3a191c24c44a02d85f08ef81c5
+      internalID: 553192992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_06
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 870
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3e8c04125a3b43a5abab1df682a34cd
+      internalID: 228251898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_07
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3927882f31d4d49e0a8ad3864f7f70e3
+      internalID: 94098000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_08
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 696
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36a7fd2e9e1714cd1b09eaf450fce60b
+      internalID: -364406914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_archer_09
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 696
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bbff0adb616340c3816917e5f654598
+      internalID: 1070475231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 60115d184deac42d7846f82ca2a76370
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hades_soul_archer_00: 2064049265
+      hades_soul_archer_01: 318477115
+      hades_soul_archer_02: -1513520362
+      hades_soul_archer_03: -2111453251
+      hades_soul_archer_04: -1523153623
+      hades_soul_archer_05: 553192992
+      hades_soul_archer_06: 228251898
+      hades_soul_archer_07: 94098000
+      hades_soul_archer_08: -364406914
+      hades_soul_archer_09: 1070475231
+      hades_soul_archer_10: 1568646551814686807
+      hades_soul_archer_11: -8724588134422294980
+      hades_soul_archer_12: 6629700177233030432
+      hades_soul_archer_13: -7979441602084117566
+      hades_soul_archer_14: -1239998135647146931
+      hades_soul_archer_15: 5027825255112880656
+      hades_soul_archer_16: 7674332737687248749
+      hades_soul_archer_17: -2444871893928488381
+      hades_soul_archer_18: 8118656898203445197
+      hades_soul_archer_19: -5750191354100665677
+      hades_soul_archer_20: -342508381788119195
+      hades_soul_archer_21: 7460868662782210202
+      hades_soul_archer_22: -4541715353244742966
+      hades_soul_archer_23: 1273372208567192668
+      hades_soul_archer_24: 3093966063670261408
+      hades_soul_archer_25: 2328164064654106386
+      hades_soul_archer_26: -2335684727638219661
+      hades_soul_archer_27: 523824480385393740
+      hades_soul_archer_28: -2109046850866581307
+      hades_soul_archer_29: -6899025739356154467
+      hades_soul_archer_30: -1704296344590013345
+      hades_soul_archer_31: 1909770044078765108
+      hades_soul_archer_32: 680368975545113392
+      hades_soul_archer_33: 3059910072207254734
+      hades_soul_archer_34: -4692972383218038451
+      hades_soul_archer_35: 6390498083673702676
+      hades_soul_archer_36: 2664775229704065294
+      hades_soul_archer_37: -7448697414503029853
+      hades_soul_archer_38: -161060227717768431
+      hades_soul_archer_39: 7565938635068816162
+      hades_soul_archer_40: 8262597117402791664
+      hades_soul_archer_41: -6385360212897590790
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

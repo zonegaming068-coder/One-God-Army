@@ -28,7 +28,17 @@ namespace OneGodArmy.EditorTools
         const string WorldsDir = "Assets/_Game/Resources/OneGodArmy/Worlds";
 
         [System.Serializable] class ClipMeta { public int[] frames; public float fps; public bool loop; public int impactFrame = -1; }
-        [System.Serializable] class Clips { public ClipMeta idle, walk, attack, hit, death, special; }
+        [System.Serializable]
+        class Clips
+        {
+            public ClipMeta idle, walk, attack, hit, death, special, spawn, ability, entrance, enrage;
+            public ClipMeta special_ground_slam, special_summon, special_charge, special_volley, special_regeneration, special_time_stop;
+            public ClipMeta Mech(string m) => m switch
+            {
+                "ground_slam" => special_ground_slam, "summon" => special_summon, "charge" => special_charge,
+                "volley" => special_volley, "regeneration" => special_regeneration, "time_stop" => special_time_stop, _ => null
+            };
+        }
         [System.Serializable] class RectMeta { public int page, x, y; }
         [System.Serializable]
         class EnemyMeta
@@ -39,38 +49,99 @@ namespace OneGodArmy.EditorTools
         }
         [System.Serializable] class Meta { public EnemyMeta[] enemies; }
 
-        static readonly string[] States = { "Idle", "Walk", "Attack", "Hit", "Special", "Death" };
+        public static readonly string[] Mechanics = { "ground_slam", "summon", "charge", "volley", "regeneration", "time_stop" };
+        // Spawn / Ability / Entrance / Enrage / Mech_* are one-shots started with Animator.Play (no trigger soup);
+        // states a character has no clip for are never played (SpriteAnimSet.Has* guards) and fall back to Idle.
+        static readonly string[] States = new[] { "Idle", "Walk", "Attack", "Hit", "Special", "Death", "Spawn", "Ability", "Entrance", "Enrage" }
+            .Concat(Mechanics.Select(m => "Mech_" + m)).ToArray();
+        const string BaseControllerPath = "Assets/_Game/Art/Characters/Character_Base.controller";
+
+        // Hero & Effects pack (Tools/build_hero_effects_sprites.py)
+        const string HeroArtDir = "Assets/_Game/Art/Heroes";
+        const string HeroAnimDir = HeroArtDir + "/Animations";
+        const string HeroSetDir = "Assets/_Game/Resources/Characters/Heroes";
+        const string HeroJson = "ArtSource/HeroEffects/hero_sprites.json";
+        const string HeroesDir = "Assets/_Game/Resources/OneGodArmy/Heroes";
 
         [MenuItem("One God Army/Art/Rebuild Enemy Sprites + Animators")]
         public static void Build()
         {
             var meta = JsonUtility.FromJson<Meta>(File.ReadAllText(MetaJson));
-            Directory.CreateDirectory(AnimDir);
-            Directory.CreateDirectory(SetDir);
-            AssetDatabase.Refresh();
             var baseController = BuildBaseController(out var placeholders);
+            var built = BuildAll(meta, ArtDir, AnimDir, SetDir, false, baseController, placeholders);
+            if (File.Exists(AnimDir + "/Enemy_Base.controller")) AssetDatabase.DeleteAsset(AnimDir + "/Enemy_Base.controller"); // superseded by Character_Base
+            ImportPortraits();
+            int linked = LinkWorlds(built, true);
+            AssetDatabase.SaveAssets();
+            Debug.Log($"[OneGodArmy] Enemy art built: {built.Count} enemies ({meta.enemies.Count(x => x.boss)} bosses), {linked} world entries linked.");
+        }
+
+        /// <summary>Heroes of Zeus, Hades and Poseidon (30). Gods keep their own art; future gods are not touched.</summary>
+        [MenuItem("One God Army/Art/Rebuild Hero Sprites + Animators")]
+        public static void BuildHeroes()
+        {
+            var meta = JsonUtility.FromJson<Meta>(File.ReadAllText(HeroJson));
+            var baseController = AssetDatabase.LoadAssetAtPath<AnimatorController>(BaseControllerPath);
+            Dictionary<string, AnimationClip> placeholders;
+            if (baseController == null || baseController.layers[0].stateMachine.states.Length != States.Length) baseController = BuildBaseController(out placeholders);
+            else placeholders = baseController.layers[0].stateMachine.states.ToDictionary(s => s.state.name, s => (AnimationClip)s.state.motion);
+            var built = BuildAll(meta, HeroArtDir, HeroAnimDir, HeroSetDir, true, baseController, placeholders);
+            ImportPortraits();
+            int linked = LinkHeroes(built, true);
+            AssetDatabase.SaveAssets();
+            Debug.Log($"[OneGodArmy] Hero art built: {built.Count} heroes, {linked} hero definitions linked.");
+        }
+
+        [MenuItem("One God Army/Art/Remove Hero Sprites (use procedural rigs)")]
+        public static void UnlinkHeroes()
+        {
+            int n = LinkHeroes(null, false);
+            AssetDatabase.SaveAssets();
+            Debug.Log($"[OneGodArmy] Hero art unlinked from {n} heroes (procedural rigs). Imported files were kept.");
+        }
+
+        static HashSet<string> BuildAll(Meta meta, string artDir, string animDir, string setDir, bool heroes, AnimatorController baseController, Dictionary<string, AnimationClip> placeholders)
+        {
+            Directory.CreateDirectory(animDir);
+            Directory.CreateDirectory(setDir);
+            AssetDatabase.Refresh();
             var built = new HashSet<string>();
             int n = 0;
             try
             {
                 AssetDatabase.StartAssetEditing();
                 foreach (var e in meta.enemies)
-                    foreach (var a in e.atlases) PrepareImporter($"{ArtDir}/{a}", e);
+                    foreach (var a in e.atlases) PrepareImporter($"{artDir}/{a}", e);
             }
             finally { AssetDatabase.StopAssetEditing(); }
-
-            foreach (var e in meta.enemies)
+            try
             {
-                EditorUtility.DisplayProgressBar("Enemy sprites", e.name, n++ / (float)meta.enemies.Length);
-                var sprites = SliceAtlases(e);
-                BuildEnemy(e, sprites, baseController, placeholders);
-                built.Add(e.id);
+                foreach (var e in meta.enemies)
+                {
+                    EditorUtility.DisplayProgressBar(heroes ? "Hero sprites" : "Enemy sprites", e.name, n++ / (float)meta.enemies.Length);
+                    var sprites = SliceAtlases(e, artDir);
+                    BuildEnemy(e, sprites, baseController, placeholders, animDir, setDir, heroes);
+                    built.Add(e.id);
+                }
             }
-            EditorUtility.ClearProgressBar();
-            ImportPortraits();
-            int linked = LinkWorlds(built, true);
-            AssetDatabase.SaveAssets();
-            Debug.Log($"[OneGodArmy] Enemy art built: {built.Count} enemies ({meta.enemies.Count(x => x.boss)} bosses), {linked} world entries linked.");
+            finally { EditorUtility.ClearProgressBar(); }
+            return built;
+        }
+
+        static int LinkHeroes(HashSet<string> built, bool link)
+        {
+            int n = 0;
+            foreach (var guid in AssetDatabase.FindAssets("t:HeroDefinition", new[] { HeroesDir }))
+            {
+                var h = AssetDatabase.LoadAssetAtPath<HeroDefinition>(AssetDatabase.GUIDToAssetPath(guid));
+                if (h == null) continue;
+                if (link && !built.Contains(h.id)) continue; // future gods' heroes: no art, stay as they are
+                if (!link && !(h.visual.animSet ?? "").StartsWith("Heroes/")) continue;
+                h.visual.animSet = link ? "Heroes/" + h.id : "";
+                EditorUtility.SetDirty(h);
+                n++;
+            }
+            return n;
         }
 
         [MenuItem("One God Army/Art/Remove Enemy Sprites (use procedural rigs)")]
@@ -153,14 +224,14 @@ namespace OneGodArmy.EditorTools
             ti.SetPlatformTextureSettings(web);
         }
 
-        static Sprite[] SliceAtlases(EnemyMeta e)
+        static Sprite[] SliceAtlases(EnemyMeta e, string artDir)
         {
             var cell = new Vector2(e.cell[0], e.cell[1]);
             var pivot = new Vector2(e.pivot[0], e.pivot[1]);
             var result = new Sprite[e.rects.Length];
             for (int page = 0; page < e.atlases.Length; page++)
             {
-                string path = $"{ArtDir}/{e.atlases[page]}";
+                string path = $"{artDir}/{e.atlases[page]}";
                 var ti = (TextureImporter)AssetImporter.GetAtPath(path);
                 var factory = new SpriteDataProviderFactories();
                 factory.Init();
@@ -220,7 +291,8 @@ namespace OneGodArmy.EditorTools
 
         static AnimatorController BuildBaseController(out Dictionary<string, AnimationClip> placeholders)
         {
-            string path = AnimDir + "/Enemy_Base.controller";
+            string path = BaseControllerPath;
+            Directory.CreateDirectory(Path.GetDirectoryName(path));
             if (File.Exists(path)) AssetDatabase.DeleteAsset(path);
             var c = AnimatorController.CreateAnimatorControllerAtPath(path);
             placeholders = new Dictionary<string, AnimationClip>();
@@ -244,9 +316,11 @@ namespace OneGodArmy.EditorTools
             c.AddParameter("Moving", AnimatorControllerParameterType.Bool);
             c.AddParameter(new AnimatorControllerParameter { name = "AttackSpeed", type = AnimatorControllerParameterType.Float, defaultFloat = 1f });
             c.AddParameter(new AnimatorControllerParameter { name = "SpecialSpeed", type = AnimatorControllerParameterType.Float, defaultFloat = 1f });
+            c.AddParameter(new AnimatorControllerParameter { name = "OneShotSpeed", type = AnimatorControllerParameterType.Float, defaultFloat = 1f });
             var sm = c.layers[0].stateMachine;
             var st2 = new Dictionary<string, AnimatorState>();
             var pos = new Dictionary<string, Vector3> { { "Idle", new Vector3(300, 0) }, { "Walk", new Vector3(300, -160) }, { "Attack", new Vector3(600, -120) }, { "Hit", new Vector3(600, 80) }, { "Special", new Vector3(600, 240) }, { "Death", new Vector3(300, 260) } };
+            for (int i = 0; i < States.Length; i++) if (!pos.ContainsKey(States[i])) pos[States[i]] = new Vector3(0, -240 + 70 * i);
             foreach (var s in States)
             {
                 var state = sm.AddState(s, pos[s]);
@@ -258,6 +332,14 @@ namespace OneGodArmy.EditorTools
             st2["Attack"].speedParameter = "AttackSpeed";
             st2["Special"].speedParameterActive = true;
             st2["Special"].speedParameter = "SpecialSpeed";
+            // Ability shares the attack fitting (it is the hero's attack on proc swings)
+            st2["Ability"].speedParameterActive = true;
+            st2["Ability"].speedParameter = "AttackSpeed";
+            foreach (var s in States.Where(x => x == "Spawn" || x == "Entrance" || x == "Enrage" || x.StartsWith("Mech_")))
+            {
+                st2[s].speedParameterActive = true;
+                st2[s].speedParameter = "OneShotSpeed";
+            }
             sm.defaultState = st2["Idle"];
 
             AnimatorStateTransition T(string from, string to)
@@ -302,21 +384,26 @@ namespace OneGodArmy.EditorTools
             Exit("Attack");
             Exit("Hit");
             Exit("Special");
+            foreach (var s in States.Where(x => x == "Spawn" || x == "Ability" || x == "Entrance" || x == "Enrage" || x.StartsWith("Mech_")))
+            {
+                Exit(s);
+                T(s, "Hit").AddCondition(AnimatorConditionMode.If, 0, "Hit"); // code only asks when allowed
+            }
             T("Death", "Idle").AddCondition(AnimatorConditionMode.If, 0, "Reset");
             EditorUtility.SetDirty(c);
             return c;
         }
 
-        static void BuildEnemy(EnemyMeta e, Sprite[] sprites, AnimatorController baseController, Dictionary<string, AnimationClip> placeholders)
+        static void BuildEnemy(EnemyMeta e, Sprite[] sprites, AnimatorController baseController, Dictionary<string, AnimationClip> placeholders, string animDir, string setDir, bool hero)
         {
-            string dir = $"{AnimDir}/{e.world}";
+            string dir = $"{animDir}/{e.world}";
             Directory.CreateDirectory(dir);
             string ocPath = $"{dir}/{e.id}.overrideController";
             if (File.Exists(ocPath)) AssetDatabase.DeleteAsset(ocPath);
             var oc = new AnimatorOverrideController(baseController) { name = e.id };
             AssetDatabase.CreateAsset(oc, ocPath);
 
-            var set = LoadOrCreateSet($"{SetDir}/{e.id}_AnimSet.asset");
+            var set = LoadOrCreateSet($"{setDir}/{e.id}_AnimSet.asset");
             var overrides = new List<KeyValuePair<AnimationClip, AnimationClip>>();
             SpriteAnimSet.Clip Make(string state, ClipMeta m)
             {
@@ -326,7 +413,8 @@ namespace OneGodArmy.EditorTools
                 var durations = Enumerable.Repeat(d, frames.Length).ToArray();
                 var events = new List<(int, float, string)>();
                 if (state == "Attack") events.Add((Mathf.Max(0, m.impactFrame), 0.35f, "Impact"));
-                if (state == "Special") events.Add((Mathf.Max(0, m.impactFrame), 0.35f, "SpecialImpact"));
+                if (state == "Ability") events.Add((Mathf.Max(0, m.impactFrame), 0.35f, "Impact")); // ability swing resolves like an attack
+                if (state == "Special" || state.StartsWith("Mech_")) events.Add((Mathf.Max(0, m.impactFrame), 0.35f, "SpecialImpact"));
                 if (state == "Death") events.Add((frames.Length - 1, 0.5f, "DeathEnd"));
                 var clip = MakeClip($"{e.id}_{state}", frames, durations, m.loop, events);
                 AssetDatabase.AddObjectToAsset(clip, oc);
@@ -339,14 +427,32 @@ namespace OneGodArmy.EditorTools
             set.hit = Make("Hit", e.clips.hit);
             set.death = Make("Death", e.clips.death);
             set.special = e.boss ? Make("Special", e.clips.special) : null;
-            // no special clip: keep the state valid with the attack clip (never triggered by code)
-            if (set.special == null) overrides.Add(new KeyValuePair<AnimationClip, AnimationClip>(placeholders["Special"], overrides.First(o => o.Key == placeholders["Attack"]).Value));
+            set.spawn = Make("Spawn", e.clips.spawn);
+            set.ability = Make("Ability", e.clips.ability);
+            set.entrance = e.boss ? Make("Entrance", e.clips.entrance) : null;
+            set.enrage = e.boss ? Make("Enrage", e.clips.enrage) : null;
+            var mech = new List<SpriteAnimSet.MechanicClip>();
+            if (e.boss)
+                foreach (var m in Mechanics)
+                {
+                    var cm = e.clips.Mech(m);
+                    var clip = Make("Mech_" + m, cm);
+                    if (clip != null) mech.Add(new SpriteAnimSet.MechanicClip { mechanic = m, clip = clip, impactFrame = Mathf.Max(0, cm.impactFrame) });
+                }
+            set.mechanicSpecials = mech.ToArray();
+            set.abilityImpactFrame = e.clips.ability != null && e.clips.ability.impactFrame >= 0 ? e.clips.ability.impactFrame : 6;
+            // states without a clip keep a valid motion (never played: code checks the set first)
+            var idleClip = overrides.First(o => o.Key == placeholders["Idle"]).Value;
+            foreach (var s in States)
+                if (!overrides.Any(o => o.Key == placeholders[s]))
+                    overrides.Add(new KeyValuePair<AnimationClip, AnimationClip>(placeholders[s], s == "Special" ? overrides.First(o => o.Key == placeholders["Attack"]).Value : idleClip));
             oc.ApplyOverrides(overrides);
             EditorUtility.SetDirty(oc);
 
             set.controller = oc;
             set.godIdleEffects = false;
-            set.referenceSize = 1f;   // VisualSpec.size (the pack's relativeSize) applies exactly once
+            // VisualSpec.size applies exactly once (enemies: the pack relativeSize; heroes: their existing size).
+            set.referenceSize = 1f;
             set.worldScale = 1f;
             set.pivot = new Vector2(e.pivot[0], e.pivot[1]);
             set.cellPixels = new Vector2(e.cell[0], e.cell[1]);

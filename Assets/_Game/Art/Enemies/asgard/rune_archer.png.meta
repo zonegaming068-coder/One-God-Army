@@ -658,8 +658,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d87f7ea0837ca465ca20d67aef605640
-      internalID: 154231235
+      spriteID: 6aeb51529f5024236aff126a08d5f984
+      internalID: -1048042455
       vertices: []
       indices: 
       edges: []
@@ -680,8 +680,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2eda0e70fc2b74038baa1c0758d7b70e
-      internalID: -1511667344
+      spriteID: 35be1b519c06144a6a1f7c0211394f54
+      internalID: 512894929
       vertices: []
       indices: 
       edges: []
@@ -702,8 +702,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7bfef66a09c4f4862836c5a1147dda43
-      internalID: 932560952
+      spriteID: 3b36d180abbfa47eaae9bbd135a2df32
+      internalID: 1611052500
       vertices: []
       indices: 
       edges: []
@@ -724,8 +724,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5d8fea6e746934415864d2ce6b2527ec
-      internalID: 285696745
+      spriteID: d1f3b4cbc080644a08674ff96974f4f1
+      internalID: -537347925
       vertices: []
       indices: 
       edges: []
@@ -746,8 +746,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4b826b930e1be4d3784301ab42cb1dc0
-      internalID: 685446003
+      spriteID: 88a66ef1fac264ce498121e0ad6455ca
+      internalID: 221168921
       vertices: []
       indices: 
       edges: []
@@ -768,8 +768,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c7ec1ed04365f42aa84d3f549f2c2631
-      internalID: 1604786835
+      spriteID: 3e4b644723c6146c2bd90809af735359
+      internalID: -1003744803
       vertices: []
       indices: 
       edges: []
@@ -790,8 +790,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 644ce0cc9b3744f43bfe1143fefca7e9
-      internalID: 314509431
+      spriteID: 1272f287041514154936a9e1f906f8b7
+      internalID: 1415743206
       vertices: []
       indices: 
       edges: []
@@ -812,8 +812,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0fd7d63dc16a94478be85a16559011cf
-      internalID: 1792437473
+      spriteID: f3e31de7f7abc4cb78397cdd73bf441d
+      internalID: 1787304616
       vertices: []
       indices: 
       edges: []
@@ -834,8 +834,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b1f06508c3276477b805209815c0a39c
-      internalID: 1941248845
+      spriteID: 58a331f9434894379b1babe0b20fa01e
+      internalID: -995222013
       vertices: []
       indices: 
       edges: []
@@ -856,8 +856,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e93a4914984fa4d20b508d005d4f1082
-      internalID: 470009474
+      spriteID: 3eb3978bafbe24480aabb06615808dff
+      internalID: 1806444660
       vertices: []
       indices: 
       edges: []
@@ -866,7 +866,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5821d6d277712400395301b630c63203
+    spriteID: d9b818aa3e4064eb6ad05d51e61ce85e
     internalID: 0
     vertices: []
     indices: 
@@ -876,16 +876,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      rune_archer_00: 154231235
-      rune_archer_01: -1511667344
-      rune_archer_02: 932560952
-      rune_archer_03: 285696745
-      rune_archer_04: 685446003
-      rune_archer_05: 1604786835
-      rune_archer_06: 314509431
-      rune_archer_07: 1792437473
-      rune_archer_08: 1941248845
-      rune_archer_09: 470009474
+      rune_archer_00: -1048042455
+      rune_archer_01: 512894929
+      rune_archer_02: 1611052500
+      rune_archer_03: -537347925
+      rune_archer_04: 221168921
+      rune_archer_05: -1003744803
+      rune_archer_06: 1415743206
+      rune_archer_07: 1787304616
+      rune_archer_08: -995222013
+      rune_archer_09: 1806444660
       rune_archer_10: -2357142865494171219
       rune_archer_11: 7323266243655840803
       rune_archer_12: 282498569872469651

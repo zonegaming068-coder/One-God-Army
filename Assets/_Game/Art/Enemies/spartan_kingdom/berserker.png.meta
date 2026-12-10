@@ -633,8 +633,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5154579634372443080e75887762e72a
-      internalID: 428155477
+      spriteID: 7a4a7fd913e05416daac3e9c43bf927e
+      internalID: -1035285865
       vertices: []
       indices: 
       edges: []
@@ -655,8 +655,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f5c6ba2dfe9ae4cf6aa73645126088ab
-      internalID: 550024707
+      spriteID: 198f30002a0694137a80fdb97bcf0d32
+      internalID: -1993139469
       vertices: []
       indices: 
       edges: []
@@ -677,8 +677,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 73e5f7531158548cd862b4f45045063e
-      internalID: 2103553814
+      spriteID: a3fa9b8210cad4a12955aab6d7b6ab4a
+      internalID: 189009788
       vertices: []
       indices: 
       edges: []
@@ -699,8 +699,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cc0259607516040ee8482a04fc64a611
-      internalID: -657532734
+      spriteID: 94cecb38122bd414bb343ced04218c96
+      internalID: 1569109875
       vertices: []
       indices: 
       edges: []
@@ -721,8 +721,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5e60d697f05324a6baae8d7c2f9b0a2a
-      internalID: -2127012693
+      spriteID: 25fe011e656344ba6bae103b0e95d45c
+      internalID: 868909138
       vertices: []
       indices: 
       edges: []
@@ -743,8 +743,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6c8890aa2b22842abac60e27f9d85def
-      internalID: 1878679012
+      spriteID: fea2421b4c05a45f89e8542369988b94
+      internalID: 264939217
       vertices: []
       indices: 
       edges: []
@@ -765,8 +765,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 18ca50dd593384a21a6e23488ef979b9
-      internalID: 761375021
+      spriteID: f2dc11f019bd8469c9d809e07a12bad1
+      internalID: -1374569991
       vertices: []
       indices: 
       edges: []
@@ -787,8 +787,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a1b19a4f524534198ad9c562bb79cdd8
-      internalID: -360179716
+      spriteID: f6b2663c69ea54c25843a4af59f3ff6f
+      internalID: 1773327921
       vertices: []
       indices: 
       edges: []
@@ -809,8 +809,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 59e1e39beaed74d4b96c223cc6b4662f
-      internalID: 823190244
+      spriteID: e9a9218693fd34f119801098c881cf1d
+      internalID: -2086467274
       vertices: []
       indices: 
       edges: []
@@ -831,8 +831,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 10f3a1e5426994d529c2e6b4089fb186
-      internalID: 452474075
+      spriteID: 42a738d5650784289890dcc905efe7ed
+      internalID: 1650034215
       vertices: []
       indices: 
       edges: []
@@ -841,7 +841,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 6ee7fe404f1ad46aeaa1f89a16a56b01
+    spriteID: 9b57ad0dab2524417840b77130268639
     internalID: 0
     vertices: []
     indices: 
@@ -851,16 +851,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      berserker_00: 428155477
-      berserker_01: 550024707
-      berserker_02: 2103553814
-      berserker_03: -657532734
-      berserker_04: -2127012693
-      berserker_05: 1878679012
-      berserker_06: 761375021
-      berserker_07: -360179716
-      berserker_08: 823190244
-      berserker_09: 452474075
+      berserker_00: -1035285865
+      berserker_01: -1993139469
+      berserker_02: 189009788
+      berserker_03: 1569109875
+      berserker_04: 868909138
+      berserker_05: 264939217
+      berserker_06: -1374569991
+      berserker_07: 1773327921
+      berserker_08: -2086467274
+      berserker_09: 1650034215
       berserker_10: 3415150760441018208
       berserker_11: 4622339273087572076
       berserker_12: 761458041794107992

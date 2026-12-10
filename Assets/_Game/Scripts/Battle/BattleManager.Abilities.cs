@@ -62,6 +62,7 @@ namespace OneGodArmy
                     var c = BestClusterPoint(a.radius);
                     float r = a.radius * (evolution >= EvolutionStage.Ascended ? 1.3f : 1f);
                     SkyBolt(c, new Color(0.6f, 0.85f, 1f), 1.6f);
+                    HeroFx.GodAbility("thunderbolt", (Vector3)c + Vector3.up * 1.4f, 1.6f, new Color(0.6f, 0.88f, 1f));
                     Schedule(0.08f, () => SkyBolt(c + Random.insideUnitCircle * 0.5f, Color.white, 1f));
                     Fx.Burst(c, new Color(0.6f, 0.9f, 1f), 24, 6f, 0.25f, 0.5f, 2f);
                     Fx.Shake(0.3f, 0.35f);
@@ -76,6 +77,7 @@ namespace OneGodArmy
                 {
                     var c = BestClusterPoint(a.radius);
                     Fx.Ring(c, new Color(0.4f, 1f, 0.7f), a.radius * 2.2f, 0.6f);
+                    HeroFx.GodAbility("grasp_of_the_dead", c, a.radius, new Color(0.45f, 1f, 0.65f));
                     Fx.Smoke(c, new Color(0.2f, 0.6f, 0.4f, 0.6f), 8, 1f);
                     for (int i = 0; i < 7; i++)
                     {
@@ -96,6 +98,7 @@ namespace OneGodArmy
                 case GodAbilityType.TidalWave:
                 {
                     float waveY = GodY + 0.5f;
+                    for (int k = -1; k <= 1; k++) HeroFx.GodAbility("tidal_wave", new Vector3(k * HalfWidth * 0.6f, waveY + 1.5f, 0), 1.6f, new Color(0.35f, 0.85f, 1f));
                     float hitWidth = a.radius;
                     var hitSet = new System.Collections.Generic.HashSet<Unit>();
                     int steps = 14;
@@ -163,6 +166,7 @@ namespace OneGodArmy
                             foreach (var e in alive)
                             {
                                 SkyBolt(e.view.CenterWorld, new Color(0.65f, 0.9f, 1f), 1.1f);
+                                HeroFx.GodAbility("wrath_of_olympus", e.view.CenterWorld + Vector3.up * 1.2f, 1.2f, new Color(0.65f, 0.9f, 1f));
                                 DealDamage(god, e, dmg * 0.35f, Element.Lightning, true, true);
                                 if (e.Alive) e.AddStatus(StatusType.Stun, 0.3f, 1f);
                             }
@@ -179,6 +183,7 @@ namespace OneGodArmy
                         Schedule(i * 0.1f, () =>
                         {
                             Fx.Smoke(pos, new Color(0.3f, 1f, 0.7f, 0.7f), 4, 0.6f);
+                            HeroFx.GodAbility("army_of_the_damned", pos, 0.9f, new Color(0.4f, 1f, 0.7f));
                             Fx.Flash(pos, new Color(0.3f, 1f, 0.7f), 1.5f, 0.4f);
                             if (Minions >= Cfg.maxMinions + 6) return;
                             var s = SpawnSummon(null, pos, 1.2f * u.power * (evolution >= EvolutionStage.Supreme ? 1.4f : 1f));
@@ -198,6 +203,7 @@ namespace OneGodArmy
                 case GodAbilityType.Maelstrom:
                 {
                     var c = new Vector2(0, (field.midY + TopY) * 0.5f);
+                    HeroFx.GodAbility("maelstrom", c, 3.5f, new Color(0.3f, 0.8f, 1f));
                     for (int i = 0; i < 10; i++)
                     {
                         int ii = i;
@@ -233,6 +239,12 @@ namespace OneGodArmy
             if (b.boss == null) return;
             // entrance: walk in slowly
             if (b.Pos.y > TopY - 1f) return;
+            if (!b.entrancePlayed)
+            {
+                // Arrival: the boss stops at the field edge for its Entrance clip (mechanics start after it).
+                b.entrancePlayed = true;
+                if (b.view.PlayEntrance()) { HeroFx.BossEntrance(b); Fx.Shake(0.2f, 0.35f); }
+            }
 
             if (!b.enraged && b.boss.mechanics.Contains(BossMechanic.Enrage) && b.HpFraction < 0.4f)
             {
@@ -240,6 +252,9 @@ namespace OneGodArmy
                 b.moveSpeed *= 1.3f;
                 Banner?.Invoke($"{b.boss.displayName.ToUpperInvariant()} IS ENRAGED!", new Color(1f, 0.3f, 0.2f));
                 Fx.Flash(b.view.CenterWorld, new Color(1f, 0.2f, 0.1f), 5f, 0.6f);
+                if (b.pendingImpact != null) { var prev = b.pendingImpact; b.pendingImpact = null; prev(); }
+                b.view.PlayEnrage();
+                HeroFx.Enrage(b);
                 Fx.Shake(0.3f, 0.5f);
             }
 
@@ -249,9 +264,17 @@ namespace OneGodArmy
             var options = b.boss.mechanics.Where(m => m != BossMechanic.Enrage).ToList();
             if (options.Count == 0) return;
             var mech = options[Random.Range(0, options.Count)];
-            // Sprite bosses play their Special clip for every mechanic; the ground slam's impact frame is
-            // stretched onto the slam's existing 0.8 s damage timing (damage rules are unchanged).
-            bool special = b.view.PlaySpecial(mech == BossMechanic.GroundSlam ? 0.8f : 0f);
+            // Sprite bosses play the clip made for this mechanic (Hero & Effects pack; only mechanics the boss
+            // really has were imported), else their generic Special clip. The impact frame is fitted onto the
+            // mechanic's existing timing (slam 0.8 s, charge dash 0.5 s); damage rules are unchanged.
+            if (b.pendingImpact != null) { var prev = b.pendingImpact; b.pendingImpact = null; prev(); }
+            string clipKey = mech switch
+            {
+                BossMechanic.GroundSlam => "ground_slam", BossMechanic.SummonMinions => "summon", BossMechanic.Charge => "charge",
+                BossMechanic.Barrage => "volley", BossMechanic.Regenerate => "regeneration", BossMechanic.TimeStop => "time_stop", _ => "",
+            };
+            bool special = b.view.PlayMechanic(clipKey, mech == BossMechanic.GroundSlam ? 0.8f : mech == BossMechanic.Charge ? 0.5f : 0f);
+            HeroFx.BossMechanic(b, clipKey);
             switch (mech)
             {
                 case BossMechanic.GroundSlam:

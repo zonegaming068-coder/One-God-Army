@@ -1,0 +1,1094 @@
+fileFormatVersion: 2
+guid: edc0bed11850444e59dcca59fe8bbc43
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2910767285338065235
+    second: poseidon_ocean_emperor_0
+  - first:
+      213: -5478825385612652631
+    second: poseidon_ocean_emperor_1
+  - first:
+      213: -6529920285306853957
+    second: poseidon_ocean_emperor_2
+  - first:
+      213: -5381130178244553425
+    second: poseidon_ocean_emperor_3
+  - first:
+      213: 7118406467389158672
+    second: poseidon_ocean_emperor_4
+  - first:
+      213: -221445535314233635
+    second: poseidon_ocean_emperor_5
+  - first:
+      213: -612077529978808226
+    second: poseidon_ocean_emperor_6
+  - first:
+      213: 5543521234987689894
+    second: poseidon_ocean_emperor_7
+  - first:
+      213: 3356327016674096562
+    second: poseidon_ocean_emperor_8
+  - first:
+      213: -7432786752194403542
+    second: poseidon_ocean_emperor_9
+  - first:
+      213: 2833190548058077392
+    second: poseidon_ocean_emperor_10
+  - first:
+      213: -3238047492509884938
+    second: poseidon_ocean_emperor_11
+  - first:
+      213: 4747005479489912617
+    second: poseidon_ocean_emperor_12
+  - first:
+      213: 777210746012512462
+    second: poseidon_ocean_emperor_13
+  - first:
+      213: -3052254815266289134
+    second: poseidon_ocean_emperor_14
+  - first:
+      213: -7233781261132459414
+    second: poseidon_ocean_emperor_15
+  - first:
+      213: -5736284083784499621
+    second: poseidon_ocean_emperor_16
+  - first:
+      213: -3656030885084645985
+    second: poseidon_ocean_emperor_17
+  - first:
+      213: 2984015076338224978
+    second: poseidon_ocean_emperor_18
+  - first:
+      213: -789408817160991495
+    second: poseidon_ocean_emperor_19
+  - first:
+      213: -3211186777829341854
+    second: poseidon_ocean_emperor_20
+  - first:
+      213: -3479933565975913084
+    second: poseidon_ocean_emperor_21
+  - first:
+      213: -7943682898346118475
+    second: poseidon_ocean_emperor_22
+  - first:
+      213: 6909241266772929516
+    second: poseidon_ocean_emperor_23
+  - first:
+      213: -2575152478729482951
+    second: poseidon_ocean_emperor_24
+  - first:
+      213: -2965958933858492747
+    second: poseidon_ocean_emperor_25
+  - first:
+      213: -7884299704245172983
+    second: poseidon_ocean_emperor_26
+  - first:
+      213: 5999726978914394862
+    second: poseidon_ocean_emperor_27
+  - first:
+      213: 7237739745712631629
+    second: poseidon_ocean_emperor_28
+  - first:
+      213: -5288354129156399881
+    second: poseidon_ocean_emperor_29
+  - first:
+      213: 3349536829760069652
+    second: poseidon_ocean_emperor_30
+  - first:
+      213: 8315151617069554855
+    second: poseidon_ocean_emperor_31
+  - first:
+      213: -8225170837464141944
+    second: poseidon_ocean_emperor_32
+  - first:
+      213: 374649348821052600
+    second: poseidon_ocean_emperor_33
+  - first:
+      213: 5005660005776965504
+    second: poseidon_ocean_emperor_34
+  - first:
+      213: 640874844505753963
+    second: poseidon_ocean_emperor_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_10
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1176
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8fef5eac3815720800000000000000
+      internalID: 2833190548058077392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_11
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1176
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd9a1326f42013d0800000000000000
+      internalID: -3238047492509884938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 882
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f34d73550c0e140800000000000000
+      internalID: 4747005479489912617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_13
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 882
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec031bf3e0539ca00800000000000000
+      internalID: 777210746012512462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_14
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 882
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ac314ca6634a5d0800000000000000
+      internalID: -3052254815266289134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_15
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 882
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62925be4427c9b90800000000000000
+      internalID: -7233781261132459414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_16
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 882
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e3c479400a460b0800000000000000
+      internalID: -5736284083784499621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_17
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 882
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f953caec74b234dc0800000000000000
+      internalID: -3656030885084645985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 588
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25fcc85e6e9596920800000000000000
+      internalID: 2984015076338224978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_19
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 588
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fcce8efcd47b05f0800000000000000
+      internalID: -789408817160991495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_20
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 588
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2650d00a3a29f63d0800000000000000
+      internalID: -3211186777829341854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_21
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 588
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d1c06fbdac4bfc0800000000000000
+      internalID: -3479933565975913084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_22
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 588
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2fbbbcd7e52c190800000000000000
+      internalID: -7943682898346118475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_23
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 588
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb687d435e82ef50800000000000000
+      internalID: 6909241266772929516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 294
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93dccded678334cd0800000000000000
+      internalID: -2575152478729482951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_25
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 294
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bed7f0601cc6d6d0800000000000000
+      internalID: -2965958933858492747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_26
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 294
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905cfb91137559290800000000000000
+      internalID: -7884299704245172983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_27
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 294
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2258f36ef434350800000000000000
+      internalID: 5999726978914394862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_28
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 294
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f6de793fd917460800000000000000
+      internalID: 7237739745712631629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_29
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 294
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc992d30fdfb96b0800000000000000
+      internalID: -5288354129156399881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410efe30002fb7e20800000000000000
+      internalID: 3349536829760069652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_31
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 0
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac12f4175a556370800000000000000
+      internalID: 8315151617069554855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_32
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 0
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f2c00c3b25add80800000000000000
+      internalID: -8225170837464141944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_33
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 0
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc6fc70995033500800000000000000
+      internalID: 374649348821052600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_34
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 0
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f37be014da77540800000000000000
+      internalID: 5005660005776965504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_35
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 0
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69cf3c8648d4e800800000000000000
+      internalID: 640874844505753963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1470
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83f0d0ddb0939434987b9090e19136e2
+      internalID: -31608904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_01
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1470
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39ebbb606e26b4486b70182b4024f72f
+      internalID: -499195797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_02
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1470
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c6726597b7df4136a6fb4ada86d6f12
+      internalID: 252321091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_03
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1470
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 471eac41bf87a42ac9ec4d732b2e69f8
+      internalID: 987720049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_04
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1470
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 435c9349b289a48c2892a374d84917a1
+      internalID: -1310820544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_05
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1470
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5c0d100e0ac44c4488b8685f13a2cba
+      internalID: -938723686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1176
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18b68be8c00e4482fb46f3cc47a4e8e6
+      internalID: -1025474562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_07
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1176
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0b3d7a47b88a4a2cbcb43e6649a914b
+      internalID: -1646583854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_08
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1176
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85b8ad784cf264dbf854e0e894ae59b3
+      internalID: -997572370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_ocean_emperor_09
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1176
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 845e12bb246ec4525a82b932368a49dd
+      internalID: 146933368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 22a3f42327279409a9cb825aeea9b622
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      poseidon_ocean_emperor_00: -31608904
+      poseidon_ocean_emperor_01: -499195797
+      poseidon_ocean_emperor_02: 252321091
+      poseidon_ocean_emperor_03: 987720049
+      poseidon_ocean_emperor_04: -1310820544
+      poseidon_ocean_emperor_05: -938723686
+      poseidon_ocean_emperor_06: -1025474562
+      poseidon_ocean_emperor_07: -1646583854
+      poseidon_ocean_emperor_08: -997572370
+      poseidon_ocean_emperor_09: 146933368
+      poseidon_ocean_emperor_10: 2833190548058077392
+      poseidon_ocean_emperor_11: -3238047492509884938
+      poseidon_ocean_emperor_12: 4747005479489912617
+      poseidon_ocean_emperor_13: 777210746012512462
+      poseidon_ocean_emperor_14: -3052254815266289134
+      poseidon_ocean_emperor_15: -7233781261132459414
+      poseidon_ocean_emperor_16: -5736284083784499621
+      poseidon_ocean_emperor_17: -3656030885084645985
+      poseidon_ocean_emperor_18: 2984015076338224978
+      poseidon_ocean_emperor_19: -789408817160991495
+      poseidon_ocean_emperor_20: -3211186777829341854
+      poseidon_ocean_emperor_21: -3479933565975913084
+      poseidon_ocean_emperor_22: -7943682898346118475
+      poseidon_ocean_emperor_23: 6909241266772929516
+      poseidon_ocean_emperor_24: -2575152478729482951
+      poseidon_ocean_emperor_25: -2965958933858492747
+      poseidon_ocean_emperor_26: -7884299704245172983
+      poseidon_ocean_emperor_27: 5999726978914394862
+      poseidon_ocean_emperor_28: 7237739745712631629
+      poseidon_ocean_emperor_29: -5288354129156399881
+      poseidon_ocean_emperor_30: 3349536829760069652
+      poseidon_ocean_emperor_31: 8315151617069554855
+      poseidon_ocean_emperor_32: -8225170837464141944
+      poseidon_ocean_emperor_33: 374649348821052600
+      poseidon_ocean_emperor_34: 5005660005776965504
+      poseidon_ocean_emperor_35: 640874844505753963
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

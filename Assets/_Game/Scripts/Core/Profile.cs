@@ -18,6 +18,8 @@ namespace OneGodArmy
 
         public static event Action Changed;
         public static event Action<string> Toast;
+        /// <summary>Raised after a player level-up (UI animation only).</summary>
+        public static event Action<int> PlayerLevelUp;
 
         static bool dirty;
 
@@ -141,6 +143,7 @@ namespace OneGodArmy
                 Data.playerLevel++;
                 Add(Currency.Crystals, Cfg.playerLevelUpCrystals);
                 Notify($"Player level {Data.playerLevel}! +{Cfg.playerLevelUpCrystals} Crystals");
+                PlayerLevelUp?.Invoke(Data.playerLevel);
             }
             MarkDirty();
         }

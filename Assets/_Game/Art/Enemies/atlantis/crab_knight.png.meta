@@ -561,8 +561,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 153d606bac7cb428487ee5758afdd3f2
-      internalID: -973782645
+      spriteID: 436bd9b9a585d4cee84e048c2e1f8c04
+      internalID: -53855830
       vertices: []
       indices: 
       edges: []
@@ -583,8 +583,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5aa3173ea2b3f4b81b0dbd789dd75cbb
-      internalID: -1146813761
+      spriteID: a25575ef8d7564669b0fc5542f73e49b
+      internalID: -1415396611
       vertices: []
       indices: 
       edges: []
@@ -605,8 +605,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 90b268771d3704bf79e39e0453914aa3
-      internalID: -319126830
+      spriteID: 08d3a4381f66d4f9fb6942ef1f90ee1a
+      internalID: -1251382677
       vertices: []
       indices: 
       edges: []
@@ -627,8 +627,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bfc8add06fa81405393cb74b9832534c
-      internalID: 108116071
+      spriteID: 346d5df18c66f4000a1f097076ea159a
+      internalID: -484285568
       vertices: []
       indices: 
       edges: []
@@ -649,8 +649,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 24057b72e99cf451c8ec6c223623465a
-      internalID: 1838302331
+      spriteID: 8e5a9e05b2fe34ee28d1889d63a6dc7c
+      internalID: -1096075657
       vertices: []
       indices: 
       edges: []
@@ -671,8 +671,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e981f5705e2fe4bea9e84f0edf4e6173
-      internalID: 1011280004
+      spriteID: abc6fe776057347229145392f46f7b5f
+      internalID: -1877271119
       vertices: []
       indices: 
       edges: []
@@ -693,8 +693,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 76139d22d5cd9406a8af5f8db1ff083b
-      internalID: -1268383025
+      spriteID: 9d87ac9a4a7564820b28af019fd4ae0c
+      internalID: -276542848
       vertices: []
       indices: 
       edges: []
@@ -715,8 +715,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: dd7cc1b2ddd68490a942bc6661cdc4b4
-      internalID: -279609568
+      spriteID: 5dcef5ef0db0843eab16cb5129643b97
+      internalID: -1875350183
       vertices: []
       indices: 
       edges: []
@@ -737,8 +737,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: df06c10d039d647ad852bcc6deb1bb9b
-      internalID: 1854759317
+      spriteID: 86bdd758d49d64d01a5f7e83ef751ee2
+      internalID: 226438686
       vertices: []
       indices: 
       edges: []
@@ -759,8 +759,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5e5ba2e306e034601bc1f4a48e608e65
-      internalID: -1230740316
+      spriteID: edddc5b423b1642e4b5bb4e814eb8c6d
+      internalID: -1506065839
       vertices: []
       indices: 
       edges: []
@@ -769,7 +769,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 3627b6063434a4a19a6d7457e44f1331
+    spriteID: 4b1eeb65098de43d8a81adcfa0054c1a
     internalID: 0
     vertices: []
     indices: 
@@ -779,16 +779,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      crab_knight_00: -973782645
-      crab_knight_01: -1146813761
-      crab_knight_02: -319126830
-      crab_knight_03: 108116071
-      crab_knight_04: 1838302331
-      crab_knight_05: 1011280004
-      crab_knight_06: -1268383025
-      crab_knight_07: -279609568
-      crab_knight_08: 1854759317
-      crab_knight_09: -1230740316
+      crab_knight_00: -53855830
+      crab_knight_01: -1415396611
+      crab_knight_02: -1251382677
+      crab_knight_03: -484285568
+      crab_knight_04: -1096075657
+      crab_knight_05: -1877271119
+      crab_knight_06: -276542848
+      crab_knight_07: -1875350183
+      crab_knight_08: 226438686
+      crab_knight_09: -1506065839
       crab_knight_10: -7496668264888469554
       crab_knight_11: -5005156000247090008
       crab_knight_12: -3437794442797918593

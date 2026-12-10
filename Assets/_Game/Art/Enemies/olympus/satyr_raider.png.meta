@@ -558,8 +558,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5ad10f12265644220abf5e4af40cd93b
-      internalID: -1035418604
+      spriteID: 640464fb35c414f2893da1e9eeac79c2
+      internalID: 1567432387
       vertices: []
       indices: 
       edges: []
@@ -580,8 +580,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7faf8d0502c724a58b0fb3ee3060fea2
-      internalID: -1509604184
+      spriteID: 4e5583e84e84e41708de620b00e4c745
+      internalID: -95708560
       vertices: []
       indices: 
       edges: []
@@ -602,8 +602,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d4c675e429c234d058978d235716a461
-      internalID: -2061620217
+      spriteID: d5e6e162ac52d4566a670fff40743683
+      internalID: 1321124665
       vertices: []
       indices: 
       edges: []
@@ -624,8 +624,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 60e263f4e2457418ba4694a454ced189
-      internalID: -202185974
+      spriteID: c49c3654d281f4167b8a2991b9e3d002
+      internalID: 26199065
       vertices: []
       indices: 
       edges: []
@@ -646,8 +646,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9fc6a619975a042e3b0033be14e72170
-      internalID: 508168018
+      spriteID: 38ba12eb3d8724573a64c77a133cde2f
+      internalID: -983917142
       vertices: []
       indices: 
       edges: []
@@ -668,8 +668,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1835e823a4a70461986b096b3ec5a917
-      internalID: 1620016009
+      spriteID: a19e0edba70b24b3dab8532c26dbbc7d
+      internalID: -899152253
       vertices: []
       indices: 
       edges: []
@@ -690,8 +690,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c665d1237faa24ad595411d72e810102
-      internalID: -1894972496
+      spriteID: e7524a0d005dc4c68a69763e6189e800
+      internalID: -1526259496
       vertices: []
       indices: 
       edges: []
@@ -712,8 +712,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2ce1e68c4bb8b4a5394a448db97258ab
-      internalID: 492638554
+      spriteID: cfd62ee8fd38b478885d64e6bc07e7e1
+      internalID: 1434351544
       vertices: []
       indices: 
       edges: []
@@ -734,8 +734,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cd9ca97f3606342cfa6fad6852df6778
-      internalID: 413768473
+      spriteID: e4cff9c4f74704d70a3ebe35494e5ea3
+      internalID: 287809989
       vertices: []
       indices: 
       edges: []
@@ -756,8 +756,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 18e7293fbced746d0bfbb360e0957fbf
-      internalID: 1701055400
+      spriteID: 36d2aa1385100484682ed6aeaad4932b
+      internalID: 1002426491
       vertices: []
       indices: 
       edges: []
@@ -766,7 +766,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 61b15977390594c439bd0c2191dfece4
+    spriteID: 751672de413ef4979be7be46683b79a5
     internalID: 0
     vertices: []
     indices: 
@@ -776,16 +776,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      satyr_raider_00: -1035418604
-      satyr_raider_01: -1509604184
-      satyr_raider_02: -2061620217
-      satyr_raider_03: -202185974
-      satyr_raider_04: 508168018
-      satyr_raider_05: 1620016009
-      satyr_raider_06: -1894972496
-      satyr_raider_07: 492638554
-      satyr_raider_08: 413768473
-      satyr_raider_09: 1701055400
+      satyr_raider_00: 1567432387
+      satyr_raider_01: -95708560
+      satyr_raider_02: 1321124665
+      satyr_raider_03: 26199065
+      satyr_raider_04: -983917142
+      satyr_raider_05: -899152253
+      satyr_raider_06: -1526259496
+      satyr_raider_07: 1434351544
+      satyr_raider_08: 287809989
+      satyr_raider_09: 1002426491
       satyr_raider_10: -3564758202501598048
       satyr_raider_11: -215362769530209794
       satyr_raider_12: -7819706001084223454

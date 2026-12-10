@@ -1,0 +1,1135 @@
+fileFormatVersion: 2
+guid: dfdddde484c40416d8cefa2225154de6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6311317063649530641
+    second: poseidon_kraken_0
+  - first:
+      213: 2191413682524961323
+    second: poseidon_kraken_1
+  - first:
+      213: -1818754779690677863
+    second: poseidon_kraken_2
+  - first:
+      213: 3607854052586251929
+    second: poseidon_kraken_3
+  - first:
+      213: 481641498300900720
+    second: poseidon_kraken_4
+  - first:
+      213: -767651045405251871
+    second: poseidon_kraken_5
+  - first:
+      213: 3054028344429441815
+    second: poseidon_kraken_6
+  - first:
+      213: -1111890649680489363
+    second: poseidon_kraken_7
+  - first:
+      213: -793749843518845228
+    second: poseidon_kraken_8
+  - first:
+      213: 5765761223731829258
+    second: poseidon_kraken_9
+  - first:
+      213: 8251117130278983110
+    second: poseidon_kraken_10
+  - first:
+      213: -2480527523870667650
+    second: poseidon_kraken_11
+  - first:
+      213: 970665953691660824
+    second: poseidon_kraken_12
+  - first:
+      213: 6861324115689330737
+    second: poseidon_kraken_13
+  - first:
+      213: 8177841342762975926
+    second: poseidon_kraken_14
+  - first:
+      213: -3021106518953619912
+    second: poseidon_kraken_15
+  - first:
+      213: -2420019769351269853
+    second: poseidon_kraken_16
+  - first:
+      213: 2452670511931350801
+    second: poseidon_kraken_17
+  - first:
+      213: -4904066800926260425
+    second: poseidon_kraken_18
+  - first:
+      213: -2881689446239890391
+    second: poseidon_kraken_19
+  - first:
+      213: -956210843404047161
+    second: poseidon_kraken_20
+  - first:
+      213: 7931222977403520063
+    second: poseidon_kraken_21
+  - first:
+      213: -7122448764354485855
+    second: poseidon_kraken_22
+  - first:
+      213: -2005627734028806697
+    second: poseidon_kraken_23
+  - first:
+      213: -7355968023638097741
+    second: poseidon_kraken_24
+  - first:
+      213: 921024045213790625
+    second: poseidon_kraken_25
+  - first:
+      213: -5909531729030782992
+    second: poseidon_kraken_26
+  - first:
+      213: -177160813950554579
+    second: poseidon_kraken_27
+  - first:
+      213: -4791798321724207398
+    second: poseidon_kraken_28
+  - first:
+      213: -1821919746959298882
+    second: poseidon_kraken_29
+  - first:
+      213: -8210806192935660271
+    second: poseidon_kraken_30
+  - first:
+      213: 1899206189602754652
+    second: poseidon_kraken_31
+  - first:
+      213: -8266443078817391553
+    second: poseidon_kraken_32
+  - first:
+      213: 709635239324652568
+    second: poseidon_kraken_33
+  - first:
+      213: -7074878696957309689
+    second: poseidon_kraken_34
+  - first:
+      213: -4319457847677693971
+    second: poseidon_kraken_35
+  - first:
+      213: 4772506601847655775
+    second: poseidon_kraken_36
+  - first:
+      213: -8701912298742416739
+    second: poseidon_kraken_37
+  - first:
+      213: 205626248932562951
+    second: poseidon_kraken_38
+  - first:
+      213: 1307896683278815349
+    second: poseidon_kraken_39
+  - first:
+      213: -3269306180075430072
+    second: poseidon_kraken_40
+  - first:
+      213: -303689736100521218
+    second: poseidon_kraken_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: poseidon_kraken_10
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1272
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c55b6e405bd18270800000000000000
+      internalID: 8251117130278983110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_11
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 1272
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c0c140c55639dd0800000000000000
+      internalID: -2480527523870667650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1018
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8127b55ca8f787d00800000000000000
+      internalID: 970665953691660824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_13
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1018
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138db7c2ee1583f50800000000000000
+      internalID: 6861324115689330737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_14
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1018
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b204e88f578d7170800000000000000
+      internalID: 8177841342762975926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_15
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 1018
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e0725a0afd216d0800000000000000
+      internalID: -3021106518953619912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_16
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1018
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322156277dc5a6ed0800000000000000
+      internalID: -2420019769351269853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_17
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 1018
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f5eb6f5d2a90220800000000000000
+      internalID: 2452670511931350801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 764
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73301083a3141fbb0800000000000000
+      internalID: -4904066800926260425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_19
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 764
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92411eb67be2208d0800000000000000
+      internalID: -2881689446239890391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_20
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 764
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc668cdd4bdab2f0800000000000000
+      internalID: -956210843404047161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_21
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 764
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f348d8ac64d511e60800000000000000
+      internalID: 7931222977403520063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_22
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 764
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a12bbdc59af72d90800000000000000
+      internalID: -7122448764354485855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_23
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 764
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d59a81c3349a24e0800000000000000
+      internalID: -2005627734028806697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 510
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b04beb5e0a5ae990800000000000000
+      internalID: -7355968023638097741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_25
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 510
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1bf844d7228cc00800000000000000
+      internalID: 921024045213790625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_26
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 510
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff5836d3302dfda0800000000000000
+      internalID: -5909531729030782992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_27
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 510
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2eab58ad299a8df0800000000000000
+      internalID: -177160813950554579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_28
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 510
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adec05e70dc108db0800000000000000
+      internalID: -4791798321724207398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_29
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 510
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebea831a4ad37b6e0800000000000000
+      internalID: -1821919746959298882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1151e7e254b5d0e80800000000000000
+      internalID: -8210806192935660271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_31
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 256
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50de7e87f55b5a10800000000000000
+      internalID: 1899206189602754652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_32
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 256
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c5a1b31d1b74d80800000000000000
+      internalID: -8266443078817391553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_33
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 256
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8149b088d7129d900800000000000000
+      internalID: 709635239324652568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_34
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 256
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d81e63f4bf0dd90800000000000000
+      internalID: -7074878696957309689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_35
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 256
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: defc5e619f33e04c0800000000000000
+      internalID: -4319457847677693971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d0653f7795b3240800000000000000
+      internalID: 4772506601847655775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1526
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d337c2b34e3ae448ba2b09a4c8a52cd3
+      internalID: 1989272390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_01
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1526
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a477fff8c60be45a38a2fec0c87cf404
+      internalID: -1790777251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_02
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1526
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 874b679e96a574af4b2043649f76d12c
+      internalID: 1222846092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_03
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 1526
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7b78037ed42741b2a76741d43188a3e
+      internalID: -1439063589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_04
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1526
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8ed614281e3345b18b9cc2decf8a9e0
+      internalID: 962225145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_05
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 1526
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bdf62c78ef6143ca900c37d11319eea
+      internalID: 386725032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1272
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f944478c0a0e1418081a28b54cfc4644
+      internalID: 934335983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_07
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1272
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9eabec99c61754ff6af5e273625795e9
+      internalID: -456295871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_08
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1272
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73379412c94924d9e940ea5e675b0be3
+      internalID: 2062491015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_kraken_09
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 1272
+        width: 293
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15566038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4736c161c9c644e9afdc283c98f1c97
+      internalID: -428327194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c95ccfc16891640508cfbc6cfd859a93
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      poseidon_kraken_00: 1989272390
+      poseidon_kraken_01: -1790777251
+      poseidon_kraken_02: 1222846092
+      poseidon_kraken_03: -1439063589
+      poseidon_kraken_04: 962225145
+      poseidon_kraken_05: 386725032
+      poseidon_kraken_06: 934335983
+      poseidon_kraken_07: -456295871
+      poseidon_kraken_08: 2062491015
+      poseidon_kraken_09: -428327194
+      poseidon_kraken_10: 8251117130278983110
+      poseidon_kraken_11: -2480527523870667650
+      poseidon_kraken_12: 970665953691660824
+      poseidon_kraken_13: 6861324115689330737
+      poseidon_kraken_14: 8177841342762975926
+      poseidon_kraken_15: -3021106518953619912
+      poseidon_kraken_16: -2420019769351269853
+      poseidon_kraken_17: 2452670511931350801
+      poseidon_kraken_18: -4904066800926260425
+      poseidon_kraken_19: -2881689446239890391
+      poseidon_kraken_20: -956210843404047161
+      poseidon_kraken_21: 7931222977403520063
+      poseidon_kraken_22: -7122448764354485855
+      poseidon_kraken_23: -2005627734028806697
+      poseidon_kraken_24: -7355968023638097741
+      poseidon_kraken_25: 921024045213790625
+      poseidon_kraken_26: -5909531729030782992
+      poseidon_kraken_27: -177160813950554579
+      poseidon_kraken_28: -4791798321724207398
+      poseidon_kraken_29: -1821919746959298882
+      poseidon_kraken_30: -8210806192935660271
+      poseidon_kraken_31: 1899206189602754652
+      poseidon_kraken_32: -8266443078817391553
+      poseidon_kraken_33: 709635239324652568
+      poseidon_kraken_34: -7074878696957309689
+      poseidon_kraken_35: -4319457847677693971
+      poseidon_kraken_36: 4772506601847655775
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -55,4 +55,4 @@ MonoBehaviour:
     cape: 0
     wings: 0
     overrideSprite: {fileID: 0}
-    animSet: 
+    animSet: Heroes/hades_soul_archer

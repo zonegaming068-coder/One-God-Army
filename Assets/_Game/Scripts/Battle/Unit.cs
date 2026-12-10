@@ -55,6 +55,7 @@ namespace OneGodArmy
         public float bossMechanicTimer;
         public int bossPhase;
         public bool enraged;
+        public bool entrancePlayed;
         public float spawnedTime;
         public float lastHitTime;
 
@@ -98,6 +99,7 @@ namespace OneGodArmy
                 }
             }
             statuses.Add(new StatusEffect { type = type, time = duration, value = value, source = source });
+            HeroFx.Status(this, type, duration);
         }
 
         public void AttachBar(HealthBar b)

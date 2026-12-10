@@ -25,10 +25,12 @@ namespace OneGodArmy
         void Build(VisualSpec v, Color glow, bool isGod, float size, bool enemy)
         {
             spec = v;
-            if (!string.IsNullOrEmpty(v.animSet) && v.animSet.StartsWith("Enemies/"))
+            bool packArt = !string.IsNullOrEmpty(v.animSet) && (v.animSet.StartsWith("Enemies/") || v.animSet.StartsWith("Heroes/"));
+            if (packArt)
             {
-                // Enemy art pack: a small static portrait, so menus never load the battle atlases.
-                var pic = Resources.Load<Sprite>("Characters/Portraits/" + v.animSet.Substring(8));
+                // Enemy / hero art packs: a small static portrait (Portraits/Enemies_<id>, Heroes_<id>), so menus
+                // and hero cards never load the battle atlases.
+                var pic = Resources.Load<Sprite>("Characters/Portraits/" + v.animSet.Replace('/', '_'));
                 if (pic != null)
                 {
                     var img = UI.Img(transform, pic, Color.white, "portrait");
@@ -38,7 +40,7 @@ namespace OneGodArmy
                     return;
                 }
             }
-            var set = v.animSet != null && v.animSet.StartsWith("Enemies/") ? null : SpriteAnimSet.Load(v.animSet);
+            var set = packArt ? null : SpriteAnimSet.Load(v.animSet);
             if (set != null && set.idle?.frames?.Length > 0)
             {
                 // Imported character art (e.g. Zeus): approved idle pose with breathing + lightning glow.

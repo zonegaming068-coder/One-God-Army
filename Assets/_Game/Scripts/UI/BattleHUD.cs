@@ -286,6 +286,11 @@ namespace OneGodArmy
             var back = UI.Img(b, SpriteFactory.Gradient(new Color(0, 0, 0, 0), new Color(0, 0, 0, 0)), Color.white, "back");
             var band = UI.Img(b, SpriteFactory.UIRound(40, 0), new Color(0.02f, 0.02f, 0.08f, 0.65f), "band");
             band.rectTransform.Stretch(60, 30, 60, 30);
+            // Hero & Effects pack banner animation behind the text (wave announcements and the boss arrival).
+            bool waveBanner = text.StartsWith("WAVE") || text == "FINAL WAVE" || text == "TITAN HUNT";
+            bool bossBanner = bm.currentBoss != null && text == bm.currentBoss.displayName.ToUpperInvariant();
+            if ((waveBanner || bossBanner) && UIFx.Behind(b, bossBanner ? "boss_banner" : "wave_banner", new Vector2(1000, 230), false, true, 1f, false) != null)
+                band.color = band.color.WithAlpha(0f);
             var t = UI.Text(b, text, 96, Color.white, true);
             t.rectTransform.Stretch(40, 0, 40, 0);
             t.Gradient(Color.Lerp(color, Color.white, 0.6f), color);
@@ -381,6 +386,9 @@ namespace OneGodArmy
                 });
                 card.transform.localScale = Vector3.zero;
                 UI.TweenScale(card.transform, Vector3.zero, Vector3.one, 0.4f, Ease.OutBack, 0.15f + i * 0.12f);
+                // reveal flourish from the Hero & Effects pack, drawn over the card as it pops in
+                var reveal = UIFx.Behind(card.rectTransform, "blessing_reveal", new Vector2(w * 1.25f, w * 1.25f), false, false, 0.75f);
+                if (reveal != null) { reveal.transform.SetAsLastSibling(); ((RectTransform)reveal.transform).anchoredPosition = new Vector2(0, h * 0.22f); }
             }
         }
 
@@ -437,6 +445,10 @@ namespace OneGodArmy
             var title = UI.Text(o, r.victory ? "VICTORY!" : (bm.setup.mode == GameMode.EndlessSurvival ? "FALLEN" : "DEFEAT"), 150, Color.white, true);
             title.rectTransform.HBand(0.8f, 0, 200);
             title.Gradient(Color.Lerp(color, Color.white, 0.6f), color);
+            var bannerSlot = UI.Rect(o, "resultBanner");
+            bannerSlot.HBand(0.8f, 0, 200);
+            bannerSlot.SetSiblingIndex(title.transform.GetSiblingIndex());
+            UIFx.Behind(bannerSlot, r.victory ? "victory_banner" : "defeat_banner", new Vector2(1080, 330), false, true, 1f, false);
             UI.TweenScale(title.transform, Vector3.one * 2.2f, Vector3.one, 0.5f, Ease.OutBack);
 
             var god = PortraitView.Create(o, bm.godDef.visual, bm.godDef.visual.glow, true, 380);

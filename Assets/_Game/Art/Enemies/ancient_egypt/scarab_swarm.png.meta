@@ -570,8 +570,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 671182ec54cdc42c492c4446439b8e92
-      internalID: 511371995
+      spriteID: 89535610a4b254f56bf3b370184aeb72
+      internalID: 871332685
       vertices: []
       indices: 
       edges: []
@@ -592,8 +592,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 26e89c8f158c5425092cda9e6cc211e5
-      internalID: -76825355
+      spriteID: df55bdf4bbaa9443ab9b0e3891133973
+      internalID: 334656729
       vertices: []
       indices: 
       edges: []
@@ -614,8 +614,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e4300dc0c7e664f418c4ba6b43a78e7f
-      internalID: 395863059
+      spriteID: 9ee274a26cde44a8d897dc0f3bafe2b6
+      internalID: -782476415
       vertices: []
       indices: 
       edges: []
@@ -636,8 +636,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0a4f7e8ab13554b3a9978076f55cd5cd
-      internalID: 1497914238
+      spriteID: a125db6610c564fb48795c5a92d5d65e
+      internalID: 1314103614
       vertices: []
       indices: 
       edges: []
@@ -658,8 +658,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 359a653acbce7431481a6e74595d4f82
-      internalID: -78883046
+      spriteID: 6b286a8d93712495fad3a01447c48d6c
+      internalID: -342170736
       vertices: []
       indices: 
       edges: []
@@ -680,8 +680,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e9d631fab28d14f939fd8894c519661e
-      internalID: -446163250
+      spriteID: 8e99eac48475540f9966db4860276895
+      internalID: -2090213437
       vertices: []
       indices: 
       edges: []
@@ -702,8 +702,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2cc440ab8dcba40f48eb0a892c742b83
-      internalID: 2112912836
+      spriteID: d42341058dab54096b424bf8a498b751
+      internalID: -1593908603
       vertices: []
       indices: 
       edges: []
@@ -724,8 +724,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4d79edab210a5417da064158d628b924
-      internalID: -793989574
+      spriteID: a93a28a85730c459b9fef0b69b0dcbf5
+      internalID: -58972327
       vertices: []
       indices: 
       edges: []
@@ -746,8 +746,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cd4a766ed3d974e53a165866d0f84867
-      internalID: 487838699
+      spriteID: ed3611b82fce54ba5a5c24edd79e0c27
+      internalID: 610655856
       vertices: []
       indices: 
       edges: []
@@ -768,8 +768,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4efc6b93563864498b92488ec44112bf
-      internalID: -41199475
+      spriteID: ae25a7a1c62da4810a82e50b8fc8eb9a
+      internalID: -801583514
       vertices: []
       indices: 
       edges: []
@@ -778,7 +778,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 696bb1a70cca8488892fc61f272960d3
+    spriteID: 909d28da7d97349849da0453535fb482
     internalID: 0
     vertices: []
     indices: 
@@ -788,16 +788,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      scarab_swarm_00: 511371995
-      scarab_swarm_01: -76825355
-      scarab_swarm_02: 395863059
-      scarab_swarm_03: 1497914238
-      scarab_swarm_04: -78883046
-      scarab_swarm_05: -446163250
-      scarab_swarm_06: 2112912836
-      scarab_swarm_07: -793989574
-      scarab_swarm_08: 487838699
-      scarab_swarm_09: -41199475
+      scarab_swarm_00: 871332685
+      scarab_swarm_01: 334656729
+      scarab_swarm_02: -782476415
+      scarab_swarm_03: 1314103614
+      scarab_swarm_04: -342170736
+      scarab_swarm_05: -2090213437
+      scarab_swarm_06: -1593908603
+      scarab_swarm_07: -58972327
+      scarab_swarm_08: 610655856
+      scarab_swarm_09: -801583514
       scarab_swarm_10: -3891640633350170295
       scarab_swarm_11: 9198812210932488204
       scarab_swarm_12: -3010237274838348450

@@ -558,8 +558,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c10a6cd99262a4c2d82cc040be6e23b5
-      internalID: 1805840887
+      spriteID: 775270049fa784ee389d5603e2e854fa
+      internalID: 1206520091
       vertices: []
       indices: 
       edges: []
@@ -580,8 +580,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2a8d3af5cd1384089b4d1f6cb363586b
-      internalID: 1755919248
+      spriteID: dc0cf098f19214941b21ff5a1b9accdb
+      internalID: 367677874
       vertices: []
       indices: 
       edges: []
@@ -602,8 +602,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: dcb4906daad864e0e8d0c4c32e58cf07
-      internalID: 977486391
+      spriteID: c86e2e12cad464f10bc2de343121dc55
+      internalID: 81845075
       vertices: []
       indices: 
       edges: []
@@ -624,8 +624,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 38ef777b975f1435aad75a8a1d3f2cda
-      internalID: -1811198803
+      spriteID: 9bef7ba4c0d1543ec9d20057871dc690
+      internalID: -1410068531
       vertices: []
       indices: 
       edges: []
@@ -646,8 +646,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: aab93afc4c92d4e079e304b2dfd9664e
-      internalID: -318002152
+      spriteID: 3170c0cde80844047bf7b51a8036c18a
+      internalID: 400973922
       vertices: []
       indices: 
       edges: []
@@ -668,8 +668,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 809668943f81b4e04b16128465d52d01
-      internalID: 439225657
+      spriteID: 8fe3dec53e5a94e1d873be324696198c
+      internalID: -1972691218
       vertices: []
       indices: 
       edges: []
@@ -690,8 +690,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1f601be9ca85b4a258b7376345faa034
-      internalID: 1572718508
+      spriteID: d3036ac8608894404bd392dbdbd8354e
+      internalID: 932555974
       vertices: []
       indices: 
       edges: []
@@ -712,8 +712,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e4e9899d6186940cf8ea644abdf17492
-      internalID: -2142453128
+      spriteID: bd59c0bc4e05d48a8a9fbc7e8349640c
+      internalID: -140568941
       vertices: []
       indices: 
       edges: []
@@ -734,8 +734,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: db3a89ac27628447aa281974156ace06
-      internalID: -777475504
+      spriteID: 8008fcc321bdc491e9c3898a08168c18
+      internalID: 1866395452
       vertices: []
       indices: 
       edges: []
@@ -756,8 +756,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a386748cf7e18483a8ec15b5d20e03be
-      internalID: 862616938
+      spriteID: 8f35ae9e8ea2e4283ad7164c960f673f
+      internalID: 1759464478
       vertices: []
       indices: 
       edges: []
@@ -766,7 +766,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: bcc20181ffe3149788bf1fef015bd52d
+    spriteID: 6ec06899e9264403bb5d6d5837de5835
     internalID: 0
     vertices: []
     indices: 
@@ -776,16 +776,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      bronze_automaton_00: 1805840887
-      bronze_automaton_01: 1755919248
-      bronze_automaton_02: 977486391
-      bronze_automaton_03: -1811198803
-      bronze_automaton_04: -318002152
-      bronze_automaton_05: 439225657
-      bronze_automaton_06: 1572718508
-      bronze_automaton_07: -2142453128
-      bronze_automaton_08: -777475504
-      bronze_automaton_09: 862616938
+      bronze_automaton_00: 1206520091
+      bronze_automaton_01: 367677874
+      bronze_automaton_02: 81845075
+      bronze_automaton_03: -1410068531
+      bronze_automaton_04: 400973922
+      bronze_automaton_05: -1972691218
+      bronze_automaton_06: 932555974
+      bronze_automaton_07: -140568941
+      bronze_automaton_08: 1866395452
+      bronze_automaton_09: 1759464478
       bronze_automaton_10: -804375920554514439
       bronze_automaton_11: 2043031617011292808
       bronze_automaton_12: 8792218203791108596

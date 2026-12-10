@@ -558,8 +558,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4b89eb5a945e64cc8b98bf9d9c887288
-      internalID: -1771379532
+      spriteID: 132dbd6fd3d4844d2a50331e284e71ef
+      internalID: 1010151288
       vertices: []
       indices: 
       edges: []
@@ -580,8 +580,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 78da19e5eefce408da14eba8f1bf32ce
-      internalID: -1891055501
+      spriteID: e5a3ee4606de74174b2dc9a5066df47b
+      internalID: 478250354
       vertices: []
       indices: 
       edges: []
@@ -602,8 +602,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f4ee9c967a9794a8cb44aec29c6e57d7
-      internalID: 1964060545
+      spriteID: 2853a1af2d34d43bdbeb2541b98fc8da
+      internalID: 1188428298
       vertices: []
       indices: 
       edges: []
@@ -624,8 +624,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 00ee27db1e630423d8afefcee5e598bc
-      internalID: -1849312066
+      spriteID: f0a02c5096672412e933963e4967ffb4
+      internalID: 864679960
       vertices: []
       indices: 
       edges: []
@@ -646,8 +646,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 997ce784026a54c2f83f00a2c8539d54
-      internalID: -1586241062
+      spriteID: d559fa8759eee4f6e9d0a5ddbf3cdc2a
+      internalID: -361072831
       vertices: []
       indices: 
       edges: []
@@ -668,8 +668,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 317a8674288a343d4a9319415c445cbf
-      internalID: -869537516
+      spriteID: 6f904730473304b2b816f78cc70e98de
+      internalID: 1917896329
       vertices: []
       indices: 
       edges: []
@@ -690,8 +690,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 33b1bbedb8d894a718f3377b2acd8dba
-      internalID: -1653548885
+      spriteID: 0575c6e85af2c4161966753791d92914
+      internalID: 80151225
       vertices: []
       indices: 
       edges: []
@@ -712,8 +712,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 803a39498e8b34036b050b6d0e70958e
-      internalID: 1728607070
+      spriteID: fdaee099826b446bf8416c69c1a9ec06
+      internalID: -2022074132
       vertices: []
       indices: 
       edges: []
@@ -734,8 +734,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d447d8baec6aa49f7bdb3844fa6f02e6
-      internalID: 454088051
+      spriteID: eefc1168f7de849f5b83107371aaca38
+      internalID: -1544303113
       vertices: []
       indices: 
       edges: []
@@ -756,8 +756,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e3847f397539740a6a2109c63e43d1eb
-      internalID: 707291324
+      spriteID: afc978eb78a2b44e189807932f1ea62f
+      internalID: -1969896702
       vertices: []
       indices: 
       edges: []
@@ -766,7 +766,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 0d4afac590a5544b4a2d11d63a803363
+    spriteID: 302b0e97ffc724395a978a1596c9c5ed
     internalID: 0
     vertices: []
     indices: 
@@ -776,16 +776,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ghoul_brute_00: -1771379532
-      ghoul_brute_01: -1891055501
-      ghoul_brute_02: 1964060545
-      ghoul_brute_03: -1849312066
-      ghoul_brute_04: -1586241062
-      ghoul_brute_05: -869537516
-      ghoul_brute_06: -1653548885
-      ghoul_brute_07: 1728607070
-      ghoul_brute_08: 454088051
-      ghoul_brute_09: 707291324
+      ghoul_brute_00: 1010151288
+      ghoul_brute_01: 478250354
+      ghoul_brute_02: 1188428298
+      ghoul_brute_03: 864679960
+      ghoul_brute_04: -361072831
+      ghoul_brute_05: 1917896329
+      ghoul_brute_06: 80151225
+      ghoul_brute_07: -2022074132
+      ghoul_brute_08: -1544303113
+      ghoul_brute_09: -1969896702
       ghoul_brute_10: 5502226985178709666
       ghoul_brute_11: -4350663981604647815
       ghoul_brute_12: 2280415977734923202

@@ -1,0 +1,1120 @@
+fileFormatVersion: 2
+guid: c991e903ac2a44f1583647107ea9f7b2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1214939175280625659
+    second: zeus_thunder_mage_0
+  - first:
+      213: -6346663525137084425
+    second: zeus_thunder_mage_1
+  - first:
+      213: -8694701672545627526
+    second: zeus_thunder_mage_2
+  - first:
+      213: -5599003966692179803
+    second: zeus_thunder_mage_3
+  - first:
+      213: -4011118629019133822
+    second: zeus_thunder_mage_4
+  - first:
+      213: -5446983156220725833
+    second: zeus_thunder_mage_5
+  - first:
+      213: 8598753916667468891
+    second: zeus_thunder_mage_6
+  - first:
+      213: 2416700058153631389
+    second: zeus_thunder_mage_7
+  - first:
+      213: -1291518412413311606
+    second: zeus_thunder_mage_8
+  - first:
+      213: -2659087280137575165
+    second: zeus_thunder_mage_9
+  - first:
+      213: -1210011942807929463
+    second: zeus_thunder_mage_10
+  - first:
+      213: -6735234485736837237
+    second: zeus_thunder_mage_11
+  - first:
+      213: 5836709742022199651
+    second: zeus_thunder_mage_12
+  - first:
+      213: -2871484555648453518
+    second: zeus_thunder_mage_13
+  - first:
+      213: -7065748754271440565
+    second: zeus_thunder_mage_14
+  - first:
+      213: -472190811954092274
+    second: zeus_thunder_mage_15
+  - first:
+      213: 6829320202430800713
+    second: zeus_thunder_mage_16
+  - first:
+      213: -48115802070844579
+    second: zeus_thunder_mage_17
+  - first:
+      213: -6858245129473031287
+    second: zeus_thunder_mage_18
+  - first:
+      213: 1070977273198308613
+    second: zeus_thunder_mage_19
+  - first:
+      213: 4482321911027755474
+    second: zeus_thunder_mage_20
+  - first:
+      213: -8606863124498789380
+    second: zeus_thunder_mage_21
+  - first:
+      213: 4371386356286376004
+    second: zeus_thunder_mage_22
+  - first:
+      213: 1583755898617322230
+    second: zeus_thunder_mage_23
+  - first:
+      213: 8576135548380025563
+    second: zeus_thunder_mage_24
+  - first:
+      213: 447200800247192147
+    second: zeus_thunder_mage_25
+  - first:
+      213: -2703003251656064094
+    second: zeus_thunder_mage_26
+  - first:
+      213: -7410450992373727497
+    second: zeus_thunder_mage_27
+  - first:
+      213: 8779671515295036199
+    second: zeus_thunder_mage_28
+  - first:
+      213: -4808398256810635354
+    second: zeus_thunder_mage_29
+  - first:
+      213: 1944276718849760156
+    second: zeus_thunder_mage_30
+  - first:
+      213: 4367673353121163842
+    second: zeus_thunder_mage_31
+  - first:
+      213: -8141200808222089381
+    second: zeus_thunder_mage_32
+  - first:
+      213: 2626282676379303758
+    second: zeus_thunder_mage_33
+  - first:
+      213: 6598235507823186384
+    second: zeus_thunder_mage_34
+  - first:
+      213: -5289701458693929345
+    second: zeus_thunder_mage_35
+  - first:
+      213: -6648630042428347030
+    second: zeus_thunder_mage_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zeus_thunder_mage_10
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98df3f68c8c253fe0800000000000000
+      internalID: -1210011942807929463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_11
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fe1b68be3a782a0800000000000000
+      internalID: -6735234485736837237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3698b4e0698200150800000000000000
+      internalID: 5836709742022199651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_13
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274bd8aa2007628d0800000000000000
+      internalID: -2871484555648453518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41fd75a1fa61fd90800000000000000
+      internalID: -7065748754271440565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_15
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07e54355f07279f0800000000000000
+      internalID: -472190811954092274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_16
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94369437a8e96ce50800000000000000
+      internalID: 6829320202430800713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_17
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5bfb75deee055ff0800000000000000
+      internalID: -48115802070844579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983053b246e92d0a0800000000000000
+      internalID: -6858245129473031287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d608bd720ecde00800000000000000
+      internalID: 1070977273198308613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_20
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d962cb9708643e30800000000000000
+      internalID: 4482321911027755474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_21
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb47d1e6974e8880800000000000000
+      internalID: -8606863124498789380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_22
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448407efab84aac30800000000000000
+      internalID: 4371386356286376004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fad3044991aaf510800000000000000
+      internalID: 1583755898617322230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd29acac7dd840770800000000000000
+      internalID: 8576135548380025563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_25
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a110a22c6c43600800000000000000
+      internalID: 447200800247192147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_26
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3805e1dd00d7ad0800000000000000
+      internalID: -2703003251656064094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_27
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe7f1ea51ac82990800000000000000
+      internalID: -7410450992373727497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_28
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723b6c9f9b8a7d970800000000000000
+      internalID: 8779671515295036199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_29
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6afc13ce243254db0800000000000000
+      internalID: -4808398256810635354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b1a14ef557bfa10800000000000000
+      internalID: 1944276718849760156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ae9b316c71d9c30800000000000000
+      internalID: 4367673353121163842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_32
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f9cc4bff4a40f80800000000000000
+      internalID: -8141200808222089381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_33
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fb955fd2e627420800000000000000
+      internalID: 2626282676379303758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_34
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d19b244c34a19b50800000000000000
+      internalID: 6598235507823186384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_35
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76cea2ac843796b0800000000000000
+      internalID: -5289701458693929345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d611ec3325bb3a0800000000000000
+      internalID: -6648630042428347030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab2efb4feeb47400f8d52c524c71860e
+      internalID: 2142062403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_01
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6ee258c79f7842c18a9ee5f84b4b7e6
+      internalID: 1237178893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_02
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 035f30b4a519d4f5c90385d1ad7cfcc5
+      internalID: -33121668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_03
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd58c1d994888466fbc8bce53ec5d725
+      internalID: -1056286619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_04
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2b456285dbd641d1a160f84a9473703
+      internalID: 986996478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_05
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc262e353940048efa35b47ac2251ffb
+      internalID: -1942020213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79fa8787cd8f247418bee96c51798d13
+      internalID: 857137687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_07
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e3e9175e148b4325a9de9ec840ffc47
+      internalID: 1504240051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_08
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9276e3786320848848d473dc9ea769b1
+      internalID: 1340053006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_mage_09
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d61eee0d15c940b2909c8bc84cff83e
+      internalID: -1519902241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 605ef9fbd9f6f4dbebad7c697aab7b4f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zeus_thunder_mage_00: 2142062403
+      zeus_thunder_mage_01: 1237178893
+      zeus_thunder_mage_02: -33121668
+      zeus_thunder_mage_03: -1056286619
+      zeus_thunder_mage_04: 986996478
+      zeus_thunder_mage_05: -1942020213
+      zeus_thunder_mage_06: 857137687
+      zeus_thunder_mage_07: 1504240051
+      zeus_thunder_mage_08: 1340053006
+      zeus_thunder_mage_09: -1519902241
+      zeus_thunder_mage_10: -1210011942807929463
+      zeus_thunder_mage_11: -6735234485736837237
+      zeus_thunder_mage_12: 5836709742022199651
+      zeus_thunder_mage_13: -2871484555648453518
+      zeus_thunder_mage_14: -7065748754271440565
+      zeus_thunder_mage_15: -472190811954092274
+      zeus_thunder_mage_16: 6829320202430800713
+      zeus_thunder_mage_17: -48115802070844579
+      zeus_thunder_mage_18: -6858245129473031287
+      zeus_thunder_mage_19: 1070977273198308613
+      zeus_thunder_mage_20: 4482321911027755474
+      zeus_thunder_mage_21: -8606863124498789380
+      zeus_thunder_mage_22: 4371386356286376004
+      zeus_thunder_mage_23: 1583755898617322230
+      zeus_thunder_mage_24: 8576135548380025563
+      zeus_thunder_mage_25: 447200800247192147
+      zeus_thunder_mage_26: -2703003251656064094
+      zeus_thunder_mage_27: -7410450992373727497
+      zeus_thunder_mage_28: 8779671515295036199
+      zeus_thunder_mage_29: -4808398256810635354
+      zeus_thunder_mage_30: 1944276718849760156
+      zeus_thunder_mage_31: 4367673353121163842
+      zeus_thunder_mage_32: -8141200808222089381
+      zeus_thunder_mage_33: 2626282676379303758
+      zeus_thunder_mage_34: 6598235507823186384
+      zeus_thunder_mage_35: -5289701458693929345
+      zeus_thunder_mage_36: -6648630042428347030
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

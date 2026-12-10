@@ -215,7 +215,7 @@ namespace OneGodArmy
                 string lbl = gp.level >= cfg.maxGodLevel ? "MAX LEVEL" : (evolve ? "EVOLVE" : "LEVEL UP") + $"  {UI.Format(cost.gold)}";
                 var up = UI.Button(actions, lbl, Profile.CanLevelGod(gp, out _) ? Palette.ButtonGreen : Palette.ButtonGray.Mul(0.9f), () =>
                 {
-                    if (Profile.LevelGod(gp)) { Fx.Shake(0.1f); BuildPage(3); }
+                    if (Profile.LevelGod(gp)) { Fx.Shake(0.1f); UIFx.Celebrate("god_upgrade"); BuildPage(3); }
                 }, 400, 120, 42);
                 up.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), new Vector2(215, 0), new Vector2(400, 120));
             }

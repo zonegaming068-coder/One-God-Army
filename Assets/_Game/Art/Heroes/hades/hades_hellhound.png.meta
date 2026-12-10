@@ -1,0 +1,1126 @@
+fileFormatVersion: 2
+guid: 173934028de4642d489144a14a38d123
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1491143685321928731
+    second: hades_hellhound_0
+  - first:
+      213: 3569682801815916747
+    second: hades_hellhound_1
+  - first:
+      213: 8343254700328582515
+    second: hades_hellhound_2
+  - first:
+      213: 2333353557335738112
+    second: hades_hellhound_3
+  - first:
+      213: 3605935898187521193
+    second: hades_hellhound_4
+  - first:
+      213: 3140442187231939957
+    second: hades_hellhound_5
+  - first:
+      213: -199346861766227325
+    second: hades_hellhound_6
+  - first:
+      213: 6313121170797235012
+    second: hades_hellhound_7
+  - first:
+      213: -963685121044010174
+    second: hades_hellhound_8
+  - first:
+      213: -2567303429925350998
+    second: hades_hellhound_9
+  - first:
+      213: 1484822601770917142
+    second: hades_hellhound_10
+  - first:
+      213: -4969919265958042842
+    second: hades_hellhound_11
+  - first:
+      213: -3796111095091329382
+    second: hades_hellhound_12
+  - first:
+      213: 1445872220734285684
+    second: hades_hellhound_13
+  - first:
+      213: -8783720702315739052
+    second: hades_hellhound_14
+  - first:
+      213: 7063967148314379542
+    second: hades_hellhound_15
+  - first:
+      213: 4315920714730610543
+    second: hades_hellhound_16
+  - first:
+      213: -6956495783084716587
+    second: hades_hellhound_17
+  - first:
+      213: -4185295110568982889
+    second: hades_hellhound_18
+  - first:
+      213: 9220552981968137185
+    second: hades_hellhound_19
+  - first:
+      213: -1222026283711039006
+    second: hades_hellhound_20
+  - first:
+      213: 5551952707394932447
+    second: hades_hellhound_21
+  - first:
+      213: 6311614721484347312
+    second: hades_hellhound_22
+  - first:
+      213: 3414099706353965471
+    second: hades_hellhound_23
+  - first:
+      213: 4621620442699964462
+    second: hades_hellhound_24
+  - first:
+      213: -3120334477685274756
+    second: hades_hellhound_25
+  - first:
+      213: 2681536544658548619
+    second: hades_hellhound_26
+  - first:
+      213: 4314737872803996394
+    second: hades_hellhound_27
+  - first:
+      213: -6856905688675508122
+    second: hades_hellhound_28
+  - first:
+      213: 4266772226154141507
+    second: hades_hellhound_29
+  - first:
+      213: 9047919487521571833
+    second: hades_hellhound_30
+  - first:
+      213: 8489996814279649218
+    second: hades_hellhound_31
+  - first:
+      213: 3152711425763595619
+    second: hades_hellhound_32
+  - first:
+      213: 4895096266267407133
+    second: hades_hellhound_33
+  - first:
+      213: 6952563850093722461
+    second: hades_hellhound_34
+  - first:
+      213: -4189609161083445370
+    second: hades_hellhound_35
+  - first:
+      213: 652439095413971236
+    second: hades_hellhound_36
+  - first:
+      213: 8999943868978083065
+    second: hades_hellhound_37
+  - first:
+      213: -980705558723286714
+    second: hades_hellhound_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hades_hellhound_10
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 772
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dd6051a462b9410800000000000000
+      internalID: 1484822601770917142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_11
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 772
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623633662cc470bb0800000000000000
+      internalID: -4969919265958042842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 618
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9689295211815bc0800000000000000
+      internalID: -3796111095091329382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_13
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 618
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477e87bcf15c01410800000000000000
+      internalID: 1445872220734285684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_14
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 618
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458c9343f84f91680800000000000000
+      internalID: -8783720702315739052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_15
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 618
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615ce44e1b0480260800000000000000
+      internalID: 7063967148314379542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_16
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 618
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f9448f50b35eb30800000000000000
+      internalID: 4315920714730610543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_17
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 618
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd8bbf31ff857f90800000000000000
+      internalID: -6956495783084716587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7964b568548dae5c0800000000000000
+      internalID: -4185295110568982889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_19
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 464
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb21e2a51cf5ff70800000000000000
+      internalID: 9220552981968137185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_20
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 464
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9763dc19d7a0fe0800000000000000
+      internalID: -1222026283711039006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_21
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 464
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde0b06629f7c0d40800000000000000
+      internalID: 5551952707394932447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_22
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 464
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b75339162c579750800000000000000
+      internalID: 6311614721484347312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_23
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 464
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f995ef02891516f20800000000000000
+      internalID: 3414099706353965471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 310
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20a0d56e4b432040800000000000000
+      internalID: 4621620442699964462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_25
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 310
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c774a25235852b4d0800000000000000
+      internalID: -3120334477685274756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_26
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 310
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87e99ca74bb63520800000000000000
+      internalID: 2681536544658548619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_27
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 310
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2286f1c3701eb30800000000000000
+      internalID: 4314737872803996394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_28
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 310
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66024280b9067d0a0800000000000000
+      internalID: -6856905688675508122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_29
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 310
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3479b6dbbbe963b30800000000000000
+      internalID: 4266772226154141507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 156
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3ce0206daa09d70800000000000000
+      internalID: 9047919487521571833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_31
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 156
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c72653ee1782d570800000000000000
+      internalID: 8489996814279649218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_32
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 156
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36554f3865ea0cb20800000000000000
+      internalID: 3152711425763595619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_33
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 156
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13b53c6e10eee340800000000000000
+      internalID: 4895096266267407133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_34
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 156
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5bfe034cf77c7060800000000000000
+      internalID: 6952563850093722461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_35
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 156
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f16ed5aa48bd5c0800000000000000
+      internalID: -4189609161083445370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4291ab786eded0900800000000000000
+      internalID: 652439095413971236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 926
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31f71bc713c124d8f9e9eb41b82b4308
+      internalID: 855968470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_01
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 926
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69c778a8129ad459e94c3c2637240889
+      internalID: -1941442758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_02
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 926
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61852c594a915425c9f91793741a229d
+      internalID: 204261457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_03
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 926
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe98351b18fc54bd786e1b46a91e2b21
+      internalID: 555651331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_04
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 926
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf788b9af15954755bf99f67f0ad2c14
+      internalID: 810115998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_05
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 926
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8551e044d7ecb41e78b863deba7a78a8
+      internalID: 2084714021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 772
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b420e1995bc24325b3d8c3d94f0ed5d
+      internalID: -1915003090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_07
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 772
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 697c3d9e551514510858d296acbb7c53
+      internalID: -157852599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_08
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 772
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af43acf7e69b844ebba6c17bf988ef32
+      internalID: 915173300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_hellhound_09
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 772
+        width: 182
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13592233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f9521d8c77764411bf3cf38e1ab96a0
+      internalID: -329330734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ef81e77b2c633476ea430671bc8c6e1e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hades_hellhound_00: 855968470
+      hades_hellhound_01: -1941442758
+      hades_hellhound_02: 204261457
+      hades_hellhound_03: 555651331
+      hades_hellhound_04: 810115998
+      hades_hellhound_05: 2084714021
+      hades_hellhound_06: -1915003090
+      hades_hellhound_07: -157852599
+      hades_hellhound_08: 915173300
+      hades_hellhound_09: -329330734
+      hades_hellhound_10: 1484822601770917142
+      hades_hellhound_11: -4969919265958042842
+      hades_hellhound_12: -3796111095091329382
+      hades_hellhound_13: 1445872220734285684
+      hades_hellhound_14: -8783720702315739052
+      hades_hellhound_15: 7063967148314379542
+      hades_hellhound_16: 4315920714730610543
+      hades_hellhound_17: -6956495783084716587
+      hades_hellhound_18: -4185295110568982889
+      hades_hellhound_19: 9220552981968137185
+      hades_hellhound_20: -1222026283711039006
+      hades_hellhound_21: 5551952707394932447
+      hades_hellhound_22: 6311614721484347312
+      hades_hellhound_23: 3414099706353965471
+      hades_hellhound_24: 4621620442699964462
+      hades_hellhound_25: -3120334477685274756
+      hades_hellhound_26: 2681536544658548619
+      hades_hellhound_27: 4314737872803996394
+      hades_hellhound_28: -6856905688675508122
+      hades_hellhound_29: 4266772226154141507
+      hades_hellhound_30: 9047919487521571833
+      hades_hellhound_31: 8489996814279649218
+      hades_hellhound_32: 3152711425763595619
+      hades_hellhound_33: 4895096266267407133
+      hades_hellhound_34: 6952563850093722461
+      hades_hellhound_35: -4189609161083445370
+      hades_hellhound_36: 652439095413971236
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

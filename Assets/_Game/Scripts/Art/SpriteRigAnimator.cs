@@ -28,6 +28,13 @@ namespace OneGodArmy
         static readonly int DeathTrig = Animator.StringToHash("Death");
         static readonly int ResetTrig = Animator.StringToHash("Reset");
         static readonly int AttackSpeedId = Animator.StringToHash("AttackSpeed");
+        static readonly int OneShotSpeedId = Animator.StringToHash("OneShotSpeed");
+        public static readonly int SpawnHash = Animator.StringToHash("Spawn");
+        public static readonly int AbilityHash = Animator.StringToHash("Ability");
+        public static readonly int EntranceHash = Animator.StringToHash("Entrance");
+        public static readonly int EnrageHash = Animator.StringToHash("Enrage");
+        static int MechHash(string m) => Animator.StringToHash("Mech_" + m);
+        int currentMech;
 
         public Animator animator;
         public SpriteRenderer sr;
@@ -79,7 +86,79 @@ namespace OneGodArmy
         }
 
         /// <summary>True while a boss special is playing (normal attacks then resolve without their own swing).</summary>
-        public bool InSpecial => set.HasSpecial && InState(SpecialHash);
+        public bool InSpecial => (set.HasSpecial && InState(SpecialHash)) || (currentMech != 0 && InState(currentMech)) || InState(EnrageHash);
+
+        /// <summary>Spawn / boss entrance one-shot is playing: the unit holds still and does not swing.</summary>
+        public bool InIntro => InState(SpawnHash) || InState(EntranceHash);
+
+        void OneShot(int hash, float speed)
+        {
+            animator.SetFloat(OneShotSpeedId, speed);
+            animator.ResetTrigger(AttackTrig);
+            animator.ResetTrigger(HitTrig);
+            animator.Play(hash, 0, 0f);
+            animator.Update(0f);
+        }
+
+        /// <summary>Hero summon entrance (one-shot, then Idle/Walk).</summary>
+        public bool PlaySpawn()
+        {
+            if (IsDead || !SpriteAnimSet.Has(set.spawn)) return false;
+            OneShot(SpawnHash, 1f);
+            return true;
+        }
+
+        /// <summary>Boss arrival (one-shot).</summary>
+        public bool PlayEntrance()
+        {
+            if (IsDead || !SpriteAnimSet.Has(set.entrance)) return false;
+            OneShot(EntranceHash, 1f);
+            return true;
+        }
+
+        /// <summary>Boss Enrage transformation (one-shot).</summary>
+        public bool PlayEnrage()
+        {
+            if (IsDead || !SpriteAnimSet.Has(set.enrage)) return false;
+            PastImpact = true;
+            OneShot(EnrageHash, 1f);
+            return true;
+        }
+
+        /// <summary>Ability swing for heroes: like an attack (fitted to the attack interval, raises Impact once).</summary>
+        public bool PlayAbility(float attacksPerSecond)
+        {
+            if (IsDead || !SpriteAnimSet.Has(set.ability)) return false;
+            float interval = 1f / Mathf.Max(0.1f, attacksPerSecond);
+            float speed = Mathf.Clamp(set.ability.Length / (interval * 0.96f), 1f, 3f);
+            animator.SetFloat(AttackSpeedId, speed);
+            animator.ResetTrigger(HitTrig);
+            animator.ResetTrigger(AttackTrig);
+            animator.Play(AbilityHash, 0, 0f);
+            PastImpact = false;
+            animator.Update(0f);
+            return true;
+        }
+
+        /// <summary>Plays the boss clip made for this mechanic (if the set has one), fitted so its impact frame lands at
+        /// impactAt seconds when impactAt &gt; 0. Falls back to the generic special clip. Returns false if neither exists.</summary>
+        public bool PlayMechanic(string mechanic, float impactAt = 0f)
+        {
+            if (IsDead) return false;
+            var mc = set.Mechanic(mechanic);
+            if (mc == null) { currentMech = 0; return PlaySpecial(impactAt); }
+            float speed = 1f;
+            if (impactAt > 0f)
+            {
+                int f = Mathf.Min(mc.impactFrame, mc.clip.durations.Length - 1);
+                float natural = mc.clip.TimeOfFrame(f) + mc.clip.durations[f] * 0.35f;
+                speed = Mathf.Clamp(natural / impactAt, 0.4f, 3f);
+            }
+            currentMech = MechHash(mechanic);
+            PastImpact = true; // a pending normal swing is resolved by the caller
+            OneShot(currentMech, speed);
+            return true;
+        }
 
         /// <summary>Plays the boss special. impactAt &gt; 0 stretches the clip so its impact frame lands at that
         /// many seconds (the mechanic's own damage timing); 0 plays at the authored rate.</summary>
@@ -113,7 +192,9 @@ namespace OneGodArmy
             animator.SetFloat(AttackSpeedId, speed);
             animator.ResetTrigger(HitTrig);
             animator.ResetTrigger(AttackTrig);
-            if (InState(AttackHash)) animator.Play(AttackHash, 0, 0f); // chained attack: restart the swing now
+            // chained attack (or an attack right after an ability swing, whose damage the caller already resolved):
+            // start the new swing now instead of queueing it behind the old clip
+            if (InState(AttackHash) || InState(AbilityHash)) animator.Play(AttackHash, 0, 0f);
             else animator.SetTrigger(AttackTrig);
             PastImpact = false;
             animator.Update(0f); // take the transition now so the first frame shows this tick
@@ -125,7 +206,7 @@ namespace OneGodArmy
             if (IsDead || hitCooldown > 0f) return false;
             if (InState(AttackHash) && !PastImpact) return false;
             if (InState(HitHash)) return false;
-            if (set.HasSpecial && InState(SpecialHash)) return false;
+            if (InSpecial || InIntro || InState(AbilityHash)) return false;
             hitCooldown = 2.2f;
             animator.ResetTrigger(AttackTrig);
             animator.SetTrigger(HitTrig);
@@ -163,7 +244,8 @@ namespace OneGodArmy
             get
             {
                 int h = animator.GetCurrentAnimatorStateInfo(0).shortNameHash;
-                return h == IdleHash ? "Idle" : h == AttackHash ? "Attack" : h == HitHash ? "Hit" : h == DeathHash ? "Death" : h == WalkHash ? "Walk" : h == SpecialHash ? "Special" : "?";
+                return h == IdleHash ? "Idle" : h == AttackHash ? "Attack" : h == HitHash ? "Hit" : h == DeathHash ? "Death" : h == WalkHash ? "Walk" : h == SpecialHash ? "Special"
+                    : h == SpawnHash ? "Spawn" : h == AbilityHash ? "Ability" : h == EntranceHash ? "Entrance" : h == EnrageHash ? "Enrage" : h == currentMech ? "Mech" : "?";
             }
         }
 

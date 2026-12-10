@@ -1,0 +1,6326 @@
+{
+  "project": "ONE GOD ARMY",
+  "version": "1.0-prototype",
+  "heroes": [
+    {
+      "name": "Thunder Knight",
+      "id": "thunder_knight",
+      "god": "Zeus",
+      "rarity": "Rare",
+      "role": "Танк",
+      "attack": "меч, близък бой",
+      "ability": "Aegis Charge (щит на съюзници)",
+      "note": "вдигнат щит при умението",
+      "portrait": "Heroes/zeus/thunder_knight/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/zeus/thunder_knight/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/zeus/thunder_knight/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/zeus/thunder_knight/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/zeus/thunder_knight/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/zeus/thunder_knight/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/zeus/thunder_knight/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/zeus/thunder_knight/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Storm Archer",
+      "id": "storm_archer",
+      "god": "Zeus",
+      "rarity": "Rare",
+      "role": "Стрелец",
+      "attack": "стрели",
+      "ability": "Volley (няколко стрели)",
+      "note": "опъване на лък, impact кадър = пускане",
+      "portrait": "Heroes/zeus/storm_archer/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/zeus/storm_archer/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/zeus/storm_archer/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/zeus/storm_archer/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/zeus/storm_archer/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/zeus/storm_archer/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/zeus/storm_archer/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/zeus/storm_archer/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Thunder Mage",
+      "id": "thunder_mage",
+      "god": "Zeus",
+      "rarity": "Super Rare",
+      "role": "Маг",
+      "attack": "лъч мълния",
+      "ability": "Arc Lightning (верига)",
+      "note": "жезъл напред, задържане докато лъчът е активен",
+      "portrait": "Heroes/zeus/thunder_mage/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/zeus/thunder_mage/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/zeus/thunder_mage/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/zeus/thunder_mage/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/zeus/thunder_mage/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/zeus/thunder_mage/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/zeus/thunder_mage/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/zeus/thunder_mage/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Storm Eagle",
+      "id": "storm_eagle",
+      "god": "Zeus",
+      "rarity": "Super Rare",
+      "role": "Убиец (летящ)",
+      "attack": "нокти",
+      "ability": "Dive Strike (скок напред)",
+      "note": "Hover вместо Walk + Dive кадри",
+      "portrait": "Heroes/zeus/storm_eagle/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/zeus/storm_eagle/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hover",
+          "path": "Heroes/zeus/storm_eagle/hover.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/zeus/storm_eagle/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 10
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/zeus/storm_eagle/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/zeus/storm_eagle/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/zeus/storm_eagle/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/zeus/storm_eagle/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 12
+        }
+      ]
+    },
+    {
+      "name": "Lightning Golem",
+      "id": "lightning_golem",
+      "god": "Zeus",
+      "rarity": "Epic",
+      "role": "Танк",
+      "attack": "юмрук",
+      "ability": "Static Hull (отразяване)",
+      "note": "тежка, бавна походка",
+      "portrait": "Heroes/zeus/lightning_golem/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/zeus/lightning_golem/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/zeus/lightning_golem/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/zeus/lightning_golem/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/zeus/lightning_golem/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/zeus/lightning_golem/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/zeus/lightning_golem/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/zeus/lightning_golem/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Divine Guardian",
+      "id": "divine_guardian",
+      "god": "Zeus",
+      "rarity": "Epic",
+      "role": "Подкрепа",
+      "attack": "копие (хвърля)",
+      "ability": "Sacred Bulwark (щит)",
+      "note": "хвърляне на копие",
+      "portrait": "Heroes/zeus/divine_guardian/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/zeus/divine_guardian/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/zeus/divine_guardian/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/zeus/divine_guardian/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/zeus/divine_guardian/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/zeus/divine_guardian/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/zeus/divine_guardian/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/zeus/divine_guardian/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Thunder Hydra",
+      "id": "thunder_hydra",
+      "god": "Zeus",
+      "rarity": "Mythic",
+      "role": "Маг",
+      "attack": "мълнии",
+      "ability": "Three Heads (3 изстрела)",
+      "note": "3 глави, атакуват поред",
+      "portrait": "Heroes/zeus/thunder_hydra/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/zeus/thunder_hydra/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/zeus/thunder_hydra/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/zeus/thunder_hydra/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/zeus/thunder_hydra/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/zeus/thunder_hydra/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/zeus/thunder_hydra/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/zeus/thunder_hydra/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Sky Titan",
+      "id": "sky_titan",
+      "god": "Zeus",
+      "rarity": "Mythic",
+      "role": "Танк",
+      "attack": "чук",
+      "ability": "Heaven Splitter (удар по площ)",
+      "note": "512 px, удар в земята",
+      "portrait": "Heroes/zeus/sky_titan/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/zeus/sky_titan/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/zeus/sky_titan/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/zeus/sky_titan/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/zeus/sky_titan/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/zeus/sky_titan/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/zeus/sky_titan/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/zeus/sky_titan/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Storm Dragon",
+      "id": "storm_dragon",
+      "god": "Zeus",
+      "rarity": "Legendary",
+      "role": "Стрелец (летящ)",
+      "attack": "мълнии",
+      "ability": "Tempest Breath (по площ)",
+      "note": "512 px, дъх",
+      "portrait": "Heroes/zeus/storm_dragon/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/zeus/storm_dragon/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hover",
+          "path": "Heroes/zeus/storm_dragon/hover.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/zeus/storm_dragon/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 10
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/zeus/storm_dragon/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/zeus/storm_dragon/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/zeus/storm_dragon/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/zeus/storm_dragon/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 12
+        }
+      ]
+    },
+    {
+      "name": "Divine Phoenix",
+      "id": "divine_phoenix",
+      "god": "Zeus",
+      "rarity": "Legendary",
+      "role": "Лечител (летящ)",
+      "attack": "огнени топки",
+      "ability": "Sunfire Mend (лечение)",
+      "note": "512 px, криле, лечебен жест",
+      "portrait": "Heroes/zeus/divine_phoenix/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/zeus/divine_phoenix/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hover",
+          "path": "Heroes/zeus/divine_phoenix/hover.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/zeus/divine_phoenix/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 10
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/zeus/divine_phoenix/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/zeus/divine_phoenix/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/zeus/divine_phoenix/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/zeus/divine_phoenix/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 12
+        }
+      ]
+    },
+    {
+      "name": "Skeleton Warrior",
+      "id": "skeleton_warrior",
+      "god": "Hades",
+      "rarity": "Rare",
+      "role": "Боец",
+      "attack": "меч",
+      "ability": "Restless Bones (съживява се веднъж)",
+      "note": "★ разпадане и сглобяване",
+      "portrait": "Heroes/hades/skeleton_warrior/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/hades/skeleton_warrior/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/hades/skeleton_warrior/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/hades/skeleton_warrior/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/hades/skeleton_warrior/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/hades/skeleton_warrior/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/hades/skeleton_warrior/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/hades/skeleton_warrior/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Soul Archer",
+      "id": "soul_archer",
+      "god": "Hades",
+      "rarity": "Rare",
+      "role": "Стрелец",
+      "attack": "костени стрели",
+      "ability": "Soul Mark (проклятие)",
+      "note": "лък",
+      "portrait": "Heroes/hades/soul_archer/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/hades/soul_archer/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/hades/soul_archer/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/hades/soul_archer/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/hades/soul_archer/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/hades/soul_archer/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/hades/soul_archer/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/hades/soul_archer/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Necromancer",
+      "id": "necromancer",
+      "god": "Hades",
+      "rarity": "Super Rare",
+      "role": "Призовател",
+      "attack": "кълбо",
+      "ability": "Raise Dead (призовава)",
+      "note": "★ ръце нагоре при призоваване",
+      "portrait": "Heroes/hades/necromancer/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/hades/necromancer/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/hades/necromancer/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/hades/necromancer/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/hades/necromancer/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/hades/necromancer/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/hades/necromancer/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/hades/necromancer/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Hellhound",
+      "id": "hellhound",
+      "god": "Hades",
+      "rarity": "Super Rare",
+      "role": "Боец",
+      "attack": "захапка",
+      "ability": "Hellfire Bite (изгаряне)",
+      "note": "бягане на четири крака",
+      "portrait": "Heroes/hades/hellhound/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/hades/hellhound/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/hades/hellhound/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/hades/hellhound/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/hades/hellhound/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/hades/hellhound/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/hades/hellhound/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/hades/hellhound/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Shadow Reaper",
+      "id": "shadow_reaper",
+      "god": "Hades",
+      "rarity": "Epic",
+      "role": "Убиец",
+      "attack": "коса",
+      "ability": "Final Harvest (екзекуция)",
+      "note": "широк замах",
+      "portrait": "Heroes/hades/shadow_reaper/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/hades/shadow_reaper/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/hades/shadow_reaper/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/hades/shadow_reaper/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/hades/shadow_reaper/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/hades/shadow_reaper/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/hades/shadow_reaper/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/hades/shadow_reaper/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Death Knight",
+      "id": "death_knight",
+      "god": "Hades",
+      "rarity": "Epic",
+      "role": "Танк",
+      "attack": "меч",
+      "ability": "Soul Drinker (кражба на живот)",
+      "note": "тежка броня",
+      "portrait": "Heroes/hades/death_knight/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/hades/death_knight/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/hades/death_knight/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/hades/death_knight/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/hades/death_knight/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/hades/death_knight/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/hades/death_knight/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/hades/death_knight/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Cerberus",
+      "id": "cerberus",
+      "god": "Hades",
+      "rarity": "Mythic",
+      "role": "Боец",
+      "attack": "захапки",
+      "ability": "Three Jaws (по площ)",
+      "note": "3 глави, различна от боса Кербер",
+      "portrait": "Heroes/hades/cerberus/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/hades/cerberus/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/hades/cerberus/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/hades/cerberus/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/hades/cerberus/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/hades/cerberus/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/hades/cerberus/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/hades/cerberus/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Bone Titan",
+      "id": "bone_titan",
+      "god": "Hades",
+      "rarity": "Mythic",
+      "role": "Танк",
+      "attack": "юмрук",
+      "ability": "Ossuary (призовава)",
+      "note": "512 px",
+      "portrait": "Heroes/hades/bone_titan/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/hades/bone_titan/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/hades/bone_titan/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/hades/bone_titan/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/hades/bone_titan/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/hades/bone_titan/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/hades/bone_titan/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/hades/bone_titan/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Undead Dragon",
+      "id": "undead_dragon",
+      "god": "Hades",
+      "rarity": "Legendary",
+      "role": "Стрелец (летящ)",
+      "attack": "кълбо",
+      "ability": "Plague Breath (по площ)",
+      "note": "512 px",
+      "portrait": "Heroes/hades/undead_dragon/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/hades/undead_dragon/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hover",
+          "path": "Heroes/hades/undead_dragon/hover.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/hades/undead_dragon/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 10
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/hades/undead_dragon/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/hades/undead_dragon/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/hades/undead_dragon/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/hades/undead_dragon/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 12
+        }
+      ]
+    },
+    {
+      "name": "Soul Emperor",
+      "id": "soul_emperor",
+      "god": "Hades",
+      "rarity": "Legendary",
+      "role": "Призовател",
+      "attack": "лъч",
+      "ability": "Soul Chain (верига)",
+      "note": "512 px, задържан лъч",
+      "portrait": "Heroes/hades/soul_emperor/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/hades/soul_emperor/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/hades/soul_emperor/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/hades/soul_emperor/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/hades/soul_emperor/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/hades/soul_emperor/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/hades/soul_emperor/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/hades/soul_emperor/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Ocean Warrior",
+      "id": "ocean_warrior",
+      "god": "Poseidon",
+      "rarity": "Rare",
+      "role": "Боец",
+      "attack": "меч",
+      "ability": "Riptide Strike (отблъскване)",
+      "note": "",
+      "portrait": "Heroes/poseidon/ocean_warrior/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/poseidon/ocean_warrior/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/poseidon/ocean_warrior/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/poseidon/ocean_warrior/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/poseidon/ocean_warrior/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/poseidon/ocean_warrior/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/poseidon/ocean_warrior/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/poseidon/ocean_warrior/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Coral Archer",
+      "id": "coral_archer",
+      "god": "Poseidon",
+      "rarity": "Rare",
+      "role": "Стрелец",
+      "attack": "стрели",
+      "ability": "Coral Barbs (забавяне)",
+      "note": "лък",
+      "portrait": "Heroes/poseidon/coral_archer/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/poseidon/coral_archer/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/poseidon/coral_archer/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/poseidon/coral_archer/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/poseidon/coral_archer/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/poseidon/coral_archer/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/poseidon/coral_archer/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/poseidon/coral_archer/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Tide Mage",
+      "id": "tide_mage",
+      "god": "Poseidon",
+      "rarity": "Super Rare",
+      "role": "Лечител",
+      "attack": "водно кълбо",
+      "ability": "Healing Tide (лечение)",
+      "note": "лечебен жест",
+      "portrait": "Heroes/poseidon/tide_mage/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/poseidon/tide_mage/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/poseidon/tide_mage/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/poseidon/tide_mage/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/poseidon/tide_mage/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/poseidon/tide_mage/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/poseidon/tide_mage/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/poseidon/tide_mage/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Sea Serpent",
+      "id": "sea_serpent",
+      "god": "Poseidon",
+      "rarity": "Super Rare",
+      "role": "Стрелец",
+      "attack": "водна струя",
+      "ability": "Pressure Jet (пробива)",
+      "note": "пълзене / вълнообразно движение",
+      "portrait": "Heroes/poseidon/sea_serpent/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/poseidon/sea_serpent/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/poseidon/sea_serpent/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/poseidon/sea_serpent/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/poseidon/sea_serpent/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/poseidon/sea_serpent/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/poseidon/sea_serpent/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/poseidon/sea_serpent/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Water Golem",
+      "id": "water_golem",
+      "god": "Poseidon",
+      "rarity": "Epic",
+      "role": "Танк",
+      "attack": "юмрук",
+      "ability": "Undertow (провокира)",
+      "note": "",
+      "portrait": "Heroes/poseidon/water_golem/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/poseidon/water_golem/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/poseidon/water_golem/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/poseidon/water_golem/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/poseidon/water_golem/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/poseidon/water_golem/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/poseidon/water_golem/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/poseidon/water_golem/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Trident Guardian",
+      "id": "trident_guardian",
+      "god": "Poseidon",
+      "rarity": "Epic",
+      "role": "Подкрепа",
+      "attack": "тризъбец",
+      "ability": "War Conch (аура за бързина)",
+      "note": "надуване на раковина",
+      "portrait": "Heroes/poseidon/trident_guardian/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/poseidon/trident_guardian/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/poseidon/trident_guardian/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/poseidon/trident_guardian/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/poseidon/trident_guardian/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/poseidon/trident_guardian/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/poseidon/trident_guardian/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/poseidon/trident_guardian/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Abyssal Hydra",
+      "id": "abyssal_hydra",
+      "god": "Poseidon",
+      "rarity": "Mythic",
+      "role": "Маг",
+      "attack": "вода",
+      "ability": "Abyssal Heads (3 изстрела)",
+      "note": "3 глави",
+      "portrait": "Heroes/poseidon/abyssal_hydra/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/poseidon/abyssal_hydra/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/poseidon/abyssal_hydra/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/poseidon/abyssal_hydra/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/poseidon/abyssal_hydra/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/poseidon/abyssal_hydra/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/poseidon/abyssal_hydra/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/poseidon/abyssal_hydra/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Leviathan",
+      "id": "leviathan",
+      "god": "Poseidon",
+      "rarity": "Mythic",
+      "role": "Танк",
+      "attack": "захапка",
+      "ability": "Tidal Crush (по площ)",
+      "note": "512 px",
+      "portrait": "Heroes/poseidon/leviathan/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/poseidon/leviathan/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/poseidon/leviathan/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/poseidon/leviathan/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/poseidon/leviathan/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/poseidon/leviathan/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/poseidon/leviathan/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/poseidon/leviathan/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Kraken",
+      "id": "kraken",
+      "god": "Poseidon",
+      "rarity": "Legendary",
+      "role": "Танк",
+      "attack": "пипала",
+      "ability": "Eight Arms (по площ)",
+      "note": "512 px, различен от боса Кракен",
+      "portrait": "Heroes/poseidon/kraken/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/poseidon/kraken/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/poseidon/kraken/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/poseidon/kraken/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/poseidon/kraken/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/poseidon/kraken/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/poseidon/kraken/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/poseidon/kraken/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    },
+    {
+      "name": "Ocean Emperor",
+      "id": "ocean_emperor",
+      "god": "Poseidon",
+      "rarity": "Legendary",
+      "role": "Подкрепа",
+      "attack": "вода",
+      "ability": "Abyssal Frost (замразяване)",
+      "note": "512 px",
+      "portrait": "Heroes/poseidon/ocean_emperor/portrait.png",
+      "animations": [
+        {
+          "animation": "idle",
+          "path": "Heroes/poseidon/ocean_emperor/idle.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "walk",
+          "path": "Heroes/poseidon/ocean_emperor/walk.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": true,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "attack",
+          "path": "Heroes/poseidon/ocean_emperor/attack.png",
+          "frames": 10,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 5,
+          "uniqueFrames": 5
+        },
+        {
+          "animation": "hit",
+          "path": "Heroes/poseidon/ocean_emperor/hit.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 15,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 3
+        },
+        {
+          "animation": "death",
+          "path": "Heroes/poseidon/ocean_emperor/death.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 10,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 8
+        },
+        {
+          "animation": "spawn",
+          "path": "Heroes/poseidon/ocean_emperor/spawn.png",
+          "frames": 6,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 6
+        },
+        {
+          "animation": "ability",
+          "path": "Heroes/poseidon/ocean_emperor/ability.png",
+          "frames": 12,
+          "columns": 4,
+          "rows": 3,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 6,
+          "uniqueFrames": 10
+        }
+      ]
+    }
+  ],
+  "bossAdditions": [
+    {
+      "name": "Minotaur King",
+      "id": "minotaur_king",
+      "world": "Olympus",
+      "animations": [
+        {
+          "animation": "entrance",
+          "path": "BossAdditions/olympus/minotaur_king/entrance.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "enrage",
+          "path": "BossAdditions/olympus/minotaur_king/enrage.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_ground_slam",
+          "path": "BossAdditions/olympus/minotaur_king/special_ground_slam.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_summon",
+          "path": "BossAdditions/olympus/minotaur_king/special_summon.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_charge",
+          "path": "BossAdditions/olympus/minotaur_king/special_charge.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_volley",
+          "path": "BossAdditions/olympus/minotaur_king/special_volley.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_regeneration",
+          "path": "BossAdditions/olympus/minotaur_king/special_regeneration.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_time_stop",
+          "path": "BossAdditions/olympus/minotaur_king/special_time_stop.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        }
+      ]
+    },
+    {
+      "name": "Cerberus",
+      "id": "cerberus",
+      "world": "Underworld",
+      "animations": [
+        {
+          "animation": "entrance",
+          "path": "BossAdditions/underworld/cerberus/entrance.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "enrage",
+          "path": "BossAdditions/underworld/cerberus/enrage.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_ground_slam",
+          "path": "BossAdditions/underworld/cerberus/special_ground_slam.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_summon",
+          "path": "BossAdditions/underworld/cerberus/special_summon.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_charge",
+          "path": "BossAdditions/underworld/cerberus/special_charge.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_volley",
+          "path": "BossAdditions/underworld/cerberus/special_volley.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_regeneration",
+          "path": "BossAdditions/underworld/cerberus/special_regeneration.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_time_stop",
+          "path": "BossAdditions/underworld/cerberus/special_time_stop.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        }
+      ]
+    },
+    {
+      "name": "Kraken",
+      "id": "kraken",
+      "world": "Atlantis",
+      "animations": [
+        {
+          "animation": "entrance",
+          "path": "BossAdditions/atlantis/kraken/entrance.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "enrage",
+          "path": "BossAdditions/atlantis/kraken/enrage.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_ground_slam",
+          "path": "BossAdditions/atlantis/kraken/special_ground_slam.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_summon",
+          "path": "BossAdditions/atlantis/kraken/special_summon.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_charge",
+          "path": "BossAdditions/atlantis/kraken/special_charge.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_volley",
+          "path": "BossAdditions/atlantis/kraken/special_volley.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_regeneration",
+          "path": "BossAdditions/atlantis/kraken/special_regeneration.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_time_stop",
+          "path": "BossAdditions/atlantis/kraken/special_time_stop.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        }
+      ]
+    },
+    {
+      "name": "Fallen Titan",
+      "id": "fallen_titan",
+      "world": "Spartan Kingdom",
+      "animations": [
+        {
+          "animation": "entrance",
+          "path": "BossAdditions/spartan_kingdom/fallen_titan/entrance.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "enrage",
+          "path": "BossAdditions/spartan_kingdom/fallen_titan/enrage.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_ground_slam",
+          "path": "BossAdditions/spartan_kingdom/fallen_titan/special_ground_slam.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_summon",
+          "path": "BossAdditions/spartan_kingdom/fallen_titan/special_summon.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_charge",
+          "path": "BossAdditions/spartan_kingdom/fallen_titan/special_charge.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_volley",
+          "path": "BossAdditions/spartan_kingdom/fallen_titan/special_volley.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_regeneration",
+          "path": "BossAdditions/spartan_kingdom/fallen_titan/special_regeneration.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_time_stop",
+          "path": "BossAdditions/spartan_kingdom/fallen_titan/special_time_stop.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        }
+      ]
+    },
+    {
+      "name": "Sphinx Pharaoh",
+      "id": "sphinx_pharaoh",
+      "world": "Ancient Egypt",
+      "animations": [
+        {
+          "animation": "entrance",
+          "path": "BossAdditions/ancient_egypt/sphinx_pharaoh/entrance.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "enrage",
+          "path": "BossAdditions/ancient_egypt/sphinx_pharaoh/enrage.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_ground_slam",
+          "path": "BossAdditions/ancient_egypt/sphinx_pharaoh/special_ground_slam.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_summon",
+          "path": "BossAdditions/ancient_egypt/sphinx_pharaoh/special_summon.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_charge",
+          "path": "BossAdditions/ancient_egypt/sphinx_pharaoh/special_charge.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_volley",
+          "path": "BossAdditions/ancient_egypt/sphinx_pharaoh/special_volley.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_regeneration",
+          "path": "BossAdditions/ancient_egypt/sphinx_pharaoh/special_regeneration.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_time_stop",
+          "path": "BossAdditions/ancient_egypt/sphinx_pharaoh/special_time_stop.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        }
+      ]
+    },
+    {
+      "name": "Frost Jotun",
+      "id": "frost_jotun",
+      "world": "Asgard",
+      "animations": [
+        {
+          "animation": "entrance",
+          "path": "BossAdditions/asgard/frost_jotun/entrance.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "enrage",
+          "path": "BossAdditions/asgard/frost_jotun/enrage.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_ground_slam",
+          "path": "BossAdditions/asgard/frost_jotun/special_ground_slam.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_summon",
+          "path": "BossAdditions/asgard/frost_jotun/special_summon.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_charge",
+          "path": "BossAdditions/asgard/frost_jotun/special_charge.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_volley",
+          "path": "BossAdditions/asgard/frost_jotun/special_volley.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_regeneration",
+          "path": "BossAdditions/asgard/frost_jotun/special_regeneration.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_time_stop",
+          "path": "BossAdditions/asgard/frost_jotun/special_time_stop.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        }
+      ]
+    },
+    {
+      "name": "Kronos",
+      "id": "kronos",
+      "world": "Realm of Titans",
+      "animations": [
+        {
+          "animation": "entrance",
+          "path": "BossAdditions/realm_of_titans/kronos/entrance.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "enrage",
+          "path": "BossAdditions/realm_of_titans/kronos/enrage.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_ground_slam",
+          "path": "BossAdditions/realm_of_titans/kronos/special_ground_slam.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_summon",
+          "path": "BossAdditions/realm_of_titans/kronos/special_summon.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_charge",
+          "path": "BossAdditions/realm_of_titans/kronos/special_charge.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_volley",
+          "path": "BossAdditions/realm_of_titans/kronos/special_volley.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_regeneration",
+          "path": "BossAdditions/realm_of_titans/kronos/special_regeneration.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_time_stop",
+          "path": "BossAdditions/realm_of_titans/kronos/special_time_stop.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        }
+      ]
+    },
+    {
+      "name": "Chaos Primordial",
+      "id": "chaos_primordial",
+      "world": "Primordial Chaos",
+      "animations": [
+        {
+          "animation": "entrance",
+          "path": "BossAdditions/primordial_chaos/chaos_primordial/entrance.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "enrage",
+          "path": "BossAdditions/primordial_chaos/chaos_primordial/enrage.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": null,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_ground_slam",
+          "path": "BossAdditions/primordial_chaos/chaos_primordial/special_ground_slam.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_summon",
+          "path": "BossAdditions/primordial_chaos/chaos_primordial/special_summon.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_charge",
+          "path": "BossAdditions/primordial_chaos/chaos_primordial/special_charge.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_volley",
+          "path": "BossAdditions/primordial_chaos/chaos_primordial/special_volley.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_regeneration",
+          "path": "BossAdditions/primordial_chaos/chaos_primordial/special_regeneration.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        },
+        {
+          "animation": "special_time_stop",
+          "path": "BossAdditions/primordial_chaos/chaos_primordial/special_time_stop.png",
+          "frames": 8,
+          "columns": 4,
+          "rows": 2,
+          "frameWidth": 512,
+          "frameHeight": 512,
+          "fps": 12,
+          "loop": false,
+          "pivot": [
+            0.5,
+            0.137
+          ],
+          "frameOrder": "row-major top-left",
+          "impactFrame": 4,
+          "uniqueFrames": 7
+        }
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "name": "Thunderbolt",
+      "path": "effects/thunderbolt.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Wrath of Olympus",
+      "path": "effects/wrath_of_olympus.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Grasp of the Dead",
+      "path": "effects/grasp_of_the_dead.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Army of the Damned",
+      "path": "effects/army_of_the_damned.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Tidal Wave",
+      "path": "effects/tidal_wave.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Maelstrom",
+      "path": "effects/maelstrom.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Zeus Portal",
+      "path": "effects/zeus_portal.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Hades Portal",
+      "path": "effects/hades_portal.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Poseidon Portal",
+      "path": "effects/poseidon_portal.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Physical Impact",
+      "path": "effects/physical_impact.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Lightning Impact",
+      "path": "effects/lightning_impact.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Death Impact",
+      "path": "effects/death_impact.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Water Impact",
+      "path": "effects/water_impact.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Fire Impact",
+      "path": "effects/fire_impact.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Curse Impact",
+      "path": "effects/curse_impact.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Arrow",
+      "path": "effects/arrow.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Lightning Projectile",
+      "path": "effects/lightning_projectile.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Orb",
+      "path": "effects/orb.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Bone",
+      "path": "effects/bone.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Water Jet",
+      "path": "effects/water_jet.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Fireball",
+      "path": "effects/fireball.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Spear",
+      "path": "effects/spear.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Feather",
+      "path": "effects/feather.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Burn",
+      "path": "effects/burn.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Freeze",
+      "path": "effects/freeze.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Poison",
+      "path": "effects/poison.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Stun",
+      "path": "effects/stun.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Curse",
+      "path": "effects/curse.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Shield",
+      "path": "effects/shield.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Heal",
+      "path": "effects/heal.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Haste",
+      "path": "effects/haste.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Merge",
+      "path": "effects/merge.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Star 2",
+      "path": "effects/star_2.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Star 3",
+      "path": "effects/star_3.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Gold Aura",
+      "path": "effects/gold_aura.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    }
+  ],
+  "ui": [
+    {
+      "name": "Chest Open Rare",
+      "path": "ui/chest_open_rare.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Chest Open Super Rare",
+      "path": "ui/chest_open_super_rare.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Chest Open Epic",
+      "path": "ui/chest_open_epic.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Chest Open Mythic",
+      "path": "ui/chest_open_mythic.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Chest Open Legendary",
+      "path": "ui/chest_open_legendary.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Blessing Reveal",
+      "path": "ui/blessing_reveal.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Victory Banner",
+      "path": "ui/victory_banner.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Defeat Banner",
+      "path": "ui/defeat_banner.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Level Up",
+      "path": "ui/level_up.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Hero Upgrade",
+      "path": "ui/hero_upgrade.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "God Upgrade",
+      "path": "ui/god_upgrade.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Flying Coin",
+      "path": "ui/flying_coin.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Flying Crystal",
+      "path": "ui/flying_crystal.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Boss Banner",
+      "path": "ui/boss_banner.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Wave Banner",
+      "path": "ui/wave_banner.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    },
+    {
+      "name": "Screen Transition",
+      "path": "ui/screen_transition.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.137
+      ],
+      "frameOrder": "row-major top-left",
+      "impactFrame": null,
+      "uniqueFrames": 8
+    }
+  ],
+  "limitations": [
+    "Procedural prototype art, not final hand-painted Zeus style.",
+    "Boss mechanics are candidate visual clips; map to existing game definitions.",
+    "No Unity runtime testing.",
+    "Boss clips reuse existing portrait with animated overlays, not custom skeletal action. Only use mechanics actually present in game.",
+    "Archer enemy pose corrections not included; use existing clips and inspect projectile sockets.",
+    "UI artwork is generic animation overlays without final text, rarity-specific layout or reward logic.",
+    "Ability poses and effects are stylized approximations, not exact bespoke choreography; Hydra head timing, bone disassembly, and special support gestures need refinement.",
+    "60 FPS is a runtime target, not authored frame rate."
+  ],
+  "counts": {
+    "heroes": 30,
+    "bossAdditions": 8,
+    "effects": 35,
+    "ui": 16,
+    "heroAnimations": 210,
+    "bossAnimations": 64
+  }
+}

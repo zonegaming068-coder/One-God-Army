@@ -238,6 +238,14 @@ namespace OneGodArmy
         /// <summary>Boss special animation (sprite bosses only). Returns false if this view has none.</summary>
         public bool PlaySpecial(float impactAt = 0f) => anim != null && anim.PlaySpecial(impactAt);
         public bool HasSpecial => anim != null && animSet.HasSpecial;
+        public bool PlayMechanic(string mechanic, float impactAt = 0f) => anim != null && anim.PlayMechanic(mechanic, impactAt);
+        public bool PlaySpawn() => anim != null && anim.PlaySpawn();
+        public bool PlayEntrance() => anim != null && anim.PlayEntrance();
+        public bool PlayEnrage() => anim != null && anim.PlayEnrage();
+        public bool PlayAbility(float attacksPerSecond) => anim != null && anim.PlayAbility(attacksPerSecond);
+        public bool HasAbilityClip => anim != null && SpriteAnimSet.Has(animSet.ability);
+        /// <summary>Summon / boss-arrival one-shot in progress: hold position, no swings.</summary>
+        public bool InIntro => anim != null && !anim.IsDead && anim.InIntro;
 
         public void PlayHit(Color? color = null, bool heavy = true)
         {
@@ -266,7 +274,7 @@ namespace OneGodArmy
 
         public void SetStars(int stars, Color glow)
         {
-            if (anim != null) return; // gods with imported art do not merge
+            if (anim != null && animSet.godIdleEffects) return; // gods with imported art do not merge
             if (stars <= 1)
             {
                 if (starBadge) starBadge.gameObject.SetActive(false);

@@ -103,6 +103,8 @@ namespace OneGodArmy
             u.AttachBar(HealthBar.Create(unitRoot));
             players.Add(u);
             // summon effect
+            u.view.PlaySpawn();
+            HeroFx.Portal(u.Pos, h.god, h.rarity);
             Fx.Flash(u.view.CenterWorld, Palette.Of(h.rarity), 2.2f, 0.35f);
             Fx.Ring(u.Pos, Palette.Of(h.rarity), 2.2f, 0.45f);
             Fx.Burst(u.view.CenterWorld, Palette.Of(h.rarity), h.rarity >= Rarity.Mythic ? 18 : 8, 3f, 0.2f, 0.5f, 3f);
@@ -242,6 +244,8 @@ namespace OneGodArmy
 
             if (u.dragging) { u.view.Tick(dt, false, tint, tintCol); u.view.SetSortingByY(u.Pos.y, 5000); return; }
             if (u.Disabled) { u.view.Tick(dt, false, tint, tintCol); return; }
+            // Summon / boss-arrival clip: the unit materialises in place before it acts.
+            if (u.view.InIntro) { u.view.Tick(dt, false, tint, tintCol); u.view.SetSortingByY(u.Pos.y); return; }
 
             if (u.attackCooldown > 0) u.attackCooldown -= dt;
 
@@ -395,32 +399,48 @@ namespace OneGodArmy
 
         // ------------------------------------------------------------ attacks
 
+        /// <summary>Abilities that trigger on an attack (and so get the Ability animation); the rest are passive.</summary>
+        static bool IsProcAbility(HeroAbility a) => a switch
+        {
+            HeroAbility.None or HeroAbility.Taunt or HeroAbility.RallyAura or HeroAbility.ReviveOnce or HeroAbility.Rebirth
+                or HeroAbility.Dash or HeroAbility.Lifesteal or HeroAbility.Pierce or HeroAbility.Thorns or HeroAbility.TimeWarp => false,
+            _ => true,
+        };
+
         void Attack(Unit u, Unit target)
         {
             bool ranged = u.attackStyle != AttackStyle.Melee;
+            // The ability roll happens when the swing starts, so a proc swing can play the Ability clip;
+            // its damage still resolves exactly once, on that clip's impact frame.
+            int next = u.attackCount + 1;
+            bool proc = u.ability != HeroAbility.None && (u.abilityEvery <= 0 || next % u.abilityEvery == 0) && Random.value <= u.abilityChance;
             if (u.view.SpriteAnim != null && !u.view.SpriteAnim.InSpecial)
             {
                 // A previous swing that never reached its impact frame resolves now: damage is never lost or doubled.
                 if (u.pendingImpact != null) { var prev = u.pendingImpact; u.pendingImpact = null; prev(); }
-                u.view.PlayAttack(ranged, u.AttackSpeedNow);
+                // Ability clip only for real procs (every Nth swing or a chance roll); abilities that fire on every
+                // attack (abilityEvery 0, chance 1, e.g. Thunder Mage's chain) keep the normal attack clip.
+                bool special = u.abilityEvery >= 2 || u.abilityChance < 0.999f;
+                bool abilityClip = proc && special && IsProcAbility(u.ability) && u.view.PlayAbility(u.AttackSpeedNow);
+                if (abilityClip) HeroFx.AbilityCast(u);
+                else u.view.PlayAttack(ranged, u.AttackSpeedNow);
                 u.pendingImpact = () =>
                 {
                     var t = target != null && target.Alive ? target : FindTarget(u);
                     if (t == null || !t.Alive) return;
-                    ResolveAttack(u, t, ranged);
+                    ResolveAttack(u, t, ranged, proc);
                 };
                 return;
             }
             // Procedural rig, or a boss mid-special (its special animation stands in for the swing).
             if (u.view.SpriteAnim == null) u.view.PlayAttack(ranged, u.AttackSpeedNow);
             else if (u.pendingImpact != null) { var prev = u.pendingImpact; u.pendingImpact = null; prev(); }
-            ResolveAttack(u, target, ranged);
+            ResolveAttack(u, target, ranged, proc);
         }
 
-        void ResolveAttack(Unit u, Unit target, bool ranged)
+        void ResolveAttack(Unit u, Unit target, bool ranged, bool proc)
         {
             u.attackCount++;
-            bool proc = u.ability != HeroAbility.None && (u.abilityEvery <= 0 || u.attackCount % u.abilityEvery == 0) && Random.value <= u.abilityChance;
 
             var targets = new List<Unit> { target };
             if (proc && u.ability == HeroAbility.Multishot) targets.AddRange(NearestEnemiesOf(u, target, Mathf.RoundToInt(u.abilityV1 * (u.stars >= 3 ? 1.5f : 1f)), 6f));
@@ -681,6 +701,7 @@ namespace OneGodArmy
             t.hp -= amount;
             t.lastHitTime = simTime;
             t.view.PlayHit(crit ? new Color(1f, 0.9f, 0.4f) : Color.white, crit || dealt >= t.maxHp * 0.025f);
+            if (!silentNumbers || isAbility) HeroFx.Impact(t, src != null && src.team == Team.Enemy ? Element.Physical : el, crit || isAbility);
             t.RefreshBar();
 
             if (!silentNumbers || dealt >= 1f)
@@ -737,6 +758,7 @@ namespace OneGodArmy
             if (u == null || !u.Alive || amount <= 0) return;
             float before = u.hp;
             u.hp = Mathf.Min(u.maxHp, u.hp + amount);
+            if (showNumber && u.hp - before >= 1f) HeroFx.Heal(u);
             if (showNumber && u.hp - before >= 1f) Fx.Number(u.view.HeadWorld, "+" + Mathf.RoundToInt(u.hp - before), new Color(0.45f, 1f, 0.5f), 0.7f);
             u.RefreshBar();
         }
@@ -745,6 +767,7 @@ namespace OneGodArmy
         {
             if (u == null || !u.Alive) return;
             u.shield = Mathf.Min(u.maxHp * 0.6f, u.shield + amount);
+            HeroFx.Shield(u);
             u.RefreshBar();
         }
 
@@ -889,6 +912,7 @@ namespace OneGodArmy
             Fx.Ring(keep.Pos, col, 3f, 0.5f);
             Fx.Burst(keep.view.CenterWorld, col, keep.stars == 3 ? 30 : 16, 4f, 0.25f, 0.7f, 2f);
             if (keep.stars == 3) { Fx.Shake(0.15f, 0.3f); SkyBolt(keep.view.CenterWorld, col, 1f); }
+            HeroFx.Merge(keep);
             Fx.Number(keep.view.HeadWorld + Vector3.up * 0.3f, keep.stars == 3 ? "3 STARS - DIVINE!" : "2 STARS - EVOLVED!", col, 1f, 1.1f);
             Profile.Data.stats.merges++;
             Profile.Track(QuestType.MergeHeroes, 1);

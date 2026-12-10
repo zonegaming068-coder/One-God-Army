@@ -107,6 +107,48 @@ TextureImporter:
   - first:
       213: -563365383379477458
     second: sphinx_pharaoh_34
+  - first:
+      213: 841409616855302598
+    second: sphinx_pharaoh_35
+  - first:
+      213: 5692964725408298429
+    second: sphinx_pharaoh_36
+  - first:
+      213: 5814905917117190965
+    second: sphinx_pharaoh_37
+  - first:
+      213: 1238736752064856127
+    second: sphinx_pharaoh_38
+  - first:
+      213: 4253197279693961986
+    second: sphinx_pharaoh_39
+  - first:
+      213: 1428600414751805463
+    second: sphinx_pharaoh_40
+  - first:
+      213: -4098581156801220474
+    second: sphinx_pharaoh_41
+  - first:
+      213: 9037717278806042498
+    second: sphinx_pharaoh_42
+  - first:
+      213: -2530657258907837816
+    second: sphinx_pharaoh_43
+  - first:
+      213: -5320616199418288370
+    second: sphinx_pharaoh_44
+  - first:
+      213: 7788511149769682672
+    second: sphinx_pharaoh_45
+  - first:
+      213: -4225141595990386902
+    second: sphinx_pharaoh_46
+  - first:
+      213: 6312019056299466465
+    second: sphinx_pharaoh_47
+  - first:
+      213: -5172776730531385756
+    second: sphinx_pharaoh_48
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -246,12 +288,12 @@ TextureImporter:
       name: sphinx_pharaoh_10
       rect:
         serializedVersion: 2
-        x: 1096
-        y: 1008
-        width: 274
-        height: 252
+        x: 846
+        y: 1256
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -268,12 +310,12 @@ TextureImporter:
       name: sphinx_pharaoh_11
       rect:
         serializedVersion: 2
-        x: 1370
-        y: 1008
-        width: 274
-        height: 252
+        x: 1128
+        y: 1256
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -290,12 +332,12 @@ TextureImporter:
       name: sphinx_pharaoh_12
       rect:
         serializedVersion: 2
-        x: 0
-        y: 756
-        width: 274
-        height: 252
+        x: 1410
+        y: 1256
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -312,12 +354,12 @@ TextureImporter:
       name: sphinx_pharaoh_13
       rect:
         serializedVersion: 2
-        x: 274
-        y: 756
-        width: 274
-        height: 252
+        x: 1692
+        y: 1256
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -334,12 +376,12 @@ TextureImporter:
       name: sphinx_pharaoh_14
       rect:
         serializedVersion: 2
-        x: 548
-        y: 756
-        width: 274
-        height: 252
+        x: 0
+        y: 942
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -356,12 +398,12 @@ TextureImporter:
       name: sphinx_pharaoh_15
       rect:
         serializedVersion: 2
-        x: 822
-        y: 756
-        width: 274
-        height: 252
+        x: 282
+        y: 942
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -378,12 +420,12 @@ TextureImporter:
       name: sphinx_pharaoh_16
       rect:
         serializedVersion: 2
-        x: 1096
-        y: 756
-        width: 274
-        height: 252
+        x: 564
+        y: 942
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -400,12 +442,12 @@ TextureImporter:
       name: sphinx_pharaoh_17
       rect:
         serializedVersion: 2
-        x: 1370
-        y: 756
-        width: 274
-        height: 252
+        x: 846
+        y: 942
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -422,12 +464,12 @@ TextureImporter:
       name: sphinx_pharaoh_18
       rect:
         serializedVersion: 2
-        x: 0
-        y: 504
-        width: 274
-        height: 252
+        x: 1128
+        y: 942
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -444,12 +486,12 @@ TextureImporter:
       name: sphinx_pharaoh_19
       rect:
         serializedVersion: 2
-        x: 274
-        y: 504
-        width: 274
-        height: 252
+        x: 1410
+        y: 942
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -466,12 +508,12 @@ TextureImporter:
       name: sphinx_pharaoh_20
       rect:
         serializedVersion: 2
-        x: 548
-        y: 504
-        width: 274
-        height: 252
+        x: 1692
+        y: 942
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -488,12 +530,12 @@ TextureImporter:
       name: sphinx_pharaoh_21
       rect:
         serializedVersion: 2
-        x: 822
-        y: 504
-        width: 274
-        height: 252
+        x: 0
+        y: 628
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -510,12 +552,12 @@ TextureImporter:
       name: sphinx_pharaoh_22
       rect:
         serializedVersion: 2
-        x: 1096
-        y: 504
-        width: 274
-        height: 252
+        x: 282
+        y: 628
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -532,12 +574,12 @@ TextureImporter:
       name: sphinx_pharaoh_23
       rect:
         serializedVersion: 2
-        x: 1370
-        y: 504
-        width: 274
-        height: 252
+        x: 564
+        y: 628
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -554,12 +596,12 @@ TextureImporter:
       name: sphinx_pharaoh_24
       rect:
         serializedVersion: 2
-        x: 0
-        y: 252
-        width: 274
-        height: 252
+        x: 846
+        y: 628
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -576,12 +618,12 @@ TextureImporter:
       name: sphinx_pharaoh_25
       rect:
         serializedVersion: 2
-        x: 274
-        y: 252
-        width: 274
-        height: 252
+        x: 1128
+        y: 628
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -598,12 +640,12 @@ TextureImporter:
       name: sphinx_pharaoh_26
       rect:
         serializedVersion: 2
-        x: 548
-        y: 252
-        width: 274
-        height: 252
+        x: 1410
+        y: 628
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -620,12 +662,12 @@ TextureImporter:
       name: sphinx_pharaoh_27
       rect:
         serializedVersion: 2
-        x: 822
-        y: 252
-        width: 274
-        height: 252
+        x: 1692
+        y: 628
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -642,12 +684,12 @@ TextureImporter:
       name: sphinx_pharaoh_28
       rect:
         serializedVersion: 2
-        x: 1096
-        y: 252
-        width: 274
-        height: 252
+        x: 0
+        y: 314
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -664,12 +706,12 @@ TextureImporter:
       name: sphinx_pharaoh_29
       rect:
         serializedVersion: 2
-        x: 1370
-        y: 252
-        width: 274
-        height: 252
+        x: 282
+        y: 314
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -686,12 +728,12 @@ TextureImporter:
       name: sphinx_pharaoh_30
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 274
-        height: 252
+        x: 564
+        y: 314
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -708,12 +750,12 @@ TextureImporter:
       name: sphinx_pharaoh_31
       rect:
         serializedVersion: 2
-        x: 274
-        y: 0
-        width: 274
-        height: 252
+        x: 846
+        y: 314
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -730,12 +772,12 @@ TextureImporter:
       name: sphinx_pharaoh_32
       rect:
         serializedVersion: 2
-        x: 548
-        y: 0
-        width: 274
-        height: 252
+        x: 1128
+        y: 314
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -752,12 +794,12 @@ TextureImporter:
       name: sphinx_pharaoh_33
       rect:
         serializedVersion: 2
-        x: 822
-        y: 0
-        width: 274
-        height: 252
+        x: 1410
+        y: 314
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -774,12 +816,12 @@ TextureImporter:
       name: sphinx_pharaoh_34
       rect:
         serializedVersion: 2
-        x: 1096
-        y: 0
-        width: 274
-        height: 252
+        x: 1692
+        y: 314
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -793,23 +835,177 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
+      name: sphinx_pharaoh_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 282
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1024ba6994dab00800000000000000
+      internalID: 841409616855302598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sphinx_pharaoh_36
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 0
+        width: 282
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db57ac05149710f40800000000000000
+      internalID: 5692964725408298429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sphinx_pharaoh_37
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 0
+        width: 282
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53356187f12b2b050800000000000000
+      internalID: 5814905917117190965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sphinx_pharaoh_38
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 0
+        width: 282
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f300c0d4380e03110800000000000000
+      internalID: 1238736752064856127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sphinx_pharaoh_39
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 0
+        width: 282
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bf0d73464660b30800000000000000
+      internalID: 4253197279693961986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sphinx_pharaoh_40
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 0
+        width: 282
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710d147128863d310800000000000000
+      internalID: 1428600414751805463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sphinx_pharaoh_41
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 0
+        width: 282
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680f0c1372aee17c0800000000000000
+      internalID: -4098581156801220474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
       name: sphinx_pharaoh_00
       rect:
         serializedVersion: 2
         x: 0
-        y: 1260
-        width: 274
-        height: 252
+        y: 1570
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 338d47bbfe7214ff8806e7269681cb78
-      internalID: -1355153223
+      spriteID: f094fa88a1a064f58b2a2925f74d33d2
+      internalID: 1762739046
       vertices: []
       indices: 
       edges: []
@@ -818,20 +1014,20 @@ TextureImporter:
       name: sphinx_pharaoh_01
       rect:
         serializedVersion: 2
-        x: 274
-        y: 1260
-        width: 274
-        height: 252
+        x: 282
+        y: 1570
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c85772075f2984643bf038f0b0d0a345
-      internalID: 529790885
+      spriteID: 357d7ac949a4547be81394fa59862322
+      internalID: 403147040
       vertices: []
       indices: 
       edges: []
@@ -840,20 +1036,20 @@ TextureImporter:
       name: sphinx_pharaoh_02
       rect:
         serializedVersion: 2
-        x: 548
-        y: 1260
-        width: 274
-        height: 252
+        x: 564
+        y: 1570
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5a7b906cef8cf40909c6f78ee35696c8
-      internalID: 1209064473
+      spriteID: 0fd2ab6c88f684d8987f4d773c498c56
+      internalID: 1236246750
       vertices: []
       indices: 
       edges: []
@@ -862,20 +1058,20 @@ TextureImporter:
       name: sphinx_pharaoh_03
       rect:
         serializedVersion: 2
-        x: 822
-        y: 1260
-        width: 274
-        height: 252
+        x: 846
+        y: 1570
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e1b155724aa0040119da47ea19cefdc3
-      internalID: 1589547070
+      spriteID: bcf345b8d174f487297ab5a1b6ea63a2
+      internalID: 1082603699
       vertices: []
       indices: 
       edges: []
@@ -884,20 +1080,20 @@ TextureImporter:
       name: sphinx_pharaoh_04
       rect:
         serializedVersion: 2
-        x: 1096
-        y: 1260
-        width: 274
-        height: 252
+        x: 1128
+        y: 1570
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: dee9da00641684117b5773ec7ad7bae1
-      internalID: -895681917
+      spriteID: 56537f494f3684791a440e53f9f3b098
+      internalID: -1674864337
       vertices: []
       indices: 
       edges: []
@@ -906,20 +1102,20 @@ TextureImporter:
       name: sphinx_pharaoh_05
       rect:
         serializedVersion: 2
-        x: 1370
-        y: 1260
-        width: 274
-        height: 252
+        x: 1410
+        y: 1570
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 336153c18fd544e5aa7ff7143bb50da8
-      internalID: 608552262
+      spriteID: a2c2ae7a3efea4a1c8b204afd0cf0c73
+      internalID: -788910784
       vertices: []
       indices: 
       edges: []
@@ -928,20 +1124,20 @@ TextureImporter:
       name: sphinx_pharaoh_06
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1008
-        width: 274
-        height: 252
+        x: 1692
+        y: 1570
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a58ff8b172239457db9aa54588fba88b
-      internalID: 1112637716
+      spriteID: 4c3b1b6214d464b8c95dfb2ba07ef44b
+      internalID: -402593597
       vertices: []
       indices: 
       edges: []
@@ -950,20 +1146,20 @@ TextureImporter:
       name: sphinx_pharaoh_07
       rect:
         serializedVersion: 2
-        x: 274
-        y: 1008
-        width: 274
-        height: 252
+        x: 0
+        y: 1256
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 910ceb374077b462f935c70ec5052713
-      internalID: 2097296630
+      spriteID: 151b56025b495489fa1f55e1a98838f5
+      internalID: -795808927
       vertices: []
       indices: 
       edges: []
@@ -972,20 +1168,20 @@ TextureImporter:
       name: sphinx_pharaoh_08
       rect:
         serializedVersion: 2
-        x: 548
-        y: 1008
-        width: 274
-        height: 252
+        x: 282
+        y: 1256
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 820a96adfabec4a4eb84565a2be512da
-      internalID: 55440563
+      spriteID: 13bc14e19151844e78ad269b79bc6bf2
+      internalID: 184764640
       vertices: []
       indices: 
       edges: []
@@ -994,20 +1190,20 @@ TextureImporter:
       name: sphinx_pharaoh_09
       rect:
         serializedVersion: 2
-        x: 822
-        y: 1008
-        width: 274
-        height: 252
+        x: 564
+        y: 1256
+        width: 282
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.01904762}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6861ff75df633488ea78d1a995960da6
-      internalID: 856660668
+      spriteID: 17e2f1a43dcc346f0a9f82c09796d906
+      internalID: -1983740857
       vertices: []
       indices: 
       edges: []
@@ -1016,7 +1212,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 65884e33b050e45078eaf560b02e8a98
+    spriteID: 769aa0e6940374b858d8e90a061fcbdd
     internalID: 0
     vertices: []
     indices: 
@@ -1026,16 +1222,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      sphinx_pharaoh_00: -1355153223
-      sphinx_pharaoh_01: 529790885
-      sphinx_pharaoh_02: 1209064473
-      sphinx_pharaoh_03: 1589547070
-      sphinx_pharaoh_04: -895681917
-      sphinx_pharaoh_05: 608552262
-      sphinx_pharaoh_06: 1112637716
-      sphinx_pharaoh_07: 2097296630
-      sphinx_pharaoh_08: 55440563
-      sphinx_pharaoh_09: 856660668
+      sphinx_pharaoh_00: 1762739046
+      sphinx_pharaoh_01: 403147040
+      sphinx_pharaoh_02: 1236246750
+      sphinx_pharaoh_03: 1082603699
+      sphinx_pharaoh_04: -1674864337
+      sphinx_pharaoh_05: -788910784
+      sphinx_pharaoh_06: -402593597
+      sphinx_pharaoh_07: -795808927
+      sphinx_pharaoh_08: 184764640
+      sphinx_pharaoh_09: -1983740857
       sphinx_pharaoh_10: -4803874577791163916
       sphinx_pharaoh_11: 6851857287721857120
       sphinx_pharaoh_12: -2921706890843283502
@@ -1061,6 +1257,13 @@ TextureImporter:
       sphinx_pharaoh_32: -2587172748336462844
       sphinx_pharaoh_33: 2105728019957683911
       sphinx_pharaoh_34: -563365383379477458
+      sphinx_pharaoh_35: 841409616855302598
+      sphinx_pharaoh_36: 5692964725408298429
+      sphinx_pharaoh_37: 5814905917117190965
+      sphinx_pharaoh_38: 1238736752064856127
+      sphinx_pharaoh_39: 4253197279693961986
+      sphinx_pharaoh_40: 1428600414751805463
+      sphinx_pharaoh_41: -4098581156801220474
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

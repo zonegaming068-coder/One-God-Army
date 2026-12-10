@@ -1,0 +1,1112 @@
+fileFormatVersion: 2
+guid: f99df29a46ea54e32988ebe8e61def55
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3463361711507626925
+    second: zeus_divine_phoenix_0
+  - first:
+      213: -1614978620865122586
+    second: zeus_divine_phoenix_1
+  - first:
+      213: -1541652078406631771
+    second: zeus_divine_phoenix_2
+  - first:
+      213: -5809513730416354569
+    second: zeus_divine_phoenix_3
+  - first:
+      213: 5344073518959389690
+    second: zeus_divine_phoenix_4
+  - first:
+      213: 868678195130263266
+    second: zeus_divine_phoenix_5
+  - first:
+      213: -5237322234873139736
+    second: zeus_divine_phoenix_6
+  - first:
+      213: -975325428992397791
+    second: zeus_divine_phoenix_7
+  - first:
+      213: -8351088530066740571
+    second: zeus_divine_phoenix_8
+  - first:
+      213: -2808250035638706302
+    second: zeus_divine_phoenix_9
+  - first:
+      213: -2660905678732547679
+    second: zeus_divine_phoenix_10
+  - first:
+      213: -7778786620121612399
+    second: zeus_divine_phoenix_11
+  - first:
+      213: -7877115050991235658
+    second: zeus_divine_phoenix_12
+  - first:
+      213: -5874315712613457197
+    second: zeus_divine_phoenix_13
+  - first:
+      213: 4575737284912418985
+    second: zeus_divine_phoenix_14
+  - first:
+      213: 6998668943560956806
+    second: zeus_divine_phoenix_15
+  - first:
+      213: -6754843660406469898
+    second: zeus_divine_phoenix_16
+  - first:
+      213: 4829252179208222296
+    second: zeus_divine_phoenix_17
+  - first:
+      213: -6770765639006337571
+    second: zeus_divine_phoenix_18
+  - first:
+      213: -5018777494431618235
+    second: zeus_divine_phoenix_19
+  - first:
+      213: 4743438916742434510
+    second: zeus_divine_phoenix_20
+  - first:
+      213: -9029182413815980003
+    second: zeus_divine_phoenix_21
+  - first:
+      213: -6128197208251075382
+    second: zeus_divine_phoenix_22
+  - first:
+      213: -1206495439455726821
+    second: zeus_divine_phoenix_23
+  - first:
+      213: -2189185024424508601
+    second: zeus_divine_phoenix_24
+  - first:
+      213: 8965971021664751999
+    second: zeus_divine_phoenix_25
+  - first:
+      213: 7602164704231650405
+    second: zeus_divine_phoenix_26
+  - first:
+      213: -8743783938901591309
+    second: zeus_divine_phoenix_27
+  - first:
+      213: 6066015691396911564
+    second: zeus_divine_phoenix_28
+  - first:
+      213: -4950214002872420514
+    second: zeus_divine_phoenix_29
+  - first:
+      213: -7006675234036884243
+    second: zeus_divine_phoenix_30
+  - first:
+      213: -6472725374110297341
+    second: zeus_divine_phoenix_31
+  - first:
+      213: -8105389476829079802
+    second: zeus_divine_phoenix_32
+  - first:
+      213: 5103320819950325512
+    second: zeus_divine_phoenix_33
+  - first:
+      213: -5571422217346234593
+    second: zeus_divine_phoenix_34
+  - first:
+      213: 192934405381513792
+    second: zeus_divine_phoenix_35
+  - first:
+      213: 3307016753446621318
+    second: zeus_divine_phoenix_36
+  - first:
+      213: -5969928220569385998
+    second: zeus_divine_phoenix_37
+  - first:
+      213: -9212035196194385320
+    second: zeus_divine_phoenix_38
+  - first:
+      213: -2671776361086249632
+    second: zeus_divine_phoenix_39
+  - first:
+      213: 476474174761686978
+    second: zeus_divine_phoenix_40
+  - first:
+      213: 1954363047074012965
+    second: zeus_divine_phoenix_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_10
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9a35e1260921bd0800000000000000
+      internalID: -2660905678732547679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_11
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ff61468c23c0490800000000000000
+      internalID: -7778786620121612399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdc8ca889ddea290800000000000000
+      internalID: -7877115050991235658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_13
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2ed2b9bfc3a7ea0800000000000000
+      internalID: -5874315712613457197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_14
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a017bc31d8408f30800000000000000
+      internalID: 4575737284912418985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_15
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b5289d254402160800000000000000
+      internalID: 6998668943560956806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_16
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa4c24ca79f142a0800000000000000
+      internalID: -6754843660406469898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_17
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856bc704543f40340800000000000000
+      internalID: 4829252179208222296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd54b9d36886902a0800000000000000
+      internalID: -6770765639006337571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_19
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54badad9578b95ab0800000000000000
+      internalID: -5018777494431618235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_20
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece423e109414d140800000000000000
+      internalID: 4743438916742434510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_21
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d106b4cee66e1b280800000000000000
+      internalID: -9029182413815980003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_22
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac477a09b1544faa0800000000000000
+      internalID: -6128197208251075382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_23
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13dc144acaa14fe0800000000000000
+      internalID: -1206495439455726821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743829fa1d37e91e0800000000000000
+      internalID: -2189185024424508601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_25
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7116c4f3278d6c70800000000000000
+      internalID: 8965971021664751999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_26
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5647dbf3580508960800000000000000
+      internalID: 7602164704231650405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_27
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa310985d6d7a680800000000000000
+      internalID: -8743783938901591309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_28
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc198a7d121de2450800000000000000
+      internalID: 6066015691396911564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_29
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57ff9c779e4d4bb0800000000000000
+      internalID: -4950214002872420514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec54b26ff943ce90800000000000000
+      internalID: -7006675234036884243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_31
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3039f73f0924c26a0800000000000000
+      internalID: -6472725374110297341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_32
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607d96b073fd38f80800000000000000
+      internalID: -8105389476829079802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_33
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f8ef74f33a2d640800000000000000
+      internalID: 5103320819950325512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_34
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17cb5113055ea2b0800000000000000
+      internalID: -5571422217346234593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_35
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04267b9c1d07da200800000000000000
+      internalID: 192934405381513792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cc39422d6ac14ff5a396a8bfb1a30af
+      internalID: 1331780036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_01
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 481aa63e9343f4f39ae826b7e9f72054
+      internalID: -1142647138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_02
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8cd9df9de0fb4f37ae4fa27fbed7aba
+      internalID: 1187113319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_03
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2933a2a3501024eba9db5bc69f3ace57
+      internalID: 765517852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_04
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d84a60ded20e4776ac8ebb6702a87fd
+      internalID: 912685591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_05
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36aaada9422ab4c9f99a50825a1842d8
+      internalID: -1581592099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00c53c3a4b0dc403c8bb70562fd5e41a
+      internalID: -625827462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_07
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2afae38535f644dea8a1aadb1f53577
+      internalID: -1900175135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_08
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b1316b31fafb423c813858b81f612af
+      internalID: 2118224162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_phoenix_09
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c015279d8acf44139b0fddc0c34c15f
+      internalID: 1688744957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e6509a48fea4c407cb264a4c27e60649
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zeus_divine_phoenix_00: 1331780036
+      zeus_divine_phoenix_01: -1142647138
+      zeus_divine_phoenix_02: 1187113319
+      zeus_divine_phoenix_03: 765517852
+      zeus_divine_phoenix_04: 912685591
+      zeus_divine_phoenix_05: -1581592099
+      zeus_divine_phoenix_06: -625827462
+      zeus_divine_phoenix_07: -1900175135
+      zeus_divine_phoenix_08: 2118224162
+      zeus_divine_phoenix_09: 1688744957
+      zeus_divine_phoenix_10: -2660905678732547679
+      zeus_divine_phoenix_11: -7778786620121612399
+      zeus_divine_phoenix_12: -7877115050991235658
+      zeus_divine_phoenix_13: -5874315712613457197
+      zeus_divine_phoenix_14: 4575737284912418985
+      zeus_divine_phoenix_15: 6998668943560956806
+      zeus_divine_phoenix_16: -6754843660406469898
+      zeus_divine_phoenix_17: 4829252179208222296
+      zeus_divine_phoenix_18: -6770765639006337571
+      zeus_divine_phoenix_19: -5018777494431618235
+      zeus_divine_phoenix_20: 4743438916742434510
+      zeus_divine_phoenix_21: -9029182413815980003
+      zeus_divine_phoenix_22: -6128197208251075382
+      zeus_divine_phoenix_23: -1206495439455726821
+      zeus_divine_phoenix_24: -2189185024424508601
+      zeus_divine_phoenix_25: 8965971021664751999
+      zeus_divine_phoenix_26: 7602164704231650405
+      zeus_divine_phoenix_27: -8743783938901591309
+      zeus_divine_phoenix_28: 6066015691396911564
+      zeus_divine_phoenix_29: -4950214002872420514
+      zeus_divine_phoenix_30: -7006675234036884243
+      zeus_divine_phoenix_31: -6472725374110297341
+      zeus_divine_phoenix_32: -8105389476829079802
+      zeus_divine_phoenix_33: 5103320819950325512
+      zeus_divine_phoenix_34: -5571422217346234593
+      zeus_divine_phoenix_35: 192934405381513792
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -645,8 +645,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c8915ccb8ea3b49869295bdf0167b61c
-      internalID: 1867273562
+      spriteID: 5a7f9f74b470a4c5c9ad083e735249dc
+      internalID: 1993828113
       vertices: []
       indices: 
       edges: []
@@ -667,8 +667,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f48760e6c77b948518aae2a81a812124
-      internalID: -1995366933
+      spriteID: f7cb0af92e1134479b7d093143b354c0
+      internalID: -202642784
       vertices: []
       indices: 
       edges: []
@@ -689,8 +689,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d374b3b7674c345d985d34cea3d57dc2
-      internalID: -1391306216
+      spriteID: 29e9eb114a678490b9e98bfbc415a302
+      internalID: -27500603
       vertices: []
       indices: 
       edges: []
@@ -711,8 +711,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0eb546c0b30664918a073221591d5489
-      internalID: 1088859998
+      spriteID: e23dd879c12554d8ca69b28c90865a3f
+      internalID: -2009535841
       vertices: []
       indices: 
       edges: []
@@ -733,8 +733,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ae0b984dd434d435db5c596c7dc4d436
-      internalID: -55903855
+      spriteID: 31bbf0ea19c474fef83ce4a8b54b160a
+      internalID: -996062602
       vertices: []
       indices: 
       edges: []
@@ -755,8 +755,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 02be4a1e9e79b44f996375881ecac86d
-      internalID: -1478320035
+      spriteID: c26861c977dce45b7a86ce6ac7cd0189
+      internalID: 922261172
       vertices: []
       indices: 
       edges: []
@@ -777,8 +777,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: dc3af796f6d1e4cab8a18570ea268ada
-      internalID: 1566491567
+      spriteID: a73cc769bcb2b411782ebff94ed4d56d
+      internalID: 1405696990
       vertices: []
       indices: 
       edges: []
@@ -799,8 +799,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f3ba1b1f07f284abc835a339603cfa26
-      internalID: -1618987671
+      spriteID: 057edbe0261cb4051b3528125e179e07
+      internalID: 1592223322
       vertices: []
       indices: 
       edges: []
@@ -821,8 +821,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ffcf5a689367f489c92b9c2f9705b5c1
-      internalID: 810879679
+      spriteID: c5b819b5928aa47b6b79254db5da8268
+      internalID: 109570640
       vertices: []
       indices: 
       edges: []
@@ -843,8 +843,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5506410a282d34d6eaf1cae7a00532cb
-      internalID: -949620529
+      spriteID: b2778441d1d9f4b89aa04837c415f7d9
+      internalID: -106757237
       vertices: []
       indices: 
       edges: []
@@ -853,7 +853,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 538b339ce529a4bbb8d5f25c49509c0b
+    spriteID: b5ede376f5a2948288e9f067f609355a
     internalID: 0
     vertices: []
     indices: 
@@ -863,16 +863,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      restless_shade_00: 1867273562
-      restless_shade_01: -1995366933
-      restless_shade_02: -1391306216
-      restless_shade_03: 1088859998
-      restless_shade_04: -55903855
-      restless_shade_05: -1478320035
-      restless_shade_06: 1566491567
-      restless_shade_07: -1618987671
-      restless_shade_08: 810879679
-      restless_shade_09: -949620529
+      restless_shade_00: 1993828113
+      restless_shade_01: -202642784
+      restless_shade_02: -27500603
+      restless_shade_03: -2009535841
+      restless_shade_04: -996062602
+      restless_shade_05: 922261172
+      restless_shade_06: 1405696990
+      restless_shade_07: 1592223322
+      restless_shade_08: 109570640
+      restless_shade_09: -106757237
       restless_shade_10: -4181456286096929002
       restless_shade_11: 1779456630793779449
       restless_shade_12: 1529268152842473991

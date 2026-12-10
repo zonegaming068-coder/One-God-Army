@@ -1,0 +1,1135 @@
+fileFormatVersion: 2
+guid: 477396d2e72c14e41b3b7efb84a7138b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1326357319828053285
+    second: hades_cerberus_0
+  - first:
+      213: -195103388199934703
+    second: hades_cerberus_1
+  - first:
+      213: -8679470591856979989
+    second: hades_cerberus_2
+  - first:
+      213: 2527224125326018531
+    second: hades_cerberus_3
+  - first:
+      213: -3225401209652922507
+    second: hades_cerberus_4
+  - first:
+      213: -7887259692662918993
+    second: hades_cerberus_5
+  - first:
+      213: 941355410834898061
+    second: hades_cerberus_6
+  - first:
+      213: 4145470791438382596
+    second: hades_cerberus_7
+  - first:
+      213: 6136826696126222357
+    second: hades_cerberus_8
+  - first:
+      213: 8741111726579923306
+    second: hades_cerberus_9
+  - first:
+      213: -5580629931916700059
+    second: hades_cerberus_10
+  - first:
+      213: -8887342283094917806
+    second: hades_cerberus_11
+  - first:
+      213: -5713041239839387381
+    second: hades_cerberus_12
+  - first:
+      213: 6367963355707712265
+    second: hades_cerberus_13
+  - first:
+      213: -1237669587868570968
+    second: hades_cerberus_14
+  - first:
+      213: 754409017459153074
+    second: hades_cerberus_15
+  - first:
+      213: -820066528942566799
+    second: hades_cerberus_16
+  - first:
+      213: 7233659425489679855
+    second: hades_cerberus_17
+  - first:
+      213: -4181048340845352716
+    second: hades_cerberus_18
+  - first:
+      213: -13472783741095664
+    second: hades_cerberus_19
+  - first:
+      213: -6383031578810749259
+    second: hades_cerberus_20
+  - first:
+      213: -8493826255696652086
+    second: hades_cerberus_21
+  - first:
+      213: 6948172750820792476
+    second: hades_cerberus_22
+  - first:
+      213: 6361458017931134402
+    second: hades_cerberus_23
+  - first:
+      213: 2461017369811797405
+    second: hades_cerberus_24
+  - first:
+      213: 2290854340945621576
+    second: hades_cerberus_25
+  - first:
+      213: 8884860241407556941
+    second: hades_cerberus_26
+  - first:
+      213: 7195231205954821447
+    second: hades_cerberus_27
+  - first:
+      213: 759786521920936204
+    second: hades_cerberus_28
+  - first:
+      213: -7056800509259867869
+    second: hades_cerberus_29
+  - first:
+      213: 5139722712142903983
+    second: hades_cerberus_30
+  - first:
+      213: -8345976476651446541
+    second: hades_cerberus_31
+  - first:
+      213: 4314440492970986036
+    second: hades_cerberus_32
+  - first:
+      213: 6516378117565740639
+    second: hades_cerberus_33
+  - first:
+      213: 3630512356742156240
+    second: hades_cerberus_34
+  - first:
+      213: -6501527456252273868
+    second: hades_cerberus_35
+  - first:
+      213: -8252735986747581521
+    second: hades_cerberus_36
+  - first:
+      213: -5864178501806143068
+    second: hades_cerberus_37
+  - first:
+      213: 8378484233399065237
+    second: hades_cerberus_38
+  - first:
+      213: 2839203498153037859
+    second: hades_cerberus_39
+  - first:
+      213: -8551644209769494693
+    second: hades_cerberus_40
+  - first:
+      213: 2280577831718302677
+    second: hades_cerberus_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hades_cerberus_10
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 798
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5665135f4ae9d82b0800000000000000
+      internalID: -5580629931916700059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_11
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 798
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d71dad741d9a480800000000000000
+      internalID: -8887342283094917806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 639
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b015738e24337b0b0800000000000000
+      internalID: -5713041239839387381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_13
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 639
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903a9afdeec8f5850800000000000000
+      internalID: 6367963355707712265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 639
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa2ac9311ae2dee0800000000000000
+      internalID: -1237669587868570968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_15
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 639
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8110d1103387a00800000000000000
+      internalID: 754409017459153074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_16
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 639
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172d03a36d98e94f0800000000000000
+      internalID: -820066528942566799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_17
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 639
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5f7720cee136460800000000000000
+      internalID: 7233659425489679855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f82d27afaee9f5c0800000000000000
+      internalID: -4181048340845352716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 480
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011f9f6139220dff0800000000000000
+      internalID: -13472783741095664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_20
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 480
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be62ea099aea67a0800000000000000
+      internalID: -6383031578810749259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_21
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 480
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8905dc50edf1a80800000000000000
+      internalID: -8493826255696652086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_22
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 480
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98d8bacd4edc6060800000000000000
+      internalID: 6948172750820792476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 480
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c58854ec50784850800000000000000
+      internalID: 6361458017931134402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 321
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95c2b1424a472220800000000000000
+      internalID: 2461017369811797405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_25
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 321
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842b938b2efbacf10800000000000000
+      internalID: 2290854340945621576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_26
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 321
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4db618c05d5d4b70800000000000000
+      internalID: 8884860241407556941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_27
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 321
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d1ebbe8a89ad360800000000000000
+      internalID: 7195231205954821447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_28
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 321
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c091a30f0dd4b8a00800000000000000
+      internalID: 759786521920936204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_29
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 321
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32915ca4355311e90800000000000000
+      internalID: -7056800509259867869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 162
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faaf8454396f35740800000000000000
+      internalID: 5139722712142903983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 162
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe9c650d922d2c80800000000000000
+      internalID: -8345976476651446541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_32
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 162
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ac81cf4c8ffdb30800000000000000
+      internalID: 4314440492970986036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_33
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 162
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5672a76f53de6a50800000000000000
+      internalID: 6516378117565740639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_34
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 162
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df4840d0cb226230800000000000000
+      internalID: 3630512356742156240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_35
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 162
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b52a0a93fe5c5a0800000000000000
+      internalID: -6501527456252273868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabd3dc4854687d80800000000000000
+      internalID: -8252735986747581521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 957
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccc74c4aa4d2744f0abdfeacb57ebe08
+      internalID: -69535235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_01
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 957
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d03706dd5f6a549e18898cd1eb1fe63b
+      internalID: 1871875063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_02
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 957
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1e012c8c27764939a237e09363c660c
+      internalID: -1455169440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_03
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 957
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdf12e376ff8a46eda269c4997d67463
+      internalID: 842901089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_04
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 957
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc61fc1c7a58844b98d9fb1b6a8dc1e2
+      internalID: -1841094933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_05
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 957
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91ac6e7e1584f45f4a417e008497aae8
+      internalID: 1823504360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 798
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d15d3db7932143a6ba16d9b5efe5a60
+      internalID: 1891719613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_07
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 798
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34a32c753fda7425c9b6866547d40404
+      internalID: 655228620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_08
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 798
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcd676aac50044cc184f2340955e8cb2
+      internalID: -945022989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_cerberus_09
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 798
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bee8724c1f65441c090451d71ddbd379
+      internalID: 860622927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 69c78e18078e741bfb9b0fcd622804ff
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hades_cerberus_00: -69535235
+      hades_cerberus_01: 1871875063
+      hades_cerberus_02: -1455169440
+      hades_cerberus_03: 842901089
+      hades_cerberus_04: -1841094933
+      hades_cerberus_05: 1823504360
+      hades_cerberus_06: 1891719613
+      hades_cerberus_07: 655228620
+      hades_cerberus_08: -945022989
+      hades_cerberus_09: 860622927
+      hades_cerberus_10: -5580629931916700059
+      hades_cerberus_11: -8887342283094917806
+      hades_cerberus_12: -5713041239839387381
+      hades_cerberus_13: 6367963355707712265
+      hades_cerberus_14: -1237669587868570968
+      hades_cerberus_15: 754409017459153074
+      hades_cerberus_16: -820066528942566799
+      hades_cerberus_17: 7233659425489679855
+      hades_cerberus_18: -4181048340845352716
+      hades_cerberus_19: -13472783741095664
+      hades_cerberus_20: -6383031578810749259
+      hades_cerberus_21: -8493826255696652086
+      hades_cerberus_22: 6948172750820792476
+      hades_cerberus_23: 6361458017931134402
+      hades_cerberus_24: 2461017369811797405
+      hades_cerberus_25: 2290854340945621576
+      hades_cerberus_26: 8884860241407556941
+      hades_cerberus_27: 7195231205954821447
+      hades_cerberus_28: 759786521920936204
+      hades_cerberus_29: -7056800509259867869
+      hades_cerberus_30: 5139722712142903983
+      hades_cerberus_31: -8345976476651446541
+      hades_cerberus_32: 4314440492970986036
+      hades_cerberus_33: 6516378117565740639
+      hades_cerberus_34: 3630512356742156240
+      hades_cerberus_35: -6501527456252273868
+      hades_cerberus_36: -8252735986747581521
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

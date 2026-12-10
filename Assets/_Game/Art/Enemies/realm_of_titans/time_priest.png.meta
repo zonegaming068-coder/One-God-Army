@@ -633,8 +633,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: fe724276c6dc1499890885cc38ea0750
-      internalID: 395965404
+      spriteID: 06ae38ecfe6594af3b0e17875df4b996
+      internalID: 1487802597
       vertices: []
       indices: 
       edges: []
@@ -655,8 +655,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: dcb439a5f27fd4a56b2bc68f5a7e7c2c
-      internalID: 857979645
+      spriteID: aeba0e8c047ff47869d90a92c1e6265b
+      internalID: -2018654048
       vertices: []
       indices: 
       edges: []
@@ -677,8 +677,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f696c0959ed924b58a037d2cd0545255
-      internalID: 1622621935
+      spriteID: 356fca2dedb1c4153a0fa9fc34aec684
+      internalID: -685168707
       vertices: []
       indices: 
       edges: []
@@ -699,8 +699,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 219fa74e47d4e492b8c365dd756d2d89
-      internalID: -322944258
+      spriteID: 7dc3ab24e2eab475d934a1a9151dc78a
+      internalID: 2017194941
       vertices: []
       indices: 
       edges: []
@@ -721,8 +721,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 74e66e8ee900b48eb9f0c9a12b4f0ed6
-      internalID: 452890528
+      spriteID: f3ad8fa961dbb4c37bac0ae1e5d827ed
+      internalID: -1042074368
       vertices: []
       indices: 
       edges: []
@@ -743,8 +743,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: dfba23a2f7c68451e9b011adf082db7d
-      internalID: -1553891393
+      spriteID: cf582a2d1a7cb43c2a393d0b29914a0d
+      internalID: 1332470461
       vertices: []
       indices: 
       edges: []
@@ -765,8 +765,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b327bdad24d094cc3804b315599a51ab
-      internalID: -1257848889
+      spriteID: 16a4e8d40125840f0890248c4f3a03fb
+      internalID: 378990577
       vertices: []
       indices: 
       edges: []
@@ -787,8 +787,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a25613f2004f440acacce3b6c8234744
-      internalID: 1784814226
+      spriteID: 55b20a5a251434dc38382131dc652ba8
+      internalID: 1282801049
       vertices: []
       indices: 
       edges: []
@@ -809,8 +809,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: fd4ff957cba6241f89dd665c50ad385e
-      internalID: -1131038214
+      spriteID: 4e8069d0afd10465db625aa3888847c5
+      internalID: 1797022247
       vertices: []
       indices: 
       edges: []
@@ -831,8 +831,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1a64a95effd964275bb048aa1b1c6c99
-      internalID: 474925346
+      spriteID: 444f0aa2d05394304ab39cade2644b48
+      internalID: -982904925
       vertices: []
       indices: 
       edges: []
@@ -841,7 +841,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: f87b1b8fa1c2a458d8c071efc0d5fe42
+    spriteID: d850ec750982c4398b6ad43033aa7ceb
     internalID: 0
     vertices: []
     indices: 
@@ -851,16 +851,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      time_priest_00: 395965404
-      time_priest_01: 857979645
-      time_priest_02: 1622621935
-      time_priest_03: -322944258
-      time_priest_04: 452890528
-      time_priest_05: -1553891393
-      time_priest_06: -1257848889
-      time_priest_07: 1784814226
-      time_priest_08: -1131038214
-      time_priest_09: 474925346
+      time_priest_00: 1487802597
+      time_priest_01: -2018654048
+      time_priest_02: -685168707
+      time_priest_03: 2017194941
+      time_priest_04: -1042074368
+      time_priest_05: 1332470461
+      time_priest_06: 378990577
+      time_priest_07: 1282801049
+      time_priest_08: 1797022247
+      time_priest_09: -982904925
       time_priest_10: 3971742544388401158
       time_priest_11: -1575889875903826362
       time_priest_12: 237399319147251770

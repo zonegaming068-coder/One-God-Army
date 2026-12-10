@@ -98,6 +98,7 @@ namespace OneGodArmy
                 if (Profile.UpgradeHero(h))
                 {
                     Fx.Shake(0.08f);
+                    UIFx.Celebrate("hero_upgrade");
                     Toaster.Show($"{h.displayName} reached level {Profile.Hero(h.id).level}!");
                     p.Close(); m.Rebuild(); HeroDetail(m, h);
                 }

@@ -767,8 +767,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 96bfb16bd1596428b9248e454250bdcd
-      internalID: -583038797
+      spriteID: 9b412055625b84ce6a7185e84d24ff48
+      internalID: -805543015
       vertices: []
       indices: 
       edges: []
@@ -789,8 +789,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0a79ded712a0b4007a5802322b1deffe
-      internalID: 423192976
+      spriteID: cf87390a65a424cca9c8ea8a16184a1a
+      internalID: -546368311
       vertices: []
       indices: 
       edges: []
@@ -811,8 +811,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f0e111df0bb5d41cd911b4db8f6c68da
-      internalID: -1738974406
+      spriteID: 24a20f2521af54ffd95670f49f759596
+      internalID: 1440852424
       vertices: []
       indices: 
       edges: []
@@ -833,8 +833,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0f8be227c87304222a24a6733cf9673d
-      internalID: -2029553515
+      spriteID: eecdde7f4ff1b4ded83b437538cd4d2d
+      internalID: 645075592
       vertices: []
       indices: 
       edges: []
@@ -855,8 +855,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2466aaa70fef345cf8ffa8b769d57838
-      internalID: 1500626527
+      spriteID: 07ef870c5af6f453d99e4fa2f67d98af
+      internalID: 349111539
       vertices: []
       indices: 
       edges: []
@@ -877,8 +877,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0118d4c3f51b146aaafbdd5f60b82401
-      internalID: -18521133
+      spriteID: 41204abe6b2af485984134c9b7ccafb3
+      internalID: 1341672028
       vertices: []
       indices: 
       edges: []
@@ -899,8 +899,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6d441409e02dc44c9a39c0b639c85d2f
-      internalID: 975559926
+      spriteID: a6eedd4549e0c4e91b8d157e2782b6b6
+      internalID: -2129867151
       vertices: []
       indices: 
       edges: []
@@ -921,8 +921,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 283349dc571b9497b9925037c2b6e3c0
-      internalID: 994127860
+      spriteID: e774f47254ff04815825953d261e1260
+      internalID: 394512568
       vertices: []
       indices: 
       edges: []
@@ -943,8 +943,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 83cb4f87b38ed41f4b58a0a3f3fccf65
-      internalID: 686038952
+      spriteID: 8364f1d443d864d728bf741cfd33e443
+      internalID: -2107925575
       vertices: []
       indices: 
       edges: []
@@ -965,8 +965,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 39f351c693388493e8d3ec8d971bfd4e
-      internalID: -178734879
+      spriteID: 6815aa494e41f48849a5c7d913c1444b
+      internalID: 1727454479
       vertices: []
       indices: 
       edges: []
@@ -975,7 +975,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 85eee292c75ed483295116f9902aa5cc
+    spriteID: 4e58e5971f00843a3b12a6cc16d3d981
     internalID: 0
     vertices: []
     indices: 
@@ -985,16 +985,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      eel_lancer_00: -583038797
-      eel_lancer_01: 423192976
-      eel_lancer_02: -1738974406
-      eel_lancer_03: -2029553515
-      eel_lancer_04: 1500626527
-      eel_lancer_05: -18521133
-      eel_lancer_06: 975559926
-      eel_lancer_07: 994127860
-      eel_lancer_08: 686038952
-      eel_lancer_09: -178734879
+      eel_lancer_00: -805543015
+      eel_lancer_01: -546368311
+      eel_lancer_02: 1440852424
+      eel_lancer_03: 645075592
+      eel_lancer_04: 349111539
+      eel_lancer_05: 1341672028
+      eel_lancer_06: -2129867151
+      eel_lancer_07: 394512568
+      eel_lancer_08: -2107925575
+      eel_lancer_09: 1727454479
       eel_lancer_10: -2790049666832860525
       eel_lancer_11: 1748746449055734177
       eel_lancer_12: -6835506849120987714

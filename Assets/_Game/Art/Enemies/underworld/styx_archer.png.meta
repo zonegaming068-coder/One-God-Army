@@ -533,8 +533,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a48bbcb56df7f4a2ea7c6b3f85d3b210
-      internalID: 1775407098
+      spriteID: 8285fcb817fa64ec99d3270559552073
+      internalID: 706552729
       vertices: []
       indices: 
       edges: []
@@ -555,8 +555,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4bb04e1157a4d4c4ba82258515ce482a
-      internalID: -1354982161
+      spriteID: f47d302e1ec714b159a500c0d3ad769e
+      internalID: -877551586
       vertices: []
       indices: 
       edges: []
@@ -577,8 +577,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c24df51f339894c94988be8fafa6eb6f
-      internalID: 585655185
+      spriteID: 1f16a708c624d455b89a03bcf4a342a9
+      internalID: -1600918575
       vertices: []
       indices: 
       edges: []
@@ -599,8 +599,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0425247f82e3145dc909324232d891ff
-      internalID: 2073517543
+      spriteID: 305966f9711e848ddaaa5fd2ea48d221
+      internalID: 1040732823
       vertices: []
       indices: 
       edges: []
@@ -621,8 +621,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5a613b383bd024f1f9646269ca6aff8f
-      internalID: 2143660829
+      spriteID: dd767e56a5a964586902c0f0ec736459
+      internalID: 1172952083
       vertices: []
       indices: 
       edges: []
@@ -643,8 +643,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f3d5bc66bade44f1ea7a2a79923fd35f
-      internalID: 1885888695
+      spriteID: ca3113ab7984c44929bab02fb027b52b
+      internalID: 176126098
       vertices: []
       indices: 
       edges: []
@@ -665,8 +665,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c03a1b86479844dfaa298c9baa55af8e
-      internalID: -715920048
+      spriteID: 592e892bb5e734f339fbb3fd15370f1f
+      internalID: 439164108
       vertices: []
       indices: 
       edges: []
@@ -687,8 +687,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e705df60207244ba4bf83ff42e075c07
-      internalID: 331864258
+      spriteID: cd7c858f2535f4cbdba9159be6841366
+      internalID: -835097615
       vertices: []
       indices: 
       edges: []
@@ -709,8 +709,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6fb30144580274ac68d7372f52fa9229
-      internalID: 1456657856
+      spriteID: ab61bb46352364f888a54f73662c4a36
+      internalID: 1916195463
       vertices: []
       indices: 
       edges: []
@@ -731,8 +731,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2479850ce4b1d4a80bb780a5e787f52e
-      internalID: 391565658
+      spriteID: 0dca100960c5e463bb3a8f798e1f2359
+      internalID: -709838967
       vertices: []
       indices: 
       edges: []
@@ -741,7 +741,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 2c9574e11cdac457aac00ce237654ae7
+    spriteID: db48a92b869c4402fa6334d370654ecc
     internalID: 0
     vertices: []
     indices: 
@@ -751,16 +751,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      styx_archer_00: 1775407098
-      styx_archer_01: -1354982161
-      styx_archer_02: 585655185
-      styx_archer_03: 2073517543
-      styx_archer_04: 2143660829
-      styx_archer_05: 1885888695
-      styx_archer_06: -715920048
-      styx_archer_07: 331864258
-      styx_archer_08: 1456657856
-      styx_archer_09: 391565658
+      styx_archer_00: 706552729
+      styx_archer_01: -877551586
+      styx_archer_02: -1600918575
+      styx_archer_03: 1040732823
+      styx_archer_04: 1172952083
+      styx_archer_05: 176126098
+      styx_archer_06: 439164108
+      styx_archer_07: -835097615
+      styx_archer_08: 1916195463
+      styx_archer_09: -709838967
       styx_archer_10: -2340448525997652923
       styx_archer_11: 2994388991605133005
       styx_archer_12: 2500026601067162827

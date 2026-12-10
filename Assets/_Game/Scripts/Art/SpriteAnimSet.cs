@@ -29,6 +29,24 @@ namespace OneGodArmy
         [Tooltip("Optional one-shot for boss mechanics.")]
         public Clip special;
         public int specialImpactFrame = 6;
+        [Tooltip("Optional: hero summon entrance (one-shot).")]
+        public Clip spawn;
+        [Tooltip("Optional: hero ability cast (one-shot, raises Impact on abilityImpactFrame).")]
+        public Clip ability;
+        public int abilityImpactFrame = 6;
+        [Tooltip("Optional boss clips: arrival and the Enrage transformation.")]
+        public Clip entrance, enrage;
+
+        [Serializable]
+        public class MechanicClip
+        {
+            [Tooltip("ground_slam, summon, charge, volley, regeneration or time_stop")]
+            public string mechanic;
+            public Clip clip;
+            public int impactFrame = 4;
+        }
+        [Tooltip("Optional per-mechanic boss specials (only the mechanics the boss really has).")]
+        public MechanicClip[] mechanicSpecials;
 
         [Header("Kind")]
         [Tooltip("Zeus-style idle extras: breathing stretch, lightning glows, bolt hand-swap sparks.")]
@@ -73,6 +91,13 @@ namespace OneGodArmy
         public Vector4 portraitBolt = new Vector4(0.79f, 0.30f, 0.97f, 0.98f);
         public Vector2 portraitEyes = new Vector2(0.455f, 0.905f);
 
+        public static bool Has(Clip c) => c != null && c.frames != null && c.frames.Length > 0 && c.frames[0] != null;
+        public MechanicClip Mechanic(string m)
+        {
+            if (string.IsNullOrEmpty(m) || mechanicSpecials == null) return null;
+            foreach (var x in mechanicSpecials) if (x != null && x.mechanic == m && Has(x.clip)) return x;
+            return null;
+        }
         public bool HasWalk => walk != null && walk.frames != null && walk.frames.Length > 0;
         public bool HasSpecial => special != null && special.frames != null && special.frames.Length > 0;
         public float ImpactTime => attack != null ? attack.TimeOfFrame(impactFrame) : 0f;

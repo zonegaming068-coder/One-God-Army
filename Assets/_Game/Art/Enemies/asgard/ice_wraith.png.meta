@@ -645,8 +645,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 77b8d57e7f07a4cb6a112574c7da34f5
-      internalID: 837226910
+      spriteID: 345065e96a5d94da18ceb065a7896b53
+      internalID: 518556326
       vertices: []
       indices: 
       edges: []
@@ -667,8 +667,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ea80d39c68db7472c817a0f815e8241c
-      internalID: 681757885
+      spriteID: 9785c8cea636a406eb0705f78c021c05
+      internalID: -1675267375
       vertices: []
       indices: 
       edges: []
@@ -689,8 +689,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a094a9d89de474a559f6ec8e5681ea8a
-      internalID: -1774604697
+      spriteID: 7e934b58cc6bb444d9fc96c9198e5d58
+      internalID: -1855522033
       vertices: []
       indices: 
       edges: []
@@ -711,8 +711,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f85cea7ab36cb4a37af56cc90012a2e6
-      internalID: -23052877
+      spriteID: 1654558e918d547ce95a974abb86d6ab
+      internalID: -1752900471
       vertices: []
       indices: 
       edges: []
@@ -733,8 +733,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a32ad522ed6794899a75f1d491bb1beb
-      internalID: -1088108024
+      spriteID: 868cf1ec33c894115b965e57f5dd5d52
+      internalID: 156512477
       vertices: []
       indices: 
       edges: []
@@ -755,8 +755,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3cb5f391cc4704096b143204269af694
-      internalID: 77953319
+      spriteID: 63972a96286ff49d88c6361a7dd6818c
+      internalID: 1496109667
       vertices: []
       indices: 
       edges: []
@@ -777,8 +777,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 569261d52a45a4cc6ac8c4d7a5643f67
-      internalID: -808922921
+      spriteID: dea83e0a993ed4a9a96780f02baca386
+      internalID: -1028842384
       vertices: []
       indices: 
       edges: []
@@ -799,8 +799,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 51365530fb9594bcfb7a79894125e028
-      internalID: 845887809
+      spriteID: 048857c05664143fd9a98d8c2523f4fe
+      internalID: -1897648994
       vertices: []
       indices: 
       edges: []
@@ -821,8 +821,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 48ea3582650164102934a3d70602000c
-      internalID: 2123511464
+      spriteID: b65296b45bb4f48e6b953b806a6c557d
+      internalID: -149600654
       vertices: []
       indices: 
       edges: []
@@ -843,8 +843,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 13c09bb04b6fe4471a32d513c7667340
-      internalID: -493025032
+      spriteID: 5bc8f938c11834a20839944c81c95887
+      internalID: 1001591213
       vertices: []
       indices: 
       edges: []
@@ -853,7 +853,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: ea1dad1381ebe4da696b5454736900a5
+    spriteID: 04c8901a5d2404699a264575ec27cc78
     internalID: 0
     vertices: []
     indices: 
@@ -863,16 +863,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ice_wraith_00: 837226910
-      ice_wraith_01: 681757885
-      ice_wraith_02: -1774604697
-      ice_wraith_03: -23052877
-      ice_wraith_04: -1088108024
-      ice_wraith_05: 77953319
-      ice_wraith_06: -808922921
-      ice_wraith_07: 845887809
-      ice_wraith_08: 2123511464
-      ice_wraith_09: -493025032
+      ice_wraith_00: 518556326
+      ice_wraith_01: -1675267375
+      ice_wraith_02: -1855522033
+      ice_wraith_03: -1752900471
+      ice_wraith_04: 156512477
+      ice_wraith_05: 1496109667
+      ice_wraith_06: -1028842384
+      ice_wraith_07: -1897648994
+      ice_wraith_08: -149600654
+      ice_wraith_09: 1001591213
       ice_wraith_10: 1026896757373536771
       ice_wraith_11: 6091076646792359769
       ice_wraith_12: 8421719803591618300

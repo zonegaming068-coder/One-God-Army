@@ -658,8 +658,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cb205f1df6f3e47afa3c6d3d3f28018b
-      internalID: 559967099
+      spriteID: 718ce1d091e984426918980c815c2b1d
+      internalID: -958250764
       vertices: []
       indices: 
       edges: []
@@ -680,8 +680,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cfae4eeb38a744910809c97bbb0f1803
-      internalID: 2056755228
+      spriteID: ea60d3a8cc7c9444cb0fb68c0f5ad3a1
+      internalID: 782999782
       vertices: []
       indices: 
       edges: []
@@ -702,8 +702,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cb4a19cc661f747b39bab1b650485921
-      internalID: -385473992
+      spriteID: f776868fededf4942a3ab111c04c4fcc
+      internalID: 1641383651
       vertices: []
       indices: 
       edges: []
@@ -724,8 +724,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 441fe9c71e3824214b3b0b20b626ab6b
-      internalID: -152576886
+      spriteID: e210243ff383b44b196b141147a3ee5f
+      internalID: 1054821120
       vertices: []
       indices: 
       edges: []
@@ -746,8 +746,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f599214f8c0614fddab0cd3b4a6f87fb
-      internalID: -416175890
+      spriteID: 79cd94446f50a4f3f9445d16590a6e57
+      internalID: 832311163
       vertices: []
       indices: 
       edges: []
@@ -768,8 +768,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f67e6212aa493474bab0255091b38ab6
-      internalID: 1852228447
+      spriteID: 22aa0bcb2f665425ca869be083634b25
+      internalID: 1262184204
       vertices: []
       indices: 
       edges: []
@@ -790,8 +790,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4d3c72d4186aa4f4d827d900eeb5905f
-      internalID: -1644521230
+      spriteID: 19a5be6025bb04209b382ee49f94847a
+      internalID: -601599029
       vertices: []
       indices: 
       edges: []
@@ -812,8 +812,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: caec484351e6a46ecb18ac649d5ad8ff
-      internalID: 672389836
+      spriteID: 675d1e3fefe284de5a63ebdfb8b2266a
+      internalID: 1358490986
       vertices: []
       indices: 
       edges: []
@@ -834,8 +834,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d491fbd825d6b422c9e443e9a0f0ccd2
-      internalID: -1191341811
+      spriteID: b6e4883259dac4aaf809cfa1d37c4b27
+      internalID: -387034332
       vertices: []
       indices: 
       edges: []
@@ -856,8 +856,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 79644e079c45d4090bedc4ac303ca514
-      internalID: -97948095
+      spriteID: 14f5a0b6f6f2e4b789af06eca504232e
+      internalID: 542339168
       vertices: []
       indices: 
       edges: []
@@ -866,7 +866,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 4d7701f725e1d469d82e5f2e454b2b78
+    spriteID: d8bd978a0f7a748ce9a9c0228376f07e
     internalID: 0
     vertices: []
     indices: 
@@ -876,16 +876,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      siren_00: 559967099
-      siren_01: 2056755228
-      siren_02: -385473992
-      siren_03: -152576886
-      siren_04: -416175890
-      siren_05: 1852228447
-      siren_06: -1644521230
-      siren_07: 672389836
-      siren_08: -1191341811
-      siren_09: -97948095
+      siren_00: -958250764
+      siren_01: 782999782
+      siren_02: 1641383651
+      siren_03: 1054821120
+      siren_04: 832311163
+      siren_05: 1262184204
+      siren_06: -601599029
+      siren_07: 1358490986
+      siren_08: -387034332
+      siren_09: 542339168
       siren_10: 7603724643730699017
       siren_11: -6263049864128000865
       siren_12: 1214847242091592512

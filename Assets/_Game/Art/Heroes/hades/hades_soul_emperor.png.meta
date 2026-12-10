@@ -1,0 +1,1094 @@
+fileFormatVersion: 2
+guid: 7b0f5a4f9d5304603a7edf165be600cc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3235104326013863667
+    second: hades_soul_emperor_0
+  - first:
+      213: 5621734776562459908
+    second: hades_soul_emperor_1
+  - first:
+      213: 3102118222655201714
+    second: hades_soul_emperor_2
+  - first:
+      213: 7714779399023597865
+    second: hades_soul_emperor_3
+  - first:
+      213: -1825039916308943125
+    second: hades_soul_emperor_4
+  - first:
+      213: -307093538812641036
+    second: hades_soul_emperor_5
+  - first:
+      213: -4621932456677904923
+    second: hades_soul_emperor_6
+  - first:
+      213: -1086000555517483934
+    second: hades_soul_emperor_7
+  - first:
+      213: 7346694939096030768
+    second: hades_soul_emperor_8
+  - first:
+      213: -5282164067404383185
+    second: hades_soul_emperor_9
+  - first:
+      213: 8108959520689929986
+    second: hades_soul_emperor_10
+  - first:
+      213: 7502168229866120948
+    second: hades_soul_emperor_11
+  - first:
+      213: 2931165890856308412
+    second: hades_soul_emperor_12
+  - first:
+      213: 7418039089463130180
+    second: hades_soul_emperor_13
+  - first:
+      213: 1176413257036557479
+    second: hades_soul_emperor_14
+  - first:
+      213: -3926546598307934262
+    second: hades_soul_emperor_15
+  - first:
+      213: -1791439537601386342
+    second: hades_soul_emperor_16
+  - first:
+      213: 5899928719455678261
+    second: hades_soul_emperor_17
+  - first:
+      213: 1477068501797272261
+    second: hades_soul_emperor_18
+  - first:
+      213: -7290234690269875741
+    second: hades_soul_emperor_19
+  - first:
+      213: -4288479406782900881
+    second: hades_soul_emperor_20
+  - first:
+      213: -3266873346326862338
+    second: hades_soul_emperor_21
+  - first:
+      213: -3864831357643104548
+    second: hades_soul_emperor_22
+  - first:
+      213: -2614031423461598421
+    second: hades_soul_emperor_23
+  - first:
+      213: 8157535714393393908
+    second: hades_soul_emperor_24
+  - first:
+      213: -968573561397027203
+    second: hades_soul_emperor_25
+  - first:
+      213: -1912602292428239349
+    second: hades_soul_emperor_26
+  - first:
+      213: 2370946197642868190
+    second: hades_soul_emperor_27
+  - first:
+      213: -7820096401212283307
+    second: hades_soul_emperor_28
+  - first:
+      213: 8695197163388379017
+    second: hades_soul_emperor_29
+  - first:
+      213: 619615402455078677
+    second: hades_soul_emperor_30
+  - first:
+      213: 3347372143385288000
+    second: hades_soul_emperor_31
+  - first:
+      213: 496068049632376744
+    second: hades_soul_emperor_32
+  - first:
+      213: -6146373099708127770
+    second: hades_soul_emperor_33
+  - first:
+      213: 5311225313110844684
+    second: hades_soul_emperor_34
+  - first:
+      213: -6140403194355475841
+    second: hades_soul_emperor_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hades_soul_emperor_10
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1176
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fbeb098bfc88070800000000000000
+      internalID: 8108959520689929986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_11
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1176
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f62462c14e0d1860800000000000000
+      internalID: 7502168229866120948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 882
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe4b3609d79da820800000000000000
+      internalID: 2931165890856308412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_13
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 882
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4487969df3b22f660800000000000000
+      internalID: 7418039089463130180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_14
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 882
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac69b6df95735010800000000000000
+      internalID: 1176413257036557479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_15
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 882
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf46dd2caa1289c0800000000000000
+      internalID: -3926546598307934262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_16
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 882
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98eda46b378327e0800000000000000
+      internalID: -1791439537601386342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_17
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 882
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fe74349e1c0e150800000000000000
+      internalID: 5899928719455678261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 588
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca7b8ef9f99f7410800000000000000
+      internalID: 1477068501797272261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_19
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 588
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1fb3dac22e3da90800000000000000
+      internalID: -7290234690269875741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_20
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 588
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65902c63b24c74c0800000000000000
+      internalID: -4288479406782900881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_21
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 588
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5eef9000cb9a2d0800000000000000
+      internalID: -3266873346326862338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_22
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 588
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde54e26b5c5d5ac0800000000000000
+      internalID: -3864831357643104548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_23
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 588
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bdcd4254819bbd0800000000000000
+      internalID: -2614031423461598421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 294
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa0bf20383653170800000000000000
+      internalID: 8157535714393393908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_25
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 294
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e58164a7fee82f0800000000000000
+      internalID: -968573561397027203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_26
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 294
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e873339521575e0800000000000000
+      internalID: -1912602292428239349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_27
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 294
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5f014410b47e020800000000000000
+      internalID: 2370946197642868190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_28
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 294
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5566e6871cf697390800000000000000
+      internalID: -7820096401212283307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_29
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 294
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f9fbf30cb8ba870800000000000000
+      internalID: 8695197163388379017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51712b8fce0599800800000000000000
+      internalID: 619615402455078677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_31
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 0
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d9481ba31447e20800000000000000
+      internalID: 3347372143385288000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_32
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 0
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a732ca434362e600800000000000000
+      internalID: 496068049632376744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_33
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 0
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e561ee0b32b3baa0800000000000000
+      internalID: -6146373099708127770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_34
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 0
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05e80e384345b940800000000000000
+      internalID: 5311225313110844684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_35
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 0
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a94c6f3d7e8caa0800000000000000
+      internalID: -6140403194355475841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1470
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8680a6a26204d4485ad9d797df3363d0
+      internalID: 250780394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_01
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1470
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0233ff01d6a4d49818abb314b8c78259
+      internalID: 51664579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_02
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1470
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 852f838e1e8004a7397ba033435d4226
+      internalID: 1579624170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_03
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1470
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 417ed9bb310954d5ca2a18092d8535f3
+      internalID: 174456073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_04
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1470
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca0db82a7a21644bca931c4e157ec2bb
+      internalID: 1676696838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_05
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1470
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91ba567d3e71248a78a8dedb5e0f4f34
+      internalID: 476239920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1176
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02baf4445fed544409bcc7227107735e
+      internalID: 524922586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_07
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1176
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8361098ea21ad47569ba1019e34af6e2
+      internalID: 492992530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_08
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1176
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a07fe9680a23423a93aac4c881d6569
+      internalID: 573630347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_soul_emperor_09
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1176
+        width: 311
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11020408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f9ca79a4306147ecaf7a3d996bdd088
+      internalID: -1874022240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 61c33255a29384aa7bc9ee776b47a063
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hades_soul_emperor_00: 250780394
+      hades_soul_emperor_01: 51664579
+      hades_soul_emperor_02: 1579624170
+      hades_soul_emperor_03: 174456073
+      hades_soul_emperor_04: 1676696838
+      hades_soul_emperor_05: 476239920
+      hades_soul_emperor_06: 524922586
+      hades_soul_emperor_07: 492992530
+      hades_soul_emperor_08: 573630347
+      hades_soul_emperor_09: -1874022240
+      hades_soul_emperor_10: 8108959520689929986
+      hades_soul_emperor_11: 7502168229866120948
+      hades_soul_emperor_12: 2931165890856308412
+      hades_soul_emperor_13: 7418039089463130180
+      hades_soul_emperor_14: 1176413257036557479
+      hades_soul_emperor_15: -3926546598307934262
+      hades_soul_emperor_16: -1791439537601386342
+      hades_soul_emperor_17: 5899928719455678261
+      hades_soul_emperor_18: 1477068501797272261
+      hades_soul_emperor_19: -7290234690269875741
+      hades_soul_emperor_20: -4288479406782900881
+      hades_soul_emperor_21: -3266873346326862338
+      hades_soul_emperor_22: -3864831357643104548
+      hades_soul_emperor_23: -2614031423461598421
+      hades_soul_emperor_24: 8157535714393393908
+      hades_soul_emperor_25: -968573561397027203
+      hades_soul_emperor_26: -1912602292428239349
+      hades_soul_emperor_27: 2370946197642868190
+      hades_soul_emperor_28: -7820096401212283307
+      hades_soul_emperor_29: 8695197163388379017
+      hades_soul_emperor_30: 619615402455078677
+      hades_soul_emperor_31: 3347372143385288000
+      hades_soul_emperor_32: 496068049632376744
+      hades_soul_emperor_33: -6146373099708127770
+      hades_soul_emperor_34: 5311225313110844684
+      hades_soul_emperor_35: -6140403194355475841
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

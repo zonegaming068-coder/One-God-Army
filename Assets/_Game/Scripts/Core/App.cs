@@ -27,7 +27,11 @@ namespace OneGodArmy
             ApplySettings();
             Profile.Toast -= Toaster.Show;
             Profile.Toast += Toaster.Show;
+            Profile.PlayerLevelUp -= OnPlayerLevelUp;
+            Profile.PlayerLevelUp += OnPlayerLevelUp;
         }
+
+        static void OnPlayerLevelUp(int level) => UIFx.Celebrate("level_up");
 
         void Start()
         {
@@ -60,6 +64,7 @@ namespace OneGodArmy
             var a = Instance;
             a.Cleanup();
             Fx.ClearAll();
+            UIFx.Transition();
             var bm = BattleManager.Create();
             a.battleRoot = bm.gameObject;
             bm.Begin(setup);
@@ -72,6 +77,7 @@ namespace OneGodArmy
             var a = Instance;
             a.Cleanup();
             Fx.ClearAll();
+            UIFx.Transition();
             Profile.Save();
             a.ShowMenu();
         }

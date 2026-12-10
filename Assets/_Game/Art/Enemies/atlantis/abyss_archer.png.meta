@@ -658,8 +658,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 34b50a31d89f34b0797c4d1ad19041cc
-      internalID: 668238572
+      spriteID: 66a17abc1263c4f36815c6213e4b1a1b
+      internalID: -1626955422
       vertices: []
       indices: 
       edges: []
@@ -680,8 +680,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ef737e5426fbd470b9fda43a926ca1ef
-      internalID: 1950980810
+      spriteID: f1ce9d77af4384733b20ed0e24ada34f
+      internalID: 923267564
       vertices: []
       indices: 
       edges: []
@@ -702,8 +702,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 98f13e0d3cd514aa9a18f4768da73b1f
-      internalID: -1265210893
+      spriteID: a93678d2b7ec8438caece36d449fb5d8
+      internalID: 269358241
       vertices: []
       indices: 
       edges: []
@@ -724,8 +724,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 941a22cd508a54f109d06e64df9bb319
-      internalID: -1879628387
+      spriteID: 5ce8ecc74c7aa4c75b525aa4d4d32a1c
+      internalID: -1434783639
       vertices: []
       indices: 
       edges: []
@@ -746,8 +746,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e7773d8e057814398a0b6ef289028d1f
-      internalID: -536061306
+      spriteID: d863b522ead1d4e199eb7d8bfa3f0343
+      internalID: -990665483
       vertices: []
       indices: 
       edges: []
@@ -768,8 +768,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 77dfb3906abf64958a028c217356acce
-      internalID: -1981148070
+      spriteID: 563ce0a00e78e4c4fa5112653752f23b
+      internalID: 115533193
       vertices: []
       indices: 
       edges: []
@@ -790,8 +790,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c1f33756361d14b86b27c5676b1e114f
-      internalID: -988913081
+      spriteID: 3145a56190f4e456088262e90ce98128
+      internalID: -721289362
       vertices: []
       indices: 
       edges: []
@@ -812,8 +812,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4e236e83a4d7d485788b909c047590a0
-      internalID: -929794547
+      spriteID: caa427a7920084ba589efd6eb21edd0e
+      internalID: -392665425
       vertices: []
       indices: 
       edges: []
@@ -834,8 +834,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3ae48efa3e95340c98f0e90321e1c7ed
-      internalID: -1296008405
+      spriteID: 3ae38ea3f04944f1f954f3a66aa454c6
+      internalID: 459887213
       vertices: []
       indices: 
       edges: []
@@ -856,8 +856,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8f605694e01fd474c8546a4ff96717a7
-      internalID: 1558648693
+      spriteID: 3e8450870612c43bd95c6a9c6a16a785
+      internalID: 1021512
       vertices: []
       indices: 
       edges: []
@@ -866,7 +866,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 80c276135ca2e4030b03332811a10319
+    spriteID: 163fa6a3d012047699464eadbfbf1d1a
     internalID: 0
     vertices: []
     indices: 
@@ -876,16 +876,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      abyss_archer_00: 668238572
-      abyss_archer_01: 1950980810
-      abyss_archer_02: -1265210893
-      abyss_archer_03: -1879628387
-      abyss_archer_04: -536061306
-      abyss_archer_05: -1981148070
-      abyss_archer_06: -988913081
-      abyss_archer_07: -929794547
-      abyss_archer_08: -1296008405
-      abyss_archer_09: 1558648693
+      abyss_archer_00: -1626955422
+      abyss_archer_01: 923267564
+      abyss_archer_02: 269358241
+      abyss_archer_03: -1434783639
+      abyss_archer_04: -990665483
+      abyss_archer_05: 115533193
+      abyss_archer_06: -721289362
+      abyss_archer_07: -392665425
+      abyss_archer_08: 459887213
+      abyss_archer_09: 1021512
       abyss_archer_10: -6208276575777778533
       abyss_archer_11: 4051018739223293911
       abyss_archer_12: -8061603127109347805

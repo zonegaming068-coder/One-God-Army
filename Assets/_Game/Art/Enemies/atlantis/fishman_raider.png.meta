@@ -558,8 +558,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a935af40640e34c8cb5dec9b27a347af
-      internalID: 1137989546
+      spriteID: 48ad6e74acc324c79840d4a3b255f282
+      internalID: 76710536
       vertices: []
       indices: 
       edges: []
@@ -580,8 +580,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a26590b05f80a40dca8031baa5372998
-      internalID: -1966827583
+      spriteID: 6fbe41781396f45338b134ad28839ea0
+      internalID: 841619586
       vertices: []
       indices: 
       edges: []
@@ -602,8 +602,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 072d031fc7b374d9aa29372cfbead049
-      internalID: -1217580607
+      spriteID: 67d65741b9b4a4124acb710b3c6e3080
+      internalID: 1728869634
       vertices: []
       indices: 
       edges: []
@@ -624,8 +624,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1a32dbd4b884b442ebc2816a0c03d515
-      internalID: -739343664
+      spriteID: 4a40f1bbd4bf94ab68a9219a77e3176e
+      internalID: -532673904
       vertices: []
       indices: 
       edges: []
@@ -646,8 +646,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: fe5802a710bdc42adab33b801a693abb
-      internalID: -739339126
+      spriteID: c94e7840c3c7e424abd46b5276229d5a
+      internalID: -1729871547
       vertices: []
       indices: 
       edges: []
@@ -668,8 +668,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4efa85f08fa4244e49c5b10d7b13b19a
-      internalID: -611236481
+      spriteID: 2d25fc5d6b03143dfafa35a1571f3da0
+      internalID: -877086190
       vertices: []
       indices: 
       edges: []
@@ -690,8 +690,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a3360c28c0a09449b9fb93b52ae2799d
-      internalID: -1617056901
+      spriteID: a77e9dbff70264787a7a882fa470f315
+      internalID: -1925685188
       vertices: []
       indices: 
       edges: []
@@ -712,8 +712,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 143e19861d69947adb8f601438db7c57
-      internalID: -840684130
+      spriteID: 8cad952d3b2094a7ead0c3614b65f3ec
+      internalID: 807075337
       vertices: []
       indices: 
       edges: []
@@ -734,8 +734,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9010df957bc29487b98648181b68ef0e
-      internalID: -1221590532
+      spriteID: aae42e7729a2c4f329bf5b03a41798ff
+      internalID: 1646404912
       vertices: []
       indices: 
       edges: []
@@ -756,8 +756,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c636b25d9f3f6453a868ee608f39f824
-      internalID: 1483297847
+      spriteID: 0ede11ea252fa40d8bf0e0c10f7f76c2
+      internalID: 9803386
       vertices: []
       indices: 
       edges: []
@@ -766,7 +766,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 6ebd751a9c9f846708b17f2a8823e03f
+    spriteID: a6623a332cd244f38bb51041f8e03994
     internalID: 0
     vertices: []
     indices: 
@@ -776,16 +776,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      fishman_raider_00: 1137989546
-      fishman_raider_01: -1966827583
-      fishman_raider_02: -1217580607
-      fishman_raider_03: -739343664
-      fishman_raider_04: -739339126
-      fishman_raider_05: -611236481
-      fishman_raider_06: -1617056901
-      fishman_raider_07: -840684130
-      fishman_raider_08: -1221590532
-      fishman_raider_09: 1483297847
+      fishman_raider_00: 76710536
+      fishman_raider_01: 841619586
+      fishman_raider_02: 1728869634
+      fishman_raider_03: -532673904
+      fishman_raider_04: -1729871547
+      fishman_raider_05: -877086190
+      fishman_raider_06: -1925685188
+      fishman_raider_07: 807075337
+      fishman_raider_08: 1646404912
+      fishman_raider_09: 9803386
       fishman_raider_10: -9090584098516878766
       fishman_raider_11: 5345394373607105692
       fishman_raider_12: -7739675100764417628

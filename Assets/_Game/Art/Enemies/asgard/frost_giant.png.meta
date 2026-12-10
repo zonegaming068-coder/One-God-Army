@@ -558,8 +558,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ca26bfe7cc1364d22a43ab2c23baf38e
-      internalID: 1155225304
+      spriteID: b7c23525b104d4b59aa0c75f019beb1a
+      internalID: -1581579447
       vertices: []
       indices: 
       edges: []
@@ -580,8 +580,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bfa826d544ff94055bdc97b19a601e5a
-      internalID: 786032683
+      spriteID: 66801a5d5ae1844769737474d040d5bd
+      internalID: -1124271416
       vertices: []
       indices: 
       edges: []
@@ -602,8 +602,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1738aa5e57fe14b548b854bb493c08fe
-      internalID: 439375016
+      spriteID: 024ad2839f83b465797c5ec8ded29316
+      internalID: -707339385
       vertices: []
       indices: 
       edges: []
@@ -624,8 +624,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 973e2f85fd28a47b2b805c9ec1f0f8d0
-      internalID: -1874478948
+      spriteID: 00264489aa2bb4462a81998e64dd755f
+      internalID: -253290938
       vertices: []
       indices: 
       edges: []
@@ -646,8 +646,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1692e1915c1224f8089821b9aa1f2c48
-      internalID: -164118846
+      spriteID: 0f29b6462e64f492b9a49cf96451a924
+      internalID: -1388182597
       vertices: []
       indices: 
       edges: []
@@ -668,8 +668,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e7323def7e9974fec88c197f2d5783f7
-      internalID: -1900468513
+      spriteID: bdfa2e7eaab314575b1b924df60638b2
+      internalID: 1668345563
       vertices: []
       indices: 
       edges: []
@@ -690,8 +690,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 34cea4726e9284bb7942fd8e99502b1b
-      internalID: 310732491
+      spriteID: 3ba2e4d4e5d3c48469cdde179b1b742c
+      internalID: 958818046
       vertices: []
       indices: 
       edges: []
@@ -712,8 +712,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: edce2f364367d4e1482373afe7822d27
-      internalID: -175318904
+      spriteID: e22bfdf30fc2649bea1b986ec1e74655
+      internalID: -1473157412
       vertices: []
       indices: 
       edges: []
@@ -734,8 +734,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 326b7d548b7274307a8000764c35af95
-      internalID: 2094684416
+      spriteID: 5d60c85e89bb04ccdbb3eee0d9580485
+      internalID: 1505396981
       vertices: []
       indices: 
       edges: []
@@ -756,8 +756,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 781240f07ca244f4e88ace7c473501b3
-      internalID: 560579470
+      spriteID: cdc657aa6082c47c99b634ccc9fc90ef
+      internalID: 585925987
       vertices: []
       indices: 
       edges: []
@@ -766,7 +766,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: a4e4de60eb818444981b31a7eedf7ac0
+    spriteID: 18a1d5add5ac845b0b94d47520088000
     internalID: 0
     vertices: []
     indices: 
@@ -776,16 +776,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      frost_giant_00: 1155225304
-      frost_giant_01: 786032683
-      frost_giant_02: 439375016
-      frost_giant_03: -1874478948
-      frost_giant_04: -164118846
-      frost_giant_05: -1900468513
-      frost_giant_06: 310732491
-      frost_giant_07: -175318904
-      frost_giant_08: 2094684416
-      frost_giant_09: 560579470
+      frost_giant_00: -1581579447
+      frost_giant_01: -1124271416
+      frost_giant_02: -707339385
+      frost_giant_03: -253290938
+      frost_giant_04: -1388182597
+      frost_giant_05: 1668345563
+      frost_giant_06: 958818046
+      frost_giant_07: -1473157412
+      frost_giant_08: 1505396981
+      frost_giant_09: 585925987
       frost_giant_10: -5193183028703914031
       frost_giant_11: -2624388564320648031
       frost_giant_12: 8824398599511904929

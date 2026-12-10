@@ -16,14 +16,14 @@ MonoBehaviour:
   idle:
     name: Idle
     frames:
-    - {fileID: -1987065967, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
-    - {fileID: -1340485929, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
-    - {fileID: -104969958, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
-    - {fileID: -1340485929, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
-    - {fileID: -1987065967, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
-    - {fileID: 1916859023, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
-    - {fileID: -844621416, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
-    - {fileID: 1916859023, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: -153031956, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: 810286036, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: 1325004003, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: 810286036, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: -153031956, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: 240778419, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: 1031933683, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: 240778419, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
     durations:
     - 0.125
     - 0.125
@@ -37,7 +37,7 @@ MonoBehaviour:
   attack:
     name: Attack
     frames:
-    - {fileID: 972670898, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: 605578726, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
     - {fileID: -327884675650171940, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
     - {fileID: -6132642070902977115, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
     - {fileID: 6831726096557333324, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
@@ -58,7 +58,7 @@ MonoBehaviour:
   hit:
     name: Hit
     frames:
-    - {fileID: 972670898, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: 605578726, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
     - {fileID: 5470224732317119891, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
     - {fileID: 8333874042631128154, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
     - {fileID: 7615197709645597188, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
@@ -75,7 +75,7 @@ MonoBehaviour:
   death:
     name: Death
     frames:
-    - {fileID: 972670898, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: 605578726, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
     - {fileID: -5104029024161737480, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
     - {fileID: 1082732957289706750, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
     - {fileID: 7212350793135898455, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
@@ -96,14 +96,14 @@ MonoBehaviour:
   walk:
     name: Walk
     frames:
-    - {fileID: 972670898, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
-    - {fileID: -149720444, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
-    - {fileID: 541647996, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
-    - {fileID: -149720444, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
-    - {fileID: 972670898, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
-    - {fileID: 725122054, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
-    - {fileID: -1426332509, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
-    - {fileID: 725122054, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: 605578726, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: 1884218909, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: -1774503008, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: 1884218909, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: 605578726, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: 1156701546, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: -1290240828, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
+    - {fileID: 1156701546, guid: 3b4b6bd14480f4e3eb6c7fa1d644e64c, type: 3}
     durations:
     - 0.083333336
     - 0.083333336
@@ -120,6 +120,28 @@ MonoBehaviour:
     durations: []
     loop: 0
   specialImpactFrame: 6
+  spawn:
+    name: 
+    frames: []
+    durations: []
+    loop: 0
+  ability:
+    name: 
+    frames: []
+    durations: []
+    loop: 0
+  abilityImpactFrame: 6
+  entrance:
+    name: 
+    frames: []
+    durations: []
+    loop: 0
+  enrage:
+    name: 
+    frames: []
+    durations: []
+    loop: 0
+  mechanicSpecials: []
   godIdleEffects: 0
   referenceSize: 1
   shadowWidth: 0.765

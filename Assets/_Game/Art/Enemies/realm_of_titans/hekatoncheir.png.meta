@@ -558,8 +558,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5551b8cff3c0b40e0812900d339f2a3d
-      internalID: -403887699
+      spriteID: c70ba367fc96142189e8ea89ad53ba8b
+      internalID: -407806999
       vertices: []
       indices: 
       edges: []
@@ -580,8 +580,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 364e52e300cf04e7f81692fd09f08216
-      internalID: 1896940628
+      spriteID: b512624d8c0864bb1bfeb28d22190e8d
+      internalID: 1664906032
       vertices: []
       indices: 
       edges: []
@@ -602,8 +602,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f0d68c3cdbbed46079122df755be1364
-      internalID: 190824296
+      spriteID: c4a8dd14b2f4b4a8f8d220b7a8adbe8e
+      internalID: -1168628674
       vertices: []
       indices: 
       edges: []
@@ -624,8 +624,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 67024c6685e3f482cb0ec73bc5865f9c
-      internalID: 904082166
+      spriteID: f3c50893cb1f943428987b4919f24671
+      internalID: -1459051812
       vertices: []
       indices: 
       edges: []
@@ -646,8 +646,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: be04d1c79f41a40a1a6089b4b30094ba
-      internalID: 1396764552
+      spriteID: 7f83922ed1e7c45c9b7bf86f3cd9439f
+      internalID: -910385352
       vertices: []
       indices: 
       edges: []
@@ -668,8 +668,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6d7837a274cd44bbf970cffa2d9fbb5e
-      internalID: 1310618560
+      spriteID: 1affab02b5ef44646906d43f0338b350
+      internalID: -332316168
       vertices: []
       indices: 
       edges: []
@@ -690,8 +690,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8c62ae11e1a1840bc83bd70b0105903e
-      internalID: 464117658
+      spriteID: 226e2d5879a754215bc1da85f27dc29e
+      internalID: 396655203
       vertices: []
       indices: 
       edges: []
@@ -712,8 +712,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e42e1cb166ab74472b683b0918e33f8d
-      internalID: -836315653
+      spriteID: cbde838baaf024df38640c16d84b9ed5
+      internalID: 1028157572
       vertices: []
       indices: 
       edges: []
@@ -734,8 +734,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 704333779c3e74ed39b90c000bba0e0c
-      internalID: -1149541099
+      spriteID: 3248d749ed4124ad88e6ac24e02b90c1
+      internalID: 1767957735
       vertices: []
       indices: 
       edges: []
@@ -756,8 +756,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 217f006b99672450681fd5473acc0605
-      internalID: -2137483330
+      spriteID: 8c6292d026f0d49caa96fbafe29d6fe1
+      internalID: -1640591258
       vertices: []
       indices: 
       edges: []
@@ -766,7 +766,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 07c56eb66474c4824baab34c0cb77f46
+    spriteID: 025fa2dec2ad045a5805640b46266132
     internalID: 0
     vertices: []
     indices: 
@@ -776,16 +776,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      hekatoncheir_00: -403887699
-      hekatoncheir_01: 1896940628
-      hekatoncheir_02: 190824296
-      hekatoncheir_03: 904082166
-      hekatoncheir_04: 1396764552
-      hekatoncheir_05: 1310618560
-      hekatoncheir_06: 464117658
-      hekatoncheir_07: -836315653
-      hekatoncheir_08: -1149541099
-      hekatoncheir_09: -2137483330
+      hekatoncheir_00: -407806999
+      hekatoncheir_01: 1664906032
+      hekatoncheir_02: -1168628674
+      hekatoncheir_03: -1459051812
+      hekatoncheir_04: -910385352
+      hekatoncheir_05: -332316168
+      hekatoncheir_06: 396655203
+      hekatoncheir_07: 1028157572
+      hekatoncheir_08: 1767957735
+      hekatoncheir_09: -1640591258
       hekatoncheir_10: -2061666389294839580
       hekatoncheir_11: 1513613238558662817
       hekatoncheir_12: 1555169161272922457

@@ -36,12 +36,37 @@ def cells(sheet, fw, n):
     return [sheet.crop(((i % cols) * fw, (i // cols) * fw, (i % cols) * fw + fw, (i // cols) * fw + fw)) for i in range(n)]
 
 
-def build_enemy(e):
-    anims = {a["animation"]: a for a in e["animations"]}
+def mechanics_of_bosses():
+    """Boss mechanics per boss id, read from the world assets (enum BossMechanic order)."""
+    import glob, re
+    names = ["ground_slam", "summon", "charge", "enrage", "volley", "regeneration", "time_stop"]
+    out = {}
+    for f in glob.glob(os.path.join(ROOT, "Assets/_Game/Resources/OneGodArmy/Worlds/*.asset")):
+        t = open(f).read()
+        m = re.search(r"\n  boss:\n    displayName: (.+)\n(?:.*\n)*?    mechanics: ([0-9a-f]*)", t)
+        if not m:
+            continue
+        hexs = m.group(2)
+        vals = [int.from_bytes(bytes.fromhex(hexs[i:i + 8]), "little") for i in range(0, len(hexs) - len(hexs) % 8, 8)]
+        out[m.group(1).strip().lower().replace(" ", "_")] = [names[v] for v in vals]
+    return out
+
+
+def build_enemy(e, src=None, out_dir=None, extra=None, portrait_key=None, rename=None, scale=None):
+    """extra: additional manifest animations with absolute paths (e.g. boss Entrance / Enrage / per-mechanic specials).
+    rename: clip renames (e.g. hover -> walk)."""
+    src = src or SRC
+    out_dir = out_dir or OUT
+    anims = {}
+    for a in e["animations"]:
+        a = dict(a, _abs=os.path.join(src, a["path"]))
+        anims[(rename or {}).get(a["animation"], a["animation"])] = a
+    for a in extra or []:
+        anims[a["animation"]] = a
     fw = anims["idle"]["frameWidth"]
     frames = {}
     for name, a in anims.items():
-        sheet = Image.open(os.path.join(SRC, a["path"])).convert("RGBA")
+        sheet = Image.open(a["_abs"]).convert("RGBA")
         frames[name] = cells(sheet, a["frameWidth"], a["frames"])
 
     # one shared crop box (keeps the pivot identical across clips)
@@ -61,7 +86,7 @@ def build_enemy(e):
     y1 = max(box[3] + PAD, ground_y + 2)
     y1 = min(fw, y1)
     crop_box = (int(math.floor(x0)), int(y0), int(math.ceil(x1)), int(y1))
-    k = SCALE[fw]
+    k = (scale or SCALE)[fw]
     cw = max(4, int(round((crop_box[2] - crop_box[0]) * k)))
     ch = max(4, int(round((crop_box[3] - crop_box[1]) * k)))
 
@@ -86,7 +111,7 @@ def build_enemy(e):
     per_rows = max(1, MAXP // ch)
     cap = per_cols * per_rows
     pages = [uniq[i:i + cap] for i in range(0, len(uniq), cap)]
-    world_dir = os.path.join(OUT, e["worldId"])
+    world_dir = os.path.join(out_dir, e["worldId"])
     os.makedirs(world_dir, exist_ok=True)
     from PIL import ImageChops
     rects, atlases, sizes = [], [], []
@@ -111,6 +136,9 @@ def build_enemy(e):
         atlases.append(f"{e['worldId']}/{name}")
         sizes.append([W, H])
 
+    for name in clips:
+        if "frameWidth" in anims[name] and anims[name]["frameWidth"] != fw:
+            raise SystemExit(f"{e['id']}: {name} frame size differs")
     # placement in cell space (0..1, y from the bottom)
     pivot = [(cx - crop_box[0]) / (crop_box[2] - crop_box[0]), (crop_box[3] - ground_y) / (crop_box[3] - crop_box[1])]
     idle0 = frames["idle"][0].split()[3].getbbox()
@@ -123,8 +151,8 @@ def build_enemy(e):
     muzzle = [fx(idle0[2]) - 0.06, up(0.55)]
     shadow_w = (idle0[2] - idle0[0]) * k / ppu * 0.85
     # UI portrait (used by boss screens only; normal-enemy portraits stay out of the build)
-    if e["boss"]:
-        pim = Image.open(os.path.join(SRC, e["portrait"])).convert("RGBA")
+    if e.get("boss") or portrait_key:
+        pim = Image.open(os.path.join(src, e["portrait"])).convert("RGBA")
         pb = pim.split()[3].getbbox()
         side = max(pb[2] - pb[0], pb[3] - pb[1]) + 8
         cxp, cyp = (pb[0] + pb[2]) // 2, (pb[1] + pb[3]) // 2
@@ -132,11 +160,11 @@ def build_enemy(e):
         sq.paste(pim.crop((cxp - side // 2, cyp - side // 2, cxp - side // 2 + side, cyp - side // 2 + side)), (0, 0))
         sq = sq.convert("RGBa").resize((256, 256), Image.LANCZOS).convert("RGBA")
         os.makedirs(PORTRAITS, exist_ok=True)
-        sq.save(os.path.join(PORTRAITS, e["id"] + ".png"), optimize=True)
+        sq.save(os.path.join(PORTRAITS, (portrait_key or "Enemies_" + e["id"]) + ".png"), optimize=True)
     return {
         "eyes": eyes, "muzzle": muzzle, "shadowWidth": shadow_w,
-        "id": e["id"], "name": e["name"], "world": e["worldId"], "boss": e["boss"], "type": e["type"], "weapon": e["weapon"],
-        "relativeSize": e["relativeSize"], "atlases": atlases, "atlasSizes": sizes,
+        "id": e["id"], "name": e["name"], "world": e["worldId"], "boss": e.get("boss", False), "type": e.get("type", ""), "weapon": e.get("weapon", ""),
+        "relativeSize": e.get("relativeSize", 1.0), "atlases": atlases, "atlasSizes": sizes,
         "cell": [cw, ch], "rects": rects, "pivot": pivot, "pixelsPerUnit": ppu,
         "height": (top - pivot[1]) * ch / ppu, "clips": clips, "sourceFrames": sum(len(v) for v in frames.values()), "uniqueFrames": len(uniq),
     }
@@ -144,10 +172,23 @@ def build_enemy(e):
 
 def main():
     m = json.load(open(os.path.join(SRC, "manifest.json")))
+    # Boss supplement (Hero & Effects pack): Entrance, Enrage and the specials of mechanics each boss really has.
+    extra_src = os.path.join(ROOT, "ArtSource", "HeroEffects")
+    additions = {}
+    if os.path.exists(os.path.join(extra_src, "manifest.json")):
+        mech = mechanics_of_bosses()
+        for b in json.load(open(os.path.join(extra_src, "manifest.json")))["bossAdditions"]:
+            keep = []
+            for a in b["animations"]:
+                n = a["animation"]
+                if n == "entrance" or (n == "enrage" and "enrage" in mech.get(b["id"], [])) or (n.startswith("special_") and n[8:] in mech.get(b["id"], [])):
+                    keep.append(dict(a, _abs=os.path.join(extra_src, a["path"])))
+            additions[b["id"]] = keep
+            print("boss additions", b["id"], [a["animation"] for a in keep])
     out = []
     total_px = 0
     for e in m["enemies"]:
-        r = build_enemy(e)
+        r = build_enemy(e, extra=additions.get(e["id"]))
         total_px += sum(w * h for w, h in r["atlasSizes"])
         print(f"{r['world']:16} {r['id']:20} frames {r['sourceFrames']:3} -> {r['uniqueFrames']:3} unique  atlas {' + '.join('%dx%d' % tuple(x) for x in r['atlasSizes'])}  cell {r['cell']}  h {r['height']:.2f}u")
         out.append(r)

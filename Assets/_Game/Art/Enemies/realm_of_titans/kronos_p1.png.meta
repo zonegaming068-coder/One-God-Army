@@ -29,6 +29,54 @@ TextureImporter:
   - first:
       213: -1698105855849406944
     second: kronos_p1_8
+  - first:
+      213: -7764784304338826398
+    second: kronos_p1_9
+  - first:
+      213: 932451119006924356
+    second: kronos_p1_10
+  - first:
+      213: 8463358452909964687
+    second: kronos_p1_11
+  - first:
+      213: 6189845337046202877
+    second: kronos_p1_12
+  - first:
+      213: 1422434690292200708
+    second: kronos_p1_13
+  - first:
+      213: 8748005041112671016
+    second: kronos_p1_14
+  - first:
+      213: -611978626899705993
+    second: kronos_p1_15
+  - first:
+      213: 649735959269203346
+    second: kronos_p1_16
+  - first:
+      213: 2373883054836980985
+    second: kronos_p1_17
+  - first:
+      213: 8932491424645667433
+    second: kronos_p1_18
+  - first:
+      213: 7613415380646931256
+    second: kronos_p1_19
+  - first:
+      213: -4753128881415845473
+    second: kronos_p1_20
+  - first:
+      213: 1680301874449672687
+    second: kronos_p1_21
+  - first:
+      213: -1277719743639692185
+    second: kronos_p1_22
+  - first:
+      213: -5631731740051829622
+    second: kronos_p1_23
+  - first:
+      213: -4863931608503851089
+    second: kronos_p1_24
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -169,19 +217,19 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 595
+        y: 1258
         width: 389
-        height: 297
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.016172506}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 28caf737adbc84edc934df349cd82632
-      internalID: 512305893
+      spriteID: 7264e420baf5646b38bcd70709191f66
+      internalID: -406240025
       vertices: []
       indices: 
       edges: []
@@ -191,19 +239,19 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 389
-        y: 595
+        y: 1258
         width: 389
-        height: 297
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.016172506}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 87fc9cb4f2afd4f148c7bd965e483050
-      internalID: -1269671450
+      spriteID: 17938c625c8c548538973106c9449f3a
+      internalID: 666254915
       vertices: []
       indices: 
       edges: []
@@ -213,19 +261,19 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 778
-        y: 595
+        y: 1258
         width: 389
-        height: 297
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.016172506}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 894212ec84e9043f6aa77511d808070d
-      internalID: -1872885997
+      spriteID: 9bc771667cd004121b9ada4dcef77075
+      internalID: 1835917539
       vertices: []
       indices: 
       edges: []
@@ -234,20 +282,20 @@ TextureImporter:
       name: kronos_33
       rect:
         serializedVersion: 2
-        x: 0
-        y: 298
+        x: 1167
+        y: 1258
         width: 389
-        height: 297
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.016172506}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e2f188e55e6c446d3a6bd7b134c53984
-      internalID: 470108135
+      spriteID: cfaf5bc0ec602476abe459d158b314b0
+      internalID: -1409513307
       vertices: []
       indices: 
       edges: []
@@ -256,20 +304,20 @@ TextureImporter:
       name: kronos_34
       rect:
         serializedVersion: 2
-        x: 389
-        y: 298
+        x: 1556
+        y: 1258
         width: 389
-        height: 297
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.016172506}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1dacf5244a5784f278f984462503552a
-      internalID: 1375455656
+      spriteID: 1f649a54473d344fe8e2b1e5db778062
+      internalID: -190199870
       vertices: []
       indices: 
       edges: []
@@ -278,20 +326,20 @@ TextureImporter:
       name: kronos_35
       rect:
         serializedVersion: 2
-        x: 778
-        y: 298
+        x: 0
+        y: 944
         width: 389
-        height: 297
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.016172506}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cd98b908a7cee47428825a21f7b2d0c8
-      internalID: -2017763501
+      spriteID: 7b35eb08ec80d4625a3e70620c26bc9f
+      internalID: 1657810900
       vertices: []
       indices: 
       edges: []
@@ -300,20 +348,20 @@ TextureImporter:
       name: kronos_36
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1
+        x: 389
+        y: 944
         width: 389
-        height: 297
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.016172506}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 412ae24f85db8451fa075a0607bf20ff
-      internalID: 740021719
+      spriteID: 92483cd978c4041dd824b5f7190b3327
+      internalID: -1059812566
       vertices: []
       indices: 
       edges: []
@@ -322,20 +370,20 @@ TextureImporter:
       name: kronos_37
       rect:
         serializedVersion: 2
-        x: 389
-        y: 1
+        x: 778
+        y: 944
         width: 389
-        height: 297
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.016172506}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b60bfbc482985493ca8d987c581d349f
-      internalID: 1953086670
+      spriteID: e311df3d2ddc7477c892771502acc3f1
+      internalID: 551994600
       vertices: []
       indices: 
       edges: []
@@ -344,20 +392,284 @@ TextureImporter:
       name: kronos_38
       rect:
         serializedVersion: 2
-        x: 778
-        y: 1
+        x: 1167
+        y: 944
         width: 389
-        height: 297
+        height: 314
       alignment: 9
-      pivot: {x: 0.5, y: 0.016172506}
+      pivot: {x: 0.5, y: 0.06361323}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1e42cf8356b79494783f489a377388f2
-      internalID: -887135920
+      spriteID: df2e20c6c6658411fa511e88251591d1
+      internalID: 709643604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_39
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 944
+        width: 389
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d576e0b3ba5714f40b78876076748697
+      internalID: 1571508853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 630
+        width: 389
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6c18d1e96d6f4646bebd43801206919
+      internalID: 995890795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_41
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 630
+        width: 389
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 971e6ce75625e4a0e9ad20ebc47e614a
+      internalID: -1372849782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_42
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 630
+        width: 389
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e76f67a2c73b4bf988c7bdb35708486
+      internalID: 132596814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_43
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 630
+        width: 389
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ea6cc9e0b3be454b948831932ad127a
+      internalID: 977629747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_44
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 630
+        width: 389
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c03759e12a72341b1a6e6fb4fb9db060
+      internalID: -77653788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 316
+        width: 389
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b89293c7ab929458ea934f101d037106
+      internalID: -695506878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_46
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 316
+        width: 389
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfa80ee0850fe4164941dae041947e37
+      internalID: 30418935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_47
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 316
+        width: 389
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a85212bdd629c43eaabb7fdc0f21c642
+      internalID: 362840197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_48
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 316
+        width: 389
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea361a5fc7c584eb7afdb39a39c028c0
+      internalID: -1430045870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_49
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 316
+        width: 389
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40807f4c32a424ff1b3ff281e7fb40a8
+      internalID: 512090924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 389
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06361323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b1fda029e4b54fb68bfe1a03620d82b
+      internalID: 737688965
       vertices: []
       indices: 
       edges: []
@@ -366,7 +678,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 10a16498f569c42459a948c322b11f8f
+    spriteID: 487ca5474f92f476096482cf384335a9
     internalID: 0
     vertices: []
     indices: 
@@ -376,15 +688,27 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      kronos_30: 512305893
-      kronos_31: -1269671450
-      kronos_32: -1872885997
-      kronos_33: 470108135
-      kronos_34: 1375455656
-      kronos_35: -2017763501
-      kronos_36: 740021719
-      kronos_37: 1953086670
-      kronos_38: -887135920
+      kronos_30: -406240025
+      kronos_31: 666254915
+      kronos_32: 1835917539
+      kronos_33: -1409513307
+      kronos_34: -190199870
+      kronos_35: 1657810900
+      kronos_36: -1059812566
+      kronos_37: 551994600
+      kronos_38: 709643604
+      kronos_39: 1571508853
+      kronos_40: 995890795
+      kronos_41: -1372849782
+      kronos_42: 132596814
+      kronos_43: 977629747
+      kronos_44: -77653788
+      kronos_45: -695506878
+      kronos_46: 30418935
+      kronos_47: 362840197
+      kronos_48: -1430045870
+      kronos_49: 512090924
+      kronos_50: 737688965
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -558,8 +558,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8e39dc697dcf348bd9c035622cf52152
-      internalID: 297293300
+      spriteID: 7a00a879ae71f413e81a12fccb27d506
+      internalID: 412400523
       vertices: []
       indices: 
       edges: []
@@ -580,8 +580,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b556e084fa5b64c8bb180c58d1ed48e1
-      internalID: -1555082158
+      spriteID: 8dcae37274a0b495f87b0c892bf793f8
+      internalID: 1008519486
       vertices: []
       indices: 
       edges: []
@@ -602,8 +602,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 66be2f6964453441ba1e5b9925c3dbdc
-      internalID: 2066958165
+      spriteID: 8266a0807dd6c4751941ef06f1e7681f
+      internalID: 1483853381
       vertices: []
       indices: 
       edges: []
@@ -624,8 +624,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bbc0f41d0855547dfb15b2257f964c18
-      internalID: -1413527765
+      spriteID: aa1ae5b6118af40b59516722daf4ce02
+      internalID: -1496921929
       vertices: []
       indices: 
       edges: []
@@ -646,8 +646,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3c995d47c47dd4eb99b57e2739cd0f96
-      internalID: 2144460845
+      spriteID: 0b09e4bad284b40a1bc1140cdd25ac7a
+      internalID: 1178678453
       vertices: []
       indices: 
       edges: []
@@ -668,8 +668,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ded56a6bd225642299305107a565b145
-      internalID: -1032224077
+      spriteID: 47da58b6147fb46f496ba4b4095f757a
+      internalID: 1394079969
       vertices: []
       indices: 
       edges: []
@@ -690,8 +690,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4dd6d07e852764700b381cb986c05bc9
-      internalID: 1159889348
+      spriteID: 78beeacdd93d14cffbeec8714b94ff23
+      internalID: 444026825
       vertices: []
       indices: 
       edges: []
@@ -712,8 +712,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5c4089c688bdf497cbaae168803772d2
-      internalID: 1709720893
+      spriteID: fd29e12feb2ab44ffa3b13a2c6b6bc0b
+      internalID: 1227589890
       vertices: []
       indices: 
       edges: []
@@ -734,8 +734,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8143ce4a84826422e9cbb145a940e5e8
-      internalID: -1972293172
+      spriteID: 2730eafffeb344cee8424daa3bedb988
+      internalID: 2120454416
       vertices: []
       indices: 
       edges: []
@@ -756,8 +756,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e6be2897588024dadb22059b3e7cfe6a
-      internalID: 1261926049
+      spriteID: d18e2d371d4fc4f59bf18bef380c5cbd
+      internalID: -729481218
       vertices: []
       indices: 
       edges: []
@@ -766,7 +766,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 38eca31fed3db4c34b7c9bf7ce500d7a
+    spriteID: d62db205be5014ddb9af97334910c397
     internalID: 0
     vertices: []
     indices: 
@@ -776,16 +776,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      cyclops_brute_00: 297293300
-      cyclops_brute_01: -1555082158
-      cyclops_brute_02: 2066958165
-      cyclops_brute_03: -1413527765
-      cyclops_brute_04: 2144460845
-      cyclops_brute_05: -1032224077
-      cyclops_brute_06: 1159889348
-      cyclops_brute_07: 1709720893
-      cyclops_brute_08: -1972293172
-      cyclops_brute_09: 1261926049
+      cyclops_brute_00: 412400523
+      cyclops_brute_01: 1008519486
+      cyclops_brute_02: 1483853381
+      cyclops_brute_03: -1496921929
+      cyclops_brute_04: 1178678453
+      cyclops_brute_05: 1394079969
+      cyclops_brute_06: 444026825
+      cyclops_brute_07: 1227589890
+      cyclops_brute_08: 2120454416
+      cyclops_brute_09: -729481218
       cyclops_brute_10: -1397678955838908020
       cyclops_brute_11: 1724605090729985183
       cyclops_brute_12: -5417517330351967964

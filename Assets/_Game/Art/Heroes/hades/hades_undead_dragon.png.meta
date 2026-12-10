@@ -1,0 +1,1112 @@
+fileFormatVersion: 2
+guid: b47bf673d3cfc4855aad7afa86885a1b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8514100170994690417
+    second: hades_undead_dragon_0
+  - first:
+      213: 6367944109357071985
+    second: hades_undead_dragon_1
+  - first:
+      213: 7746275029203919001
+    second: hades_undead_dragon_2
+  - first:
+      213: -591600005857933229
+    second: hades_undead_dragon_3
+  - first:
+      213: -134494449378444789
+    second: hades_undead_dragon_4
+  - first:
+      213: 5871821393104297541
+    second: hades_undead_dragon_5
+  - first:
+      213: 763897593214676731
+    second: hades_undead_dragon_6
+  - first:
+      213: 7585944433955670719
+    second: hades_undead_dragon_7
+  - first:
+      213: 7086137285873412044
+    second: hades_undead_dragon_8
+  - first:
+      213: 3433210773911983637
+    second: hades_undead_dragon_9
+  - first:
+      213: -2666155432682891610
+    second: hades_undead_dragon_10
+  - first:
+      213: -427800536611827253
+    second: hades_undead_dragon_11
+  - first:
+      213: 2656299296555814596
+    second: hades_undead_dragon_12
+  - first:
+      213: -2498364087257005433
+    second: hades_undead_dragon_13
+  - first:
+      213: 4336700423937692784
+    second: hades_undead_dragon_14
+  - first:
+      213: -1945172945307971819
+    second: hades_undead_dragon_15
+  - first:
+      213: 8697629806794425320
+    second: hades_undead_dragon_16
+  - first:
+      213: 1771067285609251242
+    second: hades_undead_dragon_17
+  - first:
+      213: -2837506293237996818
+    second: hades_undead_dragon_18
+  - first:
+      213: -3027874342794184384
+    second: hades_undead_dragon_19
+  - first:
+      213: -2337176285011303550
+    second: hades_undead_dragon_20
+  - first:
+      213: 4992049641479841547
+    second: hades_undead_dragon_21
+  - first:
+      213: -6121611046954496899
+    second: hades_undead_dragon_22
+  - first:
+      213: -2823030267279770626
+    second: hades_undead_dragon_23
+  - first:
+      213: -3368982585332781865
+    second: hades_undead_dragon_24
+  - first:
+      213: -3248524325597818110
+    second: hades_undead_dragon_25
+  - first:
+      213: -3284000306071781078
+    second: hades_undead_dragon_26
+  - first:
+      213: 4984531819273334875
+    second: hades_undead_dragon_27
+  - first:
+      213: -1622541724782355508
+    second: hades_undead_dragon_28
+  - first:
+      213: 1409664726728970103
+    second: hades_undead_dragon_29
+  - first:
+      213: -6378179738867489327
+    second: hades_undead_dragon_30
+  - first:
+      213: -6189995827504174349
+    second: hades_undead_dragon_31
+  - first:
+      213: 2958345553558476585
+    second: hades_undead_dragon_32
+  - first:
+      213: -5289480770730313242
+    second: hades_undead_dragon_33
+  - first:
+      213: -4064941253109977073
+    second: hades_undead_dragon_34
+  - first:
+      213: -6795964115263245082
+    second: hades_undead_dragon_35
+  - first:
+      213: 624428025074348702
+    second: hades_undead_dragon_36
+  - first:
+      213: -2353935217032096670
+    second: hades_undead_dragon_37
+  - first:
+      213: 5210488900460558820
+    second: hades_undead_dragon_38
+  - first:
+      213: -8803241863399883313
+    second: hades_undead_dragon_39
+  - first:
+      213: -1110887146060984723
+    second: hades_undead_dragon_40
+  - first:
+      213: 7122615481161569659
+    second: hades_undead_dragon_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hades_undead_dragon_10
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a655f682c9effad0800000000000000
+      internalID: -2666155432682891610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_11
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1d784bda5201af0800000000000000
+      internalID: -427800536611827253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce4454f2221dd420800000000000000
+      internalID: 2656299296555814596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_13
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782047b7917045dd0800000000000000
+      internalID: -2498364087257005433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_14
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 074971a0f0e0f2c30800000000000000
+      internalID: 4336700423937692784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_15
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fc730238b5105e0800000000000000
+      internalID: -1945172945307971819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_16
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3c4dd2a3034b870800000000000000
+      internalID: 8697629806794425320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_17
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa10e001058149810800000000000000
+      internalID: 1771067285609251242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee22d9f5f072f98d0800000000000000
+      internalID: -2837506293237996818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_19
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049bb3dd354daf5d0800000000000000
+      internalID: -3027874342794184384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_20
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2832f6a3d8ea09fd0800000000000000
+      internalID: -2337176285011303550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_21
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07a58d23b2574540800000000000000
+      internalID: 4992049641479841547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_22
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c8b2dbf2bab0ba0800000000000000
+      internalID: -6121611046954496899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_23
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbfc90dde492d8d0800000000000000
+      internalID: -2823030267279770626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc23c23038fe31d0800000000000000
+      internalID: -3368982585332781865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_25
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203d688565ceae2d0800000000000000
+      internalID: -3248524325597818110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_26
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21415afe13ec62d0800000000000000
+      internalID: -3284000306071781078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_27
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b503b6bc74d9c2540800000000000000
+      internalID: 4984531819273334875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_28
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb191dd5e29b79e0800000000000000
+      internalID: -1622541724782355508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_29
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f0419a992209310800000000000000
+      internalID: 1409664726728970103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5a53f02572c77a0800000000000000
+      internalID: -6378179738867489327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_31
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3faa6744797b81aa0800000000000000
+      internalID: -6189995827504174349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_32
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92795b26b972e0920800000000000000
+      internalID: 2958345553558476585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_33
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e93c5e834df796b0800000000000000
+      internalID: -5289480770730313242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_34
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f007c8f977d6697c0800000000000000
+      internalID: -4064941253109977073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_35
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4be6bc4a2efa1a0800000000000000
+      internalID: -6795964115263245082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdc86bcb1853d4cba9489a25b755edd5
+      internalID: 612682263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_01
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fbe8a48ac1f642da8f285824f22e447
+      internalID: 303979105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_02
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9df6d0729e2af4fc4be8e8034aa09f03
+      internalID: -1581780340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_03
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bceb600bb156b41c2bdcab288b4ad982
+      internalID: -1687122362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_04
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3039d0e614444d239a6279884d8bd1f
+      internalID: -208258737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_05
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf20737ed73c7430b9e61a3981986b3a
+      internalID: 1974074965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8d46ec1a790c43119d4ccc5453aa2f8
+      internalID: 1877626548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_07
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1303d99747524b13a2078110b11d048
+      internalID: 1989446767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_08
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 389fae9e7dcc642878a91fc3f7334fd9
+      internalID: -1802871116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_undead_dragon_09
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e63fbd15f0664e8da00108a00cd7d99
+      internalID: -953752692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: adaabd737350e4edd929854ffea57f67
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hades_undead_dragon_00: 612682263
+      hades_undead_dragon_01: 303979105
+      hades_undead_dragon_02: -1581780340
+      hades_undead_dragon_03: -1687122362
+      hades_undead_dragon_04: -208258737
+      hades_undead_dragon_05: 1974074965
+      hades_undead_dragon_06: 1877626548
+      hades_undead_dragon_07: 1989446767
+      hades_undead_dragon_08: -1802871116
+      hades_undead_dragon_09: -953752692
+      hades_undead_dragon_10: -2666155432682891610
+      hades_undead_dragon_11: -427800536611827253
+      hades_undead_dragon_12: 2656299296555814596
+      hades_undead_dragon_13: -2498364087257005433
+      hades_undead_dragon_14: 4336700423937692784
+      hades_undead_dragon_15: -1945172945307971819
+      hades_undead_dragon_16: 8697629806794425320
+      hades_undead_dragon_17: 1771067285609251242
+      hades_undead_dragon_18: -2837506293237996818
+      hades_undead_dragon_19: -3027874342794184384
+      hades_undead_dragon_20: -2337176285011303550
+      hades_undead_dragon_21: 4992049641479841547
+      hades_undead_dragon_22: -6121611046954496899
+      hades_undead_dragon_23: -2823030267279770626
+      hades_undead_dragon_24: -3368982585332781865
+      hades_undead_dragon_25: -3248524325597818110
+      hades_undead_dragon_26: -3284000306071781078
+      hades_undead_dragon_27: 4984531819273334875
+      hades_undead_dragon_28: -1622541724782355508
+      hades_undead_dragon_29: 1409664726728970103
+      hades_undead_dragon_30: -6378179738867489327
+      hades_undead_dragon_31: -6189995827504174349
+      hades_undead_dragon_32: 2958345553558476585
+      hades_undead_dragon_33: -5289480770730313242
+      hades_undead_dragon_34: -4064941253109977073
+      hades_undead_dragon_35: -6795964115263245082
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

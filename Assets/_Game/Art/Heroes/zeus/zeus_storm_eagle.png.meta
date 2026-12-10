@@ -1,0 +1,1294 @@
+fileFormatVersion: 2
+guid: 8738033a89fcd42c7a20138c38eeda88
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4183353326552034880
+    second: zeus_storm_eagle_0
+  - first:
+      213: 2217328854942674930
+    second: zeus_storm_eagle_1
+  - first:
+      213: -3642902285154762704
+    second: zeus_storm_eagle_2
+  - first:
+      213: -2843129081919055890
+    second: zeus_storm_eagle_3
+  - first:
+      213: -7378852099244485143
+    second: zeus_storm_eagle_4
+  - first:
+      213: -4079468672212165286
+    second: zeus_storm_eagle_5
+  - first:
+      213: 5581553643021677629
+    second: zeus_storm_eagle_6
+  - first:
+      213: 3020544146233083273
+    second: zeus_storm_eagle_7
+  - first:
+      213: 8624608695724622951
+    second: zeus_storm_eagle_8
+  - first:
+      213: -2552858516201926402
+    second: zeus_storm_eagle_9
+  - first:
+      213: -2513789147720685895
+    second: zeus_storm_eagle_10
+  - first:
+      213: 7930387035135266166
+    second: zeus_storm_eagle_11
+  - first:
+      213: 4678626316410363024
+    second: zeus_storm_eagle_12
+  - first:
+      213: -9166962847234252270
+    second: zeus_storm_eagle_13
+  - first:
+      213: -2918203877348810724
+    second: zeus_storm_eagle_14
+  - first:
+      213: 2554212120567775705
+    second: zeus_storm_eagle_15
+  - first:
+      213: 5662422325464571024
+    second: zeus_storm_eagle_16
+  - first:
+      213: 3361179936388903179
+    second: zeus_storm_eagle_17
+  - first:
+      213: 6726306519192117103
+    second: zeus_storm_eagle_18
+  - first:
+      213: 4442974380133426530
+    second: zeus_storm_eagle_19
+  - first:
+      213: -5547178375286947740
+    second: zeus_storm_eagle_20
+  - first:
+      213: 2268231573734277022
+    second: zeus_storm_eagle_21
+  - first:
+      213: -5093724100033431948
+    second: zeus_storm_eagle_22
+  - first:
+      213: -1296639455579199810
+    second: zeus_storm_eagle_23
+  - first:
+      213: -7350919358101179579
+    second: zeus_storm_eagle_24
+  - first:
+      213: 886221578522571627
+    second: zeus_storm_eagle_25
+  - first:
+      213: 1491149561526839878
+    second: zeus_storm_eagle_26
+  - first:
+      213: -3062838633976701951
+    second: zeus_storm_eagle_27
+  - first:
+      213: 8140611484549191796
+    second: zeus_storm_eagle_28
+  - first:
+      213: -5271803641329900816
+    second: zeus_storm_eagle_29
+  - first:
+      213: -250068031849933966
+    second: zeus_storm_eagle_30
+  - first:
+      213: -6960789104254083348
+    second: zeus_storm_eagle_31
+  - first:
+      213: 863534520205912340
+    second: zeus_storm_eagle_32
+  - first:
+      213: -6723312735267951625
+    second: zeus_storm_eagle_33
+  - first:
+      213: 1843198361606193419
+    second: zeus_storm_eagle_34
+  - first:
+      213: -4889533343859867647
+    second: zeus_storm_eagle_35
+  - first:
+      213: 1483323379778729508
+    second: zeus_storm_eagle_36
+  - first:
+      213: -6690522446643761674
+    second: zeus_storm_eagle_37
+  - first:
+      213: 4577843286719668767
+    second: zeus_storm_eagle_38
+  - first:
+      213: 3409077139676531056
+    second: zeus_storm_eagle_39
+  - first:
+      213: 2383657299927697713
+    second: zeus_storm_eagle_40
+  - first:
+      213: -7394507001705308636
+    second: zeus_storm_eagle_41
+  - first:
+      213: -5061395481414233516
+    second: zeus_storm_eagle_42
+  - first:
+      213: 7882973602900263576
+    second: zeus_storm_eagle_43
+  - first:
+      213: 9051274662664349012
+    second: zeus_storm_eagle_44
+  - first:
+      213: -464354258769423004
+    second: zeus_storm_eagle_45
+  - first:
+      213: -604030791293668551
+    second: zeus_storm_eagle_46
+  - first:
+      213: -7064592742984655185
+    second: zeus_storm_eagle_47
+  - first:
+      213: -5971927007842646994
+    second: zeus_storm_eagle_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zeus_storm_eagle_10
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 926
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b660e9b61a3d1dd0800000000000000
+      internalID: -2513789147720685895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_11
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 926
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67dc990ddf46e0e60800000000000000
+      internalID: 7930387035135266166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_12
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 926
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c1f6aa8d1dde040800000000000000
+      internalID: 4678626316410363024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_13
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 926
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212266debd768c080800000000000000
+      internalID: -9166962847234252270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 741
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10e47ce8057087d0800000000000000
+      internalID: -2918203877348810724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_15
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 741
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1807f0462627320800000000000000
+      internalID: 2554212120567775705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_16
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 741
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c9e8daa17f49e40800000000000000
+      internalID: 5662422325464571024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_17
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 741
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0171a6085f45ae20800000000000000
+      internalID: 3361179936388903179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_18
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 741
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f17d64424a85d50800000000000000
+      internalID: 6726306519192117103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_19
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 741
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265a30aa8ad98ad30800000000000000
+      internalID: 4442974380133426530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_20
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 741
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4600b4b68a67403b0800000000000000
+      internalID: -5547178375286947740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 556
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9fb1c449906a7f10800000000000000
+      internalID: 2268231573734277022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_22
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 556
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47639a13be47f49b0800000000000000
+      internalID: -5093724100033431948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_23
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 556
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb62278f849610ee0800000000000000
+      internalID: -1296639455579199810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_24
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 556
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54336d76ac94cf990800000000000000
+      internalID: -7350919358101179579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_25
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 556
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63bf1c84dd7c4c00800000000000000
+      internalID: 886221578522571627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_26
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 556
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a69c130a0a1b410800000000000000
+      internalID: 1491149561526839878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_27
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 556
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cd9717d7c9e75d0800000000000000
+      internalID: -3062838633976701951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 371
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478150fa30349f070800000000000000
+      internalID: 8140611484549191796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_29
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 371
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2abe8f48ac6d6b0800000000000000
+      internalID: -5271803641329900816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_30
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 371
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27357ef2374978cf0800000000000000
+      internalID: -250068031849933966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_31
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 371
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee9684803f466f90800000000000000
+      internalID: -6960789104254083348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_32
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 371
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41929282214ebfb00800000000000000
+      internalID: 863534520205912340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_33
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 371
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb6e7c50bef1b2a0800000000000000
+      internalID: -6723312735267951625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_34
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 371
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b018e1ae42b549910800000000000000
+      internalID: 1843198361606193419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 186
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1000ec16453e42cb0800000000000000
+      internalID: -4889533343859867647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_36
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 186
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4263eb241c2d59410800000000000000
+      internalID: 1483323379778729508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_37
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 186
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd650e584d7623a0800000000000000
+      internalID: -6690522446643761674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_38
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 186
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12255ef634c78f30800000000000000
+      internalID: 4577843286719668767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_39
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 186
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0790352b8997f4f20800000000000000
+      internalID: 3409077139676531056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_40
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 186
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13905746fa3741120800000000000000
+      internalID: 2383657299927697713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_41
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 186
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e573a4f0f616990800000000000000
+      internalID: -7394507001705308636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452998640af42c9b0800000000000000
+      internalID: -5061395481414233516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1111
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47a453f08ce984eb4a19e01e0da6fbc7
+      internalID: 1843187560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_01
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1111
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b170da529419a46c5a69fed145c7a848
+      internalID: 902562347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_02
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1111
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 558747ce6c234487a93df1919a6e7c37
+      internalID: 1971346516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_03
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1111
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 488532cfbc04949df8b59a1e1d926819
+      internalID: -101601635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_04
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1111
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1567e623a88c46ca987c14f73ec504f
+      internalID: -592540695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_05
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1111
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7973239980403474f9e07c20170d56ab
+      internalID: -1622788215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_06
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1111
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc65d0624760d4621a5c44876c590e5b
+      internalID: 1000029395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_07
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 926
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d08576a4661ed45c3a4365bb033f6047
+      internalID: -988409968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_08
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 926
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54da7e574989b4275b8a5f7f06117f7c
+      internalID: -1054106572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_eagle_09
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 926
+        width: 196
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12955466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64b6c8adb9181475baa053764289f024
+      internalID: 1799137750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1ee73dad785474c5db0e63deb1f8024c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zeus_storm_eagle_00: 1843187560
+      zeus_storm_eagle_01: 902562347
+      zeus_storm_eagle_02: 1971346516
+      zeus_storm_eagle_03: -101601635
+      zeus_storm_eagle_04: -592540695
+      zeus_storm_eagle_05: -1622788215
+      zeus_storm_eagle_06: 1000029395
+      zeus_storm_eagle_07: -988409968
+      zeus_storm_eagle_08: -1054106572
+      zeus_storm_eagle_09: 1799137750
+      zeus_storm_eagle_10: -2513789147720685895
+      zeus_storm_eagle_11: 7930387035135266166
+      zeus_storm_eagle_12: 4678626316410363024
+      zeus_storm_eagle_13: -9166962847234252270
+      zeus_storm_eagle_14: -2918203877348810724
+      zeus_storm_eagle_15: 2554212120567775705
+      zeus_storm_eagle_16: 5662422325464571024
+      zeus_storm_eagle_17: 3361179936388903179
+      zeus_storm_eagle_18: 6726306519192117103
+      zeus_storm_eagle_19: 4442974380133426530
+      zeus_storm_eagle_20: -5547178375286947740
+      zeus_storm_eagle_21: 2268231573734277022
+      zeus_storm_eagle_22: -5093724100033431948
+      zeus_storm_eagle_23: -1296639455579199810
+      zeus_storm_eagle_24: -7350919358101179579
+      zeus_storm_eagle_25: 886221578522571627
+      zeus_storm_eagle_26: 1491149561526839878
+      zeus_storm_eagle_27: -3062838633976701951
+      zeus_storm_eagle_28: 8140611484549191796
+      zeus_storm_eagle_29: -5271803641329900816
+      zeus_storm_eagle_30: -250068031849933966
+      zeus_storm_eagle_31: -6960789104254083348
+      zeus_storm_eagle_32: 863534520205912340
+      zeus_storm_eagle_33: -6723312735267951625
+      zeus_storm_eagle_34: 1843198361606193419
+      zeus_storm_eagle_35: -4889533343859867647
+      zeus_storm_eagle_36: 1483323379778729508
+      zeus_storm_eagle_37: -6690522446643761674
+      zeus_storm_eagle_38: 4577843286719668767
+      zeus_storm_eagle_39: 3409077139676531056
+      zeus_storm_eagle_40: 2383657299927697713
+      zeus_storm_eagle_41: -7394507001705308636
+      zeus_storm_eagle_42: -5061395481414233516
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

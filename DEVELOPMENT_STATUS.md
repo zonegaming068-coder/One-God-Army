@@ -2,6 +2,70 @@
 
 Branch: `claude/one-god-army-v1` · Unity 6000.6.12f1 (URP 2D)
 
+## 2026-12-10: Hero & Effects prototype pack (30 heroes, boss additions, VFX, UI animations)
+
+Source: `ONE_GOD_ARMY_Hero_Effects_Pack.zip` (manifest.json, VALIDATION.json: 325 sheets, no errors, unityTested false;
+README.md, INTEGRATION_PROMPT.txt read first). Raw pack kept in `ArtSource/HeroEffects/` (not in builds).
+
+**Heroes (30: Zeus, Hades, Poseidon).** Pack ids map 1:1 to existing hero ids via `<god>_<id>` (e.g. `hades_cerberus`,
+`poseidon_kraken`), so allied heroes never collide with the Cerberus / Kraken bosses (`Enemies/cerberus`, `Enemies/kraken`).
+Only `VisualSpec.animSet = "Heroes/<god>_<id>"` was added (DefaultContent + the 30 hero assets); names, rarities, stats,
+roles, abilities, upgrades and decks are untouched. Future gods' heroes keep their procedural rigs and stay locked.
+Zeus (the god) keeps his approved art and controller.
+- `Tools/build_hero_effects_sprites.py`: per hero one shared crop/pivot (pack pivot 0.137 = feet) for all 7 clips,
+  duplicate frames removed (58 -> 37-43 unique), one atlas per hero (<= 2048 pages), 512 px heroes at x0.6.
+  Hover heroes (Storm Eagle, Storm Dragon, Divine Phoenix, Undead Dragon) use their hover clip as the locomotion loop.
+- Clips at the manifest's frame counts / fps (no frame duplication; clips run at 60 fps sampling): Idle 8@8 loop,
+  Walk/Hover 8@12 loop, Attack 10@12 (impact frame 5), Hit 6@15, Death 8@10 holds its last frame, Spawn 6@12,
+  Ability 12@12 (impact frame 6).
+- One shared `Art/Characters/Character_Base.controller` (Idle, Walk, Attack, Hit, Special, Death, Spawn, Ability,
+  Entrance, Enrage, Mech_*) with an override controller per hero / enemy; hard cuts, no blending (no ghosting).
+- Gameplay sync: the ability roll moved to the start of the swing; a proc swing plays the Ability clip and its damage
+  resolves once on the clip's impact frame (same `pendingImpact` path as attacks). Abilities that fire on every
+  attack (abilityEvery 0, e.g. Thunder Mage) keep the attack clip. Spawn clip holds the hero in place until it ends.
+  Sprite heroes now show merge stars (2/3-star badge + scale); gods still do not merge.
+- Card/menu portraits: `Resources/Characters/Portraits/Heroes_<god>_<id>.png` (enemy portraits renamed `Enemies_<id>`).
+- Menus: One God Army > Art > Rebuild Hero + Effects Sprites / Remove Hero Sprites (use procedural rigs).
+
+**Boss additions.** Only clips for mechanics each boss really has were imported (read from the world assets), plus
+Entrance for all 8 and Enrage only for bosses with the Enrage mechanic (Kraken and Sphinx have none). They share each
+boss atlas and pivot. Entrance plays when the boss reaches the field (it holds still for it); Enrage plays at the
+existing < 40 % HP trigger; each mechanic plays its own clip with the impact frame fitted to the mechanic's existing
+timing (slam 0.8 s, charge 0.5 s). Mechanics, damage and enemy assets are otherwise unchanged.
+
+**VFX (35 sheets).** `Art/Fx/fx_p0.png` (one 2048x452 page, 30 unique frames) + `Resources/Sheets/FxSheets`.
+Pooled player `SheetFx` (max 96 live, oldest recycled, per-unit throttles), layered over the existing effects:
+god abilities (Thunderbolt, Wrath of Olympus, Grasp of the Dead, Army of the Damned, Tidal Wave, Maelstrom), god-specific
+spawn portals, all 8 projectile styles (animated layer on the pooled projectiles), elemental impacts, statuses (burn,
+freeze, poison, stun, curse, haste) on first application, heal, shield, merge, 2-star / 3-star and the 3-star gold aura.
+
+**UI animations (16 sheets).** `Art/UIAnim/ui_p0.png` + `Resources/Sheets/UISheets`, played by `UIFx` on its own
+overlay canvas (never blocks input): chest opening by best rarity, blessing card reveal, victory / defeat banner,
+player level-up, hero upgrade, god level-up, flying coins / crystals into the counters, boss arrival and wave banners,
+menu <-> battle transition. Reward, upgrade and navigation logic is unchanged.
+
+**Optimization.** Per-hero / per-enemy atlases load only when that unit is used (measured in a Zeus battle: 2 hero +
+3 enemy atlases resident, 15.9 MB of art textures). Textures: no mipmaps, FullRect, ASTC 6x6 on Android/iOS,
+DXT5 crunched on WebGL (heroes/bosses capped at 1024 on WebGL), effects/UI in single shared pages.
+
+**Tested in Play Mode (2026-12-10).** All 30 heroes x 7 states (gallery captures per god); all 8 bosses: Entrance,
+Enrage (where present) and every imported mechanic clip; live Zeus campaign 1-3 (victory, merges to 3 stars, abilities),
+Hades vs Cerberus (enrage at 40 %, mechanics), Poseidon vs Kraken (no enrage, as designed); blessing, wave, result,
+chest and transition UI. Damage: at most one resolve per swing (pending impact is cleared before it runs); impact events
+without a live target deal nothing. Console: no errors (only the old CS0414 / UAC1001 warnings).
+
+**Known defects / not done.**
+- Pack quality: the boss Enrage and all six special sheets are byte-identical per boss (idle pose + gold ring); only
+  Entrance differs. The game tints them per mechanic with VFX, but the poses do not change.
+- The pack VFX reuse three colours for every element (burn and heal were both gold); they were converted to white
+  masks and tinted per element at runtime. Shapes are generic rings / bolts.
+- UI sheets are generic: blank banner panels (stretched behind the text), only two chest colours (gold, purple) for
+  five rarities. The game's own chest art is replaced by the sheet only for the opening moment.
+- Hero sprites are procedural prototypes (simple shapes; e.g. hydras and krakens read as birds/quadrupeds).
+- A full WebGL build was not run in this session (module installed; switching the target reimports every texture).
+  Memory was checked in Play Mode only.
+- Hero summons created by abilities (necromancer, Army of the Damned) still use procedural rigs (they are not pack heroes).
+
 ## 2026-12-10: 48 enemies prototype art pack
 
 Source: `ONE_GOD_ARMY_All_48_Enemies.zip` (ONE_GOD_ARMY_Enemies_v1). Read first: manifest.json, README.md,

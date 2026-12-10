@@ -1,0 +1,1120 @@
+fileFormatVersion: 2
+guid: e309d876061af49ca93fca4248359fec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2104315468740900825
+    second: hades_necromancer_0
+  - first:
+      213: -1719905241278404056
+    second: hades_necromancer_1
+  - first:
+      213: 4555335247574980411
+    second: hades_necromancer_2
+  - first:
+      213: -300657883044390501
+    second: hades_necromancer_3
+  - first:
+      213: -5300243444314531727
+    second: hades_necromancer_4
+  - first:
+      213: -8042366587795176864
+    second: hades_necromancer_5
+  - first:
+      213: 5528446779521115417
+    second: hades_necromancer_6
+  - first:
+      213: 3010576841870401320
+    second: hades_necromancer_7
+  - first:
+      213: -6093087978651786915
+    second: hades_necromancer_8
+  - first:
+      213: -3737176488848103676
+    second: hades_necromancer_9
+  - first:
+      213: -7250823521703686821
+    second: hades_necromancer_10
+  - first:
+      213: -693868184197325947
+    second: hades_necromancer_11
+  - first:
+      213: -2435768312716793321
+    second: hades_necromancer_12
+  - first:
+      213: -8910281553622780657
+    second: hades_necromancer_13
+  - first:
+      213: 210488281309289795
+    second: hades_necromancer_14
+  - first:
+      213: -3136969448394546150
+    second: hades_necromancer_15
+  - first:
+      213: -5506701283871539204
+    second: hades_necromancer_16
+  - first:
+      213: 8004993752289417628
+    second: hades_necromancer_17
+  - first:
+      213: 4834903723453576550
+    second: hades_necromancer_18
+  - first:
+      213: 7704420252117748912
+    second: hades_necromancer_19
+  - first:
+      213: 7900266444103050047
+    second: hades_necromancer_20
+  - first:
+      213: -955137957039701346
+    second: hades_necromancer_21
+  - first:
+      213: -2417099594153500485
+    second: hades_necromancer_22
+  - first:
+      213: 674785421395261646
+    second: hades_necromancer_23
+  - first:
+      213: -983639544991941000
+    second: hades_necromancer_24
+  - first:
+      213: 5228982642162791326
+    second: hades_necromancer_25
+  - first:
+      213: -5134140159358030440
+    second: hades_necromancer_26
+  - first:
+      213: -4686582202969555766
+    second: hades_necromancer_27
+  - first:
+      213: 1971138215399592633
+    second: hades_necromancer_28
+  - first:
+      213: 3517441789373009447
+    second: hades_necromancer_29
+  - first:
+      213: 7016171389260954270
+    second: hades_necromancer_30
+  - first:
+      213: -3236093392447672339
+    second: hades_necromancer_31
+  - first:
+      213: 4134057159625319400
+    second: hades_necromancer_32
+  - first:
+      213: -1148566855976521336
+    second: hades_necromancer_33
+  - first:
+      213: 2398092349524949869
+    second: hades_necromancer_34
+  - first:
+      213: 27512972000329706
+    second: hades_necromancer_35
+  - first:
+      213: 493623367406274435
+    second: hades_necromancer_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hades_necromancer_10
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d0ecb6c66ef5b90800000000000000
+      internalID: -7250823521703686821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_11
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b19ff0092ee56f0800000000000000
+      internalID: -693868184197325947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71aec55ff99623ed0800000000000000
+      internalID: -2435768312716793321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_13
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05399bb222585480800000000000000
+      internalID: -8910281553622780657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d92d40afdcbe200800000000000000
+      internalID: 210488281309289795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_15
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14a03538ee3774d0800000000000000
+      internalID: -3136969448394546150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_16
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff36aaab544493b0800000000000000
+      internalID: -5506701283871539204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_17
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c999e6ac763771f60800000000000000
+      internalID: 8004993752289417628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665f9afe157091340800000000000000
+      internalID: 4834903723453576550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bccdc746699bea60800000000000000
+      internalID: 7704420252117748912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_20
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3363b7397263ad60800000000000000
+      internalID: 7900266444103050047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_21
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92082fa61baeb2f0800000000000000
+      internalID: -955137957039701346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_22
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb06db7b9bcb47ed0800000000000000
+      internalID: -2417099594153500485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec870edf3c15d5900800000000000000
+      internalID: 674785421395261646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e7abd9b096952f0800000000000000
+      internalID: -983639544991941000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_25
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93fbca3204119840800000000000000
+      internalID: 5228982642162791326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_26
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89da5661abedfb8b0800000000000000
+      internalID: -5134140159358030440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_27
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accf455215ae5feb0800000000000000
+      internalID: -4686582202969555766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_28
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2171c63c3ea5b10800000000000000
+      internalID: 1971138215399592633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_29
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e41b5dba670d030800000000000000
+      internalID: 3517441789373009447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a782c84b27e5160800000000000000
+      internalID: 7016171389260954270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: defea2384361713d0800000000000000
+      internalID: -3236093392447672339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_32
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3a0a0651f1f5930800000000000000
+      internalID: 4134057159625319400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_33
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8817bb4a7887f00f0800000000000000
+      internalID: -1148566855976521336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_34
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b3408494cb74120800000000000000
+      internalID: 2398092349524949869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_35
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef7bcaf6eeb16000800000000000000
+      internalID: 27512972000329706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387451b56d3b9d600800000000000000
+      internalID: 493623367406274435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cde1a899b342941039457700a974a3de
+      internalID: -1614055614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_01
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a891f86fa7194ba2adcd27a293ddd88
+      internalID: -1588978383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_02
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88ee59710e2494d01af0c683cab41c5e
+      internalID: 598585113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_03
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dd9552ecf2f14059a6f9f67449348b5
+      internalID: -34974443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_04
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfe92e6bc4e1f437f90489577b6d798a
+      internalID: -1745602908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_05
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb6e286e6ce0445e595c48f720180fa3
+      internalID: 798807346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd412f1e0827a474090ce8e2acfc61e5
+      internalID: -2061544389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_07
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae05b7b364a8d4b9cae5deb137ebc255
+      internalID: -1020358933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_08
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acdf4b7f00c7b4d0a88cc8add6208573
+      internalID: 609707261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_necromancer_09
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15b390f7afd894107a5f3bf765a0f419
+      internalID: 1033226810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d113f8bdb0dbf4ccf9d41c7454c61646
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hades_necromancer_00: -1614055614
+      hades_necromancer_01: -1588978383
+      hades_necromancer_02: 598585113
+      hades_necromancer_03: -34974443
+      hades_necromancer_04: -1745602908
+      hades_necromancer_05: 798807346
+      hades_necromancer_06: -2061544389
+      hades_necromancer_07: -1020358933
+      hades_necromancer_08: 609707261
+      hades_necromancer_09: 1033226810
+      hades_necromancer_10: -7250823521703686821
+      hades_necromancer_11: -693868184197325947
+      hades_necromancer_12: -2435768312716793321
+      hades_necromancer_13: -8910281553622780657
+      hades_necromancer_14: 210488281309289795
+      hades_necromancer_15: -3136969448394546150
+      hades_necromancer_16: -5506701283871539204
+      hades_necromancer_17: 8004993752289417628
+      hades_necromancer_18: 4834903723453576550
+      hades_necromancer_19: 7704420252117748912
+      hades_necromancer_20: 7900266444103050047
+      hades_necromancer_21: -955137957039701346
+      hades_necromancer_22: -2417099594153500485
+      hades_necromancer_23: 674785421395261646
+      hades_necromancer_24: -983639544991941000
+      hades_necromancer_25: 5228982642162791326
+      hades_necromancer_26: -5134140159358030440
+      hades_necromancer_27: -4686582202969555766
+      hades_necromancer_28: 1971138215399592633
+      hades_necromancer_29: 3517441789373009447
+      hades_necromancer_30: 7016171389260954270
+      hades_necromancer_31: -3236093392447672339
+      hades_necromancer_32: 4134057159625319400
+      hades_necromancer_33: -1148566855976521336
+      hades_necromancer_34: 2398092349524949869
+      hades_necromancer_35: 27512972000329706
+      hades_necromancer_36: 493623367406274435
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

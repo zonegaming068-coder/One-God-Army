@@ -66,6 +66,8 @@ namespace OneGodArmy
                 glow = Palette.Of(r), skin = body == BodyShape.Skeleton || body == BodyShape.Ghost ? C("E7E2D3") : C("F6CFA9"),
                 cape = r >= Rarity.Epic, crown = r == Rarity.Legendary,
             };
+            // Hero & Effects pack art (Resources/Characters/Heroes/<id>_AnimSet); missing set = procedural rig.
+            if (god == GodId.Zeus || god == GodId.Hades || god == GodId.Poseidon) h.visual.animSet = "Heroes/" + h.id;
             return h;
         }
 

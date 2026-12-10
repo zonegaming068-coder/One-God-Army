@@ -1,0 +1,1120 @@
+fileFormatVersion: 2
+guid: f284f8f0cdad44da1b2aedb27dec0fa0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4650728547753946389
+    second: zeus_sky_titan_0
+  - first:
+      213: 6060178311663372158
+    second: zeus_sky_titan_1
+  - first:
+      213: 3905500006883854500
+    second: zeus_sky_titan_2
+  - first:
+      213: -8414498482818699613
+    second: zeus_sky_titan_3
+  - first:
+      213: -3427770854834988320
+    second: zeus_sky_titan_4
+  - first:
+      213: 4799539817209291795
+    second: zeus_sky_titan_5
+  - first:
+      213: -8494507516416410455
+    second: zeus_sky_titan_6
+  - first:
+      213: -7931805148595318072
+    second: zeus_sky_titan_7
+  - first:
+      213: 5893274828212148445
+    second: zeus_sky_titan_8
+  - first:
+      213: 5370574561815167587
+    second: zeus_sky_titan_9
+  - first:
+      213: 5209926374768943274
+    second: zeus_sky_titan_10
+  - first:
+      213: 3657112126827065036
+    second: zeus_sky_titan_11
+  - first:
+      213: 9160035827792311996
+    second: zeus_sky_titan_12
+  - first:
+      213: -6856402051567062080
+    second: zeus_sky_titan_13
+  - first:
+      213: -1141399930919927106
+    second: zeus_sky_titan_14
+  - first:
+      213: 6307601589607031947
+    second: zeus_sky_titan_15
+  - first:
+      213: -7771732401574561580
+    second: zeus_sky_titan_16
+  - first:
+      213: -4279819249691447261
+    second: zeus_sky_titan_17
+  - first:
+      213: 5403166548942235136
+    second: zeus_sky_titan_18
+  - first:
+      213: 6905449730226622761
+    second: zeus_sky_titan_19
+  - first:
+      213: -6255179794065472450
+    second: zeus_sky_titan_20
+  - first:
+      213: 2234801084624508486
+    second: zeus_sky_titan_21
+  - first:
+      213: -8603644649844065779
+    second: zeus_sky_titan_22
+  - first:
+      213: 6598045652853920959
+    second: zeus_sky_titan_23
+  - first:
+      213: -8397423536299171913
+    second: zeus_sky_titan_24
+  - first:
+      213: 149464768575809981
+    second: zeus_sky_titan_25
+  - first:
+      213: 1676799285633770024
+    second: zeus_sky_titan_26
+  - first:
+      213: 3791814898277969790
+    second: zeus_sky_titan_27
+  - first:
+      213: 9198426679072169949
+    second: zeus_sky_titan_28
+  - first:
+      213: -8414342353908480796
+    second: zeus_sky_titan_29
+  - first:
+      213: -306938668922635705
+    second: zeus_sky_titan_30
+  - first:
+      213: 7797924105386955830
+    second: zeus_sky_titan_31
+  - first:
+      213: 4809232370813246311
+    second: zeus_sky_titan_32
+  - first:
+      213: -8961347440271313501
+    second: zeus_sky_titan_33
+  - first:
+      213: -8271075868001248878
+    second: zeus_sky_titan_34
+  - first:
+      213: -1595231407395233258
+    second: zeus_sky_titan_35
+  - first:
+      213: -2302826236561376065
+    second: zeus_sky_titan_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zeus_sky_titan_10
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1400
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0aa0a3f606d4840800000000000000
+      internalID: 5209926374768943274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_11
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1400
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cceec476a1ca0c230800000000000000
+      internalID: 3657112126827065036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1120
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6796dad0cfe1f70800000000000000
+      internalID: 9160035827792311996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_13
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1120
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3f51f29aa29d0a0800000000000000
+      internalID: -6856402051567062080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_14
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1120
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2ccda6fcee820f0800000000000000
+      internalID: -1141399930919927106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_15
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1120
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8467350a3a198750800000000000000
+      internalID: 6307601589607031947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_16
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1120
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d831c2ae82452490800000000000000
+      internalID: -7771732401574561580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_17
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1120
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320334f51170b94c0800000000000000
+      internalID: -4279819249691447261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 840
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006a9fb5957ebfa40800000000000000
+      internalID: 5403166548942235136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_19
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 840
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921997861f515df50800000000000000
+      internalID: 6905449730226622761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_20
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 840
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34c6806e132139a0800000000000000
+      internalID: -6255179794065472450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_21
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 840
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64693b8febb930f10800000000000000
+      internalID: 2234801084624508486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_22
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 840
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0aba5866c6b99880800000000000000
+      internalID: -8603644649844065779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_23
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 840
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb41b263097f09b50800000000000000
+      internalID: 6598045652853920959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 560
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf126209cb567b80800000000000000
+      internalID: -8397423536299171913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_25
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 560
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9a5654a61031200800000000000000
+      internalID: 149464768575809981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_26
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 560
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82264d3f010354710800000000000000
+      internalID: 1676799285633770024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_27
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 560
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f64e16f8b3f9430800000000000000
+      internalID: 3791814898277969790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_28
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 560
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf929a445067af70800000000000000
+      internalID: 9198426679072169949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_29
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 560
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4c2c0d5304a3b80800000000000000
+      internalID: -8414342353908480796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 280
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74af80728e88dbbf0800000000000000
+      internalID: -306938668922635705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_31
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 280
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6349b0f98aac73c60800000000000000
+      internalID: 7797924105386955830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_32
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 280
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b12a06c53ddb240800000000000000
+      internalID: 4809232370813246311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_33
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 280
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5b5c97bf5e2a380800000000000000
+      internalID: -8961347440271313501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_34
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 280
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299da71f15c373d80800000000000000
+      internalID: -8271075868001248878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_35
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 280
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61229a3ac799cd9e0800000000000000
+      internalID: -1595231407395233258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc3f4e1db7ba00e0800000000000000
+      internalID: -2302826236561376065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1680
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca69515044d384291bb03bdbdd5f69be
+      internalID: -123018168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_01
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1680
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 131205d3be7534a92bb2911ddb71565a
+      internalID: -1019382015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_02
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1680
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7252902a921fb4fbfbf77348cb832362
+      internalID: 670213037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_03
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1680
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a6b2c68a293b4cf0b63a4c0217b54ca
+      internalID: 990273010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_04
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1680
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8482f8c7ce3ff4933ae6bbab6961253b
+      internalID: -812010755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_05
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1680
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 134a606cc2c0b46329736a1c7c1930ea
+      internalID: 272820228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1400
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 918b7066a3df448b2a77688f0c43e53d
+      internalID: -584650275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_07
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1400
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46a93ab3b3c89403d9c5389b395227e8
+      internalID: 271105525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_08
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1400
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6876e82462d3a40408412cc91ba235cc
+      internalID: -2007402727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_sky_titan_09
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1400
+        width: 311
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1416309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 237bb1f1f492d4077a5585dded5b2813
+      internalID: 1014451248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0243531c551974e98b4540106a0173fd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zeus_sky_titan_00: -123018168
+      zeus_sky_titan_01: -1019382015
+      zeus_sky_titan_02: 670213037
+      zeus_sky_titan_03: 990273010
+      zeus_sky_titan_04: -812010755
+      zeus_sky_titan_05: 272820228
+      zeus_sky_titan_06: -584650275
+      zeus_sky_titan_07: 271105525
+      zeus_sky_titan_08: -2007402727
+      zeus_sky_titan_09: 1014451248
+      zeus_sky_titan_10: 5209926374768943274
+      zeus_sky_titan_11: 3657112126827065036
+      zeus_sky_titan_12: 9160035827792311996
+      zeus_sky_titan_13: -6856402051567062080
+      zeus_sky_titan_14: -1141399930919927106
+      zeus_sky_titan_15: 6307601589607031947
+      zeus_sky_titan_16: -7771732401574561580
+      zeus_sky_titan_17: -4279819249691447261
+      zeus_sky_titan_18: 5403166548942235136
+      zeus_sky_titan_19: 6905449730226622761
+      zeus_sky_titan_20: -6255179794065472450
+      zeus_sky_titan_21: 2234801084624508486
+      zeus_sky_titan_22: -8603644649844065779
+      zeus_sky_titan_23: 6598045652853920959
+      zeus_sky_titan_24: -8397423536299171913
+      zeus_sky_titan_25: 149464768575809981
+      zeus_sky_titan_26: 1676799285633770024
+      zeus_sky_titan_27: 3791814898277969790
+      zeus_sky_titan_28: 9198426679072169949
+      zeus_sky_titan_29: -8414342353908480796
+      zeus_sky_titan_30: -306938668922635705
+      zeus_sky_titan_31: 7797924105386955830
+      zeus_sky_titan_32: 4809232370813246311
+      zeus_sky_titan_33: -8961347440271313501
+      zeus_sky_titan_34: -8271075868001248878
+      zeus_sky_titan_35: -1595231407395233258
+      zeus_sky_titan_36: -2302826236561376065
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

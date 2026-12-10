@@ -8,6 +8,96 @@ TextureImporter:
   - first:
       213: 3698191328591837656
     second: kraken_p1_1
+  - first:
+      213: -4531740491979980331
+    second: kraken_p1_2
+  - first:
+      213: 1994142304161720625
+    second: kraken_p1_3
+  - first:
+      213: -731988322563719779
+    second: kraken_p1_4
+  - first:
+      213: -3022302076047729327
+    second: kraken_p1_5
+  - first:
+      213: -8952242303556089091
+    second: kraken_p1_6
+  - first:
+      213: 8568159099923635204
+    second: kraken_p1_7
+  - first:
+      213: -1353651172310170785
+    second: kraken_p1_8
+  - first:
+      213: 2604116780195093405
+    second: kraken_p1_9
+  - first:
+      213: -7142112862877143429
+    second: kraken_p1_10
+  - first:
+      213: -8047205979264103990
+    second: kraken_p1_11
+  - first:
+      213: -7257890111659692768
+    second: kraken_p1_12
+  - first:
+      213: -6917793998279019973
+    second: kraken_p1_13
+  - first:
+      213: -6222074829736078213
+    second: kraken_p1_14
+  - first:
+      213: -4045469425311247801
+    second: kraken_p1_15
+  - first:
+      213: 4759734026147311220
+    second: kraken_p1_16
+  - first:
+      213: 2269780924541356269
+    second: kraken_p1_17
+  - first:
+      213: -5732204119453454295
+    second: kraken_p1_18
+  - first:
+      213: 6271879605034787019
+    second: kraken_p1_19
+  - first:
+      213: 5549779082788441610
+    second: kraken_p1_20
+  - first:
+      213: 2130755544730081258
+    second: kraken_p1_21
+  - first:
+      213: 1771851294006983715
+    second: kraken_p1_22
+  - first:
+      213: 2886332578552248186
+    second: kraken_p1_23
+  - first:
+      213: 3422015000834562731
+    second: kraken_p1_24
+  - first:
+      213: 8457734102024283716
+    second: kraken_p1_25
+  - first:
+      213: 7634326076827622518
+    second: kraken_p1_26
+  - first:
+      213: -2019152751658429275
+    second: kraken_p1_27
+  - first:
+      213: -658054847495080197
+    second: kraken_p1_28
+  - first:
+      213: 825059286219670919
+    second: kraken_p1_29
+  - first:
+      213: 7638424685434078873
+    second: kraken_p1_30
+  - first:
+      213: 3387698882135281418
+    second: kraken_p1_31
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -144,23 +234,155 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: kraken_42
+      name: kraken_36
       rect:
         serializedVersion: 2
         x: 0
-        y: 2
+        y: 903
         width: 299
-        height: 278
+        height: 301
       alignment: 9
-      pivot: {x: 0.5, y: 0.02017291}
+      pivot: {x: 0.5, y: 0.021276595}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2660d1808ad3647c0b197b9ccda36049
-      internalID: 2052040206
+      spriteID: de7a589e952b944279a0278dc7133a4a
+      internalID: 1626557351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_37
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 903
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20fee67be855f4af7ad39812ba9fe9ba
+      internalID: 962575084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_38
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 903
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eaf1a59c56f04e45b4d32fa3eb74cb8
+      internalID: 1346560764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_39
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 903
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bad33869aa4544924b6633519400a6ad
+      internalID: -1084514888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_40
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 903
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f96076367467749bcacef384e8fc51a6
+      internalID: 1004406982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 602
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 146de7908a9b4495ea642921e37e31c5
+      internalID: -1765574787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_42
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 602
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c57fde094ac6431796c2355321c4d3a
+      internalID: -1387968111
       vertices: []
       indices: 
       edges: []
@@ -169,20 +391,284 @@ TextureImporter:
       name: kraken_43
       rect:
         serializedVersion: 2
-        x: 299
-        y: 2
+        x: 598
+        y: 602
         width: 299
-        height: 278
+        height: 301
       alignment: 9
-      pivot: {x: 0.5, y: 0.02017291}
+      pivot: {x: 0.5, y: 0.021276595}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 446545a7ed81649e088c2199ec3a5a75
-      internalID: 1945812340
+      spriteID: e160197db020b4f4382306fd7bd6b6da
+      internalID: 47277717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_44
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 602
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3a5df7b04d61463fbc5aa07ba8042ed
+      internalID: 1023304281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_45
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 602
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bc286de686eb4fdea3056c90903fba6
+      internalID: 110697733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 301
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cdc256e7699f41449fff3b5c4b2ec44
+      internalID: -912842188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_47
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 301
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e136889b6a20429ca13d9720132f52b
+      internalID: 358146521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_48
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 301
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0192207f61cf849a7a608a0b5bbe9658
+      internalID: 298454944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_49
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 301
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 122b279048f194c93a17fc7803716abd
+      internalID: -187662322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_50
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 301
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a98af210208594e138d4beaebee99ee3
+      internalID: -1069944676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab011df6a21e24f36a3f6e436521560f
+      internalID: -935435248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_52
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 0
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 871a0c2099e5942d0a1897035f7d146a
+      internalID: 1258364860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_53
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 0
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2b86b15f9ea343089810dc5483c363b
+      internalID: 1313701001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_54
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 0
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62cff83b2e0844c3c81c82e374b810c3
+      internalID: -2038575465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kraken_55
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 0
+        width: 299
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac7166eab840d438987da061e286b107
+      internalID: -819989214
       vertices: []
       indices: 
       edges: []
@@ -191,7 +677,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: aa17d624b010446f781331ee400097a2
+    spriteID: 244477adaf5ef4e20b95cc53e79d6e06
     internalID: 0
     vertices: []
     indices: 
@@ -201,8 +687,26 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      kraken_42: 2052040206
-      kraken_43: 1945812340
+      kraken_36: 1626557351
+      kraken_37: 962575084
+      kraken_38: 1346560764
+      kraken_39: -1084514888
+      kraken_40: 1004406982
+      kraken_41: -1765574787
+      kraken_42: -1387968111
+      kraken_43: 47277717
+      kraken_44: 1023304281
+      kraken_45: 110697733
+      kraken_46: -912842188
+      kraken_47: 358146521
+      kraken_48: 298454944
+      kraken_49: -187662322
+      kraken_50: -1069944676
+      kraken_51: -935435248
+      kraken_52: 1258364860
+      kraken_53: 1313701001
+      kraken_54: -2038575465
+      kraken_55: -819989214
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

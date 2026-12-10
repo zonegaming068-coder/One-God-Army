@@ -1,0 +1,1120 @@
+fileFormatVersion: 2
+guid: ac3a2467925d745af9b77d1958466e03
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8183263039170194413
+    second: hades_skeleton_warrior_0
+  - first:
+      213: 1829587180792109117
+    second: hades_skeleton_warrior_1
+  - first:
+      213: 4423213263404372582
+    second: hades_skeleton_warrior_2
+  - first:
+      213: -8761332660891170616
+    second: hades_skeleton_warrior_3
+  - first:
+      213: -1589379149310757713
+    second: hades_skeleton_warrior_4
+  - first:
+      213: 4844713884750184168
+    second: hades_skeleton_warrior_5
+  - first:
+      213: 1088962357695788403
+    second: hades_skeleton_warrior_6
+  - first:
+      213: -1405866675076422620
+    second: hades_skeleton_warrior_7
+  - first:
+      213: -685582192652139441
+    second: hades_skeleton_warrior_8
+  - first:
+      213: -4558259662921314561
+    second: hades_skeleton_warrior_9
+  - first:
+      213: 66311700669577626
+    second: hades_skeleton_warrior_10
+  - first:
+      213: 4294108177950749175
+    second: hades_skeleton_warrior_11
+  - first:
+      213: -7632820471540439091
+    second: hades_skeleton_warrior_12
+  - first:
+      213: -5773583850476275739
+    second: hades_skeleton_warrior_13
+  - first:
+      213: 3542769095179981667
+    second: hades_skeleton_warrior_14
+  - first:
+      213: -4650544466135691521
+    second: hades_skeleton_warrior_15
+  - first:
+      213: 2433165748332172680
+    second: hades_skeleton_warrior_16
+  - first:
+      213: -6120733874941186155
+    second: hades_skeleton_warrior_17
+  - first:
+      213: 1749763844442645435
+    second: hades_skeleton_warrior_18
+  - first:
+      213: 3164322560216960868
+    second: hades_skeleton_warrior_19
+  - first:
+      213: -3576629603260500067
+    second: hades_skeleton_warrior_20
+  - first:
+      213: -7585719565046296174
+    second: hades_skeleton_warrior_21
+  - first:
+      213: -7652422030823495279
+    second: hades_skeleton_warrior_22
+  - first:
+      213: 5820538654095774387
+    second: hades_skeleton_warrior_23
+  - first:
+      213: 5389777030384814721
+    second: hades_skeleton_warrior_24
+  - first:
+      213: 7373267807214208509
+    second: hades_skeleton_warrior_25
+  - first:
+      213: 7900010596598981401
+    second: hades_skeleton_warrior_26
+  - first:
+      213: -742341881345794932
+    second: hades_skeleton_warrior_27
+  - first:
+      213: 1079381652087168081
+    second: hades_skeleton_warrior_28
+  - first:
+      213: 2169749657859478910
+    second: hades_skeleton_warrior_29
+  - first:
+      213: -2899372603337283080
+    second: hades_skeleton_warrior_30
+  - first:
+      213: -5968868084690489599
+    second: hades_skeleton_warrior_31
+  - first:
+      213: -8678063491960987896
+    second: hades_skeleton_warrior_32
+  - first:
+      213: -7324297350309802400
+    second: hades_skeleton_warrior_33
+  - first:
+      213: 7036727439330920585
+    second: hades_skeleton_warrior_34
+  - first:
+      213: 3295995190485787882
+    second: hades_skeleton_warrior_35
+  - first:
+      213: 8377419183780342666
+    second: hades_skeleton_warrior_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_10
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99bcd2f3269be000800000000000000
+      internalID: 66311700669577626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_11
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1baddf2acb79b30800000000000000
+      internalID: 4294108177950749175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7a087b836c21690800000000000000
+      internalID: -7632820471540439091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_13
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7fd67e31c10efa0800000000000000
+      internalID: -5773583850476275739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3635f6fb8b17a2130800000000000000
+      internalID: 3542769095179981667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_15
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffec2db9272f57fb0800000000000000
+      internalID: -4650544466135691521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_16
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8859cfc4b5754c120800000000000000
+      internalID: 2433165748332172680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_17
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f2e6348f8ce0ba0800000000000000
+      internalID: -6120733874941186155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb363d422f8684810800000000000000
+      internalID: 1749763844442645435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f8c7c6a9ee9eb20800000000000000
+      internalID: 3164322560216960868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_20
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97f28c53524d5ec0800000000000000
+      internalID: -3576629603260500067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_21
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2915fa71f3c1ab690800000000000000
+      internalID: -7585719565046296174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_22
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199646d05b22dc590800000000000000
+      internalID: -7652422030823495279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b21fce3115b6c050800000000000000
+      internalID: 5820538654095774387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a85a227a55cca40800000000000000
+      internalID: 5389777030384814721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_25
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df583d2610c135660800000000000000
+      internalID: 7373267807214208509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_26
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913aa1418c972ad60800000000000000
+      internalID: 7900010596598981401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_27
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c1d74fdfba2b5f0800000000000000
+      internalID: -742341881345794932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_28
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15cdabdc4ebbafe00800000000000000
+      internalID: 1079381652087168081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_29
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e755d3861df7c1e10800000000000000
+      internalID: 2169749657859478910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9e4929afb53c7d0800000000000000
+      internalID: -2899372603337283080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f6bd4f9125a2da0800000000000000
+      internalID: -5968868084690489599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_32
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f116f7b33519780800000000000000
+      internalID: -8678063491960987896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_33
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e037d9d5eda5a90800000000000000
+      internalID: -7324297350309802400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_34
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988409ae25a77a160800000000000000
+      internalID: 7036727439330920585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_35
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae42d4ea92abdbd20800000000000000
+      internalID: 3295995190485787882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b25c7bc52924470800000000000000
+      internalID: 8377419183780342666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c343d0277ba2340458d5041f5f020938
+      internalID: 1211320007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_01
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a63671060dcc14fa2b541b5da241b516
+      internalID: 694782834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_02
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 510709dfba537439ebc96db440109310
+      internalID: -466279720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_03
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61373d2e063a043b6b403426134564c3
+      internalID: -329315423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_04
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30e96cfe0f6ca485388867defbd11884
+      internalID: 1258364663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_05
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e4a2b5cfb6e744be89d22f42ba9a580
+      internalID: -645285030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 052d4cc72f0734cbeb20a73525a68d64
+      internalID: 1444724646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_07
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b50731890df14a0185cc05e034dbb52
+      internalID: 1942430360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_08
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 064757d5eee1440f39667c60709138d8
+      internalID: 1964409702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_skeleton_warrior_09
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a70369ebeaff44a5b00e21741e0e13b
+      internalID: -1691809680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a9cf9f812b07542f5b3201102fc65586
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hades_skeleton_warrior_00: 1211320007
+      hades_skeleton_warrior_01: 694782834
+      hades_skeleton_warrior_02: -466279720
+      hades_skeleton_warrior_03: -329315423
+      hades_skeleton_warrior_04: 1258364663
+      hades_skeleton_warrior_05: -645285030
+      hades_skeleton_warrior_06: 1444724646
+      hades_skeleton_warrior_07: 1942430360
+      hades_skeleton_warrior_08: 1964409702
+      hades_skeleton_warrior_09: -1691809680
+      hades_skeleton_warrior_10: 66311700669577626
+      hades_skeleton_warrior_11: 4294108177950749175
+      hades_skeleton_warrior_12: -7632820471540439091
+      hades_skeleton_warrior_13: -5773583850476275739
+      hades_skeleton_warrior_14: 3542769095179981667
+      hades_skeleton_warrior_15: -4650544466135691521
+      hades_skeleton_warrior_16: 2433165748332172680
+      hades_skeleton_warrior_17: -6120733874941186155
+      hades_skeleton_warrior_18: 1749763844442645435
+      hades_skeleton_warrior_19: 3164322560216960868
+      hades_skeleton_warrior_20: -3576629603260500067
+      hades_skeleton_warrior_21: -7585719565046296174
+      hades_skeleton_warrior_22: -7652422030823495279
+      hades_skeleton_warrior_23: 5820538654095774387
+      hades_skeleton_warrior_24: 5389777030384814721
+      hades_skeleton_warrior_25: 7373267807214208509
+      hades_skeleton_warrior_26: 7900010596598981401
+      hades_skeleton_warrior_27: -742341881345794932
+      hades_skeleton_warrior_28: 1079381652087168081
+      hades_skeleton_warrior_29: 2169749657859478910
+      hades_skeleton_warrior_30: -2899372603337283080
+      hades_skeleton_warrior_31: -5968868084690489599
+      hades_skeleton_warrior_32: -8678063491960987896
+      hades_skeleton_warrior_33: -7324297350309802400
+      hades_skeleton_warrior_34: 7036727439330920585
+      hades_skeleton_warrior_35: 3295995190485787882
+      hades_skeleton_warrior_36: 8377419183780342666
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

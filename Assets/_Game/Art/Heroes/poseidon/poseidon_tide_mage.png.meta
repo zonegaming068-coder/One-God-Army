@@ -1,0 +1,1120 @@
+fileFormatVersion: 2
+guid: 00d50cea784704c5490103342407ea33
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7121526728926522583
+    second: poseidon_tide_mage_0
+  - first:
+      213: 5826643826268608529
+    second: poseidon_tide_mage_1
+  - first:
+      213: -4495797509253206855
+    second: poseidon_tide_mage_2
+  - first:
+      213: -8665470447917537521
+    second: poseidon_tide_mage_3
+  - first:
+      213: 3206128002153908457
+    second: poseidon_tide_mage_4
+  - first:
+      213: -3013025801184395433
+    second: poseidon_tide_mage_5
+  - first:
+      213: 4015137640413770211
+    second: poseidon_tide_mage_6
+  - first:
+      213: -1770614558687266455
+    second: poseidon_tide_mage_7
+  - first:
+      213: 6395376687947620928
+    second: poseidon_tide_mage_8
+  - first:
+      213: 3902129392421764332
+    second: poseidon_tide_mage_9
+  - first:
+      213: 1365671257433396412
+    second: poseidon_tide_mage_10
+  - first:
+      213: 7798641051426103071
+    second: poseidon_tide_mage_11
+  - first:
+      213: -4046377667717308219
+    second: poseidon_tide_mage_12
+  - first:
+      213: 247722216830592530
+    second: poseidon_tide_mage_13
+  - first:
+      213: -5106391318611832710
+    second: poseidon_tide_mage_14
+  - first:
+      213: 6373486901142616512
+    second: poseidon_tide_mage_15
+  - first:
+      213: -8905219943309485935
+    second: poseidon_tide_mage_16
+  - first:
+      213: 332444349882734456
+    second: poseidon_tide_mage_17
+  - first:
+      213: -793414512047468250
+    second: poseidon_tide_mage_18
+  - first:
+      213: -952753162559849356
+    second: poseidon_tide_mage_19
+  - first:
+      213: -4901262197685770632
+    second: poseidon_tide_mage_20
+  - first:
+      213: 5919858716019285472
+    second: poseidon_tide_mage_21
+  - first:
+      213: -5091144136376297771
+    second: poseidon_tide_mage_22
+  - first:
+      213: 5895074081263138088
+    second: poseidon_tide_mage_23
+  - first:
+      213: -7784964387590228459
+    second: poseidon_tide_mage_24
+  - first:
+      213: 3208408731716287237
+    second: poseidon_tide_mage_25
+  - first:
+      213: -4328651608988900449
+    second: poseidon_tide_mage_26
+  - first:
+      213: 4692407499838170338
+    second: poseidon_tide_mage_27
+  - first:
+      213: 8232651922724824531
+    second: poseidon_tide_mage_28
+  - first:
+      213: -8716382521449418663
+    second: poseidon_tide_mage_29
+  - first:
+      213: 3256558809231318267
+    second: poseidon_tide_mage_30
+  - first:
+      213: -405953066144015135
+    second: poseidon_tide_mage_31
+  - first:
+      213: 6381579212969846466
+    second: poseidon_tide_mage_32
+  - first:
+      213: 6726518067782147870
+    second: poseidon_tide_mage_33
+  - first:
+      213: -8824051849667345196
+    second: poseidon_tide_mage_34
+  - first:
+      213: -5232516526840865691
+    second: poseidon_tide_mage_35
+  - first:
+      213: 3978960182330969059
+    second: poseidon_tide_mage_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: poseidon_tide_mage_10
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb45743e5c6d3f210800000000000000
+      internalID: 1365671257433396412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_11
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f1801a7b65a3c60800000000000000
+      internalID: 7798641051426103071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0e2a823f068d7c0800000000000000
+      internalID: -4046377667717308219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_13
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216e8213b06107300800000000000000
+      internalID: 247722216830592530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a70d00a86247229b0800000000000000
+      internalID: -5106391318611832710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_15
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9f533819c237850800000000000000
+      internalID: 6373486901142616512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_16
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1985058b4ad4a6480800000000000000
+      internalID: -8905219943309485935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_17
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8779856ff541d9400800000000000000
+      internalID: 332444349882734456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62155c974b93df4f0800000000000000
+      internalID: -793414512047468250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c7dfaeb0427c2f0800000000000000
+      internalID: -952753162559849356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_20
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876a3ebcff73bfbb0800000000000000
+      internalID: -4901262197685770632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_21
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed54d03320972250800000000000000
+      internalID: 5919858716019285472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_22
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d65afac16f9859b0800000000000000
+      internalID: -5091144136376297771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8253d4ab4a28fc150800000000000000
+      internalID: 5895074081263138088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5163e90d22046f390800000000000000
+      internalID: -7784964387590228459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_25
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50bf53c1ebe868c20800000000000000
+      internalID: 3208408731716287237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_26
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f932bc9bb4a8de3c0800000000000000
+      internalID: -4328651608988900449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_27
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4ab3972c7ce1140800000000000000
+      internalID: 4692407499838170338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_28
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d523752e41404270800000000000000
+      internalID: 8232651922724824531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_29
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95075923740390780800000000000000
+      internalID: -8716382521449418663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcd666abfe913d20800000000000000
+      internalID: 3256558809231318267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec510156d3cd5af0800000000000000
+      internalID: -405953066144015135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_32
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c6a51fab7cef8850800000000000000
+      internalID: 6381579212969846466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_33
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1fd6654b84695d50800000000000000
+      internalID: 6726518067782147870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_34
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d403f4389baa8580800000000000000
+      internalID: -8824051849667345196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_35
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c1a4021fd5267b0800000000000000
+      internalID: -5232516526840865691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebc243543b183730800000000000000
+      internalID: 3978960182330969059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f671ad0a6847d47e8a4b579b8a172122
+      internalID: -393426275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_01
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43ac10f1440ed4eb3992b5c4a4121120
+      internalID: 1970746781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_02
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9aee209dacc7940e0aa8450f0c2bbde2
+      internalID: 1562835863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_03
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7296db335db5f45a980c48ef246a6a2b
+      internalID: -852791279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_04
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e6565ef6db944ff79bf53acb3560e7e
+      internalID: -753060616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_05
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a794590564db47a9baa20043a170e67
+      internalID: -1111266928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bf77ce2c8f28417caffd8dc14bf72a3
+      internalID: -62259740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_07
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ffdaebbc92a54e80a780592b5f6dd1c
+      internalID: -53563570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_08
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1815c291f4d5e47b38f90499906e33dc
+      internalID: -1509287028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_tide_mage_09
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9baee64f7517d41339712ba42f57975b
+      internalID: -150794569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 186c89a5b29bf4ebfb4b8742392645ab
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      poseidon_tide_mage_00: -393426275
+      poseidon_tide_mage_01: 1970746781
+      poseidon_tide_mage_02: 1562835863
+      poseidon_tide_mage_03: -852791279
+      poseidon_tide_mage_04: -753060616
+      poseidon_tide_mage_05: -1111266928
+      poseidon_tide_mage_06: -62259740
+      poseidon_tide_mage_07: -53563570
+      poseidon_tide_mage_08: -1509287028
+      poseidon_tide_mage_09: -150794569
+      poseidon_tide_mage_10: 1365671257433396412
+      poseidon_tide_mage_11: 7798641051426103071
+      poseidon_tide_mage_12: -4046377667717308219
+      poseidon_tide_mage_13: 247722216830592530
+      poseidon_tide_mage_14: -5106391318611832710
+      poseidon_tide_mage_15: 6373486901142616512
+      poseidon_tide_mage_16: -8905219943309485935
+      poseidon_tide_mage_17: 332444349882734456
+      poseidon_tide_mage_18: -793414512047468250
+      poseidon_tide_mage_19: -952753162559849356
+      poseidon_tide_mage_20: -4901262197685770632
+      poseidon_tide_mage_21: 5919858716019285472
+      poseidon_tide_mage_22: -5091144136376297771
+      poseidon_tide_mage_23: 5895074081263138088
+      poseidon_tide_mage_24: -7784964387590228459
+      poseidon_tide_mage_25: 3208408731716287237
+      poseidon_tide_mage_26: -4328651608988900449
+      poseidon_tide_mage_27: 4692407499838170338
+      poseidon_tide_mage_28: 8232651922724824531
+      poseidon_tide_mage_29: -8716382521449418663
+      poseidon_tide_mage_30: 3256558809231318267
+      poseidon_tide_mage_31: -405953066144015135
+      poseidon_tide_mage_32: 6381579212969846466
+      poseidon_tide_mage_33: 6726518067782147870
+      poseidon_tide_mage_34: -8824051849667345196
+      poseidon_tide_mage_35: -5232516526840865691
+      poseidon_tide_mage_36: 3978960182330969059
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

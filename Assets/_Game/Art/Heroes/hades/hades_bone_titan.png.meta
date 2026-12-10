@@ -1,0 +1,1123 @@
+fileFormatVersion: 2
+guid: 3398050487fbb45588e2a7b76fcc8ac5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6262891472185828602
+    second: hades_bone_titan_0
+  - first:
+      213: 9003289465051139729
+    second: hades_bone_titan_1
+  - first:
+      213: -8610296444182396479
+    second: hades_bone_titan_2
+  - first:
+      213: 2623973343247518503
+    second: hades_bone_titan_3
+  - first:
+      213: -7207370472668389135
+    second: hades_bone_titan_4
+  - first:
+      213: 8111295224312424481
+    second: hades_bone_titan_5
+  - first:
+      213: 1211069785726446650
+    second: hades_bone_titan_6
+  - first:
+      213: 9172193848589365843
+    second: hades_bone_titan_7
+  - first:
+      213: -3469393644581144622
+    second: hades_bone_titan_8
+  - first:
+      213: 3053436955005956512
+    second: hades_bone_titan_9
+  - first:
+      213: 8566387234626690892
+    second: hades_bone_titan_10
+  - first:
+      213: 7696975544098189596
+    second: hades_bone_titan_11
+  - first:
+      213: 976184411749974758
+    second: hades_bone_titan_12
+  - first:
+      213: -2206484161403314223
+    second: hades_bone_titan_13
+  - first:
+      213: 8326075512758081983
+    second: hades_bone_titan_14
+  - first:
+      213: -4912112708278271795
+    second: hades_bone_titan_15
+  - first:
+      213: -1054631201087062229
+    second: hades_bone_titan_16
+  - first:
+      213: -8828740946763165813
+    second: hades_bone_titan_17
+  - first:
+      213: -7016864141946692690
+    second: hades_bone_titan_18
+  - first:
+      213: 2284585087171327065
+    second: hades_bone_titan_19
+  - first:
+      213: -1577710365884145898
+    second: hades_bone_titan_20
+  - first:
+      213: -8029955407291547815
+    second: hades_bone_titan_21
+  - first:
+      213: -6579104343324395311
+    second: hades_bone_titan_22
+  - first:
+      213: 8525897566506097592
+    second: hades_bone_titan_23
+  - first:
+      213: -2485005240301740081
+    second: hades_bone_titan_24
+  - first:
+      213: -6031453190551319376
+    second: hades_bone_titan_25
+  - first:
+      213: 3631243107845464321
+    second: hades_bone_titan_26
+  - first:
+      213: 6731429063086563704
+    second: hades_bone_titan_27
+  - first:
+      213: -2135840617254968068
+    second: hades_bone_titan_28
+  - first:
+      213: -8115492819754626133
+    second: hades_bone_titan_29
+  - first:
+      213: 796854830535364274
+    second: hades_bone_titan_30
+  - first:
+      213: -7188576409429632024
+    second: hades_bone_titan_31
+  - first:
+      213: 5057743659575153783
+    second: hades_bone_titan_32
+  - first:
+      213: -4462533578802002062
+    second: hades_bone_titan_33
+  - first:
+      213: -1478352260789893291
+    second: hades_bone_titan_34
+  - first:
+      213: 2368180573460761078
+    second: hades_bone_titan_35
+  - first:
+      213: 2259348463378580010
+    second: hades_bone_titan_36
+  - first:
+      213: 6089835306725166026
+    second: hades_bone_titan_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hades_bone_titan_10
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1338
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f5d50adcbe1e670800000000000000
+      internalID: 8566387234626690892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_11
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1338
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1177de1a7621da60800000000000000
+      internalID: 7696975544098189596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1071
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e281a9ec8a1c8d00800000000000000
+      internalID: 976184411749974758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_13
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1071
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df970d785ef061e0800000000000000
+      internalID: -2206484161403314223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_14
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1071
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9160fb0992c8370800000000000000
+      internalID: 8326075512758081983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_15
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1071
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0446e648ba4dbb0800000000000000
+      internalID: -4912112708278271795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_16
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1071
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f7922a2823d51f0800000000000000
+      internalID: -1054631201087062229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_17
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1071
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f4c36b2e20a7580800000000000000
+      internalID: -8828740946763165813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 804
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab57166d371f9e90800000000000000
+      internalID: -7016864141946692690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_19
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 804
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9547004580a74bf10800000000000000
+      internalID: 2284585087171327065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_20
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 804
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f160308c8da1ae0800000000000000
+      internalID: -1577710365884145898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_21
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 804
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ff8220a1edf8090800000000000000
+      internalID: -8029955407291547815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_22
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 804
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d87be3157352b4a0800000000000000
+      internalID: -6579104343324395311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_23
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 804
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb96f22aa2125670800000000000000
+      internalID: 8525897566506097592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 537
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf94da66ec738dd0800000000000000
+      internalID: -2485005240301740081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_25
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 537
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bccac97749fb4ca0800000000000000
+      internalID: -6031453190551319376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_26
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 537
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101e6301e54c46230800000000000000
+      internalID: 3631243107845464321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_27
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 537
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871e3087117da6d50800000000000000
+      internalID: 6731429063086563704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_28
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 537
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4aaa75648fb52e0800000000000000
+      internalID: -2135840617254968068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_29
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 537
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3da45374aff5f80800000000000000
+      internalID: -8115492819754626133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 270
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be4d971f3ffe0b00800000000000000
+      internalID: 796854830535364274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_31
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 270
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb9133a7db0d3c90800000000000000
+      internalID: -7188576409429632024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_32
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 270
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77416f1bf07b03640800000000000000
+      internalID: 5057743659575153783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_33
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 270
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27701458a55e112c0800000000000000
+      internalID: -4462533578802002062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_34
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 270
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55709b29376db7be0800000000000000
+      internalID: -1478352260789893291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_35
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 270
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f90c153fa77dd020800000000000000
+      internalID: 2368180573460761078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a224187f471da5f10800000000000000
+      internalID: 2259348463378580010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1605
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20f4e218e799b4e74a129ad811591137
+      internalID: -1109571871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_01
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1605
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 542e57d5d80994e52b529d355c0d6a6b
+      internalID: -1606361069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_02
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1605
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c89e4cbfd17ae4f5ea5c340deae7a221
+      internalID: -1317358615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_03
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1605
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31ba2f4c974aa4137b2a836b528d6ced
+      internalID: 1410215080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_04
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1605
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bdd145f16ad04dc9ade97fcf41fb75f
+      internalID: 1787393217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_05
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1605
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be563e2a64bb7442ab0aeec5935d9696
+      internalID: -1428106022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1338
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1c6829ec017c4fd8bb6221a05956574
+      internalID: -642063213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_07
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1338
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dcef49c8b9ff49459b5db6d75f98b4a
+      internalID: -918416850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_08
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1338
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ef31ad404efb4d0d9a3977655e9843d
+      internalID: -1150288092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_bone_titan_09
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1338
+        width: 311
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.101123594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b093d5f9726646aba8ed4fa3df8217a
+      internalID: 945406239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8ff121c7b3bea42509cfcf08ec22d953
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hades_bone_titan_00: -1109571871
+      hades_bone_titan_01: -1606361069
+      hades_bone_titan_02: -1317358615
+      hades_bone_titan_03: 1410215080
+      hades_bone_titan_04: 1787393217
+      hades_bone_titan_05: -1428106022
+      hades_bone_titan_06: -642063213
+      hades_bone_titan_07: -918416850
+      hades_bone_titan_08: -1150288092
+      hades_bone_titan_09: 945406239
+      hades_bone_titan_10: 8566387234626690892
+      hades_bone_titan_11: 7696975544098189596
+      hades_bone_titan_12: 976184411749974758
+      hades_bone_titan_13: -2206484161403314223
+      hades_bone_titan_14: 8326075512758081983
+      hades_bone_titan_15: -4912112708278271795
+      hades_bone_titan_16: -1054631201087062229
+      hades_bone_titan_17: -8828740946763165813
+      hades_bone_titan_18: -7016864141946692690
+      hades_bone_titan_19: 2284585087171327065
+      hades_bone_titan_20: -1577710365884145898
+      hades_bone_titan_21: -8029955407291547815
+      hades_bone_titan_22: -6579104343324395311
+      hades_bone_titan_23: 8525897566506097592
+      hades_bone_titan_24: -2485005240301740081
+      hades_bone_titan_25: -6031453190551319376
+      hades_bone_titan_26: 3631243107845464321
+      hades_bone_titan_27: 6731429063086563704
+      hades_bone_titan_28: -2135840617254968068
+      hades_bone_titan_29: -8115492819754626133
+      hades_bone_titan_30: 796854830535364274
+      hades_bone_titan_31: -7188576409429632024
+      hades_bone_titan_32: 5057743659575153783
+      hades_bone_titan_33: -4462533578802002062
+      hades_bone_titan_34: -1478352260789893291
+      hades_bone_titan_35: 2368180573460761078
+      hades_bone_titan_36: 2259348463378580010
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

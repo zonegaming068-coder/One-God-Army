@@ -1,0 +1,884 @@
+{
+ "atlases": [
+  "fx_p0.png"
+ ],
+ "rects": [
+  {
+   "page": 0,
+   "x": 0,
+   "y": 272,
+   "w": 132,
+   "h": 180
+  },
+  {
+   "page": 0,
+   "x": 134,
+   "y": 272,
+   "w": 132,
+   "h": 180
+  },
+  {
+   "page": 0,
+   "x": 268,
+   "y": 272,
+   "w": 132,
+   "h": 180
+  },
+  {
+   "page": 0,
+   "x": 402,
+   "y": 272,
+   "w": 132,
+   "h": 180
+  },
+  {
+   "page": 0,
+   "x": 536,
+   "y": 272,
+   "w": 132,
+   "h": 180
+  },
+  {
+   "page": 0,
+   "x": 670,
+   "y": 272,
+   "w": 132,
+   "h": 180
+  },
+  {
+   "page": 0,
+   "x": 804,
+   "y": 272,
+   "w": 132,
+   "h": 180
+  },
+  {
+   "page": 0,
+   "x": 938,
+   "y": 318,
+   "w": 132,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 1072,
+   "y": 318,
+   "w": 132,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 1206,
+   "y": 318,
+   "w": 132,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 1340,
+   "y": 318,
+   "w": 132,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 1474,
+   "y": 318,
+   "w": 132,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 1608,
+   "y": 318,
+   "w": 132,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 1742,
+   "y": 318,
+   "w": 132,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 1876,
+   "y": 318,
+   "w": 172,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 0,
+   "y": 136,
+   "w": 172,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 174,
+   "y": 136,
+   "w": 172,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 348,
+   "y": 136,
+   "w": 172,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 522,
+   "y": 136,
+   "w": 172,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 696,
+   "y": 136,
+   "w": 172,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 870,
+   "y": 136,
+   "w": 172,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 1044,
+   "y": 136,
+   "w": 172,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 1218,
+   "y": 136,
+   "w": 132,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 1352,
+   "y": 136,
+   "w": 132,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 1486,
+   "y": 136,
+   "w": 132,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 1620,
+   "y": 136,
+   "w": 132,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 1754,
+   "y": 136,
+   "w": 132,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 1888,
+   "y": 136,
+   "w": 132,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 0,
+   "y": 0,
+   "w": 132,
+   "h": 134
+  },
+  {
+   "page": 0,
+   "x": 134,
+   "y": 0,
+   "w": 132,
+   "h": 134
+  }
+ ],
+ "sheets": [
+  {
+   "key": "thunderbolt",
+   "name": "Thunderbolt",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    0
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "wrath_of_olympus",
+   "name": "Wrath of Olympus",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    0
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "grasp_of_the_dead",
+   "name": "Grasp of the Dead",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "army_of_the_damned",
+   "name": "Army of the Damned",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "tidal_wave",
+   "name": "Tidal Wave",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "maelstrom",
+   "name": "Maelstrom",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "zeus_portal",
+   "name": "Zeus Portal",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "hades_portal",
+   "name": "Hades Portal",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "poseidon_portal",
+   "name": "Poseidon Portal",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "physical_impact",
+   "name": "Physical Impact",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "lightning_impact",
+   "name": "Lightning Impact",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    0
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "death_impact",
+   "name": "Death Impact",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "water_impact",
+   "name": "Water Impact",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "fire_impact",
+   "name": "Fire Impact",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "curse_impact",
+   "name": "Curse Impact",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "arrow",
+   "name": "Arrow",
+   "frames": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "lightning_projectile",
+   "name": "Lightning Projectile",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    0
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "orb",
+   "name": "Orb",
+   "frames": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "bone",
+   "name": "Bone",
+   "frames": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "water_jet",
+   "name": "Water Jet",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "fireball",
+   "name": "Fireball",
+   "frames": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "spear",
+   "name": "Spear",
+   "frames": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "feather",
+   "name": "Feather",
+   "frames": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "burn",
+   "name": "Burn",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "freeze",
+   "name": "Freeze",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "poison",
+   "name": "Poison",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "stun",
+   "name": "Stun",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "curse",
+   "name": "Curse",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "shield",
+   "name": "Shield",
+   "frames": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "heal",
+   "name": "Heal",
+   "frames": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "haste",
+   "name": "Haste",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "merge",
+   "name": "Merge",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "star_2",
+   "name": "Star 2",
+   "frames": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "star_3",
+   "name": "Star 3",
+   "frames": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  },
+  {
+   "key": "gold_aura",
+   "name": "Gold Aura",
+   "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7
+   ],
+   "fps": 12,
+   "loop": false,
+   "frameWorld": 1.7066666666666668,
+   "groundPivot": 0.137,
+   "ppu": 112.5
+  }
+ ]
+}

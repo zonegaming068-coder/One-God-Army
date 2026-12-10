@@ -1,0 +1,1120 @@
+fileFormatVersion: 2
+guid: ac1a2c70299bc4680961e5e57d3b30ca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9186871635171512693
+    second: zeus_divine_guardian_0
+  - first:
+      213: -3308771197276749081
+    second: zeus_divine_guardian_1
+  - first:
+      213: 4384196332841796595
+    second: zeus_divine_guardian_2
+  - first:
+      213: 5038715222383638031
+    second: zeus_divine_guardian_3
+  - first:
+      213: -6199983920834902710
+    second: zeus_divine_guardian_4
+  - first:
+      213: -7401185290922095329
+    second: zeus_divine_guardian_5
+  - first:
+      213: -1743153239566542840
+    second: zeus_divine_guardian_6
+  - first:
+      213: -5341467198860701541
+    second: zeus_divine_guardian_7
+  - first:
+      213: -4306921247966674173
+    second: zeus_divine_guardian_8
+  - first:
+      213: 4367114889305002233
+    second: zeus_divine_guardian_9
+  - first:
+      213: -3405346086151693086
+    second: zeus_divine_guardian_10
+  - first:
+      213: 7470415005988967439
+    second: zeus_divine_guardian_11
+  - first:
+      213: -3644252348061120801
+    second: zeus_divine_guardian_12
+  - first:
+      213: 5884426941492773102
+    second: zeus_divine_guardian_13
+  - first:
+      213: -4201813913898257549
+    second: zeus_divine_guardian_14
+  - first:
+      213: 719157072818809601
+    second: zeus_divine_guardian_15
+  - first:
+      213: 2837862831550591836
+    second: zeus_divine_guardian_16
+  - first:
+      213: -3636471207431496018
+    second: zeus_divine_guardian_17
+  - first:
+      213: -6019573203580162978
+    second: zeus_divine_guardian_18
+  - first:
+      213: -5933699991660206039
+    second: zeus_divine_guardian_19
+  - first:
+      213: 638551220058580899
+    second: zeus_divine_guardian_20
+  - first:
+      213: -5653623939916313542
+    second: zeus_divine_guardian_21
+  - first:
+      213: -4146598995740479626
+    second: zeus_divine_guardian_22
+  - first:
+      213: -5421381883291021010
+    second: zeus_divine_guardian_23
+  - first:
+      213: -6861078554910577890
+    second: zeus_divine_guardian_24
+  - first:
+      213: 1116618518301903417
+    second: zeus_divine_guardian_25
+  - first:
+      213: -7822030096712320383
+    second: zeus_divine_guardian_26
+  - first:
+      213: -1740968063771330012
+    second: zeus_divine_guardian_27
+  - first:
+      213: 2628737162616618470
+    second: zeus_divine_guardian_28
+  - first:
+      213: -2577452863666161271
+    second: zeus_divine_guardian_29
+  - first:
+      213: 4326987083666908537
+    second: zeus_divine_guardian_30
+  - first:
+      213: -8467368603513309532
+    second: zeus_divine_guardian_31
+  - first:
+      213: -2276483705577609602
+    second: zeus_divine_guardian_32
+  - first:
+      213: -2097658875267932089
+    second: zeus_divine_guardian_33
+  - first:
+      213: -1179502230500752870
+    second: zeus_divine_guardian_34
+  - first:
+      213: 8159537524422939988
+    second: zeus_divine_guardian_35
+  - first:
+      213: -2361789945382499956
+    second: zeus_divine_guardian_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zeus_divine_guardian_10
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec59a5e6c7cdb0d0800000000000000
+      internalID: -3405346086151693086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_11
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0458b43ede3ca760800000000000000
+      internalID: 7470415005988967439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd60fe92cc30d6dc0800000000000000
+      internalID: -3644252348061120801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_13
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee04a62502fa9a150800000000000000
+      internalID: 5884426941492773102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373fcc9e18820b5c0800000000000000
+      internalID: -4201813913898257549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_15
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b23172c85faf900800000000000000
+      internalID: 719157072818809601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_16
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c537bdba53d126720800000000000000
+      internalID: 2837862831550591836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_17
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae1c1524b8a88dc0800000000000000
+      internalID: -3636471207431496018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ce42d701e267ca0800000000000000
+      internalID: -6019573203580162978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928ea51bb4347ada0800000000000000
+      internalID: -5933699991660206039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_20
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7eb7293f69cd800800000000000000
+      internalID: 638551220058580899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_21
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3cc4a71bfa4a81b0800000000000000
+      internalID: -5653623939916313542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_22
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67fa5e8de225476c0800000000000000
+      internalID: -4146598995740479626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2153be96e163c4b0800000000000000
+      internalID: -5421381883291021010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b2186e76d88c0a0800000000000000
+      internalID: -6861078554910577890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_25
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a020550a60f7f00800000000000000
+      internalID: 1116618518301903417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_26
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a3c07e111927390800000000000000
+      internalID: -7822030096712320383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_27
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a3c9125c6d6d7e0800000000000000
+      internalID: -1740968063771330012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_28
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6edb1a195862b7420800000000000000
+      internalID: 2628737162616618470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_29
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9897dd3c64c0b3cd0800000000000000
+      internalID: -2577452863666161271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9756ba5c3db8c0c30800000000000000
+      internalID: 4326987083666908537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a63b4dfd1ddd7a80800000000000000
+      internalID: -8467368603513309532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_32
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76e410912e4860e0800000000000000
+      internalID: -2276483705577609602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_33
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740a5b7ed5e93e2e0800000000000000
+      internalID: -2097658875267932089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_34
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12c83b78f091afe0800000000000000
+      internalID: -1179502230500752870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_35
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45513bab5208c3170800000000000000
+      internalID: 8159537524422939988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c890367de8c393fd0800000000000000
+      internalID: -2361789945382499956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4373b18feb5c14f478bfaa4b8421295f
+      internalID: -2042902247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_01
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 901961f291b7a4041ac389bafd4529f9
+      internalID: 1613748966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_02
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07628b95ecca945119c29b5bfd8bee0d
+      internalID: -1665302060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_03
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e7d3cd1842a74b5a82aa6af93da8ced
+      internalID: 151664494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_04
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09f6353fbfa564bb4b0a61c0986c0939
+      internalID: 1737874390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_05
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 847eb42f2a1204c6abc3d46ac1ce36b6
+      internalID: 190807236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88f32c1234a9f4a62891c4ddfb560d76
+      internalID: -986928906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_07
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22acce835cebf4eecb0d8ea6de845a64
+      internalID: -310849938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_08
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a7ba95f01dfb4bb6a9f3258a44dc0b7
+      internalID: 2036393470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_divine_guardian_09
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7a326cc2cb02435d8ebce0ecd03871a
+      internalID: 1473089388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f093f3e4d90ce47e09a33dec8bd04dfe
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zeus_divine_guardian_00: -2042902247
+      zeus_divine_guardian_01: 1613748966
+      zeus_divine_guardian_02: -1665302060
+      zeus_divine_guardian_03: 151664494
+      zeus_divine_guardian_04: 1737874390
+      zeus_divine_guardian_05: 190807236
+      zeus_divine_guardian_06: -986928906
+      zeus_divine_guardian_07: -310849938
+      zeus_divine_guardian_08: 2036393470
+      zeus_divine_guardian_09: 1473089388
+      zeus_divine_guardian_10: -3405346086151693086
+      zeus_divine_guardian_11: 7470415005988967439
+      zeus_divine_guardian_12: -3644252348061120801
+      zeus_divine_guardian_13: 5884426941492773102
+      zeus_divine_guardian_14: -4201813913898257549
+      zeus_divine_guardian_15: 719157072818809601
+      zeus_divine_guardian_16: 2837862831550591836
+      zeus_divine_guardian_17: -3636471207431496018
+      zeus_divine_guardian_18: -6019573203580162978
+      zeus_divine_guardian_19: -5933699991660206039
+      zeus_divine_guardian_20: 638551220058580899
+      zeus_divine_guardian_21: -5653623939916313542
+      zeus_divine_guardian_22: -4146598995740479626
+      zeus_divine_guardian_23: -5421381883291021010
+      zeus_divine_guardian_24: -6861078554910577890
+      zeus_divine_guardian_25: 1116618518301903417
+      zeus_divine_guardian_26: -7822030096712320383
+      zeus_divine_guardian_27: -1740968063771330012
+      zeus_divine_guardian_28: 2628737162616618470
+      zeus_divine_guardian_29: -2577452863666161271
+      zeus_divine_guardian_30: 4326987083666908537
+      zeus_divine_guardian_31: -8467368603513309532
+      zeus_divine_guardian_32: -2276483705577609602
+      zeus_divine_guardian_33: -2097658875267932089
+      zeus_divine_guardian_34: -1179502230500752870
+      zeus_divine_guardian_35: 8159537524422939988
+      zeus_divine_guardian_36: -2361789945382499956
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1250 @@
+fileFormatVersion: 2
+guid: ac2e321cbbb3f47fd884e78ee5a2ed1a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8422914174548316614
+    second: zeus_storm_archer_0
+  - first:
+      213: 5658582323060838867
+    second: zeus_storm_archer_1
+  - first:
+      213: -5642579994640239292
+    second: zeus_storm_archer_2
+  - first:
+      213: 6180749395407984810
+    second: zeus_storm_archer_3
+  - first:
+      213: 1421925760485273771
+    second: zeus_storm_archer_4
+  - first:
+      213: -5769490512306982709
+    second: zeus_storm_archer_5
+  - first:
+      213: 5501396515134017507
+    second: zeus_storm_archer_6
+  - first:
+      213: 8723558858678271183
+    second: zeus_storm_archer_7
+  - first:
+      213: -4168916076481755235
+    second: zeus_storm_archer_8
+  - first:
+      213: 1255533920042014213
+    second: zeus_storm_archer_9
+  - first:
+      213: 1644132952933708067
+    second: zeus_storm_archer_10
+  - first:
+      213: -3936656535528943755
+    second: zeus_storm_archer_11
+  - first:
+      213: 6419939990783255746
+    second: zeus_storm_archer_12
+  - first:
+      213: -9161741134982403704
+    second: zeus_storm_archer_13
+  - first:
+      213: -8679050134824304924
+    second: zeus_storm_archer_14
+  - first:
+      213: -2042674487950806441
+    second: zeus_storm_archer_15
+  - first:
+      213: -4311111008281380653
+    second: zeus_storm_archer_16
+  - first:
+      213: -4858645303632859727
+    second: zeus_storm_archer_17
+  - first:
+      213: 1604190721820170753
+    second: zeus_storm_archer_18
+  - first:
+      213: -2337505943401740974
+    second: zeus_storm_archer_19
+  - first:
+      213: 6393337593336285386
+    second: zeus_storm_archer_20
+  - first:
+      213: -6247565134084963261
+    second: zeus_storm_archer_21
+  - first:
+      213: -650179596520947539
+    second: zeus_storm_archer_22
+  - first:
+      213: -1612306595445592384
+    second: zeus_storm_archer_23
+  - first:
+      213: 1921337133889822114
+    second: zeus_storm_archer_24
+  - first:
+      213: 6308634051522319641
+    second: zeus_storm_archer_25
+  - first:
+      213: -583692744026472449
+    second: zeus_storm_archer_26
+  - first:
+      213: -2449295371984140796
+    second: zeus_storm_archer_27
+  - first:
+      213: -1029756628654083442
+    second: zeus_storm_archer_28
+  - first:
+      213: 1158565044273521184
+    second: zeus_storm_archer_29
+  - first:
+      213: 6163754225963333211
+    second: zeus_storm_archer_30
+  - first:
+      213: 3753324464696734601
+    second: zeus_storm_archer_31
+  - first:
+      213: -7185443500776029957
+    second: zeus_storm_archer_32
+  - first:
+      213: 5974059908831161901
+    second: zeus_storm_archer_33
+  - first:
+      213: -1657645490955223357
+    second: zeus_storm_archer_34
+  - first:
+      213: 3680704456515906500
+    second: zeus_storm_archer_35
+  - first:
+      213: -4908615537026768305
+    second: zeus_storm_archer_36
+  - first:
+      213: -3561460413655339051
+    second: zeus_storm_archer_37
+  - first:
+      213: -7775633227649025400
+    second: zeus_storm_archer_38
+  - first:
+      213: 1227136841016300355
+    second: zeus_storm_archer_39
+  - first:
+      213: 3048691748137633538
+    second: zeus_storm_archer_40
+  - first:
+      213: -973335607328386294
+    second: zeus_storm_archer_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zeus_storm_archer_10
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 696
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321b02fa53221d610800000000000000
+      internalID: 1644132952933708067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_11
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 696
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fc31dfcbf2e59c0800000000000000
+      internalID: -3936656535528943755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_12
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 696
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4e5f54865381950800000000000000
+      internalID: 6419939990783255746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_13
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 696
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8892a4d8af4fad080800000000000000
+      internalID: -9161741134982403704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 522
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eebdfdc2e1dd8780800000000000000
+      internalID: -8679050134824304924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_15
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 522
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75270f13066f6a3e0800000000000000
+      internalID: -2042674487950806441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_16
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 522
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8bc14116bdb24c0800000000000000
+      internalID: -4311111008281380653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_17
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 522
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bde75ba6df929cb0800000000000000
+      internalID: -4858645303632859727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_18
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 522
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a911e46fa334610800000000000000
+      internalID: 1604190721820170753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_19
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 522
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255cc27aab28f8fd0800000000000000
+      internalID: -2337505943401740974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_20
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 522
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8c5f3faa2b9b850800000000000000
+      internalID: 6393337593336285386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 348
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34400cf8c903c49a0800000000000000
+      internalID: -6247565134084963261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_22
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 348
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0892d0a191af6f0800000000000000
+      internalID: -650179596520947539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_23
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 348
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce227d91bfef99e0800000000000000
+      internalID: -1612306595445592384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_24
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 348
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad154f81f5f9aa10800000000000000
+      internalID: 1921337133889822114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_25
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 348
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915dbeace35cc8750800000000000000
+      internalID: 6308634051522319641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_26
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 348
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff3456ba8e46e7f0800000000000000
+      internalID: -583692744026472449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_27
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 348
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40680ea06da520ed0800000000000000
+      internalID: -2449295371984140796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 174
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8238f75dc195b1f0800000000000000
+      internalID: -1029756628654083442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_29
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 174
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022ab19f4cc041010800000000000000
+      internalID: 1158565044273521184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_30
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 174
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b567b51cfcd0a8550800000000000000
+      internalID: 6163754225963333211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_31
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 174
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9833805f6bc761430800000000000000
+      internalID: 3753324464696734601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_32
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 174
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf00b96c43d284c90800000000000000
+      internalID: -7185443500776029957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_33
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 174
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ea8ccc5df18e250800000000000000
+      internalID: 5974059908831161901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_34
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 174
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cef514653cdef8e0800000000000000
+      internalID: -1657645490955223357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbe3d5b33d741330800000000000000
+      internalID: 3680704456515906500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_36
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 0
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f426e801d2811ebb0800000000000000
+      internalID: -4908615537026768305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_37
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 0
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df257a8f96239ec0800000000000000
+      internalID: -3561460413655339051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_38
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 0
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a714ac6c6671490800000000000000
+      internalID: -7775633227649025400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_39
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 0
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343529b847aa70110800000000000000
+      internalID: 1227136841016300355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_40
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 0
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20788650ef02f4a20800000000000000
+      internalID: 3048691748137633538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_41
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 0
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03d3fd0c640e72f0800000000000000
+      internalID: -973335607328386294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 870
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b82fdd27a2854f23ab9598854a88f55
+      internalID: -223189704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_01
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 870
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 971ecc4e220634146a118737da37837d
+      internalID: 209789940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_02
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 870
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 780b22b3e3d444eedbebc2239f780909
+      internalID: -93716843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_03
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 870
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b25b8fbddec7f4858903fa10cb661851
+      internalID: 2123143014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_04
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 870
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76a7a4130c9334d61bd51e4ce8541d0a
+      internalID: 2142630200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_05
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 870
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd7bfc83338db4063a9144867f36b84d
+      internalID: 418592656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_06
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 870
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20092dbe9bead40c882df46e31432969
+      internalID: 1422516624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_07
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8abf97261a85145389c02b7fe1dddf69
+      internalID: -2084822217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_08
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 696
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b498b046fe0804fb78cfa240a1ffb6e8
+      internalID: -1125711647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_archer_09
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 696
+        width: 196
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14224137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c893645aa87f49be8b07fed2f6898e1
+      internalID: 166248777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e34c9f1d11ee440c783ce5ad0c033b3b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zeus_storm_archer_00: -223189704
+      zeus_storm_archer_01: 209789940
+      zeus_storm_archer_02: -93716843
+      zeus_storm_archer_03: 2123143014
+      zeus_storm_archer_04: 2142630200
+      zeus_storm_archer_05: 418592656
+      zeus_storm_archer_06: 1422516624
+      zeus_storm_archer_07: -2084822217
+      zeus_storm_archer_08: -1125711647
+      zeus_storm_archer_09: 166248777
+      zeus_storm_archer_10: 1644132952933708067
+      zeus_storm_archer_11: -3936656535528943755
+      zeus_storm_archer_12: 6419939990783255746
+      zeus_storm_archer_13: -9161741134982403704
+      zeus_storm_archer_14: -8679050134824304924
+      zeus_storm_archer_15: -2042674487950806441
+      zeus_storm_archer_16: -4311111008281380653
+      zeus_storm_archer_17: -4858645303632859727
+      zeus_storm_archer_18: 1604190721820170753
+      zeus_storm_archer_19: -2337505943401740974
+      zeus_storm_archer_20: 6393337593336285386
+      zeus_storm_archer_21: -6247565134084963261
+      zeus_storm_archer_22: -650179596520947539
+      zeus_storm_archer_23: -1612306595445592384
+      zeus_storm_archer_24: 1921337133889822114
+      zeus_storm_archer_25: 6308634051522319641
+      zeus_storm_archer_26: -583692744026472449
+      zeus_storm_archer_27: -2449295371984140796
+      zeus_storm_archer_28: -1029756628654083442
+      zeus_storm_archer_29: 1158565044273521184
+      zeus_storm_archer_30: 6163754225963333211
+      zeus_storm_archer_31: 3753324464696734601
+      zeus_storm_archer_32: -7185443500776029957
+      zeus_storm_archer_33: 5974059908831161901
+      zeus_storm_archer_34: -1657645490955223357
+      zeus_storm_archer_35: 3680704456515906500
+      zeus_storm_archer_36: -4908615537026768305
+      zeus_storm_archer_37: -3561460413655339051
+      zeus_storm_archer_38: -7775633227649025400
+      zeus_storm_archer_39: 1227136841016300355
+      zeus_storm_archer_40: 3048691748137633538
+      zeus_storm_archer_41: -973335607328386294
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

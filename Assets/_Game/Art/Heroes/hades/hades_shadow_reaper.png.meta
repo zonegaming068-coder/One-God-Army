@@ -1,0 +1,1120 @@
+fileFormatVersion: 2
+guid: 2568efbb13cea48de94d0e89fc2b4ded
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6537427315431118498
+    second: hades_shadow_reaper_0
+  - first:
+      213: -8908112806753752617
+    second: hades_shadow_reaper_1
+  - first:
+      213: 69953763170245162
+    second: hades_shadow_reaper_2
+  - first:
+      213: 7895185953532384916
+    second: hades_shadow_reaper_3
+  - first:
+      213: 4395153860489209935
+    second: hades_shadow_reaper_4
+  - first:
+      213: -5356206474375028296
+    second: hades_shadow_reaper_5
+  - first:
+      213: -2204268072774596569
+    second: hades_shadow_reaper_6
+  - first:
+      213: 4549229447592778092
+    second: hades_shadow_reaper_7
+  - first:
+      213: 664938021330287913
+    second: hades_shadow_reaper_8
+  - first:
+      213: 7883105861153988017
+    second: hades_shadow_reaper_9
+  - first:
+      213: -8940997061457226244
+    second: hades_shadow_reaper_10
+  - first:
+      213: -4208341393000727571
+    second: hades_shadow_reaper_11
+  - first:
+      213: 7598017581349366944
+    second: hades_shadow_reaper_12
+  - first:
+      213: -8542715842248884385
+    second: hades_shadow_reaper_13
+  - first:
+      213: -6270386881933961195
+    second: hades_shadow_reaper_14
+  - first:
+      213: 5835023317464768208
+    second: hades_shadow_reaper_15
+  - first:
+      213: 741214232968272222
+    second: hades_shadow_reaper_16
+  - first:
+      213: -5381235608879162771
+    second: hades_shadow_reaper_17
+  - first:
+      213: -3886121000724196493
+    second: hades_shadow_reaper_18
+  - first:
+      213: 7072622471650030792
+    second: hades_shadow_reaper_19
+  - first:
+      213: -420518219257018602
+    second: hades_shadow_reaper_20
+  - first:
+      213: -8076988306720592730
+    second: hades_shadow_reaper_21
+  - first:
+      213: 9059714021923240276
+    second: hades_shadow_reaper_22
+  - first:
+      213: -3130078626668362228
+    second: hades_shadow_reaper_23
+  - first:
+      213: -5417113382728995679
+    second: hades_shadow_reaper_24
+  - first:
+      213: 6818882465011686845
+    second: hades_shadow_reaper_25
+  - first:
+      213: 1339549275528554738
+    second: hades_shadow_reaper_26
+  - first:
+      213: 5092653047530625472
+    second: hades_shadow_reaper_27
+  - first:
+      213: 9181819943213686937
+    second: hades_shadow_reaper_28
+  - first:
+      213: 8293211830241241051
+    second: hades_shadow_reaper_29
+  - first:
+      213: 1166553125119349705
+    second: hades_shadow_reaper_30
+  - first:
+      213: 7218476777007363323
+    second: hades_shadow_reaper_31
+  - first:
+      213: -3361052431165414470
+    second: hades_shadow_reaper_32
+  - first:
+      213: -9046953404141026448
+    second: hades_shadow_reaper_33
+  - first:
+      213: -4731434610836601954
+    second: hades_shadow_reaper_34
+  - first:
+      213: -7704375674116460930
+    second: hades_shadow_reaper_35
+  - first:
+      213: 4380095458286887860
+    second: hades_shadow_reaper_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hades_shadow_reaper_10
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5d7064b823be380800000000000000
+      internalID: -8940997061457226244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_11
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb7e90ccc7f895c0800000000000000
+      internalID: -4208341393000727571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac6085fbb4917960800000000000000
+      internalID: 7598017581349366944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_13
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f37a5e33d227980800000000000000
+      internalID: -8542715842248884385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5189e025a5c1bf8a0800000000000000
+      internalID: -6270386881933961195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_15
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dedb9dbaca2af050800000000000000
+      internalID: 5835023317464768208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_16
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e599982fa62594a00800000000000000
+      internalID: 741214232968272222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_17
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 730
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a131889b20255b0800000000000000
+      internalID: -5381235608879162771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37316a51a89b11ac0800000000000000
+      internalID: -3886121000724196493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c435256aa0072260800000000000000
+      internalID: 7072622471650030792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_20
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6170b9758e40a2af0800000000000000
+      internalID: -420518219257018602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_21
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac6fe2cde5c8ef80800000000000000
+      internalID: -8076988306720592730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_22
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4593c5b07e19abd70800000000000000
+      internalID: 9059714021923240276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 548
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06c36aa21abf84d0800000000000000
+      internalID: -3130078626668362228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac6c6a541c82d4b0800000000000000
+      internalID: -5417113382728995679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_25
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd5924597981ae50800000000000000
+      internalID: 6818882465011686845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_26
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8e20708f8079210800000000000000
+      internalID: 1339549275528554738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_27
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c99f56f6fcbca640800000000000000
+      internalID: 5092653047530625472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_28
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99069da47906c6f70800000000000000
+      internalID: 9181819943213686937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_29
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 366
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7a8946838671370800000000000000
+      internalID: 8293211830241241051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c35c5af2ed603010800000000000000
+      internalID: 1166553125119349705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf43ee0326e2d2460800000000000000
+      internalID: 7218476777007363323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_32
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab32ce81f942b51d0800000000000000
+      internalID: -3361052431165414470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_33
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073c9aecfc3c27280800000000000000
+      internalID: -9046953404141026448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_34
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9388172a41965eb0800000000000000
+      internalID: -4731434610836601954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_35
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 184
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ea028d42f841590800000000000000
+      internalID: -7704375674116460930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3ed71dc9939cc30800000000000000
+      internalID: 4380095458286887860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be5b6e345ab944e7ca01771151b06c32
+      internalID: -1691281661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_01
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b4a68fab19d641ef8390fd7ed16a8ea
+      internalID: 1539151058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_02
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74452f211cfde45b1b2451e02e1f1e3b
+      internalID: 1311060005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_03
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edb71ab9fa040410ca1474c94a439a40
+      internalID: -655808639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_04
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06d3b755fc7f3436f9784ba12e21c0ac
+      internalID: -419009618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_05
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1094
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1de5e9f04e33b4145b9172b12f713e62
+      internalID: 1337840290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 848a8acfb9c724e959c2ba26bcbed666
+      internalID: 1967913041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_07
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10169864344dc4e31869c5b74d528415
+      internalID: -1655316513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_08
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9af3d8b4d1123444483e9153c38b7a86
+      internalID: -2053615424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_shadow_reaper_09
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 912
+        width: 196
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10699589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cefa9719eb394e9d89a4a2e2f6aa502
+      internalID: -1595281120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c0a8b80d6471e4630a4da5de28edde15
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hades_shadow_reaper_00: -1691281661
+      hades_shadow_reaper_01: 1539151058
+      hades_shadow_reaper_02: 1311060005
+      hades_shadow_reaper_03: -655808639
+      hades_shadow_reaper_04: -419009618
+      hades_shadow_reaper_05: 1337840290
+      hades_shadow_reaper_06: 1967913041
+      hades_shadow_reaper_07: -1655316513
+      hades_shadow_reaper_08: -2053615424
+      hades_shadow_reaper_09: -1595281120
+      hades_shadow_reaper_10: -8940997061457226244
+      hades_shadow_reaper_11: -4208341393000727571
+      hades_shadow_reaper_12: 7598017581349366944
+      hades_shadow_reaper_13: -8542715842248884385
+      hades_shadow_reaper_14: -6270386881933961195
+      hades_shadow_reaper_15: 5835023317464768208
+      hades_shadow_reaper_16: 741214232968272222
+      hades_shadow_reaper_17: -5381235608879162771
+      hades_shadow_reaper_18: -3886121000724196493
+      hades_shadow_reaper_19: 7072622471650030792
+      hades_shadow_reaper_20: -420518219257018602
+      hades_shadow_reaper_21: -8076988306720592730
+      hades_shadow_reaper_22: 9059714021923240276
+      hades_shadow_reaper_23: -3130078626668362228
+      hades_shadow_reaper_24: -5417113382728995679
+      hades_shadow_reaper_25: 6818882465011686845
+      hades_shadow_reaper_26: 1339549275528554738
+      hades_shadow_reaper_27: 5092653047530625472
+      hades_shadow_reaper_28: 9181819943213686937
+      hades_shadow_reaper_29: 8293211830241241051
+      hades_shadow_reaper_30: 1166553125119349705
+      hades_shadow_reaper_31: 7218476777007363323
+      hades_shadow_reaper_32: -3361052431165414470
+      hades_shadow_reaper_33: -9046953404141026448
+      hades_shadow_reaper_34: -4731434610836601954
+      hades_shadow_reaper_35: -7704375674116460930
+      hades_shadow_reaper_36: 4380095458286887860
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

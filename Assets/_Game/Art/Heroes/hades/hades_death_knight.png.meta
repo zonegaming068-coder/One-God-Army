@@ -1,0 +1,1120 @@
+fileFormatVersion: 2
+guid: e10d272703296404d92820a14ac2fb5e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2290058982284942063
+    second: hades_death_knight_0
+  - first:
+      213: -8056025181611325176
+    second: hades_death_knight_1
+  - first:
+      213: -2726966310175855681
+    second: hades_death_knight_2
+  - first:
+      213: -558252551692266729
+    second: hades_death_knight_3
+  - first:
+      213: -23615902972414380
+    second: hades_death_knight_4
+  - first:
+      213: 4028341484056437224
+    second: hades_death_knight_5
+  - first:
+      213: -5659260135717583901
+    second: hades_death_knight_6
+  - first:
+      213: 5556529286598247749
+    second: hades_death_knight_7
+  - first:
+      213: -4953490326825818188
+    second: hades_death_knight_8
+  - first:
+      213: -4497449414787345318
+    second: hades_death_knight_9
+  - first:
+      213: 3214030805288039451
+    second: hades_death_knight_10
+  - first:
+      213: -7181124324705819039
+    second: hades_death_knight_11
+  - first:
+      213: 4330649979608961267
+    second: hades_death_knight_12
+  - first:
+      213: -1337555375135023184
+    second: hades_death_knight_13
+  - first:
+      213: 3350894381549235042
+    second: hades_death_knight_14
+  - first:
+      213: -550133365791941201
+    second: hades_death_knight_15
+  - first:
+      213: -683111599766385587
+    second: hades_death_knight_16
+  - first:
+      213: -5401853968603798312
+    second: hades_death_knight_17
+  - first:
+      213: -7921549282133284415
+    second: hades_death_knight_18
+  - first:
+      213: -5713976772718104317
+    second: hades_death_knight_19
+  - first:
+      213: -5456674412982549493
+    second: hades_death_knight_20
+  - first:
+      213: 1871528550271995442
+    second: hades_death_knight_21
+  - first:
+      213: -3271094606441743893
+    second: hades_death_knight_22
+  - first:
+      213: 1305741072291531664
+    second: hades_death_knight_23
+  - first:
+      213: 327522071400289551
+    second: hades_death_knight_24
+  - first:
+      213: -2972440248327425879
+    second: hades_death_knight_25
+  - first:
+      213: -1135645087001748384
+    second: hades_death_knight_26
+  - first:
+      213: 946347387156295769
+    second: hades_death_knight_27
+  - first:
+      213: -3478589899281736202
+    second: hades_death_knight_28
+  - first:
+      213: -269562006220830434
+    second: hades_death_knight_29
+  - first:
+      213: 7911375419556649662
+    second: hades_death_knight_30
+  - first:
+      213: 171892203267621732
+    second: hades_death_knight_31
+  - first:
+      213: -7409995340493365858
+    second: hades_death_knight_32
+  - first:
+      213: 2961868545702751256
+    second: hades_death_knight_33
+  - first:
+      213: -8568312879082587804
+    second: hades_death_knight_34
+  - first:
+      213: -6888958677972609158
+    second: hades_death_knight_35
+  - first:
+      213: -157890279122396649
+    second: hades_death_knight_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hades_death_knight_10
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b143b5e1df78a9c20800000000000000
+      internalID: 3214030805288039451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_11
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1662ef15975875c90800000000000000
+      internalID: -7181124324705819039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f01521363f891c30800000000000000
+      internalID: 4330649979608961267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_13
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf99a5197c007de0800000000000000
+      internalID: -1337555375135023184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b281cafa4c08e20800000000000000
+      internalID: 3350894381549235042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_15
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad91e85e988d58f0800000000000000
+      internalID: -550133365791941201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_16
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4cc9f98e991586f0800000000000000
+      internalID: -683111599766385587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_17
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d426d09f62c805b0800000000000000
+      internalID: -5401853968603798312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9e1b7e5e0011290800000000000000
+      internalID: -7921549282133284415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301fd4f2660e3b0b0800000000000000
+      internalID: -5713976772718104317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_20
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b044637388ff544b0800000000000000
+      internalID: -5456674412982549493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_21
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ec6f9fc4109f910800000000000000
+      internalID: 1871528550271995442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_22
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9f75459ccba92d0800000000000000
+      internalID: -3271094606441743893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b039e469cee1210800000000000000
+      internalID: 1305741072291531664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f051ae1b6979b8400800000000000000
+      internalID: 327522071400289551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_25
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0be52c755cfb6d0800000000000000
+      internalID: -2972440248327425879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_26
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cd75e6fc06d30f0800000000000000
+      internalID: -1135645087001748384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_27
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950f1954fe9122d00800000000000000
+      internalID: 946347387156295769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_28
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fddc0ebae099bfc0800000000000000
+      internalID: -3478589899281736202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_29
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19044698c2524cf0800000000000000
+      internalID: -269562006220830434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba5e6f170adacd60800000000000000
+      internalID: 7911375419556649662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4630d635c0fa26200800000000000000
+      internalID: 171892203267621732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_32
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9dd7966f786a2990800000000000000
+      internalID: -7409995340493365858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_33
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ce30aefbbaa1920800000000000000
+      internalID: 2961868545702751256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_34
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469b0e555dc371980800000000000000
+      internalID: -8568312879082587804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_35
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a771917e4908560a0800000000000000
+      internalID: -6888958677972609158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a1c6fa0af0fcdf0800000000000000
+      internalID: -157890279122396649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 128454fb9096c4f98ac2f1c2499d9947
+      internalID: -1983573800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_01
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aedb658de6d7141fe9d39a6e1e690468
+      internalID: 1246033275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_02
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60932a818cd5943f6a4d8cf255b456ca
+      internalID: -346464227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_03
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f58e21f304a5443cb4009ab62b329f6
+      internalID: 327878412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_04
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d53611f81de264cce8196420fc2f18d4
+      internalID: -1520347327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_05
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77e49bf65b53e46c98b24c9554251cb2
+      internalID: -1596210906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ca5dab2e14c44efcbfb3e66e652c9d8
+      internalID: -73094759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_07
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8becf1aeec254b45bbd7ef3f38340e1
+      internalID: -1027300532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_08
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dad7ebf483c974ee6a38b43a9c8187ea
+      internalID: 2120893334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_death_knight_09
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf721547a792b4402a242df83b49bd29
+      internalID: 1091913055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 655d65024ea8d4e9d9ac4508343f30e8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hades_death_knight_00: -1983573800
+      hades_death_knight_01: 1246033275
+      hades_death_knight_02: -346464227
+      hades_death_knight_03: 327878412
+      hades_death_knight_04: -1520347327
+      hades_death_knight_05: -1596210906
+      hades_death_knight_06: -73094759
+      hades_death_knight_07: -1027300532
+      hades_death_knight_08: 2120893334
+      hades_death_knight_09: 1091913055
+      hades_death_knight_10: 3214030805288039451
+      hades_death_knight_11: -7181124324705819039
+      hades_death_knight_12: 4330649979608961267
+      hades_death_knight_13: -1337555375135023184
+      hades_death_knight_14: 3350894381549235042
+      hades_death_knight_15: -550133365791941201
+      hades_death_knight_16: -683111599766385587
+      hades_death_knight_17: -5401853968603798312
+      hades_death_knight_18: -7921549282133284415
+      hades_death_knight_19: -5713976772718104317
+      hades_death_knight_20: -5456674412982549493
+      hades_death_knight_21: 1871528550271995442
+      hades_death_knight_22: -3271094606441743893
+      hades_death_knight_23: 1305741072291531664
+      hades_death_knight_24: 327522071400289551
+      hades_death_knight_25: -2972440248327425879
+      hades_death_knight_26: -1135645087001748384
+      hades_death_knight_27: 946347387156295769
+      hades_death_knight_28: -3478589899281736202
+      hades_death_knight_29: -269562006220830434
+      hades_death_knight_30: 7911375419556649662
+      hades_death_knight_31: 171892203267621732
+      hades_death_knight_32: -7409995340493365858
+      hades_death_knight_33: 2961868545702751256
+      hades_death_knight_34: -8568312879082587804
+      hades_death_knight_35: -6888958677972609158
+      hades_death_knight_36: -157890279122396649
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -533,8 +533,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c1075bd9561974158a76d5ea8eb6cfd5
-      internalID: 412840913
+      spriteID: 77a4b598a08e0483fae224eeae6f0b40
+      internalID: 463442384
       vertices: []
       indices: 
       edges: []
@@ -555,8 +555,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 32b4dfffa285a4c1e9efe41a1e472f13
-      internalID: 1917625034
+      spriteID: 4a72826b7a03a473e8d4fc19089d5cb8
+      internalID: 1112028037
       vertices: []
       indices: 
       edges: []
@@ -577,8 +577,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7b4998741dcc34a6f8738812fa74212f
-      internalID: -607430378
+      spriteID: 9b72d095161f54eb1bcd24dcfe2f4ba8
+      internalID: 1557257518
       vertices: []
       indices: 
       edges: []
@@ -599,8 +599,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 350d8f10673cb4f2985158f49a53366c
-      internalID: 1104252765
+      spriteID: fd9c726ce9ed24bb7836a17e8875c258
+      internalID: 202887838
       vertices: []
       indices: 
       edges: []
@@ -621,8 +621,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c6105b03fb6164612bd12a86aff83805
-      internalID: -525159253
+      spriteID: e242bace8aa6e46678664108fd4fe06a
+      internalID: 1067139762
       vertices: []
       indices: 
       edges: []
@@ -643,8 +643,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5d7b1f01286644c208fb002d482f31f1
-      internalID: 2131409487
+      spriteID: 8c3a7a68f72f54a2eafb8532feeb4f1e
+      internalID: 1561057262
       vertices: []
       indices: 
       edges: []
@@ -665,8 +665,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f3fd92a1e9dc84fe7bcadc0c3860b984
-      internalID: 1136187365
+      spriteID: daf854232dca4445c8087660e78f9ae7
+      internalID: 724544073
       vertices: []
       indices: 
       edges: []
@@ -687,8 +687,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7e497544a77904adbaf9e461cae78581
-      internalID: 1698735746
+      spriteID: aed7e9b2c2700492c9579d6376de07c3
+      internalID: 1710396805
       vertices: []
       indices: 
       edges: []
@@ -709,8 +709,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c26ccce2c6ee04a2ebb2c38e9c93990d
-      internalID: -40932065
+      spriteID: d257669c7768742dca4212781020fa28
+      internalID: -1055581309
       vertices: []
       indices: 
       edges: []
@@ -731,8 +731,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cc56ef754f1604ce7b3986d791e80112
-      internalID: 1948026538
+      spriteID: 9ba0a7e283d2345099c23e3ef8985117
+      internalID: 1321460015
       vertices: []
       indices: 
       edges: []
@@ -741,7 +741,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 78ba3669cf38f49c895dd5b881b4f374
+    spriteID: 4f890cc029f3b4bb2ae8af33899e5f4a
     internalID: 0
     vertices: []
     indices: 
@@ -751,16 +751,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      centaur_archer_00: 412840913
-      centaur_archer_01: 1917625034
-      centaur_archer_02: -607430378
-      centaur_archer_03: 1104252765
-      centaur_archer_04: -525159253
-      centaur_archer_05: 2131409487
-      centaur_archer_06: 1136187365
-      centaur_archer_07: 1698735746
-      centaur_archer_08: -40932065
-      centaur_archer_09: 1948026538
+      centaur_archer_00: 463442384
+      centaur_archer_01: 1112028037
+      centaur_archer_02: 1557257518
+      centaur_archer_03: 202887838
+      centaur_archer_04: 1067139762
+      centaur_archer_05: 1561057262
+      centaur_archer_06: 724544073
+      centaur_archer_07: 1710396805
+      centaur_archer_08: -1055581309
+      centaur_archer_09: 1321460015
       centaur_archer_10: -7500105710688532494
       centaur_archer_11: -9195576326969318094
       centaur_archer_12: -7174258460097971476

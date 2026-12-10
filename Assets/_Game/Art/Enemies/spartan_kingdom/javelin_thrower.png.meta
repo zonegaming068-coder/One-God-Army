@@ -633,8 +633,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 82df48d32c8a74815aacc03fb29b222c
-      internalID: -785912560
+      spriteID: 3240cc0c5e6eb49c59274c978b7bd3fa
+      internalID: -554629157
       vertices: []
       indices: 
       edges: []
@@ -655,8 +655,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 93412f9f703194f19ae282fa236d873a
-      internalID: 1846604421
+      spriteID: a6988a1a36dec469d89368283a6bd9e4
+      internalID: -910812509
       vertices: []
       indices: 
       edges: []
@@ -677,8 +677,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6936c858393664ccf88d2288b797066d
-      internalID: 1910648853
+      spriteID: 1770c546263864f4780f7f4017d8b11d
+      internalID: -555946571
       vertices: []
       indices: 
       edges: []
@@ -699,8 +699,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 39bea21663d4e42c3a361fa675c95bb0
-      internalID: -1344195007
+      spriteID: 3eab0ac6ef94a443fad39036ac3ba4a7
+      internalID: -519982648
       vertices: []
       indices: 
       edges: []
@@ -721,8 +721,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 877e1f5dae62e427bb843d871c0e6abc
-      internalID: 346473340
+      spriteID: 6832819bcbb444485ab2ed500cfbdce8
+      internalID: 618084835
       vertices: []
       indices: 
       edges: []
@@ -743,8 +743,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1876c1e77285042f29761fba8e2de76d
-      internalID: -211371752
+      spriteID: 389a13f6570ce4c0baa450cd3b6d1b46
+      internalID: 1815826366
       vertices: []
       indices: 
       edges: []
@@ -765,8 +765,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2ba50decedcc64a28aee8512108266f9
-      internalID: 2045457277
+      spriteID: 24256206ee5b7481dbe40d1fbfe0adf6
+      internalID: -240474690
       vertices: []
       indices: 
       edges: []
@@ -787,8 +787,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8b656eb11c7c64c01bd0670304ec4d7a
-      internalID: 1723437092
+      spriteID: e5e5bac6c7c2444098b8dd1db4138394
+      internalID: -922421132
       vertices: []
       indices: 
       edges: []
@@ -809,8 +809,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e7a2284516b514a6e8af2800c7d262ae
-      internalID: -1249679187
+      spriteID: 4fac6198fad0c4c719d9f03b6cf70206
+      internalID: 1616497664
       vertices: []
       indices: 
       edges: []
@@ -831,8 +831,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8c01c7005e30b4c438d411c6205cfec3
-      internalID: 1866071648
+      spriteID: 7644bfd436e0a43b59e22b6f57faf2b8
+      internalID: 2144457084
       vertices: []
       indices: 
       edges: []
@@ -841,7 +841,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: a452ce316d05a445ea636ed6693efab4
+    spriteID: 2e557d2e404214466a65585f315dc1a3
     internalID: 0
     vertices: []
     indices: 
@@ -851,16 +851,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      javelin_thrower_00: -785912560
-      javelin_thrower_01: 1846604421
-      javelin_thrower_02: 1910648853
-      javelin_thrower_03: -1344195007
-      javelin_thrower_04: 346473340
-      javelin_thrower_05: -211371752
-      javelin_thrower_06: 2045457277
-      javelin_thrower_07: 1723437092
-      javelin_thrower_08: -1249679187
-      javelin_thrower_09: 1866071648
+      javelin_thrower_00: -554629157
+      javelin_thrower_01: -910812509
+      javelin_thrower_02: -555946571
+      javelin_thrower_03: -519982648
+      javelin_thrower_04: 618084835
+      javelin_thrower_05: 1815826366
+      javelin_thrower_06: -240474690
+      javelin_thrower_07: -922421132
+      javelin_thrower_08: 1616497664
+      javelin_thrower_09: 2144457084
       javelin_thrower_10: -1959654823300962746
       javelin_thrower_11: 2526006193404257748
       javelin_thrower_12: -5712665085277922613

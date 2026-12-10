@@ -17,7 +17,9 @@ namespace OneGodArmy
         Vector3 lastTargetPos;
         float life;
         readonly HashSet<Unit> hit = new HashSet<Unit>();
-        SpriteRenderer body, glow;
+        SpriteRenderer body, glow, sheetR;
+        SheetLibrary.Sheet sheet;
+        float sheetT;
         float trailT;
         Color trailColor;
         ProjectileStyle style;
@@ -30,6 +32,7 @@ namespace OneGodArmy
             var p = go.AddComponent<Projectile>();
             p.glow = NewR(go.transform, "glow", true, 0);
             p.body = NewR(go.transform, "body", false, 1);
+            p.sheetR = NewR(go.transform, "sheet", true, 2);
             return p;
         }
 
@@ -64,8 +67,25 @@ namespace OneGodArmy
             gameObject.SetActive(true);
         }
 
+        /// <summary>Hero & Effects pack projectile sheet for this style (white mask, tinted).</summary>
+        public static string SheetKey(ProjectileStyle s) => s switch
+        {
+            ProjectileStyle.Arrow => "arrow", ProjectileStyle.Spear => "spear", ProjectileStyle.Feather => "feather", ProjectileStyle.Bone => "bone",
+            ProjectileStyle.Bolt => "lightning_projectile", ProjectileStyle.Water => "water_jet", ProjectileStyle.Fireball => "fireball", _ => "orb",
+        };
+
         void SetupVisual(ProjectileStyle s, Color tint)
         {
+            // Animated sheet layer (pooled with the projectile). The procedural body stays as the readable core.
+            sheet = SheetFx.Enabled && SheetLibrary.Fx != null ? SheetLibrary.Fx.Get(SheetKey(s)) : null;
+            sheetT = Random.value * 0.2f;
+            sheetR.gameObject.SetActive(sheet != null);
+            if (sheet != null)
+            {
+                sheetR.sprite = sheet.frames[0];
+                sheetR.color = (s == ProjectileStyle.Fireball ? new Color(1f, 0.55f, 0.15f) : tint.Lerp(Color.white, 0.25f)).WithAlpha(0.85f);
+                sheetR.transform.localScale = Vector3.one * (0.85f / sheet.frameWorld);
+            }
             glow.sprite = SpriteFactory.Glow;
             glow.color = tint.WithAlpha(0.7f);
             body.color = Color.white;
@@ -135,6 +155,15 @@ namespace OneGodArmy
             transform.position = pos;
             float ang = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg - 90f;
             body.transform.rotation = Quaternion.Euler(0, 0, style == ProjectileStyle.Bolt ? Time.time * 720f : ang);
+            if (sheet != null)
+            {
+                // loop the in-flight frames (first and last frames of the pack sheets are empty fade frames)
+                sheetT += dt;
+                int n = sheet.frames.Length;
+                int inner = Mathf.Max(1, n - 2);
+                sheetR.sprite = sheet.frames[n > 2 ? 1 + Mathf.FloorToInt(sheetT * sheet.fps) % inner : 0];
+                sheetR.transform.rotation = Quaternion.Euler(0, 0, ang);
+            }
 
             if (piercing)
             {

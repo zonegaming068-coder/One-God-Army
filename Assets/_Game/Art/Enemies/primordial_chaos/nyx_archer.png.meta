@@ -658,8 +658,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4326ec2ce66c44a6b90a3f334168f24f
-      internalID: -1987065967
+      spriteID: 7a6a87d1591b347d2994e1338d64c938
+      internalID: -153031956
       vertices: []
       indices: 
       edges: []
@@ -680,8 +680,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f980e9a18530f4f38a176b2dc677b88f
-      internalID: -1340485929
+      spriteID: 8013b6caf8cc445979047f6186ef5e1d
+      internalID: 810286036
       vertices: []
       indices: 
       edges: []
@@ -702,8 +702,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 68fa2d604268a407ab06b937267d6138
-      internalID: -104969958
+      spriteID: 29f7f4d86e0ab4fa6952f3a51ed0f504
+      internalID: 1325004003
       vertices: []
       indices: 
       edges: []
@@ -724,8 +724,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 559c1666a9c444b25b840eb4d31a7ae4
-      internalID: 1916859023
+      spriteID: 7c051f24a13694a559245cf8b0486c2f
+      internalID: 240778419
       vertices: []
       indices: 
       edges: []
@@ -746,8 +746,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 05fa81c67b4b74d5bb58479a8de56f59
-      internalID: -844621416
+      spriteID: 095637f61c63d4b8dbfd74fd31fe4c9e
+      internalID: 1031933683
       vertices: []
       indices: 
       edges: []
@@ -768,8 +768,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 89eb8a75ba0a6496a8f9cb7bbee013bc
-      internalID: 972670898
+      spriteID: fc75603afdf224cebbeb8590dc12c98f
+      internalID: 605578726
       vertices: []
       indices: 
       edges: []
@@ -790,8 +790,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ce452fa9cdd0f4dfa8d6f0c86a3af58f
-      internalID: -149720444
+      spriteID: 383af3d0b242547bc99352c3d1336b88
+      internalID: 1884218909
       vertices: []
       indices: 
       edges: []
@@ -812,8 +812,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a4ecf288f3e3141a0923af1c9cf91977
-      internalID: 541647996
+      spriteID: a24535472636a4132b1be69faeca89a6
+      internalID: -1774503008
       vertices: []
       indices: 
       edges: []
@@ -834,8 +834,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bb794bc95191d4f3fa35727cf63c1001
-      internalID: 725122054
+      spriteID: 32ea2eda3f5734c078755cc3da6b2955
+      internalID: 1156701546
       vertices: []
       indices: 
       edges: []
@@ -856,8 +856,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 267d93da779d34a1b9e664ce92c1603f
-      internalID: -1426332509
+      spriteID: 152c2a493bd6949c69b26c4b40f630c6
+      internalID: -1290240828
       vertices: []
       indices: 
       edges: []
@@ -866,7 +866,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: dcdb3e8dbbe744ae29a02a94bfb3ba03
+    spriteID: c0c4750f34d5045a69d15dbab61a085e
     internalID: 0
     vertices: []
     indices: 
@@ -876,16 +876,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      nyx_archer_00: -1987065967
-      nyx_archer_01: -1340485929
-      nyx_archer_02: -104969958
-      nyx_archer_03: 1916859023
-      nyx_archer_04: -844621416
-      nyx_archer_05: 972670898
-      nyx_archer_06: -149720444
-      nyx_archer_07: 541647996
-      nyx_archer_08: 725122054
-      nyx_archer_09: -1426332509
+      nyx_archer_00: -153031956
+      nyx_archer_01: 810286036
+      nyx_archer_02: 1325004003
+      nyx_archer_03: 240778419
+      nyx_archer_04: 1031933683
+      nyx_archer_05: 605578726
+      nyx_archer_06: 1884218909
+      nyx_archer_07: -1774503008
+      nyx_archer_08: 1156701546
+      nyx_archer_09: -1290240828
       nyx_archer_10: -327884675650171940
       nyx_archer_11: -6132642070902977115
       nyx_archer_12: 6831726096557333324

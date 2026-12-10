@@ -1,0 +1,1120 @@
+fileFormatVersion: 2
+guid: 362c2d7c6d7564de6821d4a5c67067c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8405546597683452907
+    second: poseidon_water_golem_0
+  - first:
+      213: -5083284712092827926
+    second: poseidon_water_golem_1
+  - first:
+      213: 4953164135284712922
+    second: poseidon_water_golem_2
+  - first:
+      213: -5309136841706807104
+    second: poseidon_water_golem_3
+  - first:
+      213: -2883828861758569492
+    second: poseidon_water_golem_4
+  - first:
+      213: 4834996384991543619
+    second: poseidon_water_golem_5
+  - first:
+      213: -5524893968445399981
+    second: poseidon_water_golem_6
+  - first:
+      213: 6587777759306227624
+    second: poseidon_water_golem_7
+  - first:
+      213: 4884286789027570193
+    second: poseidon_water_golem_8
+  - first:
+      213: 6955908868365233793
+    second: poseidon_water_golem_9
+  - first:
+      213: -8624241896997679238
+    second: poseidon_water_golem_10
+  - first:
+      213: -1447278239139905743
+    second: poseidon_water_golem_11
+  - first:
+      213: 3680625544336534158
+    second: poseidon_water_golem_12
+  - first:
+      213: 5917995969166380972
+    second: poseidon_water_golem_13
+  - first:
+      213: 3775852545751579241
+    second: poseidon_water_golem_14
+  - first:
+      213: -3660233865571442885
+    second: poseidon_water_golem_15
+  - first:
+      213: 7057468906196521510
+    second: poseidon_water_golem_16
+  - first:
+      213: 2158016875616591401
+    second: poseidon_water_golem_17
+  - first:
+      213: -6243679626643260654
+    second: poseidon_water_golem_18
+  - first:
+      213: -2008747444887795020
+    second: poseidon_water_golem_19
+  - first:
+      213: 2964894842119401960
+    second: poseidon_water_golem_20
+  - first:
+      213: 6637003257070058472
+    second: poseidon_water_golem_21
+  - first:
+      213: 3978850805194565389
+    second: poseidon_water_golem_22
+  - first:
+      213: 461738255347276178
+    second: poseidon_water_golem_23
+  - first:
+      213: -4382082701817014832
+    second: poseidon_water_golem_24
+  - first:
+      213: -5622286012631926526
+    second: poseidon_water_golem_25
+  - first:
+      213: 5871715850090821546
+    second: poseidon_water_golem_26
+  - first:
+      213: -7422985733687200505
+    second: poseidon_water_golem_27
+  - first:
+      213: -2219797613424067995
+    second: poseidon_water_golem_28
+  - first:
+      213: 4512394031623937926
+    second: poseidon_water_golem_29
+  - first:
+      213: -3076053725278575396
+    second: poseidon_water_golem_30
+  - first:
+      213: -6220890194374812737
+    second: poseidon_water_golem_31
+  - first:
+      213: -4764634773156757397
+    second: poseidon_water_golem_32
+  - first:
+      213: -7034760009929458878
+    second: poseidon_water_golem_33
+  - first:
+      213: -1553546261025823279
+    second: poseidon_water_golem_34
+  - first:
+      213: -5075280434783328344
+    second: poseidon_water_golem_35
+  - first:
+      213: -9090058718602480905
+    second: poseidon_water_golem_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: poseidon_water_golem_10
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 832
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f896810b9805880800000000000000
+      internalID: -8624241896997679238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_11
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 832
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13fb9e80c1c3aebe0800000000000000
+      internalID: -1447278239139905743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 666
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a68698e65341330800000000000000
+      internalID: 3680625544336534158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_13
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 666
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf0b54aaf1f02250800000000000000
+      internalID: 5917995969166380972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 666
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96af6c192e5866430800000000000000
+      internalID: 3775852545751579241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_15
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 666
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f52c721bc343dc0800000000000000
+      internalID: -3660233865571442885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_16
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 666
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622553ff39a21f160800000000000000
+      internalID: 7057468906196521510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_17
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 666
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92edc6a2ae0d2fd10800000000000000
+      internalID: 2158016875616591401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 500
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21bb592c57ef959a0800000000000000
+      internalID: -6243679626643260654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 500
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba4df777de7f14e0800000000000000
+      internalID: -2008747444887795020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_20
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 500
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e13ae4762c652920800000000000000
+      internalID: 2964894842119401960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_21
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 500
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb75c64c4f5b1c50800000000000000
+      internalID: 6637003257070058472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_22
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 500
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0726e9f9b7b73730800000000000000
+      internalID: 3978850805194565389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 500
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299de213f7c686600800000000000000
+      internalID: 461738255347276178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 334
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d510ddfff6bf23c0800000000000000
+      internalID: -4382082701817014832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_25
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 334
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2093d6fd8a0a9f1b0800000000000000
+      internalID: -5622286012631926526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_26
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 334
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7b1bab4768c7150800000000000000
+      internalID: 5871715850090821546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_27
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 334
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70538cacdc14cf890800000000000000
+      internalID: -7422985733687200505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_28
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 334
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a3992e4d1b131e0800000000000000
+      internalID: -2219797613424067995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_29
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 334
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f998dc67e3f9e30800000000000000
+      internalID: 4512394031623937926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 168
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4e0ca3f69af45d0800000000000000
+      internalID: -3076053725278575396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 168
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb1491f355faa9a0800000000000000
+      internalID: -6220890194374812737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_32
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 168
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60848dfaed90edb0800000000000000
+      internalID: -4764634773156757397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_33
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 168
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24bf700fa038f5e90800000000000000
+      internalID: -7034760009929458878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_34
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 168
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d56b6918e1b07ae0800000000000000
+      internalID: -1553546261025823279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_35
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 168
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7ef35a55bf099b0800000000000000
+      internalID: -5075280434783328344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2b142b1cf99d180800000000000000
+      internalID: -9090058718602480905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 998
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a17573b0f9b1474bad83aaf147a64b5
+      internalID: -892408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_01
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 998
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7703d35f93e9740ddb7f89a49ca6a541
+      internalID: -999778814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_02
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 998
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7c9d79fb242d47abafe5e0d01c464ef
+      internalID: -686305846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_03
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 998
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 569f1ff3ab67e411d95eb8fca9fd45f8
+      internalID: 671423680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_04
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 998
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e14c25c3084994a90aad46c7d4b2863e
+      internalID: 1603125595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_05
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 998
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eedcad9ee1f9f466db96bc4edc20b211
+      internalID: -1618617188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48a46ddd8286042df9c0d5b71b06686b
+      internalID: -420361754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_07
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 832
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 753272233590e473e826b5eac31f4852
+      internalID: -492678174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_08
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 832
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01582e2cbfc984af3be8ba168f47b187
+      internalID: -1672290156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poseidon_water_golem_09
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 832
+        width: 196
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1036036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b05d2e8643e7548fb890b038a38a79e5
+      internalID: 1455446110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f0eee5cbf866a497182003722a1382ed
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      poseidon_water_golem_00: -892408
+      poseidon_water_golem_01: -999778814
+      poseidon_water_golem_02: -686305846
+      poseidon_water_golem_03: 671423680
+      poseidon_water_golem_04: 1603125595
+      poseidon_water_golem_05: -1618617188
+      poseidon_water_golem_06: -420361754
+      poseidon_water_golem_07: -492678174
+      poseidon_water_golem_08: -1672290156
+      poseidon_water_golem_09: 1455446110
+      poseidon_water_golem_10: -8624241896997679238
+      poseidon_water_golem_11: -1447278239139905743
+      poseidon_water_golem_12: 3680625544336534158
+      poseidon_water_golem_13: 5917995969166380972
+      poseidon_water_golem_14: 3775852545751579241
+      poseidon_water_golem_15: -3660233865571442885
+      poseidon_water_golem_16: 7057468906196521510
+      poseidon_water_golem_17: 2158016875616591401
+      poseidon_water_golem_18: -6243679626643260654
+      poseidon_water_golem_19: -2008747444887795020
+      poseidon_water_golem_20: 2964894842119401960
+      poseidon_water_golem_21: 6637003257070058472
+      poseidon_water_golem_22: 3978850805194565389
+      poseidon_water_golem_23: 461738255347276178
+      poseidon_water_golem_24: -4382082701817014832
+      poseidon_water_golem_25: -5622286012631926526
+      poseidon_water_golem_26: 5871715850090821546
+      poseidon_water_golem_27: -7422985733687200505
+      poseidon_water_golem_28: -2219797613424067995
+      poseidon_water_golem_29: 4512394031623937926
+      poseidon_water_golem_30: -3076053725278575396
+      poseidon_water_golem_31: -6220890194374812737
+      poseidon_water_golem_32: -4764634773156757397
+      poseidon_water_golem_33: -7034760009929458878
+      poseidon_water_golem_34: -1553546261025823279
+      poseidon_water_golem_35: -5075280434783328344
+      poseidon_water_golem_36: -9090058718602480905
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

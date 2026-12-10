@@ -633,8 +633,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4a8b68e0260164113a3dcb1ae94f1c0c
-      internalID: -1097448857
+      spriteID: 9711176d51ed84bcba5b0ba488f26be8
+      internalID: 479957911
       vertices: []
       indices: 
       edges: []
@@ -655,8 +655,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: accad0a5d6edd4cf693908ad80113327
-      internalID: -765077383
+      spriteID: b7695f5d1a55e495aaad3dea3e12572d
+      internalID: -751154977
       vertices: []
       indices: 
       edges: []
@@ -677,8 +677,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 67ae86ba1b0454ff0aa9e943024bba71
-      internalID: -172668313
+      spriteID: 67d3e9286fd764ef1b2f0e0af148deeb
+      internalID: 1433264282
       vertices: []
       indices: 
       edges: []
@@ -699,8 +699,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1ee2fc1f2d5154c3d885edee1e9661c2
-      internalID: 165150151
+      spriteID: ebbed6b2b54834724ac90ca3312d4891
+      internalID: 1784545098
       vertices: []
       indices: 
       edges: []
@@ -721,8 +721,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a86e45cff703f404f833ca8057317a3c
-      internalID: 126251051
+      spriteID: 0315946b349204fbc8aed8d1abc03fe1
+      internalID: -913383451
       vertices: []
       indices: 
       edges: []
@@ -743,8 +743,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1be9a430d7d384c97abf1ab2ed07b5b6
-      internalID: 1733076005
+      spriteID: f6e58085cec054e46b78fde20f689754
+      internalID: -146588095
       vertices: []
       indices: 
       edges: []
@@ -765,8 +765,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7aa5512960e674b2ab9ae4b43f4e8d23
-      internalID: 171095028
+      spriteID: 04d32f6d9ed824e3dadf00486840dced
+      internalID: -144914466
       vertices: []
       indices: 
       edges: []
@@ -787,8 +787,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3383d43bcf3bc4ac98637946fa1efea5
-      internalID: -794127615
+      spriteID: 75a7d1f38ae5842dca279c1d5ab094e9
+      internalID: 544417002
       vertices: []
       indices: 
       edges: []
@@ -809,8 +809,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7ee76bc27f64547c8b5edd78b285a011
-      internalID: -1103996737
+      spriteID: bfe109a5890e549d4aeb1b0d2d2c2916
+      internalID: -1761192831
       vertices: []
       indices: 
       edges: []
@@ -831,8 +831,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0c403a96276da43b1877bec43fd7958b
-      internalID: -2007112068
+      spriteID: 0bb658dd8ab694cddbc33b84474a05ba
+      internalID: 333317621
       vertices: []
       indices: 
       edges: []
@@ -841,7 +841,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 86c526550f53348a880d623615f403fb
+    spriteID: df31df8d2ca88477ba0322bbad98dadb
     internalID: 0
     vertices: []
     indices: 
@@ -851,16 +851,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      stymphalian_bird_00: -1097448857
-      stymphalian_bird_01: -765077383
-      stymphalian_bird_02: -172668313
-      stymphalian_bird_03: 165150151
-      stymphalian_bird_04: 126251051
-      stymphalian_bird_05: 1733076005
-      stymphalian_bird_06: 171095028
-      stymphalian_bird_07: -794127615
-      stymphalian_bird_08: -1103996737
-      stymphalian_bird_09: -2007112068
+      stymphalian_bird_00: 479957911
+      stymphalian_bird_01: -751154977
+      stymphalian_bird_02: 1433264282
+      stymphalian_bird_03: 1784545098
+      stymphalian_bird_04: -913383451
+      stymphalian_bird_05: -146588095
+      stymphalian_bird_06: -144914466
+      stymphalian_bird_07: 544417002
+      stymphalian_bird_08: -1761192831
+      stymphalian_bird_09: 333317621
       stymphalian_bird_10: 6363474148087274499
       stymphalian_bird_11: -4223205358832851378
       stymphalian_bird_12: -8370519489994507165

@@ -633,8 +633,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f15975abb8c0f4ca9941d39e91577d79
-      internalID: -1838676428
+      spriteID: 551f27b8012624b80b2b9384ef74633f
+      internalID: 330314919
       vertices: []
       indices: 
       edges: []
@@ -655,8 +655,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: eaac6630b5aa64a2a820717a5f8bc24d
-      internalID: 1114956722
+      spriteID: f7127d2300cda4e628b523d5803f105c
+      internalID: 1787569881
       vertices: []
       indices: 
       edges: []
@@ -677,8 +677,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 21077deead01f44ffaa846be7b6de4d4
-      internalID: -295553436
+      spriteID: b50eca08f41ae4d0eb48f9411475cf31
+      internalID: -1709805929
       vertices: []
       indices: 
       edges: []
@@ -699,8 +699,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7af938531476e45f1b99deddda23b872
-      internalID: 1368405962
+      spriteID: c5e817074bda248808f204b182167198
+      internalID: 911150960
       vertices: []
       indices: 
       edges: []
@@ -721,8 +721,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f8fcfa8e5b64c417490b982da8993aef
-      internalID: 896446952
+      spriteID: 0bc6e8c2a23b94254a7347979d17dee1
+      internalID: -873605657
       vertices: []
       indices: 
       edges: []
@@ -743,8 +743,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 65faefcb71baf44b79a68c854a32956b
-      internalID: -2141084002
+      spriteID: baeeaa53f4a714eb595d8e8048f503db
+      internalID: -65385739
       vertices: []
       indices: 
       edges: []
@@ -765,8 +765,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 65c19cfedc69d4169bc931dfbfdf8f6b
-      internalID: -1219662067
+      spriteID: daaa456c31a2441ec9ab74fdb390ec68
+      internalID: 760635277
       vertices: []
       indices: 
       edges: []
@@ -787,8 +787,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f4143f3648369482086a7c5b40d75bd3
-      internalID: 694736923
+      spriteID: 3f9b8d4de567b40b88c89876cd487ac3
+      internalID: 1976061829
       vertices: []
       indices: 
       edges: []
@@ -809,8 +809,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d351f990527674605af921e5d8520546
-      internalID: -1336416744
+      spriteID: fa533b4a7d23649af9b8ea5e24318bf7
+      internalID: -88829763
       vertices: []
       indices: 
       edges: []
@@ -831,8 +831,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 581fe1e53fcf044ce9e9b5248cd3a276
-      internalID: -761114804
+      spriteID: 1397bcd1e20a6427a82a892878875d82
+      internalID: 647982750
       vertices: []
       indices: 
       edges: []
@@ -841,7 +841,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 0ccb3bcd0a629437c9f12b8301a9cd3d
+    spriteID: 2e59fefdb11274c9bbf3419adff7a59a
     internalID: 0
     vertices: []
     indices: 
@@ -851,16 +851,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      erebus_bat_00: -1838676428
-      erebus_bat_01: 1114956722
-      erebus_bat_02: -295553436
-      erebus_bat_03: 1368405962
-      erebus_bat_04: 896446952
-      erebus_bat_05: -2141084002
-      erebus_bat_06: -1219662067
-      erebus_bat_07: 694736923
-      erebus_bat_08: -1336416744
-      erebus_bat_09: -761114804
+      erebus_bat_00: 330314919
+      erebus_bat_01: 1787569881
+      erebus_bat_02: -1709805929
+      erebus_bat_03: 911150960
+      erebus_bat_04: -873605657
+      erebus_bat_05: -65385739
+      erebus_bat_06: 760635277
+      erebus_bat_07: 1976061829
+      erebus_bat_08: -88829763
+      erebus_bat_09: 647982750
       erebus_bat_10: -7241747837790658369
       erebus_bat_11: -1487115741547832522
       erebus_bat_12: -3350382914105835002

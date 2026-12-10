@@ -1,0 +1,1120 @@
+fileFormatVersion: 2
+guid: 6031733f532444cdaa8e969e0d420fa9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -583840747487189847
+    second: zeus_thunder_knight_0
+  - first:
+      213: 8362061562741130238
+    second: zeus_thunder_knight_1
+  - first:
+      213: 4349164001868000886
+    second: zeus_thunder_knight_2
+  - first:
+      213: 4248407472522458474
+    second: zeus_thunder_knight_3
+  - first:
+      213: 6583565851422224855
+    second: zeus_thunder_knight_4
+  - first:
+      213: 3783594574106716159
+    second: zeus_thunder_knight_5
+  - first:
+      213: 1876663204135339950
+    second: zeus_thunder_knight_6
+  - first:
+      213: -7516874037024593110
+    second: zeus_thunder_knight_7
+  - first:
+      213: -2992959302706492564
+    second: zeus_thunder_knight_8
+  - first:
+      213: 6399518649550184248
+    second: zeus_thunder_knight_9
+  - first:
+      213: 3192164227278159320
+    second: zeus_thunder_knight_10
+  - first:
+      213: -7350209450396142203
+    second: zeus_thunder_knight_11
+  - first:
+      213: 3462236101596251914
+    second: zeus_thunder_knight_12
+  - first:
+      213: -7185984423032013023
+    second: zeus_thunder_knight_13
+  - first:
+      213: 6055266209294335465
+    second: zeus_thunder_knight_14
+  - first:
+      213: 7717353271556559356
+    second: zeus_thunder_knight_15
+  - first:
+      213: -3496761631225774747
+    second: zeus_thunder_knight_16
+  - first:
+      213: -5605262368363316200
+    second: zeus_thunder_knight_17
+  - first:
+      213: -4477548886403900385
+    second: zeus_thunder_knight_18
+  - first:
+      213: 7118885488046684988
+    second: zeus_thunder_knight_19
+  - first:
+      213: 1994773505557834688
+    second: zeus_thunder_knight_20
+  - first:
+      213: -6666198941192075300
+    second: zeus_thunder_knight_21
+  - first:
+      213: -8076045020191390438
+    second: zeus_thunder_knight_22
+  - first:
+      213: -6637980340603235700
+    second: zeus_thunder_knight_23
+  - first:
+      213: -1005458428276886501
+    second: zeus_thunder_knight_24
+  - first:
+      213: 8152668304683752038
+    second: zeus_thunder_knight_25
+  - first:
+      213: 1209421256269797958
+    second: zeus_thunder_knight_26
+  - first:
+      213: -5535197604029394422
+    second: zeus_thunder_knight_27
+  - first:
+      213: 4104053158419789985
+    second: zeus_thunder_knight_28
+  - first:
+      213: 8975326400049028142
+    second: zeus_thunder_knight_29
+  - first:
+      213: -4425514530435187964
+    second: zeus_thunder_knight_30
+  - first:
+      213: 3727169170411245199
+    second: zeus_thunder_knight_31
+  - first:
+      213: 4722860593014403754
+    second: zeus_thunder_knight_32
+  - first:
+      213: -3651202677766805001
+    second: zeus_thunder_knight_33
+  - first:
+      213: 742193267581338461
+    second: zeus_thunder_knight_34
+  - first:
+      213: 2606161739246671428
+    second: zeus_thunder_knight_35
+  - first:
+      213: 2480639123550576814
+    second: zeus_thunder_knight_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zeus_thunder_knight_10
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ddbf9fa378dc4c20800000000000000
+      internalID: 3192164227278159320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_11
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5853b6ca27fcef990800000000000000
+      internalID: -7350209450396142203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a078d2404655c0030800000000000000
+      internalID: 3462236101596251914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_13
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12fbfaf7d31464c90800000000000000
+      internalID: -7185984423032013023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed3a610980a80450800000000000000
+      internalID: 6055266209294335465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_15
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1d35589eb891b60800000000000000
+      internalID: 7717353271556559356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_16
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d7292b2d1097fc0800000000000000
+      internalID: -3496761631225774747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_17
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 688
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81cf6dce29b1632b0800000000000000
+      internalID: -5605262368363316200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c1379c20d8cd1c0800000000000000
+      internalID: -4477548886403900385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3bb4b742ac5bc260800000000000000
+      internalID: 7118885488046684988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_20
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cba22e3febdeab10800000000000000
+      internalID: 1994773505557834688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_21
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7492cc167ec73a0800000000000000
+      internalID: -6666198941192075300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_22
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a150e65c7df1cef80800000000000000
+      internalID: -8076045020191390438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 516
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82515cbc0821e3a0800000000000000
+      internalID: -6637980340603235700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14322af2e4eb02f0800000000000000
+      internalID: -1005458428276886501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_25
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ad240e0a8142170800000000000000
+      internalID: 8152668304683752038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_26
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a94cb893ab8c010800000000000000
+      internalID: 1209421256269797958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_27
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a021c3a1b170f23b0800000000000000
+      internalID: -5535197604029394422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_28
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a87ee67a9684f830800000000000000
+      internalID: 4104053158419789985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_29
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 344
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c9b1abec3ce8c70800000000000000
+      internalID: 8975326400049028142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40bb4116bf96592c0800000000000000
+      internalID: -4425514530435187964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e4624fc9099b330800000000000000
+      internalID: 3727169170411245199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_32
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa27052cfa8fa8140800000000000000
+      internalID: 4722860593014403754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_33
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f921cc6282545dc0800000000000000
+      internalID: -3651202677766805001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_34
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d534fd438dccc4a00800000000000000
+      internalID: 742193267581338461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_35
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 172
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44613073b42fa2420800000000000000
+      internalID: 2606161739246671428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea02b2fc3200d6220800000000000000
+      internalID: 2480639123550576814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 275d62fb052f6447d8ac0bbe460a9152
+      internalID: 1851422263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_01
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 596cb8c31b78c4b6c83173c84f98b5b1
+      internalID: -1584484792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_02
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c1bc09a40a3d451188d710c0820581e
+      internalID: -1458152165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_03
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a72ef7df5ae0441a96f60ff3d5eda97
+      internalID: -1029154968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_04
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc1bb12feac6a41119ee701048749569
+      internalID: 93815164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_05
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1032
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0eff548c521f04f6592b32d312545ae4
+      internalID: -1393105755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 090365f3613b04ba48ff64c5dca979d0
+      internalID: -2070859697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_07
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f307db2efd28495ea1f382577651192
+      internalID: 306537736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_08
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a0364eb89a9a4b549a6a2c60df2d309
+      internalID: -184618332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_thunder_knight_09
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 860
+        width: 196
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13478261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3ff2e30cd7e74052b33fcb9b038552f
+      internalID: 334926806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a1182ad268bfa44eab534ac98bccd4ce
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zeus_thunder_knight_00: 1851422263
+      zeus_thunder_knight_01: -1584484792
+      zeus_thunder_knight_02: -1458152165
+      zeus_thunder_knight_03: -1029154968
+      zeus_thunder_knight_04: 93815164
+      zeus_thunder_knight_05: -1393105755
+      zeus_thunder_knight_06: -2070859697
+      zeus_thunder_knight_07: 306537736
+      zeus_thunder_knight_08: -184618332
+      zeus_thunder_knight_09: 334926806
+      zeus_thunder_knight_10: 3192164227278159320
+      zeus_thunder_knight_11: -7350209450396142203
+      zeus_thunder_knight_12: 3462236101596251914
+      zeus_thunder_knight_13: -7185984423032013023
+      zeus_thunder_knight_14: 6055266209294335465
+      zeus_thunder_knight_15: 7717353271556559356
+      zeus_thunder_knight_16: -3496761631225774747
+      zeus_thunder_knight_17: -5605262368363316200
+      zeus_thunder_knight_18: -4477548886403900385
+      zeus_thunder_knight_19: 7118885488046684988
+      zeus_thunder_knight_20: 1994773505557834688
+      zeus_thunder_knight_21: -6666198941192075300
+      zeus_thunder_knight_22: -8076045020191390438
+      zeus_thunder_knight_23: -6637980340603235700
+      zeus_thunder_knight_24: -1005458428276886501
+      zeus_thunder_knight_25: 8152668304683752038
+      zeus_thunder_knight_26: 1209421256269797958
+      zeus_thunder_knight_27: -5535197604029394422
+      zeus_thunder_knight_28: 4104053158419789985
+      zeus_thunder_knight_29: 8975326400049028142
+      zeus_thunder_knight_30: -4425514530435187964
+      zeus_thunder_knight_31: 3727169170411245199
+      zeus_thunder_knight_32: 4722860593014403754
+      zeus_thunder_knight_33: -3651202677766805001
+      zeus_thunder_knight_34: 742193267581338461
+      zeus_thunder_knight_35: 2606161739246671428
+      zeus_thunder_knight_36: 2480639123550576814
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

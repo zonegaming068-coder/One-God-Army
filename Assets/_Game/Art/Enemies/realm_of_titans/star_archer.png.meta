@@ -658,8 +658,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4d0648de340e543748735bc821104933
-      internalID: 487116481
+      spriteID: 0f8b18763e46e4c7f90e5c0f703f42f8
+      internalID: -1779166065
       vertices: []
       indices: 
       edges: []
@@ -680,8 +680,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6ac0940b2c95c479ca2bb4cb2a07b7a5
-      internalID: -198998926
+      spriteID: 69db74d74fc7241e2a20e97ae09d68d5
+      internalID: -984103474
       vertices: []
       indices: 
       edges: []
@@ -702,8 +702,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: aa9d3d99857804f34882b6528623a956
-      internalID: 2049439702
+      spriteID: e6446492cc8f84df3bd9b004d6d9b135
+      internalID: -874571200
       vertices: []
       indices: 
       edges: []
@@ -724,8 +724,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3fe991efa2f884351a373f15943c9402
-      internalID: -1574437423
+      spriteID: 21b3585715b62474cb21cd153ac1d15b
+      internalID: -2097029308
       vertices: []
       indices: 
       edges: []
@@ -746,8 +746,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cd34750069e7c47df9d76a83e483e3d5
-      internalID: -598773049
+      spriteID: 69d57b08a5b21477ba8f6b1233fa0fdf
+      internalID: -1135319200
       vertices: []
       indices: 
       edges: []
@@ -768,8 +768,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 768871df88db4436ca0fa6f7192dd543
-      internalID: -77837202
+      spriteID: b054fe09569744471a5ff02dc55da124
+      internalID: -566195909
       vertices: []
       indices: 
       edges: []
@@ -790,8 +790,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ed24a75a67af544ab8efb4f739231c5e
-      internalID: -10153044
+      spriteID: 3226b8c155dca4d0ba1f579c79ca55bb
+      internalID: 993462618
       vertices: []
       indices: 
       edges: []
@@ -812,8 +812,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4434a8d06687240f898428f5fa01d9bf
-      internalID: -1928884379
+      spriteID: a526d88328cda412e91da7b09d36b012
+      internalID: 810071855
       vertices: []
       indices: 
       edges: []
@@ -834,8 +834,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e7d67c34e3a864b52af5856f48ec0830
-      internalID: 566577558
+      spriteID: c051960cfdd9f44548a445933861683f
+      internalID: -8052220
       vertices: []
       indices: 
       edges: []
@@ -856,8 +856,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: dd2f2ca67996c444794363d0bfad387f
-      internalID: 1229294006
+      spriteID: bb700b9fd6062425e9ec43baaca219b7
+      internalID: -426159954
       vertices: []
       indices: 
       edges: []
@@ -866,7 +866,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 641c224d22e7d488ba1c43b9825ecf11
+    spriteID: 61d76e11b9b3b4cc5b7337eb330f570d
     internalID: 0
     vertices: []
     indices: 
@@ -876,16 +876,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      star_archer_00: 487116481
-      star_archer_01: -198998926
-      star_archer_02: 2049439702
-      star_archer_03: -1574437423
-      star_archer_04: -598773049
-      star_archer_05: -77837202
-      star_archer_06: -10153044
-      star_archer_07: -1928884379
-      star_archer_08: 566577558
-      star_archer_09: 1229294006
+      star_archer_00: -1779166065
+      star_archer_01: -984103474
+      star_archer_02: -874571200
+      star_archer_03: -2097029308
+      star_archer_04: -1135319200
+      star_archer_05: -566195909
+      star_archer_06: 993462618
+      star_archer_07: 810071855
+      star_archer_08: -8052220
+      star_archer_09: -426159954
       star_archer_10: -3207277695845572967
       star_archer_11: -6801349262595542962
       star_archer_12: -5386343417767470935

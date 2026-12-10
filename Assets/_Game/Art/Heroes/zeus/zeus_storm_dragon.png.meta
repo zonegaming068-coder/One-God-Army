@@ -1,0 +1,1112 @@
+fileFormatVersion: 2
+guid: 076be01b506174065b50848b5adf4751
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3574575399370489931
+    second: zeus_storm_dragon_0
+  - first:
+      213: 9201650197765030643
+    second: zeus_storm_dragon_1
+  - first:
+      213: 5074334736162520235
+    second: zeus_storm_dragon_2
+  - first:
+      213: 1835997702153979491
+    second: zeus_storm_dragon_3
+  - first:
+      213: -4099050517269920300
+    second: zeus_storm_dragon_4
+  - first:
+      213: 6064118298400660245
+    second: zeus_storm_dragon_5
+  - first:
+      213: -6699001183244522038
+    second: zeus_storm_dragon_6
+  - first:
+      213: 9163370951539293433
+    second: zeus_storm_dragon_7
+  - first:
+      213: -5342238041150650945
+    second: zeus_storm_dragon_8
+  - first:
+      213: 1959662149418800602
+    second: zeus_storm_dragon_9
+  - first:
+      213: 8718394154446213383
+    second: zeus_storm_dragon_10
+  - first:
+      213: -4498184494859298533
+    second: zeus_storm_dragon_11
+  - first:
+      213: 2316218558057968100
+    second: zeus_storm_dragon_12
+  - first:
+      213: 4662439966795631901
+    second: zeus_storm_dragon_13
+  - first:
+      213: 3276926732999123828
+    second: zeus_storm_dragon_14
+  - first:
+      213: 6604017825475008675
+    second: zeus_storm_dragon_15
+  - first:
+      213: 1237078408072008259
+    second: zeus_storm_dragon_16
+  - first:
+      213: 264011928519135719
+    second: zeus_storm_dragon_17
+  - first:
+      213: 7456240559099617150
+    second: zeus_storm_dragon_18
+  - first:
+      213: 1155552778229940237
+    second: zeus_storm_dragon_19
+  - first:
+      213: 1785782051702501090
+    second: zeus_storm_dragon_20
+  - first:
+      213: 1861569904580694135
+    second: zeus_storm_dragon_21
+  - first:
+      213: -7645799980259760231
+    second: zeus_storm_dragon_22
+  - first:
+      213: 5965500023966080086
+    second: zeus_storm_dragon_23
+  - first:
+      213: 6839879982034803540
+    second: zeus_storm_dragon_24
+  - first:
+      213: -5743972021794374877
+    second: zeus_storm_dragon_25
+  - first:
+      213: 2409329884186069186
+    second: zeus_storm_dragon_26
+  - first:
+      213: -5001872101274344824
+    second: zeus_storm_dragon_27
+  - first:
+      213: 9108215878656549701
+    second: zeus_storm_dragon_28
+  - first:
+      213: 7280743130553972855
+    second: zeus_storm_dragon_29
+  - first:
+      213: 5602718894376176384
+    second: zeus_storm_dragon_30
+  - first:
+      213: 2878120653111536627
+    second: zeus_storm_dragon_31
+  - first:
+      213: 8632366300680741845
+    second: zeus_storm_dragon_32
+  - first:
+      213: 4202841674107806277
+    second: zeus_storm_dragon_33
+  - first:
+      213: 6017909357404136050
+    second: zeus_storm_dragon_34
+  - first:
+      213: 2728268710992163075
+    second: zeus_storm_dragon_35
+  - first:
+      213: 5497616320104763327
+    second: zeus_storm_dragon_36
+  - first:
+      213: -4231119909788752434
+    second: zeus_storm_dragon_37
+  - first:
+      213: 1739047605994900567
+    second: zeus_storm_dragon_38
+  - first:
+      213: 8893338463171045926
+    second: zeus_storm_dragon_39
+  - first:
+      213: 771016411922057696
+    second: zeus_storm_dragon_40
+  - first:
+      213: -5477375346870716131
+    second: zeus_storm_dragon_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 70
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 70
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zeus_storm_dragon_10
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701db9b9a45fdf870800000000000000
+      internalID: 8718394154446213383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_11
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19ddb9c80d3391c0800000000000000
+      internalID: -4498184494859298533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e17637b18cd42020800000000000000
+      internalID: 2316218558057968100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_13
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d0077727054b040800000000000000
+      internalID: 4662439966795631901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_14
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473e463708bf97d20800000000000000
+      internalID: 3276926732999123828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_15
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a819c1093f26ab50800000000000000
+      internalID: 6604017825475008675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_16
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3421070024cfa2110800000000000000
+      internalID: 1237078408072008259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_17
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 894
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e159df3375f9a300800000000000000
+      internalID: 264011928519135719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f1efc9843e97760800000000000000
+      internalID: 7456240559099617150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_19
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d008c912129590010800000000000000
+      internalID: 1155552778229940237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_20
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eeeef5805f58c810800000000000000
+      internalID: 1785782051702501090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_21
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770171717ff95d910800000000000000
+      internalID: 1861569904580694135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_22
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997ade85d69a4e590800000000000000
+      internalID: -7645799980259760231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_23
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 596
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c151c4aa6b9c250800000000000000
+      internalID: 5965500023966080086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b5d7bba922cee50800000000000000
+      internalID: 6839879982034803540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_25
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32bf92901ef4940b0800000000000000
+      internalID: -5743972021794374877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_26
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8c4a5b3c8af6120800000000000000
+      internalID: 2409329884186069186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_27
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8822b9f23d7c59ab0800000000000000
+      internalID: -5001872101274344824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_28
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54365e09512e66e70800000000000000
+      internalID: 9108215878656549701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_29
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 298
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778f88d5d456a0560800000000000000
+      internalID: 7280743130553972855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b49a3662bd0cd40800000000000000
+      internalID: 5602718894376176384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_31
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbad6d2c7321f720800000000000000
+      internalID: 2878120653111536627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_32
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3e02b0a635cc770800000000000000
+      internalID: 8632366300680741845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_33
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54267682c3e735a30800000000000000
+      internalID: 4202841674107806277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_34
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272a2922da8e38350800000000000000
+      internalID: 6017909357404136050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_35
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 0
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301308a00f1ccd520800000000000000
+      internalID: 2728268710992163075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5adf24bd22c548e789aade432335181
+      internalID: 1963324961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_01
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 274a090c3759c4b93b66e415b3d6b8c7
+      internalID: -108358811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_02
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f2ed44a38b404c33b5968941dab992d
+      internalID: -2119707591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_03
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f81b09090ad8447e8cc156bd1f7b256
+      internalID: 1607257564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_04
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b600ba5e47ad84b7cb8a717d982d7aa9
+      internalID: 1443331470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_05
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1490
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ea390a06fd574fa1998c2f9a7c1c2e2
+      internalID: 109775025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5035fef82f2c4d04b5b5928f78d522b
+      internalID: 1633667370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_07
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a74a0d7bca6647ac86248006e25ada2
+      internalID: -379120476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_08
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd8944d790d6341d2a56db437826d823
+      internalID: -1421759571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus_storm_dragon_09
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1192
+        width: 311
+        height: 298
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12903225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33331d463fa69471e91f0369f2f776f1
+      internalID: -1797139283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a31914e98d8c54622bbd5166e3b31631
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zeus_storm_dragon_00: 1963324961
+      zeus_storm_dragon_01: -108358811
+      zeus_storm_dragon_02: -2119707591
+      zeus_storm_dragon_03: 1607257564
+      zeus_storm_dragon_04: 1443331470
+      zeus_storm_dragon_05: 109775025
+      zeus_storm_dragon_06: 1633667370
+      zeus_storm_dragon_07: -379120476
+      zeus_storm_dragon_08: -1421759571
+      zeus_storm_dragon_09: -1797139283
+      zeus_storm_dragon_10: 8718394154446213383
+      zeus_storm_dragon_11: -4498184494859298533
+      zeus_storm_dragon_12: 2316218558057968100
+      zeus_storm_dragon_13: 4662439966795631901
+      zeus_storm_dragon_14: 3276926732999123828
+      zeus_storm_dragon_15: 6604017825475008675
+      zeus_storm_dragon_16: 1237078408072008259
+      zeus_storm_dragon_17: 264011928519135719
+      zeus_storm_dragon_18: 7456240559099617150
+      zeus_storm_dragon_19: 1155552778229940237
+      zeus_storm_dragon_20: 1785782051702501090
+      zeus_storm_dragon_21: 1861569904580694135
+      zeus_storm_dragon_22: -7645799980259760231
+      zeus_storm_dragon_23: 5965500023966080086
+      zeus_storm_dragon_24: 6839879982034803540
+      zeus_storm_dragon_25: -5743972021794374877
+      zeus_storm_dragon_26: 2409329884186069186
+      zeus_storm_dragon_27: -5001872101274344824
+      zeus_storm_dragon_28: 9108215878656549701
+      zeus_storm_dragon_29: 7280743130553972855
+      zeus_storm_dragon_30: 5602718894376176384
+      zeus_storm_dragon_31: 2878120653111536627
+      zeus_storm_dragon_32: 8632366300680741845
+      zeus_storm_dragon_33: 4202841674107806277
+      zeus_storm_dragon_34: 6017909357404136050
+      zeus_storm_dragon_35: 2728268710992163075
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

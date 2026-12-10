@@ -16,14 +16,14 @@ MonoBehaviour:
   idle:
     name: Idle
     frames:
-    - {fileID: 1378319193, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
-    - {fileID: 475290182, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
-    - {fileID: 2003401236, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
-    - {fileID: 475290182, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
-    - {fileID: 1378319193, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
-    - {fileID: -1298877748, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
-    - {fileID: 78103306, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
-    - {fileID: -1298877748, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 270436180, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 1902235621, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 1634019955, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 1902235621, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 270436180, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 193640047, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: -2006564017, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 193640047, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
     durations:
     - 0.125
     - 0.125
@@ -37,8 +37,8 @@ MonoBehaviour:
   attack:
     name: Attack
     frames:
-    - {fileID: 1378319193, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
-    - {fileID: 615001091, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 270436180, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 1293191500, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
     - {fileID: -4970425736467079377, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
     - {fileID: 6917357746852359666, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
     - {fileID: 6211509761842659432, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
@@ -58,7 +58,7 @@ MonoBehaviour:
   hit:
     name: Hit
     frames:
-    - {fileID: 1378319193, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 270436180, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
     - {fileID: -8915642784973414906, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
     - {fileID: -8288952590153054359, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
     - {fileID: -1239561590441529157, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
@@ -75,7 +75,7 @@ MonoBehaviour:
   death:
     name: Death
     frames:
-    - {fileID: 1378319193, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 270436180, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
     - {fileID: -3310209380749098428, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
     - {fileID: 7938608734349930, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
     - {fileID: 7871460764655697047, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
@@ -96,14 +96,14 @@ MonoBehaviour:
   walk:
     name: Walk
     frames:
-    - {fileID: 1378319193, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
-    - {fileID: -186705805, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
-    - {fileID: 1956854056, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
-    - {fileID: -186705805, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
-    - {fileID: 1378319193, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
-    - {fileID: 532860741, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
-    - {fileID: -1287420596, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
-    - {fileID: 532860741, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 270436180, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 1857367562, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 1354684956, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 1857367562, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 270436180, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 323413624, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: -1442905136, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 323413624, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
     durations:
     - 0.083333336
     - 0.083333336
@@ -117,18 +117,18 @@ MonoBehaviour:
   special:
     name: Special
     frames:
-    - {fileID: 1378319193, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 270436180, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
     - {fileID: 6531313225605456888, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
     - {fileID: 1738355953687714711, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
-    - {fileID: -1567909416, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
-    - {fileID: -1606851483, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
-    - {fileID: 580656348, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
-    - {fileID: 1738490334, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
-    - {fileID: 1032765672, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
-    - {fileID: -906404492, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
-    - {fileID: -1655835354, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
-    - {fileID: 1883525804, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
-    - {fileID: 1114414617, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: -906386443, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: -1505878955, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: -1969164041, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: -1023941984, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: -1400218536, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: -443232673, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: 2011575569, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: -1525981356, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: 229035122, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
     durations:
     - 0.083333336
     - 0.083333336
@@ -144,16 +144,116 @@ MonoBehaviour:
     - 0.083333336
     loop: 0
   specialImpactFrame: 6
+  spawn:
+    name: 
+    frames: []
+    durations: []
+    loop: 0
+  ability:
+    name: 
+    frames: []
+    durations: []
+    loop: 0
+  abilityImpactFrame: 6
+  entrance:
+    name: Entrance
+    frames:
+    - {fileID: 270436180, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: 378425145, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: -1773073588, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: 1619324825, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: 1480779786, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: -1873575413, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: -1165997349, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: 270436180, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    durations:
+    - 0.083333336
+    - 0.083333336
+    - 0.083333336
+    - 0.083333336
+    - 0.083333336
+    - 0.083333336
+    - 0.083333336
+    - 0.083333336
+    loop: 0
+  enrage:
+    name: Enrage
+    frames:
+    - {fileID: 270436180, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    - {fileID: -1183920527, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: -1128088808, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: -1361149616, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: -1353098749, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: 1500990139, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: 212229225, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+    - {fileID: 270436180, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+    durations:
+    - 0.083333336
+    - 0.083333336
+    - 0.083333336
+    - 0.083333336
+    - 0.083333336
+    - 0.083333336
+    - 0.083333336
+    - 0.083333336
+    loop: 0
+  mechanicSpecials:
+  - mechanic: ground_slam
+    clip:
+      name: Mech_ground_slam
+      frames:
+      - {fileID: 270436180, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+      - {fileID: -1183920527, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+      - {fileID: -1128088808, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+      - {fileID: -1361149616, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+      - {fileID: -1353098749, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+      - {fileID: 1500990139, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+      - {fileID: 212229225, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+      - {fileID: 270436180, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+      durations:
+      - 0.083333336
+      - 0.083333336
+      - 0.083333336
+      - 0.083333336
+      - 0.083333336
+      - 0.083333336
+      - 0.083333336
+      - 0.083333336
+      loop: 0
+    impactFrame: 4
+  - mechanic: charge
+    clip:
+      name: Mech_charge
+      frames:
+      - {fileID: 270436180, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+      - {fileID: -1183920527, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+      - {fileID: -1128088808, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+      - {fileID: -1361149616, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+      - {fileID: -1353098749, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+      - {fileID: 1500990139, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+      - {fileID: 212229225, guid: d98a7fbeb1b7f488b9ad4e1d40506ebb, type: 3}
+      - {fileID: 270436180, guid: 7ef6f230a19ed42f59918ea73d160a0f, type: 3}
+      durations:
+      - 0.083333336
+      - 0.083333336
+      - 0.083333336
+      - 0.083333336
+      - 0.083333336
+      - 0.083333336
+      - 0.083333336
+      - 0.083333336
+      loop: 0
+    impactFrame: 4
   godIdleEffects: 0
   referenceSize: 1
   shadowWidth: 0.72533333
-  pivot: {x: 0.5, y: 0.014888338}
-  cellPixels: {x: 342, y: 322}
+  pivot: {x: 0.5, y: 0.059241705}
+  cellPixels: {x: 342, y: 338}
   pixelsPerUnit: 240
   worldScale: 1
-  characterHeight: 1.261766
+  characterHeight: 1.2648302
   impactFrame: 3
-  muzzle: {x: 0.7694393, y: 0.532134}
+  muzzle: {x: 0.7694393, y: 0.55319905}
   swapFrames: 
   swapPoints: []
   breathPeriod: 4
@@ -161,7 +261,7 @@ MonoBehaviour:
   fistPoint: {x: 0.24, y: 0.4}
   boltPoint: {x: 0.79, y: 0.66}
   boltHandPoint: {x: 0.73, y: 0.48}
-  eyesPoint: {x: 0.5303738, y: 0.8236725}
+  eyesPoint: {x: 0.5303738, y: 0.8316114}
   portrait: {fileID: 0}
   portraitMask: {fileID: 0}
   portraitSparks: []

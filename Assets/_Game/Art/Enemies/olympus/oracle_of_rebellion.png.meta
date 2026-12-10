@@ -633,8 +633,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 398c73401d28747199bd1eefaf9e2fc7
-      internalID: -1809156751
+      spriteID: daf30da996d3f41c788fb87cdd04da1c
+      internalID: -511110234
       vertices: []
       indices: 
       edges: []
@@ -655,8 +655,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 40e30d95563414dc8b829e2a753b9f89
-      internalID: 1835700790
+      spriteID: 74b978b3d26d34f70afe64112e298524
+      internalID: -482183836
       vertices: []
       indices: 
       edges: []
@@ -677,8 +677,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 916cc200d3b6c41428f08c5e72f124d4
-      internalID: -1399960715
+      spriteID: c34681e6774434c108b65d3041bf02c8
+      internalID: -1300697433
       vertices: []
       indices: 
       edges: []
@@ -699,8 +699,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e254a423d89554be18824d42ecd762f6
-      internalID: 345021256
+      spriteID: d72af9c72da5141f5aae959851c23282
+      internalID: -230201417
       vertices: []
       indices: 
       edges: []
@@ -721,8 +721,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f57124baae96c48dc85a1417e4c9d8b9
-      internalID: 340771483
+      spriteID: 79f26948705134de184d01b41cbb379e
+      internalID: 1217156824
       vertices: []
       indices: 
       edges: []
@@ -743,8 +743,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 664608705da8a4dcfbbc80dd8833a88b
-      internalID: -624404728
+      spriteID: d374ef61ffd3e4eed8769b2e88738f2c
+      internalID: -1903207857
       vertices: []
       indices: 
       edges: []
@@ -765,8 +765,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a885d9e72c0384af385d29eaf5fd04bc
-      internalID: 1942955704
+      spriteID: d6cda06eb03704e3cbf8e7d93d6d4779
+      internalID: 1774203325
       vertices: []
       indices: 
       edges: []
@@ -787,8 +787,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b23594d1cc07644888722ec8e2a48288
-      internalID: -1474435475
+      spriteID: 0ab4978a7d4104c3791d29bf19b2657a
+      internalID: -2090662019
       vertices: []
       indices: 
       edges: []
@@ -809,8 +809,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d6aee72b00f6d43f1933ea342e33994e
-      internalID: -2022492426
+      spriteID: 32fb8a3eafa7c458ab5a68471dad92ed
+      internalID: -1258505450
       vertices: []
       indices: 
       edges: []
@@ -831,8 +831,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6e4625238cd17413aa200ade7ab34526
-      internalID: 448093715
+      spriteID: a86cb7cb6b46541fd9edf94d25ca0205
+      internalID: -155451465
       vertices: []
       indices: 
       edges: []
@@ -841,7 +841,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 2eafbd80a677449b99604e2e890c2227
+    spriteID: 7e2d0d708297d4c48ad245d265c38943
     internalID: 0
     vertices: []
     indices: 
@@ -851,16 +851,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      oracle_of_rebellion_00: -1809156751
-      oracle_of_rebellion_01: 1835700790
-      oracle_of_rebellion_02: -1399960715
-      oracle_of_rebellion_03: 345021256
-      oracle_of_rebellion_04: 340771483
-      oracle_of_rebellion_05: -624404728
-      oracle_of_rebellion_06: 1942955704
-      oracle_of_rebellion_07: -1474435475
-      oracle_of_rebellion_08: -2022492426
-      oracle_of_rebellion_09: 448093715
+      oracle_of_rebellion_00: -511110234
+      oracle_of_rebellion_01: -482183836
+      oracle_of_rebellion_02: -1300697433
+      oracle_of_rebellion_03: -230201417
+      oracle_of_rebellion_04: 1217156824
+      oracle_of_rebellion_05: -1903207857
+      oracle_of_rebellion_06: 1774203325
+      oracle_of_rebellion_07: -2090662019
+      oracle_of_rebellion_08: -1258505450
+      oracle_of_rebellion_09: -155451465
       oracle_of_rebellion_10: -462384645289055522
       oracle_of_rebellion_11: -251158923490173559
       oracle_of_rebellion_12: -778953272770562498

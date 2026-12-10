@@ -570,8 +570,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 924631dac2bfe401aacb6867f5ba9590
-      internalID: -668309540
+      spriteID: 89a4e00d09d6f49419a8bb18087a06e1
+      internalID: -875530555
       vertices: []
       indices: 
       edges: []
@@ -592,8 +592,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 428b5f1d7d2154f2d8578fb1c9a1fd42
-      internalID: -1650347074
+      spriteID: 99e53c27e6c744e99b9e3e0e7698d162
+      internalID: 1710380921
       vertices: []
       indices: 
       edges: []
@@ -614,8 +614,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8b5dfd188b4874d5397af6aa49bcf323
-      internalID: 2135523651
+      spriteID: d9a0fdfffb2504a98b5f9e416b2a74a7
+      internalID: -1991206008
       vertices: []
       indices: 
       edges: []
@@ -636,8 +636,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 278aa857c81a74e6facf381073025d7c
-      internalID: 43564058
+      spriteID: 3cc4224c7d62e45deaa7223eb211437d
+      internalID: 630349549
       vertices: []
       indices: 
       edges: []
@@ -658,8 +658,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b6631555890bd46b5b3ef54c50b8a707
-      internalID: -2125170909
+      spriteID: dc1fc99b5dcf04bccb30ad6014d1c7c8
+      internalID: -55147087
       vertices: []
       indices: 
       edges: []
@@ -680,8 +680,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 64b774f86a80447d4bac003997dbf726
-      internalID: -1342694411
+      spriteID: 9603b48cff0bf4b9bb15237795abe591
+      internalID: 2046211356
       vertices: []
       indices: 
       edges: []
@@ -702,8 +702,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f9a50a17478e24000b2844b69bae5437
-      internalID: 1857888566
+      spriteID: 85f7babb142fb40a38a293de27b62e09
+      internalID: -1653607204
       vertices: []
       indices: 
       edges: []
@@ -724,8 +724,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 030b9a6a174884ccf8ec77afcbadf2af
-      internalID: 1734214310
+      spriteID: 9ffab682fc1bd4068a527a3f62f54497
+      internalID: -1614913820
       vertices: []
       indices: 
       edges: []
@@ -746,8 +746,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 178b95b21b5ac4734b8591893ecdd5a1
-      internalID: -442593429
+      spriteID: bdbe2e76b59d342c9be160660f2b3e1e
+      internalID: -362941031
       vertices: []
       indices: 
       edges: []
@@ -768,8 +768,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f697d26bf6c6b409daa129d5e56bdd1e
-      internalID: 367461731
+      spriteID: 8782f17746eb149abbf89447c927fba4
+      internalID: -1870932841
       vertices: []
       indices: 
       edges: []
@@ -778,7 +778,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 8fdce4851851d4d439e7e7a886105bc1
+    spriteID: ecfb0b136fd4840259b9e4d67d3a250b
     internalID: 0
     vertices: []
     indices: 
@@ -788,16 +788,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      titan_spawn_00: -668309540
-      titan_spawn_01: -1650347074
-      titan_spawn_02: 2135523651
-      titan_spawn_03: 43564058
-      titan_spawn_04: -2125170909
-      titan_spawn_05: -1342694411
-      titan_spawn_06: 1857888566
-      titan_spawn_07: 1734214310
-      titan_spawn_08: -442593429
-      titan_spawn_09: 367461731
+      titan_spawn_00: -875530555
+      titan_spawn_01: 1710380921
+      titan_spawn_02: -1991206008
+      titan_spawn_03: 630349549
+      titan_spawn_04: -55147087
+      titan_spawn_05: 2046211356
+      titan_spawn_06: -1653607204
+      titan_spawn_07: -1614913820
+      titan_spawn_08: -362941031
+      titan_spawn_09: -1870932841
       titan_spawn_10: 594773836636421827
       titan_spawn_11: -2818404345883560339
       titan_spawn_12: 5523892942504074189

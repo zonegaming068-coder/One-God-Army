@@ -232,11 +232,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 966
+        y: 1014
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -254,11 +254,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 342
-        y: 966
+        y: 1014
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -276,11 +276,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 684
-        y: 966
+        y: 1014
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -298,11 +298,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1026
-        y: 966
+        y: 1014
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -320,11 +320,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1368
-        y: 966
+        y: 1014
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -342,11 +342,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 644
+        y: 676
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -364,11 +364,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 342
-        y: 644
+        y: 676
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -386,11 +386,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 684
-        y: 644
+        y: 676
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -408,11 +408,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1026
-        y: 644
+        y: 676
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -430,11 +430,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1368
-        y: 644
+        y: 676
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -452,11 +452,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 322
+        y: 338
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -474,11 +474,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 342
-        y: 322
+        y: 338
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -496,11 +496,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 684
-        y: 322
+        y: 338
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -518,11 +518,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1026
-        y: 322
+        y: 338
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -540,11 +540,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1368
-        y: 322
+        y: 338
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -564,9 +564,9 @@ TextureImporter:
         x: 0
         y: 0
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -586,9 +586,9 @@ TextureImporter:
         x: 342
         y: 0
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -608,9 +608,9 @@ TextureImporter:
         x: 684
         y: 0
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -630,9 +630,9 @@ TextureImporter:
         x: 1026
         y: 0
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -652,9 +652,9 @@ TextureImporter:
         x: 1368
         y: 0
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -672,19 +672,19 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 1610
+        y: 1690
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1d49489dac2434f2b8f2dca1c6d24f03
-      internalID: 1636242956
+      spriteID: de4ebc1d6b5ca4812a11a3eb826908f3
+      internalID: 1367348853
       vertices: []
       indices: 
       edges: []
@@ -694,19 +694,19 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 342
-        y: 1610
+        y: 1690
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 95816ae8e00174aa1ac6717cfdfb40d9
-      internalID: -19871991
+      spriteID: 30dcccb7913d64ff481d08600e6beea4
+      internalID: -1174856870
       vertices: []
       indices: 
       edges: []
@@ -716,19 +716,19 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 684
-        y: 1610
+        y: 1690
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 95677e37680ec423dad128a643683589
-      internalID: 554371638
+      spriteID: 4fd2b60433e1e4676a619c81d9005edc
+      internalID: 1284934900
       vertices: []
       indices: 
       edges: []
@@ -738,19 +738,19 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1026
-        y: 1610
+        y: 1690
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 95fd5d29a05234f4d9f6c5cfa882bffe
-      internalID: -380522292
+      spriteID: affb76c8f2f14483aacb8633e77204f0
+      internalID: -1898230711
       vertices: []
       indices: 
       edges: []
@@ -760,19 +760,19 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1368
-        y: 1610
+        y: 1690
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 00c3c94f56a9f4897b650dd733096684
-      internalID: -142340563
+      spriteID: e9c8bc99c59804e3ab6a02039f17b93b
+      internalID: -2075447567
       vertices: []
       indices: 
       edges: []
@@ -782,19 +782,19 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 1288
+        y: 1352
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9be854534d20d44eeabce9fbc94306db
-      internalID: -76394965
+      spriteID: 6ac8c7106f7994e7cb1b094c0d56ba23
+      internalID: -1446455324
       vertices: []
       indices: 
       edges: []
@@ -804,19 +804,19 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 342
-        y: 1288
+        y: 1352
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 655ee0fdfefc7490da37ed20a1f68972
-      internalID: 1546234250
+      spriteID: 496ccacf703644502ada4a8a88028ac0
+      internalID: 2061642953
       vertices: []
       indices: 
       edges: []
@@ -826,19 +826,19 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 684
-        y: 1288
+        y: 1352
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 99e8ab4688c48466497388af66449a65
-      internalID: -1909528385
+      spriteID: 1e0c54cb0873b48168337fa18d5060a7
+      internalID: 1436403995
       vertices: []
       indices: 
       edges: []
@@ -848,19 +848,19 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1026
-        y: 1288
+        y: 1352
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5f9de2cff56584be2847a7e427aaded3
-      internalID: 1341210422
+      spriteID: 60db37a809124427b92bfb7f5f8254e4
+      internalID: -1472751796
       vertices: []
       indices: 
       edges: []
@@ -870,19 +870,19 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1368
-        y: 1288
+        y: 1352
         width: 342
-        height: 322
+        height: 338
       alignment: 9
-      pivot: {x: 0.5, y: 0.014888338}
+      pivot: {x: 0.5, y: 0.059241705}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0b3bcff012519441dab650c88093dabd
-      internalID: 1252673784
+      spriteID: fb2bb593929ef4c90b379623cda4edfb
+      internalID: 1661585574
       vertices: []
       indices: 
       edges: []
@@ -891,7 +891,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 8e9e4db2554fb4d1fbd7526f9e7d4c40
+    spriteID: a50ecbbb7d74e4e1fbb82cc5815e256a
     internalID: 0
     vertices: []
     indices: 
@@ -901,16 +901,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      frost_jotun_00: 1636242956
-      frost_jotun_01: -19871991
-      frost_jotun_02: 554371638
-      frost_jotun_03: -380522292
-      frost_jotun_04: -142340563
-      frost_jotun_05: -76394965
-      frost_jotun_06: 1546234250
-      frost_jotun_07: -1909528385
-      frost_jotun_08: 1341210422
-      frost_jotun_09: 1252673784
+      frost_jotun_00: 1367348853
+      frost_jotun_01: -1174856870
+      frost_jotun_02: 1284934900
+      frost_jotun_03: -1898230711
+      frost_jotun_04: -2075447567
+      frost_jotun_05: -1446455324
+      frost_jotun_06: 2061642953
+      frost_jotun_07: 1436403995
+      frost_jotun_08: -1472751796
+      frost_jotun_09: 1661585574
       frost_jotun_10: 6614067797379073298
       frost_jotun_11: 3169705525262153515
       frost_jotun_12: 4913457768051720680

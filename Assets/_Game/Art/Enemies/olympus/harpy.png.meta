@@ -633,8 +633,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 90ec29d98141748fba15cc6a346f6a77
-      internalID: 1753413113
+      spriteID: 0ecd94ddf2b0a44a9be6e707345bc31f
+      internalID: -305904463
       vertices: []
       indices: 
       edges: []
@@ -655,8 +655,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: aae49f3801a6d43eb81fae7a1c4012f6
-      internalID: -280413492
+      spriteID: b22adab74c5af41488a1323c0e3da7fd
+      internalID: 1598610523
       vertices: []
       indices: 
       edges: []
@@ -677,8 +677,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 55153800bddf5488f89703548e03b4c7
-      internalID: 1655415233
+      spriteID: 86265a1f8afcb4bd0bd581f7664c252c
+      internalID: 183359734
       vertices: []
       indices: 
       edges: []
@@ -699,8 +699,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c60cdc2fe9f104f3ba488165636010bf
-      internalID: 31164459
+      spriteID: 3cabde135ed02494392581cce608ad59
+      internalID: -74003045
       vertices: []
       indices: 
       edges: []
@@ -721,8 +721,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 453b89c0b61654853a216b1ad94860ba
-      internalID: -366827043
+      spriteID: 49c49aac34a2947429316719917730a1
+      internalID: -1223783700
       vertices: []
       indices: 
       edges: []
@@ -743,8 +743,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6ad97e05bafa7440bab7fd1876e49969
-      internalID: 432482373
+      spriteID: 6541060776f5b4b29b8acd048cbe9479
+      internalID: 1576775908
       vertices: []
       indices: 
       edges: []
@@ -765,8 +765,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 771d4565078d6433baab3472d3b8ff6e
-      internalID: 1253597881
+      spriteID: ecd5f495ca0e74c95b65a8ced40712ee
+      internalID: 985980598
       vertices: []
       indices: 
       edges: []
@@ -787,8 +787,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c0f0d00e5d4c24aa8b2a2621e27bb9cf
-      internalID: -249011833
+      spriteID: 094ad64da96644ab1b85920ccc86619c
+      internalID: -348206565
       vertices: []
       indices: 
       edges: []
@@ -809,8 +809,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 13f04832e355f404c9578c65a14999b3
-      internalID: 1514621221
+      spriteID: c077fc423e38a4419b1ac7e3fcbbd439
+      internalID: 2146523661
       vertices: []
       indices: 
       edges: []
@@ -831,8 +831,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9e632f57861814da9bc98a7911bd2a91
-      internalID: 1170053809
+      spriteID: 1b1c782529a9740949fe51a0d54554a4
+      internalID: 1747162390
       vertices: []
       indices: 
       edges: []
@@ -841,7 +841,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: ced29f6cc98784adc88e88eafcfb9531
+    spriteID: e2c80040128204aea88920c90c414b6a
     internalID: 0
     vertices: []
     indices: 
@@ -851,16 +851,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      harpy_00: 1753413113
-      harpy_01: -280413492
-      harpy_02: 1655415233
-      harpy_03: 31164459
-      harpy_04: -366827043
-      harpy_05: 432482373
-      harpy_06: 1253597881
-      harpy_07: -249011833
-      harpy_08: 1514621221
-      harpy_09: 1170053809
+      harpy_00: -305904463
+      harpy_01: 1598610523
+      harpy_02: 183359734
+      harpy_03: -74003045
+      harpy_04: -1223783700
+      harpy_05: 1576775908
+      harpy_06: 985980598
+      harpy_07: -348206565
+      harpy_08: 2146523661
+      harpy_09: 1747162390
       harpy_10: -5876444232247144808
       harpy_11: -5831197388305094867
       harpy_12: -3328995464083532012

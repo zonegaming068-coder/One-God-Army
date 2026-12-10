@@ -633,8 +633,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cd8ce32fcde514d878731cffa32fb3b7
-      internalID: 1039123953
+      spriteID: 9f3422aa861054002ade6e8e1a40fb91
+      internalID: 883581038
       vertices: []
       indices: 
       edges: []
@@ -655,8 +655,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9967ed79f7dee460c89e30dff9973c38
-      internalID: -1350319879
+      spriteID: 8726ece3c13c34ae99a60d139396ef29
+      internalID: -893574544
       vertices: []
       indices: 
       edges: []
@@ -677,8 +677,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3f43697d9516c4f17ad39ce89e44aacd
-      internalID: -729510860
+      spriteID: 0b017896ef2ae49c88c1588f499ed0af
+      internalID: 1650876082
       vertices: []
       indices: 
       edges: []
@@ -699,8 +699,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 239285d1d2d334b80a8583b727fd74de
-      internalID: 1945037165
+      spriteID: 16155f10246c94810a84a1af5bd1a65d
+      internalID: -533350062
       vertices: []
       indices: 
       edges: []
@@ -721,8 +721,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e5a7ba45659614a8f8caca629988ce49
-      internalID: 709667402
+      spriteID: cf2c33a174bfa46cebc0c0808b17b1e1
+      internalID: 891898949
       vertices: []
       indices: 
       edges: []
@@ -743,8 +743,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3575e1b5e2e8446ea97c47db5532cd48
-      internalID: 253635974
+      spriteID: b0d8987df20db4f54aa48ab62e81722a
+      internalID: -618163242
       vertices: []
       indices: 
       edges: []
@@ -765,8 +765,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c9a8071f6724d4969a9049bbb7449b33
-      internalID: -30409532
+      spriteID: 0112cc0a2a11640938cd14f235bdb3f4
+      internalID: -116940186
       vertices: []
       indices: 
       edges: []
@@ -787,8 +787,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8602378afa32e4a938af4c57da6b698f
-      internalID: -309765643
+      spriteID: 4e7f2186961484fd5b318eeacf72ca06
+      internalID: 1041293312
       vertices: []
       indices: 
       edges: []
@@ -809,8 +809,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c1c8660b83a0c47d9bbd000a756e36b6
-      internalID: 1681530382
+      spriteID: 0f39208b1ea0e4251a5d69fc6ae2e082
+      internalID: 1295522090
       vertices: []
       indices: 
       edges: []
@@ -831,8 +831,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e08ba719f7c714876b5c607b469c9ed7
-      internalID: 16869571
+      spriteID: cd06b7a16bbbe4103bffbf55a542d4dc
+      internalID: 522326327
       vertices: []
       indices: 
       edges: []
@@ -841,7 +841,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: ca85d331aaa214e0d93865de148f7cbc
+    spriteID: cd38f6cc87a0546d29abcfce1462a17c
     internalID: 0
     vertices: []
     indices: 
@@ -851,16 +851,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      rogue_hoplite_00: 1039123953
-      rogue_hoplite_01: -1350319879
-      rogue_hoplite_02: -729510860
-      rogue_hoplite_03: 1945037165
-      rogue_hoplite_04: 709667402
-      rogue_hoplite_05: 253635974
-      rogue_hoplite_06: -30409532
-      rogue_hoplite_07: -309765643
-      rogue_hoplite_08: 1681530382
-      rogue_hoplite_09: 16869571
+      rogue_hoplite_00: 883581038
+      rogue_hoplite_01: -893574544
+      rogue_hoplite_02: 1650876082
+      rogue_hoplite_03: -533350062
+      rogue_hoplite_04: 891898949
+      rogue_hoplite_05: -618163242
+      rogue_hoplite_06: -116940186
+      rogue_hoplite_07: 1041293312
+      rogue_hoplite_08: 1295522090
+      rogue_hoplite_09: 522326327
       rogue_hoplite_10: 6865956411386677285
       rogue_hoplite_11: 4631282855102966887
       rogue_hoplite_12: -8824288954833689734
