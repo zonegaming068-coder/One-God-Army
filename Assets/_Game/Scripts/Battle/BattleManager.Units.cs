@@ -62,9 +62,9 @@ namespace OneGodArmy
             var h = setup.deck[card];
             mana -= h.manaCost;
             GodGesture("summon"); // Hades: summoning cast while the minion's spawn VFX plays at the deploy point
-            cardCooldowns[card] = h.summonCooldown;
+            StartCardCooldown(card);
             int count = h.unitsPerSummon;
-            if (Random.value < blessings.Sum(BlessingEffect.ExtraSummonChance) / 100f) count++;
+            if (Random.value < blessings.Sum(BlessingEffect.ExtraSummonChance) / 100f && UsedCapacity + CapacityCost(h) * (count + 1) <= MaxCapacity) count++;
             Vector2 basePos = at ?? DefaultDeployPoint();
             basePos.y = Mathf.Clamp(basePos.y, DeployMinY, DeployMaxY);
             basePos.x = Mathf.Clamp(basePos.x, -HalfWidth + 0.5f, HalfWidth - 0.5f);
@@ -72,7 +72,7 @@ namespace OneGodArmy
             {
                 var p = basePos + (i == 0 ? Vector2.zero : Random.insideUnitCircle * 0.6f);
                 var u = SpawnHero(h, p, HeroLevel(h), 1);
-                if (i > 0) Fx.Number(u.view.HeadWorld, "x2!", new Color(1f, 0.9f, 0.4f), 0.8f);
+                if (i >= h.unitsPerSummon) Fx.Number(u.view.HeadWorld, "x2!", new Color(1f, 0.9f, 0.4f), 0.8f);
             }
             Profile.Data.stats.heroesSummoned += count;
             Profile.Track(QuestType.SummonHeroes, count);
@@ -89,17 +89,22 @@ namespace OneGodArmy
             return new Vector2(x + Random.Range(-1.2f, 1.2f), Mathf.Lerp(DeployMinY, DeployMaxY, Random.Range(0.25f, 0.6f)));
         }
 
-        public Unit SpawnHero(HeroDefinition h, Vector2 pos, int level, int stars, bool summonUnit = false)
+        public Unit SpawnHero(HeroDefinition h, Vector2 pos, int level, int stars, SummonPool pool = SummonPool.Army, float summonPower = 1f)
         {
             var u = NewUnit(h.displayName, Team.Player, h.visual, Palette.Of(h.rarity).WithAlpha(h.rarity >= Rarity.Epic ? 1f : 0f), pos);
             u.hero = h;
             u.heroLevel = level;
             u.stars = stars;
-            u.isSummon = summonUnit;
+            u.pool = pool;
+            u.isSummon = pool != SummonPool.Army;
+            u.summonPower = summonPower;
+            u.capacityCost = u.isSummon ? 0 : CapacityCost(h);
+            if (u.isSummon) u.expiresAt = simTime + (pool == SummonPool.Ultimate ? Bal.ultSummonLifetime : Bal.minionLifetime);
             u.homePosition = pos;
             RecalculateHero(u, false);
             u.hp = u.maxHp;
-            u.reviveAvailable = h.ability == HeroAbility.ReviveOnce || h.secondary == HeroAbility.ReviveOnce;
+            u.healBudget = u.maxHp * Bal.heroHealBurst;
+            u.reviveAvailable = !u.isSummon && (h.ability == HeroAbility.ReviveOnce || h.secondary == HeroAbility.ReviveOnce);
             u.rebirthAvailable = h.ability == HeroAbility.Rebirth || h.secondary == HeroAbility.Rebirth;
             u.AttachBar(HealthBar.Create(unitRoot));
             players.Add(u);
@@ -154,12 +159,10 @@ namespace OneGodArmy
             float frac = keepFraction && u.maxHp > 0 ? u.hp / u.maxHp : 1f;
             int s = Mathf.Clamp(u.stars, 1, 3) - 1;
             float lvl = Profile.HeroLevelMultiplier(u.heroLevel);
-            float humble = (h.rarity <= Rarity.SuperRare ? blessings.Sum(BlessingEffect.HumbleHeroes) : 0f) / 100f;
-            float legendary = h.rarity == Rarity.Legendary ? blessings.Sum(BlessingEffect.LegendaryAwakening) / 100f : 0f;
-            float summonMul = u.isSummon ? 0.6f : 1f;
-            u.maxHp = h.health * lvl * Cfg.starHealthMult[s] * (1f + blessings.Sum(BlessingEffect.HeroHealthPct) / 100f + humble) * summonMul;
-            u.damage = h.damage * lvl * Cfg.starDamageMult[s] * (1f + blessings.Sum(BlessingEffect.HeroDamagePct) / 100f + humble + legendary) * summonMul;
-            u.attackSpeed = h.attackSpeed * Cfg.starAttackSpeedMult[s] * (1f + blessings.Sum(BlessingEffect.AttackSpeedPct) / 100f);
+            float summonMul = u.isSummon ? 0.6f * u.summonPower : 1f;
+            u.maxHp = h.health * lvl * Cfg.starHealthMult[s] * (1f + HealthBonusPct(h) / 100f) * summonMul;
+            u.damage = h.damage * lvl * Cfg.starDamageMult[s] * (1f + DamageBonusPct(u) / 100f) * summonMul;
+            u.attackSpeed = h.attackSpeed * Cfg.starAttackSpeedMult[s] * (1f + (blessings.Sum(BlessingEffect.AttackSpeedPct) + (h.visual.flying ? blessings.Sum(BlessingEffect.FlyingPct) : 0f)) / 100f);
             u.moveSpeed = h.moveSpeed * (1f + blessings.Sum(BlessingEffect.MoveSpeedPct) / 100f);
             u.range = h.range;
             u.critChance = h.critChance + blessings.Sum(BlessingEffect.CritChance) / 100f;
@@ -179,17 +182,22 @@ namespace OneGodArmy
             u.aggroRange = 99f;
             u.hp = u.maxHp * frac;
             float giant = 1f + blessings.Sum(BlessingEffect.HeroHealthPct) / 100f * 0.35f;
-            u.view.transform.localScale = Vector3.one * Mathf.Min(1.4f, giant);
+            u.view.transform.localScale = Vector3.one * Mathf.Min(1.25f, giant) * (u.isSummon ? 0.85f : 1f);
             u.view.SetStars(u.stars, Palette.Of(h.rarity));
             u.RefreshBar();
         }
 
-        void SpawnEnemy(EnemySpec e, float power, Vector2 pos)
+        void SpawnEnemy(SpawnEntry s, Vector2 pos)
         {
-            var u = NewUnit(e.displayName, Team.Enemy, e.visual, new Color(0, 0, 0, 0), pos, false, true);
+            var e = s.enemy;
+            bool elite = (s.traits & EnemyTrait.Elite) != 0;
+            var u = NewUnit(e.displayName, Team.Enemy, e.visual, new Color(0, 0, 0, 0), pos, false, true, elite ? 1.25f : 1f);
+            u.traits = s.traits;
+            u.xpValue = XpOf(e, s.traits, s.xpMult);
+            float power = s.power;
             u.enemy = e;
             u.maxHp = u.hp = e.health * power;
-            u.damage = e.damage * Mathf.Pow(power, 0.85f);
+            u.damage = e.damage * (s.damagePower >= 0f ? s.damagePower : Mathf.Pow(power, 0.85f));
             u.attackSpeed = e.attackSpeed;
             u.range = e.range;
             u.moveSpeed = e.moveSpeed;
@@ -201,14 +209,19 @@ namespace OneGodArmy
             u.role = e.archetype == EnemyArchetype.Brute ? CombatRole.Tank : CombatRole.MeleeDPS;
             if (e.archetype == EnemyArchetype.Shaman) u.ability = HeroAbility.HealAllies;
             if (e.archetype == EnemyArchetype.Runner) u.targeting = TargetPriority.Backline;
+            if (HasModifier(WaveModifier.BloodMoon)) u.attackSpeedMul = 1f + Bal.bloodMoonAttackSpeed * modifierStrength;
+            SetupTraits(u);
             u.AttachBar(HealthBar.Create(unitRoot));
             enemies.Add(u);
+            u.RefreshBar();
         }
 
-        void SpawnBoss(BossSpec spec, float power, bool champion, EnemySpec baseEnemy)
+        void SpawnBoss(SpawnEntry s)
         {
-            var w = setup.World;
-            BossSpec b = spec;
+            bool champion = s.champion;
+            var baseEnemy = s.enemy;
+            float power = s.power;
+            BossSpec b = s.boss;
             if (champion)
             {
                 b = new BossSpec
@@ -221,11 +234,14 @@ namespace OneGodArmy
                 b.visual.size = baseEnemy.visual.size * 1.45f;
                 b.visual.crown = true;
             }
-            var u = NewUnit(b.displayName, Team.Enemy, b.visual, new Color(1f, 0.25f, 0.2f, 1f), new Vector2(0, TopY + 1f), false, true);
+            var u = NewUnit(b.displayName, Team.Enemy, b.visual, new Color(1f, 0.25f, 0.2f, 1f), new Vector2(s.pos.HasValue ? s.pos.Value.x * (HalfWidth - 1.4f) : 0f, TopY + 1f), false, true);
             u.isBoss = true;
+            u.xpValue = (champion ? Bal.xpChampion : Bal.xpBoss) * s.xpMult;
+            if (HasModifier(WaveModifier.BloodMoon)) u.attackSpeedMul = 1f + Bal.bloodMoonAttackSpeed * modifierStrength;
             u.boss = b;
             u.maxHp = u.hp = b.health * power;
-            u.damage = b.damage * Mathf.Pow(power, 0.85f);
+            u.damage = b.damage * (s.damagePower >= 0f ? s.damagePower : Mathf.Pow(power, 0.85f));
+            u.ultDamageLeft = u.maxHp * Bal.ultBossDamageCap;
             u.attackSpeed = b.attackSpeed;
             u.range = b.range;
             u.moveSpeed = b.moveSpeed;
@@ -244,18 +260,12 @@ namespace OneGodArmy
             Sfx.Music("boss");
         }
 
-        Unit SpawnSummon(Unit owner, Vector2 pos, float powerMul)
+        Unit SpawnSummon(Unit owner, Vector2 pos, float powerMul, SummonPool pool = SummonPool.Minion)
         {
             // Each god's generic minion, reusing its rare melee hero's look.
             var godHeroes = GameDatabase.Instance.God(setup.god).heroes;
             var basis = setup.god == GodId.Hades ? godHeroes.First(h => h.displayName == "Skeleton Warrior") : godHeroes.First(h => h.rarity == Rarity.Rare);
-            var u = SpawnHero(basis, pos, owner != null && owner.hero != null ? owner.heroLevel : HeroLevel(basis), 1, true);
-            u.maxHp *= powerMul / 0.6f * 0.6f;
-            u.damage *= powerMul / 0.6f * 0.6f;
-            u.hp = u.maxHp;
-            u.reviveAvailable = false;
-            u.view.transform.localScale *= 0.85f;
-            u.RefreshBar();
+            var u = SpawnHero(basis, pos, owner != null && owner.hero != null ? owner.heroLevel : HeroLevel(basis), 1, pool, powerMul);
             return u;
         }
 
@@ -267,8 +277,11 @@ namespace OneGodArmy
             if (u.dead) { if (u.view && u.view.Dying) u.view.Tick(dt, false); return; }
             if (u.spawning) return; // Hades minion still inside its spawn fog
 
+            if (u.expiresAt > 0f && simTime >= u.expiresAt) { Fx.Smoke(u.Pos, new Color(0.5f, 0.9f, 0.75f, 0.5f), 3, 0.5f); u.hp = 0f; Die(u, null); return; }
+            bool wasDisabled = u.Disabled;
             TickStatuses(u, dt);
             if (u.dead) return;
+            u.TickLimits(dt, wasDisabled);
 
             float tint = 0f; Color? tintCol = null;
             if (u.Has(StatusType.Freeze)) { tint = 0.55f; tintCol = new Color(0.6f, 0.9f, 1f); }
@@ -294,6 +307,7 @@ namespace OneGodArmy
                 foreach (var a in players) if (a.Alive && Vector2.Distance(a.Pos, u.Pos) < u.abilityV2) a.AddStatus(StatusType.AttackSpeedBuff, 0.8f, u.abilityV1 * u.abilityMult);
             }
             if (u.isBoss) TickBoss(u, dt);
+            else if (u.team == Team.Enemy) TickTraits(u, dt);
 
             // targeting
             if (u.target == null || !u.target.Alive || Random.value < dt * 2f) u.target = FindTarget(u);
@@ -395,6 +409,7 @@ namespace OneGodArmy
             }
             else
             {
+                if (u.HasTrait(EnemyTrait.Infiltrator)) return InfiltratorTarget(u);
                 // taunters first
                 foreach (var p in players)
                     if (p.Alive && p.tauntRadius > 0 && Vector2.Distance(p.Pos, u.Pos) < p.tauntRadius + 0.5f) return p;
@@ -409,6 +424,22 @@ namespace OneGodArmy
                 }
                 return best ?? (god.Alive ? god : null);
             }
+        }
+
+        /// <summary>Runs past the front line to the ranged heroes, then the god. Only a taunt right next to it stops it.</summary>
+        Unit InfiltratorTarget(Unit u)
+        {
+            Unit best = null;
+            float bestD = float.MaxValue;
+            foreach (var p in players)
+            {
+                if (!p.Alive || p.isGod || p.dragging) continue;
+                float d = Vector2.Distance(u.Pos, p.Pos);
+                if (p.tauntRadius > 0 && d < Mathf.Min(1.6f, p.tauntRadius)) return p;
+                bool back = BlessingState.IsRanged(p.role) || p.role == CombatRole.Healer || p.role == CombatRole.Support;
+                if (back && d < bestD) { bestD = d; best = p; }
+            }
+            return best ?? (god.Alive ? god : null);
         }
 
         // ------------------------------------------------------------ statuses
@@ -426,7 +457,8 @@ namespace OneGodArmy
                     {
                         s.tick = 0.5f;
                         DealDamage(s.source, u, s.value * 0.5f, s.type == StatusType.Burn ? Element.Fire : Element.Curse, false, true, true);
-                        if (u.dead) return;
+                        // a unit that revived from this tick has lost all its statuses
+                        if (u.dead || i >= u.statuses.Count || u.statuses[i] != s) return;
                     }
                 }
                 if (s.time <= 0f) u.statuses.RemoveAt(i);
@@ -513,8 +545,9 @@ namespace OneGodArmy
                             float dealt = DealDamage(u, tt, u.damage, u.element, true, false);
                             OnHitEffects(u, tt, dealt, proc);
                             var caster = u;
-                            HadesFx.SoulDrain(tt, () => caster.view != null ? caster.view.MuzzleWorld : (Vector3)caster.Pos, new Color(1f, 1f, 1f, 0.95f),
-                                () => { if (caster.view != null) Fx.Flash(caster.view.MuzzleWorld, new Color(0.75f, 0.45f, 1f), 0.7f, 0.18f); });
+                            Vector3 hand = caster.Pos; // last known place, in case the battle is closed while the soul still flies
+                            HadesFx.SoulDrain(tt, () => hand = caster != null && caster.view != null ? caster.view.MuzzleWorld : hand, new Color(1f, 1f, 1f, 0.95f),
+                                () => { if (caster != null && caster.view != null) Fx.Flash(caster.view.MuzzleWorld, new Color(0.75f, 0.45f, 1f), 0.7f, 0.18f); });
                             break;
                         }
                         var p = GetProjectile();
@@ -586,9 +619,10 @@ namespace OneGodArmy
                 float slow = blessings.Sum(BlessingEffect.SlowOnHit) / 100f;
                 if (slow > 0 && t.Alive) t.AddStatus(StatusType.Slow, 2f, slow);
                 float ls = blessings.Sum(BlessingEffect.Lifesteal) / 100f;
-                if (ls > 0) Heal(u, dealt * ls, false);
+                if (u.ability == HeroAbility.Lifesteal) ls += u.abilityV1 * u.abilityMult;
+                if (ls > 0) Heal(u, dealt * Mathf.Min(Bal.maxLifesteal, ls), false);
             }
-            if (u.ability == HeroAbility.Lifesteal) Heal(u, dealt * u.abilityV1 * u.abilityMult, false);
+            if (u.HasTrait(EnemyTrait.Wounding) && t.Alive) t.AddStatus(StatusType.Wound, Bal.woundDuration, 1f);
             if (u.ability == HeroAbility.Execute) TryExecute(u, t, u.abilityV1);
             if (u.team == Team.Enemy && u.ability == HeroAbility.HealAllies && u.attackCount % 3 == 0)
                 foreach (var a in InRadius(enemies, u.Pos, 2.5f)) Heal(a, u.damage * 1.5f, true);
@@ -618,18 +652,18 @@ namespace OneGodArmy
                     var hurt = InRadius(friends, u.Pos, v2).OrderBy(a => a.HpFraction).Take(3);
                     foreach (var a in hurt)
                     {
-                        Heal(a, u.damage * v1 * m, true);
+                        Heal(a, u.damage * v1 * m * SupportMul(u), true);
                         Fx.Lightning(u.view.MuzzleWorld, a.view.CenterWorld, new Color(0.5f, 1f, 0.6f), 0.08f, 0.25f, 5);
                     }
                     break;
                 }
                 case HeroAbility.ShieldAllies:
-                    foreach (var a in InRadius(friends, u.Pos, v2)) if (!a.isGod || u.team == Team.Enemy) AddShield(a, a.maxHp * v1 * m);
+                    foreach (var a in InRadius(friends, u.Pos, v2)) if (!a.isGod || u.team == Team.Enemy) AddShield(a, a.maxHp * v1 * m * SupportMul(u));
                     Fx.Ring(u.Pos, new Color(0.7f, 0.9f, 1f), v2 * 2f, 0.4f);
                     break;
                 case HeroAbility.Summon:
-                    if (u.team == Team.Player && Minions < Cfg.maxMinions)
-                        for (int i = 0; i < Mathf.RoundToInt(v1 * (u.stars >= 3 ? 2 : 1)); i++)
+                    if (u.team == Team.Player && !u.isSummon) // summoned units never summon
+                        for (int i = 0; i < Mathf.RoundToInt(v1) && Minions < MaxMinions; i++)
                         {
                             var pos = u.Pos + Random.insideUnitCircle * 0.8f + Vector2.up * 0.3f;
                             Fx.Smoke(pos, new Color(0.3f, 0.8f, 0.6f, 0.7f), 3, 0.4f);
@@ -660,11 +694,10 @@ namespace OneGodArmy
                 case HeroAbility.Execute:
                     TryExecute(u, t, v1);
                     break;
-                case HeroAbility.Lifesteal:
-                    Heal(u, dealt * v1 * m, false);
-                    break;
             }
         }
+
+        float SupportMul(Unit u) => u.team == Team.Player ? 1f + blessings.Sum(BlessingEffect.HealingPct) / 100f : 1f;
 
         void TryExecute(Unit u, Unit t, float threshold)
         {
@@ -701,8 +734,9 @@ namespace OneGodArmy
 
         public void Knockback(Unit t, Vector2 dir, float dist)
         {
-            if (t.isBoss) dist *= 0.25f;
             if (t.isGod) return;
+            if (t.isBoss) dist *= 0.15f;
+            dist *= t.TakeKnockback();
             if (dir.sqrMagnitude < 0.01f) dir = t.team == Team.Enemy ? Vector2.up : Vector2.down;
             t.transform.position += (Vector3)(dir.normalized * dist);
         }
@@ -732,11 +766,13 @@ namespace OneGodArmy
             }
             if (src != null && src.team == Team.Player)
             {
-                if (el == Element.Lightning) amount *= 1f + blessings.Sum(BlessingEffect.ElementDamagePct) / 100f;
+                amount *= OutgoingMul(src, t, el);
             }
+            if (t.team == Team.Player) amount *= IncomingMul(t);
             if (t.Has(StatusType.Curse)) amount *= 1f + t.StatusValue(StatusType.Curse);
             if (t.isGod && setup.mode == GameMode.Campaign && setup.stage == 0 && setup.world == 0) amount *= 0.6f; // gentle first battle
             amount *= Random.Range(0.92f, 1.08f);
+            amount = Mathf.Min(amount, hitLimit); // Ultimate against a boss: the cap applies after every multiplier
 
             float dealt = amount;
             if (t.shield > 0)
@@ -766,10 +802,6 @@ namespace OneGodArmy
             }
             else if (!silentNumbers) Fx.Sprite(SpriteFactory.Spark, t.view.CenterWorld, ElementColorFor(src), 0.18f, 0.35f, 0.7f, default, true, 0, 300);
 
-            // ultimate charge
-            if (src != null && src.team == Team.Player)
-                ultCharge = Mathf.Min(1f, ultCharge + dealt * Cfg.ultimateChargePerDamage / Mathf.Max(1f, god.damage / 50f) * UltChargeMul);
-
             // thorns
             if (src != null && !isAbility && src.Alive && src.attackStyle == AttackStyle.Melee && src.team != t.team)
             {
@@ -779,7 +811,7 @@ namespace OneGodArmy
             }
 
             // execute blessing
-            if (t.team == Team.Enemy && t.Alive && !t.isBoss)
+            if (t.team == Team.Enemy && t.Alive && !t.isBoss && !t.HasTrait(EnemyTrait.Elite))
             {
                 float ex = blessings.Sum(BlessingEffect.ExecuteThreshold) / 100f;
                 if (ex > 0 && t.hp / t.maxHp <= ex)
@@ -795,14 +827,22 @@ namespace OneGodArmy
         }
 
         float lastGodHitShake;
-
-        float UltChargeMul => (1f + blessings.Sum(BlessingEffect.UltChargePct) / 100f) * (evolution >= EvolutionStage.Awakened ? 1.25f : 1f);
+        float hitLimit = float.MaxValue;
 
         Color ElementColorFor(Unit u) => u == null ? Color.white : ElementColor(u);
 
-        public void Heal(Unit u, float amount, bool showNumber)
+        /// <summary>Heals within the unit's healing budget (players regain only a limited share of health per second, so
+        /// stacked sustain cannot make anyone immortal). ignoreLimit is for rare one-off heals.</summary>
+        public void Heal(Unit u, float amount, bool showNumber, bool ignoreLimit = false)
         {
             if (u == null || !u.Alive || amount <= 0) return;
+            if (u.Has(StatusType.Wound)) amount *= Bal.woundHealing;
+            if (u.team == Team.Player && !ignoreLimit)
+            {
+                amount = Mathf.Min(amount, u.healBudget, u.maxHp - u.hp);
+                u.healBudget -= amount;
+                if (amount <= 0f) return;
+            }
             float before = u.hp;
             u.hp = Mathf.Min(u.maxHp, u.hp + amount);
             if (showNumber && u.hp - before >= 1f) HeroFx.Heal(u);
@@ -825,7 +865,7 @@ namespace OneGodArmy
             if (u.isGod && !godRevived && blessings.Has(BlessingEffect.GodRevive))
             {
                 godRevived = true;
-                u.hp = u.maxHp * 0.5f;
+                u.hp = u.maxHp * blessings.Sum(BlessingEffect.GodRevive) / 100f;
                 u.statuses.Clear();
                 Banner?.Invoke("IMMORTALITY!", new Color(1f, 0.9f, 0.4f));
                 GodGesture("revive"); // Hades: purple souls orbit him and restore his energy (standing heal, no corpse)
@@ -857,9 +897,21 @@ namespace OneGodArmy
                 u.RefreshBar();
                 return;
             }
-            if (u.team == Team.Player && !u.isGod && !u.isSummon && Random.value < blessings.Sum(BlessingEffect.HeroResurrection) / 100f)
+            if (u.HasTrait(EnemyTrait.Undying) && !u.resurrected)
             {
-                u.hp = u.maxHp * 0.6f;
+                // Undead Legion: rises once, pays its XP only on the final death
+                u.resurrected = true;
+                u.hp = u.maxHp * Bal.undeadLegionHealth;
+                u.statuses.Clear();
+                Fx.Smoke(u.Pos, new Color(0.4f, 1f, 0.6f, 0.7f), 4, 0.5f);
+                Fx.Number(u.view.HeadWorld, "RISES!", new Color(0.5f, 1f, 0.7f), 0.8f);
+                u.RefreshBar();
+                return;
+            }
+            if (u.team == Team.Player && !u.isGod && !u.isSummon && !u.resurrected && Random.value < blessings.Sum(BlessingEffect.HeroResurrection) / 100f)
+            {
+                u.resurrected = true; // at most once per hero
+                u.hp = u.maxHp * 0.4f;
                 u.statuses.Clear();
                 Fx.Flash(u.view.CenterWorld, new Color(1f, 1f, 0.8f), 2.5f, 0.6f);
                 Fx.Number(u.view.HeadWorld, "RESURRECTED", new Color(1f, 0.95f, 0.6f), 0.7f);
@@ -877,20 +929,21 @@ namespace OneGodArmy
             if (u.team == Team.Enemy)
             {
                 kills++;
+                GrantXp(u);
                 Profile.Data.stats.enemiesKilled++;
                 Profile.Track(QuestType.KillEnemies, 1);
-                ultCharge = Mathf.Min(1f, ultCharge + Cfg.ultimateChargePerKill * UltChargeMul * (u.isBoss ? 5 : 1));
                 goldFromKills += Mathf.RoundToInt(blessings.Sum(BlessingEffect.GoldOnKill));
                 mana = Mathf.Min(Cfg.maxMana, mana + blessings.Sum(BlessingEffect.ManaOnKill));
                 // Hades passive: Soul Reap
                 if (setup.god == GodId.Hades && !u.isBoss)
                 {
                     float chance = godDef.passive.value1 + blessings.Sum(BlessingEffect.SoulHarvest) / 100f;
-                    if (Random.value < chance && Minions < Cfg.maxMinions)
+                    if (Random.value < chance && Minions < MaxMinions)
                     {
                         var pos = u.Pos;
                         Schedule(0.4f, () =>
                         {
+                            if (Minions >= MaxMinions) return;
                             Fx.Smoke(pos, new Color(0.3f, 1f, 0.7f, 0.6f), 4, 0.6f);
                             SpawnSummon(null, pos, godDef.passive.value2);
                         });
@@ -900,7 +953,7 @@ namespace OneGodArmy
                 {
                     Fx.Shake(0.5f, 0.8f);
                     Banner?.Invoke("BOSS DEFEATED!", new Color(1f, 0.85f, 0.3f));
-                    if (currentBoss == u) currentBoss = null;
+                    if (currentBoss == u) currentBoss = enemies.FirstOrDefault(e => e.isBoss && e.Alive && e != u);
                     Profile.Data.stats.bossesDefeated++;
                 }
             }
@@ -952,6 +1005,8 @@ namespace OneGodArmy
             players.Remove(consume);
             consume.DestroyUnit();
             keep.stars++;
+            keep.resurrected |= consume.resurrected; // merging does not buy a second resurrection
+            keep.reviveAvailable &= consume.reviveAvailable;
             RecalculateHero(keep, false);
             keep.hp = keep.maxHp * Mathf.Clamp01(frac + 0.25f);
             keep.RefreshBar();

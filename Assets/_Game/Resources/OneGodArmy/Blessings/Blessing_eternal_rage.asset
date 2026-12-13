@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: eternal_rage
   displayName: Eternal Rage
-  description: +{0}% attack speed for all heroes
+  description: +{0}% hero attack speed
   rarity: 1
   effect: 5
-  value: 15
-  maxStacks: 4
+  value: 5
+  maxStacks: 5
   hasGodRestriction: 0
   exclusiveGod: 0
   glyph: "\xBB"

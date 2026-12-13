@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: healing_rain
   displayName: Healing Rain
-  description: Heals all friendly units for {0}% every 5 seconds
+  description: Every 8 seconds heroes heal {0}% of max health (your god a quarter of that)
   rarity: 2
   effect: 13
-  value: 8
+  value: 3
   maxStacks: 3
   hasGodRestriction: 0
   exclusiveGod: 0

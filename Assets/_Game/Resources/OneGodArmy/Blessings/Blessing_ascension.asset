@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: ascension
   displayName: Ascension
-  description: +{0}% ultimate charge rate
+  description: -{0}% ultimate recharge time
   rarity: 1
   effect: 21
-  value: 30
+  value: 5
   maxStacks: 3
   hasGodRestriction: 0
   exclusiveGod: 0

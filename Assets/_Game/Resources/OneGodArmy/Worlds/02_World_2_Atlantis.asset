@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: Atlantis
   description: The drowned city rises with its monstrous guardians.
   stageCount: 10
-  difficulty: 2.4
+  difficulty: 1.32
   skyTop: {r: 0.05490196, g: 0.45490196, b: 0.5647059, a: 1}
   skyBottom: {r: 0.40392157, g: 0.9098039, b: 0.9764706, a: 1}
   groundA: {r: 0.12156863, g: 0.43137255, b: 0.47843137, a: 1}

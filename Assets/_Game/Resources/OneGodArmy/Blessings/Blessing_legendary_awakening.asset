@@ -17,7 +17,7 @@ MonoBehaviour:
   description: Legendary heroes deal +{0}% damage
   rarity: 2
   effect: 18
-  value: 50
+  value: 12
   maxStacks: 2
   hasGodRestriction: 0
   exclusiveGod: 0

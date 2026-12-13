@@ -116,7 +116,7 @@ namespace OneGodArmy
 
         void Update()
         {
-            float dt = Mathf.Min(Time.deltaTime, 0.05f);
+            float dt = Mathf.Min(Time.deltaTime, BattleManager.MaxFrameStep);
             for (int i = 0; i < pool.Count; i++)
             {
                 var e = pool[i];

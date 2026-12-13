@@ -55,7 +55,7 @@ MonoBehaviour:
     duration: 2
   evolutionPerks:
   - 'Mortal God: passive, active ability and ultimate.'
-  - 'Awakened God: +15% stats, divine aura and faster ultimate charge.'
+  - 'Awakened God: +15% stats, divine aura and 5% faster ultimate recharge.'
   - 'Ascended God: empowered active ability and halo of light.'
   - 'Supreme God: empowered ultimate and the supreme crown.'
   heroes:

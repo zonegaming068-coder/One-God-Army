@@ -70,7 +70,10 @@ namespace OneGodArmy
             var progBtn = progBack.gameObject.AddComponent<Button>();
             progBtn.onClick.AddListener(() => Popups.CampaignMap(this));
             var progText = UI.Text(prog, $"{wdef.displayName.ToUpperInvariant()}  {world + 1}-{stageIdx + 1}   {Profile.TotalStars()} STARS   MAP >", 38, Color.white, true);
-            progText.rectTransform.Stretch(10, 0, 10, 0);
+            progText.rectTransform.Stretch(10, 4, 10, 40);
+            int powerNeed = CombatPower.Recommended(world, stageIdx), powerHave = CombatPower.Player();
+            var power = UI.Text(prog, $"RECOMMENDED POWER {powerNeed}     YOUR POWER {powerHave}", 27, CombatPower.Rating(powerHave, powerNeed), true);
+            power.rectTransform.Stretch(10, 50, 10, 6);
 
             var battle = UI.Button(p, "BATTLE", Palette.ButtonOrange, () =>
             {

@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: immortality
   displayName: Immortality
-  description: Your god revives once with 50% health
+  description: Your god revives once per battle with {0}% health
   rarity: 4
   effect: 8
-  value: 50
+  value: 35
   maxStacks: 1
   hasGodRestriction: 0
   exclusiveGod: 0

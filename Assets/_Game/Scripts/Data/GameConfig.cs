@@ -16,21 +16,22 @@ namespace OneGodArmy
 
         [Header("Battle")]
         public int maxMana = 10;
-        public float manaRegenPerSecond = 0.55f;
-        public int startMana = 5;
+        public float manaRegenPerSecond = 0.42f;
+        public int startMana = 4;
         public int deckSize = 6;
         [Tooltip("Most summoned heroes on the field at once (god and minions not counted). Merging frees space.")] public int maxFieldHeroes = 16;
-        public int maxMinions = 12;
+        public int maxMinions = 4;
         public int handSize = 4;
         public float waveIntermission = 1.2f;
         public int campaignWaves = 5;
         [Tooltip("Battle evolution multipliers per star (index 0 = 1 star)")]
-        public float[] starHealthMult = { 1f, 1.8f, 3.2f };
-        public float[] starDamageMult = { 1f, 1.7f, 3.0f };
-        public float[] starAttackSpeedMult = { 1f, 1.15f, 1.35f };
-        public float[] starAbilityMult = { 1f, 1.4f, 2f };
-        public float ultimateChargePerDamage = 0.0009f;
-        public float ultimateChargePerKill = 0.025f;
+        public float[] starHealthMult = { 1f, 1.6f, 2.35f };
+        public float[] starDamageMult = { 1f, 1.5f, 2.05f };
+        public float[] starAttackSpeedMult = { 1f, 1.08f, 1.18f };
+        public float[] starAbilityMult = { 1f, 1.25f, 1.6f };
+
+        [Header("Divine Progression combat rules")]
+        public BalanceConfig balance = new BalanceConfig();
 
         [Header("Heroes")]
         public int maxHeroLevel = 15;
@@ -73,8 +74,10 @@ namespace OneGodArmy
         public int bossStageCrystals = 40;
         public int trophiesPerWin = 12;
         public int trophiesPerLoss = 4;
-        public int endlessGoldPerWave = 25;
-        public int endlessCrystalsPer10Waves = 15;
+        [Tooltip("Endless runs are shorter since the Divine Progression rebalance, so each wave is worth more")]
+        public int endlessGoldPerWave = 45;
+        public int endlessCrystalsPer10Waves = 20;
+        public int endlessGodXpPerWave = 16;
 
         [Header("Shop")]
         public int dailyFreeGold = 200;
@@ -105,6 +108,8 @@ namespace OneGodArmy
         public int GoldForLevel(int level, Rarity r) => level - 1 < heroGoldPerLevel.Length && level >= 1 ? Mathf.RoundToInt(heroGoldPerLevel[level - 1] * rarityGoldMult[(int)r]) : int.MaxValue;
         public int GodXpForLevel(int level) => Mathf.RoundToInt(godXpBase * Mathf.Pow(godXpGrowth, level - 1));
         public int GodGoldForLevel(int level) => Mathf.RoundToInt(godLevelGoldBase * Mathf.Pow(godLevelGoldGrowth, level - 1) / 10f) * 10;
+        /// <summary>Army Capacity of a god at this level (6 at level 1, 16 at the maximum level).</summary>
+        public int ArmyCapacity(int godLevel) => balance.capacityStart + UnityEngine.Mathf.FloorToInt((balance.capacityMax - balance.capacityStart) * Mathf.Clamp01((godLevel - 1f) / (maxGodLevel - 1f)) + 0.001f);
         public int PlayerXpForLevel(int level) => Mathf.RoundToInt(playerXpBase * Mathf.Pow(playerXpGrowth, level - 1));
 
         public EvolutionStage StageForLevel(int level)

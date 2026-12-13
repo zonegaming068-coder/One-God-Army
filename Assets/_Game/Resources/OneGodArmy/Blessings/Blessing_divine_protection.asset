@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: divine_protection
   displayName: Divine Protection
-  description: All heroes gain a {0}% shield every 8 seconds
+  description: Every 10 seconds heroes gain a shield of {0}% max health
   rarity: 2
   effect: 9
-  value: 15
+  value: 4
   maxStacks: 3
   hasGodRestriction: 0
   exclusiveGod: 0

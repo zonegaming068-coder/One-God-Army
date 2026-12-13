@@ -33,10 +33,10 @@ MonoBehaviour:
   unitsPerSummon: 1
   ability: 6
   abilityName: Raise Dead
-  abilityDescription: Every 3rd attack raises a skeleton.
+  abilityDescription: Every 5th attack raises a short-lived skeleton.
   abilityValue1: 1
-  abilityValue2: 0.6
-  abilityEveryNAttacks: 3
+  abilityValue2: 0.7
+  abilityEveryNAttacks: 5
   abilityChance: 1
   secondary: 0
   secondaryValue1: 0

@@ -20,8 +20,8 @@ MonoBehaviour:
   description: Shield-wall fighter of the Atlantean guard.
   manaCost: 2
   summonCooldown: 2.2
-  health: 300
-  damage: 30
+  health: 460
+  damage: 31
   attackSpeed: 1
   range: 0.9
   moveSpeed: 1.6

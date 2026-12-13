@@ -17,7 +17,7 @@ MonoBehaviour:
   description: +{0}% lightning damage
   rarity: 1
   effect: 0
-  value: 30
+  value: 6
   maxStacks: 3
   hasGodRestriction: 0
   exclusiveGod: 0

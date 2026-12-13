@@ -17,7 +17,7 @@ MonoBehaviour:
   description: Each kill restores {0} mana
   rarity: 2
   effect: 36
-  value: 0.3
+  value: 0.04
   maxStacks: 3
   hasGodRestriction: 0
   exclusiveGod: 0

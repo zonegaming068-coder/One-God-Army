@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: hydra_venom
   displayName: Hydra Venom
-  description: Hero attacks poison enemies for {0}% damage per second
+  description: Hero attacks poison for {0}% of their damage per second
   rarity: 1
   effect: 26
-  value: 20
+  value: 6
   maxStacks: 3
   hasGodRestriction: 0
   exclusiveGod: 0

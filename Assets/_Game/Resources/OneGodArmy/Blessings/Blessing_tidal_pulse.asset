@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: tidal_pulse
   displayName: Tidal Pulse
-  description: Every 6s a wave pushes back and slows enemies near your army ({0}% damage)
+  description: Every 8 seconds a wave slows and pushes back enemies near your army ({0}% god damage)
   rarity: 2
   effect: 34
-  value: 60
+  value: 30
   maxStacks: 3
   hasGodRestriction: 1
   exclusiveGod: 2

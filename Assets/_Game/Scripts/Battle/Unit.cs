@@ -12,6 +12,9 @@ namespace OneGodArmy
         public Unit source;
     }
 
+    /// <summary>Army units count toward Army Capacity; temporary ones live in their own small, limited pools.</summary>
+    public enum SummonPool { Army, Minion, Ultimate }
+
     /// <summary>
     /// Any combatant on the battlefield: the god, heroes, summons, enemies and bosses.
     /// Behaviour is driven by BattleManager.Tick so pausing and speed changes stay deterministic.
@@ -59,6 +62,28 @@ namespace OneGodArmy
         public float spawnedTime;
         public float lastHitTime;
 
+        // --- Divine Progression rules
+        public EnemyTrait traits;
+        public SummonPool pool = SummonPool.Army;
+        /// <summary>Army Capacity points this unit occupies while it is not dead.</summary>
+        public int capacityCost;
+        /// <summary>Sim time when a temporary summon fades (0 = permanent).</summary>
+        public float expiresAt;
+        public float summonPower = 1f;
+        /// <summary>Battle XP paid out once, on the final death.</summary>
+        public float xpValue;
+        public bool resurrected;
+        /// <summary>Health this unit may still regain right now (refills over time).</summary>
+        public float healBudget;
+        public float traitTimer;
+        /// <summary>Boss health the current Ultimate may still remove.</summary>
+        public float ultDamageLeft;
+        public int reinforcementsCalled;
+        public float attackSpeedMul = 1f;
+        float hardControlTime, controlImmune, knockRecovery;
+
+        public bool HasTrait(EnemyTrait t) => (traits & t) != 0;
+
         public readonly List<StatusEffect> statuses = new List<StatusEffect>();
         public HealthBar bar;
         /// <summary>Damage waiting for the attack clip's impact frame (frame-animated units only).</summary>
@@ -91,7 +116,20 @@ namespace OneGodArmy
 
         public void AddStatus(StatusType type, float duration, float value, Unit source = null)
         {
-            if (isBoss && (type == StatusType.Stun || type == StatusType.Freeze)) duration *= 0.4f;
+            var bal = GameDatabase.Instance.config.balance;
+            if (type == StatusType.Stun || type == StatusType.Freeze)
+            {
+                if (isBoss) duration *= 0.4f;
+                // No permanent lock: one unbroken control has a maximum length and is followed by a short immunity.
+                if (!Disabled)
+                {
+                    if (controlImmune > 0f) return;
+                    hardControlTime = 0f;
+                }
+                duration = Mathf.Min(duration, bal.maxHardControl - hardControlTime);
+                if (duration <= 0.02f) return;
+            }
+            else if (type == StatusType.Slow) value = Mathf.Min(value, isBoss ? bal.maxBossSlow : bal.maxSlow);
             for (int i = 0; i < statuses.Count; i++)
             {
                 var s = statuses[i];
@@ -105,6 +143,29 @@ namespace OneGodArmy
             }
             statuses.Add(new StatusEffect { type = type, time = duration, value = value, source = source });
             HeroFx.Status(this, type, duration);
+        }
+
+        /// <summary>Control limits and the healing budget, once per simulation step (after status timers).</summary>
+        public void TickLimits(float dt, bool wasDisabled)
+        {
+            var bal = GameDatabase.Instance.config.balance;
+            if (knockRecovery > 0f) knockRecovery -= dt;
+            if (controlImmune > 0f) controlImmune -= dt;
+            if (wasDisabled)
+            {
+                hardControlTime += dt;
+                if (!Disabled) controlImmune = isBoss ? bal.bossControlImmunity : bal.controlImmunity;
+            }
+            if (team == Team.Player)
+                healBudget = Mathf.Min(maxHp * (isGod ? bal.godHealBurst : bal.heroHealBurst), healBudget + maxHp * (isGod ? bal.godHealPerSecond : bal.heroHealPerSecond) * dt);
+        }
+
+        /// <summary>Distance multiplier for a knockback; repeated pushes barely move a unit.</summary>
+        public float TakeKnockback()
+        {
+            float m = knockRecovery > 0f ? 0.25f : 1f;
+            knockRecovery = GameDatabase.Instance.config.balance.knockbackRecovery;
+            return m;
         }
 
         public void AttachBar(HealthBar b)
@@ -133,7 +194,7 @@ namespace OneGodArmy
         {
             get
             {
-                float a = attackSpeed;
+                float a = attackSpeed * attackSpeedMul;
                 if (Has(StatusType.AttackSpeedBuff)) a *= 1f + StatusValue(StatusType.AttackSpeedBuff);
                 if (Has(StatusType.Slow)) a *= 1f - Mathf.Clamp01(StatusValue(StatusType.Slow)) * 0.5f;
                 if (enraged) a *= 1.5f;
@@ -174,7 +235,35 @@ namespace OneGodArmy
             lag = Make("lag", round, new Color(1f, 0.95f, 0.8f, 0.9f), width, h, 1);
             fill = Make("fill", round, u.team == Team.Player ? (u.isGod ? new Color(0.35f, 0.95f, 0.45f) : new Color(0.3f, 0.75f, 1f)) : new Color(1f, 0.3f, 0.3f), width, h, 2);
             shieldFill = Make("shield", round, new Color(0.85f, 0.95f, 1f, 0.9f), width, h * 0.45f, 3);
+            BuildBadges();
             Refresh();
+        }
+
+        /// <summary>Small icons over special enemies (shape and colour per trait, gold star = elite).</summary>
+        void BuildBadges()
+        {
+            if (unit.traits == EnemyTrait.None) return;
+            var list = new List<(SpriteFactory.Shape shape, Color c)>();
+            void Add(EnemyTrait t, SpriteFactory.Shape s) { if (unit.HasTrait(t)) list.Add((s, WaveInfo.Trait(t).color)); }
+            Add(EnemyTrait.Elite, SpriteFactory.Shape.Star);
+            Add(EnemyTrait.Shielded, SpriteFactory.Shape.Diamond);
+            Add(EnemyTrait.Healer, SpriteFactory.Shape.Box);
+            Add(EnemyTrait.Wounding, SpriteFactory.Shape.Teardrop);
+            Add(EnemyTrait.ManaDrain, SpriteFactory.Shape.Crescent);
+            Add(EnemyTrait.Infiltrator, SpriteFactory.Shape.Triangle);
+            Add(EnemyTrait.Undying, SpriteFactory.Shape.Ring);
+            for (int i = 0; i < list.Count; i++)
+            {
+                var go = new GameObject("trait");
+                go.transform.SetParent(transform, false);
+                var r = go.AddComponent<SpriteRenderer>();
+                r.sprite = SpriteFactory.Shaded(list[i].shape);
+                r.color = list[i].c;
+                r.sortingOrder = 15010;
+                r.sharedMaterial = Mats.Sprite;
+                go.transform.localScale = Vector3.one * 0.24f;
+                go.transform.localPosition = new Vector3((i - (list.Count - 1) * 0.5f) * 0.32f, 0.24f, 0);
+            }
         }
 
         SpriteRenderer Make(string n, Sprite s, Color c, float w, float h, int order)

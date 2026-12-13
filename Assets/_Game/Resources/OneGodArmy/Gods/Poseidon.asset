@@ -24,7 +24,7 @@ MonoBehaviour:
   backgroundTop: {r: 0.05490196, g: 0.45490196, b: 0.5647059, a: 1}
   backgroundBottom: {r: 0.011764706, g: 0.105882354, b: 0.18039216, a: 1}
   health: 3100
-  damage: 50
+  damage: 54
   attackSpeed: 1.05
   range: 6.5
   critChance: 0.1
@@ -34,14 +34,14 @@ MonoBehaviour:
   passive:
     type: 2
     name: Tidal Blessing
-    description: Heroes regenerate 1.5% health per second. Poseidon's attacks slow by 25%.
-    value1: 0.015
-    value2: 0.25
+    description: Heroes regenerate 0.7% health per second. Poseidon's attacks slow by 20%.
+    value1: 0.007
+    value2: 0.2
   active:
     type: 4
     name: Tidal Wave
     description: A great wave sweeps up the field, damaging and pushing back every enemy it hits.
-    cooldown: 10
+    cooldown: 13
     power: 2.4
     radius: 1.4
     duration: 1.6
@@ -49,13 +49,13 @@ MonoBehaviour:
     type: 5
     name: Maelstrom
     description: A vast whirlpool freezes all enemies and crushes them with the weight of the sea.
-    cooldown: 12
-    power: 3.5
+    cooldown: 80
+    power: 5
     radius: 2.5
-    duration: 3.5
+    duration: 3
   evolutionPerks:
   - 'Mortal God: passive, active ability and ultimate.'
-  - 'Awakened God: +15% stats, divine aura and faster ultimate charge.'
+  - 'Awakened God: +15% stats, divine aura and 5% faster ultimate recharge.'
   - 'Ascended God: empowered active ability and halo of light.'
   - 'Supreme God: empowered ultimate and the supreme crown.'
   heroes:

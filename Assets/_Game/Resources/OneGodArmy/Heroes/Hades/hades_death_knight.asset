@@ -20,8 +20,8 @@ MonoBehaviour:
   description: A fallen champion bound to Hades' will.
   manaCost: 5
   summonCooldown: 3.25
-  health: 1400
-  damage: 48
+  health: 1750
+  damage: 52
   attackSpeed: 0.75
   range: 1
   moveSpeed: 1.2
@@ -33,8 +33,8 @@ MonoBehaviour:
   unitsPerSummon: 1
   ability: 13
   abilityName: Soul Drinker
-  abilityDescription: Heals for 30% of damage dealt.
-  abilityValue1: 0.3
+  abilityDescription: Heals for 28% of damage dealt.
+  abilityValue1: 0.28
   abilityValue2: 0
   abilityEveryNAttacks: 0
   abilityChance: 1

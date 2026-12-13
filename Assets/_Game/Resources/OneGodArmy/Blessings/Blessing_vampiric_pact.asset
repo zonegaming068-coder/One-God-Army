@@ -17,8 +17,8 @@ MonoBehaviour:
   description: Heroes heal for {0}% of damage dealt
   rarity: 2
   effect: 24
-  value: 12
-  maxStacks: 3
+  value: 2
+  maxStacks: 5
   hasGodRestriction: 0
   exclusiveGod: 0
   glyph: "\u2665"

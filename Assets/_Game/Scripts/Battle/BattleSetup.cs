@@ -34,7 +34,7 @@ namespace OneGodArmy
             var db = GameDatabase.Instance;
             var w = db.World(world);
             var s = new BattleSetup { mode = GameMode.Campaign, world = world, stage = stage, god = Profile.Data.selectedGod };
-            s.power = w.difficulty * (1f + stage * 0.11f);
+            s.power = w.difficulty * (1f + stage * db.config.balance.stagePowerStep);
             s.waveCount = db.config.campaignWaves + (stage >= 5 ? 1 : 0);
             s.FillDeck();
             return s;
@@ -57,9 +57,10 @@ namespace OneGodArmy
 
         public static BattleSetup Tower(int floor)
         {
+            var db = GameDatabase.Instance;
             var s = new BattleSetup { mode = GameMode.TowerOfGods, god = Profile.Data.selectedGod, floor = floor, waveCount = 3 };
             s.world = Mathf.Min(floor / 5, GameDatabase.Instance.worlds.Count - 1);
-            s.power = 1f + floor * 0.28f;
+            s.power = 1f + floor * db.config.balance.towerPowerStep;
             s.FillDeck();
             return s;
         }
@@ -93,21 +94,33 @@ namespace OneGodArmy
         public bool champion;
         public float delay;
         public float power;
+        /// <summary>Damage multiplier; below 0 = derived from power (power^0.85).</summary>
+        public float damagePower = -1f;
+        public float xpMult = 1f;
+        public EnemyTrait traits;
+        /// <summary>Formation slot: x from -1 (left edge) to 1 (right edge), y = world units behind the spawn line.</summary>
+        public Vector2? pos;
     }
 
     public class WavePlan
     {
         public List<SpawnEntry> spawns = new List<SpawnEntry>();
         public bool hasBoss;
+        public WaveModifier modifiers;
+        public float modifierStrength = 1f;
+        public float hpPower = 1f, damagePower = 1f;
+        /// <summary>World whose enemies fight in this wave (boss reinforcements come from it).</summary>
+        public WorldDefinition world;
     }
 
     public static class WaveDirector
     {
         public static WavePlan Build(BattleSetup s, int waveIndex)
         {
-            var plan = new WavePlan();
+            if (s.endless) return EndlessDirector.Build(waveIndex);
             var w = s.World;
-            bool last = !s.endless && waveIndex == s.waveCount - 1;
+            var plan = new WavePlan { world = w };
+            bool last = waveIndex == s.waveCount - 1;
             int stageForUnlocks = s.mode == GameMode.Campaign ? s.stage : 99;
             var pool = w.enemies.Where(e => e.unlockStage <= stageForUnlocks).ToList();
             if (pool.Count == 0) pool = w.enemies;
@@ -116,18 +129,12 @@ namespace OneGodArmy
             int count;
             switch (s.mode)
             {
-                case GameMode.EndlessSurvival:
-                    power = 1f + waveIndex * 0.14f + Mathf.Pow(waveIndex, 1.35f) * 0.02f;
-                    count = 6 + waveIndex * 2;
-                    w = GameDatabase.Instance.World(Mathf.Min(waveIndex / 10, GameDatabase.Instance.worlds.Count - 1));
-                    pool = w.enemies;
-                    break;
                 case GameMode.TitanHunt:
                     count = 0;
                     break;
                 default:
-                    count = 8 + waveIndex * 4 + Mathf.Min(10, s.stage);
-                    power *= 1f + waveIndex * 0.1f;
+                    count = 7 + waveIndex * 3 + Mathf.Min(6, s.stage * 2 / 3);
+                    power *= 1f + waveIndex * 0.07f;
                     break;
             }
             count = Mathf.Min(count, 40);
@@ -141,11 +148,13 @@ namespace OneGodArmy
                 t += (i % 4 == 3) ? Random.Range(2.4f, 3.4f) : Random.Range(0.45f, 0.85f);
             }
 
-            bool endlessBoss = s.endless && (waveIndex + 1) % 10 == 0;
-            if (last || endlessBoss || s.mode == GameMode.TitanHunt)
+            plan.hpPower = power;
+            plan.damagePower = Mathf.Pow(power, 0.85f);
+            AssignCampaignTraits(s, plan, waveIndex);
+            if (last || s.mode == GameMode.TitanHunt)
             {
                 plan.hasBoss = true;
-                bool realBoss = s.mode == GameMode.TitanHunt || endlessBoss || s.IsWorldBossStage || (s.mode == GameMode.TowerOfGods && (s.floor + 1) % 5 == 0);
+                bool realBoss = s.mode == GameMode.TitanHunt || s.IsWorldBossStage || (s.mode == GameMode.TowerOfGods && (s.floor + 1) % 5 == 0);
                 if (realBoss)
                 {
                     float bossPower = s.mode == GameMode.Campaign ? w.difficulty : power;
@@ -159,6 +168,29 @@ namespace OneGodArmy
                 }
             }
             return plan;
+        }
+
+        /// <summary>Stage number (0 = very first stage) from which a special enemy appears outside Endless.</summary>
+        static readonly (EnemyTrait trait, int from)[] CampaignThreats =
+        {
+            (EnemyTrait.Shielded, 3), (EnemyTrait.Healer, 5), (EnemyTrait.Elite, 6), (EnemyTrait.Infiltrator, 8), (EnemyTrait.Wounding, 12), (EnemyTrait.ManaDrain, 16),
+        };
+
+        /// <summary>Special enemies arrive one kind at a time, so early stages teach them; later stages mix them.</summary>
+        static void AssignCampaignTraits(BattleSetup s, WavePlan plan, int waveIndex)
+        {
+            if (s.mode == GameMode.TitanHunt) return;
+            int n = s.mode == GameMode.TowerOfGods ? s.floor * 2 : s.mode == GameMode.DivineDungeon ? s.world * 10 + 8 : s.world * 10 + s.stage;
+            foreach (var (trait, from) in CampaignThreats)
+            {
+                if (n < from || waveIndex == 0) continue;
+                float c = Mathf.Lerp(0.04f, 0.11f, (n - from) / 40f);
+                bool any = false;
+                foreach (var e in plan.spawns) if (Random.value < c && EndlessDirector.Fits(e, trait)) { e.traits |= trait; any = true; }
+                if (any || n != from) continue;
+                var first = plan.spawns.Where(e => EndlessDirector.Fits(e, trait)).OrderBy(_ => Random.value).FirstOrDefault();
+                if (first != null) first.traits |= trait;
+            }
         }
 
         static EnemySpec PickEnemy(List<EnemySpec> pool, int wave, int i)

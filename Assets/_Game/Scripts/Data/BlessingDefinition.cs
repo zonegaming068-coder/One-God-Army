@@ -19,5 +19,7 @@ namespace OneGodArmy
         public string glyph = "✦";
 
         public string FormatDescription() => string.Format(description, value);
+        /// <summary>The description with the total bonus at this rank.</summary>
+        public string DescriptionAt(int rank) => string.Format(System.Globalization.CultureInfo.InvariantCulture, description, System.Math.Round(value * rank, 2));
     }
 }

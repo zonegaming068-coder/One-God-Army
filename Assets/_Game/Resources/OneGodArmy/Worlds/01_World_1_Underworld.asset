@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: Underworld
   description: The dead have broken loose from the river Styx.
   stageCount: 10
-  difficulty: 1.6
+  difficulty: 1.25
   skyTop: {r: 0.16470589, g: 0.105882354, b: 0.23921569, a: 1}
   skyBottom: {r: 0.35686275, g: 0.16470589, b: 0.2901961, a: 1}
   groundA: {r: 0.22745098, g: 0.16862746, b: 0.21176471, a: 1}

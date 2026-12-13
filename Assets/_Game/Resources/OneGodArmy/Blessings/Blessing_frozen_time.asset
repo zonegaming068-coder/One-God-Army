@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: frozen_time
   displayName: Frozen Time
-  description: Freezes all enemies for {0}s every 15 seconds
+  description: Every 20 seconds all enemies freeze for {0}s
   rarity: 3
   effect: 14
-  value: 1.5
+  value: 0.8
   maxStacks: 2
   hasGodRestriction: 0
   exclusiveGod: 0

@@ -20,7 +20,8 @@ namespace OneGodArmy
     }
 
     /// <summary>
-    /// Runs one battle: mana, summoning, auto-combat, god abilities, waves, blessings, merging, bosses and rewards.
+    /// Runs one battle: mana, summoning, auto-combat, god abilities, waves, merging, bosses and rewards.
+    /// Battle Level, Ultimate charge, capacity and wave modifiers live in BattleManager.Progression.cs.
     /// All simulation is advanced from Tick so pause and 1x/2x speed apply uniformly.
     /// </summary>
     public partial class BattleManager : MonoBehaviour
@@ -102,10 +103,12 @@ namespace OneGodArmy
             projectileRoot.SetParent(transform, false);
 
             cardCooldowns = new float[s.deck.Count];
+            cardCooldownMax = new float[s.deck.Count];
+            InitProgress();
             mana = Cfg.startMana;
             activeCooldownMax = godDef.active.cooldown;
             activeCooldown = 2f;
-            ultCharge = 0.15f;
+            ultCharge = 0f;
             SpawnGod();
             state = State.Intro;
             SetSpeed(Mathf.Clamp(Profile.Data.settings.battleSpeed, 1, 2));
@@ -141,16 +144,34 @@ namespace OneGodArmy
 
         void Update()
         {
-            if (setup == null || cardCooldowns == null) return; // not started yet
+            if (setup == null || cardCooldowns == null || manualStep) return; // not started yet, or driven by the simulator
             if (state == State.Victory || state == State.Defeat) { TickVisualsOnly(Time.deltaTime); return; }
             if (paused) return;
             if (state == State.Blessing) { TickVisualsOnly(Mathf.Min(Time.unscaledDeltaTime, 0.05f), true); return; }
-            float dt = Mathf.Min(Time.deltaTime, 0.05f);
-            if (dt <= 0f) return;
+            // Time.deltaTime already contains the battle speed. Slow frames are split into small steps instead of
+            // being cut off, so 2x really is 2x on a slow phone.
+            float left = Mathf.Min(Time.deltaTime, MaxFrameStep);
+            while (left > 0.0001f && (state == State.Fighting || state == State.Intro) && !paused)
+            {
+                float dt = Mathf.Min(left, 1f / 30f);
+                left -= dt;
+                Step(dt);
+            }
+        }
+
+        /// <summary>The battle simulator advances the battle itself through <see cref="Step"/>.</summary>
+        public bool manualStep;
+        /// <summary>Longest time one rendered frame may simulate.</summary>
+        public const float MaxFrameStep = 0.12f;
+
+        /// <summary>One simulation step.</summary>
+        public void Step(float dt)
+        {
             simTime += dt;
 
             for (int i = 0; i < scheduled.Count; i++)
             {
+                if (state == State.Blessing) return;
                 if (scheduled[i].time <= simTime)
                 {
                     var a = scheduled[i].action;
@@ -164,6 +185,8 @@ namespace OneGodArmy
             elapsed += dt;
             TickMana(dt);
             TickWave(dt);
+            TickUltimate(dt);
+            TickPhalanx(dt);
             TickBlessings(dt);
             if (activeCooldown > 0) activeCooldown -= dt;
 
@@ -177,6 +200,7 @@ namespace OneGodArmy
                 if (!p.active) continue;
                 p.Tick(dt, p.owner != null && p.owner.team == Team.Player ? enemies : players);
             }
+            TickProgress(dt);
             Changed?.Invoke();
         }
 
@@ -188,8 +212,7 @@ namespace OneGodArmy
 
         void TickMana(float dt)
         {
-            float regen = Cfg.manaRegenPerSecond * (1f + blessings.Sum(BlessingEffect.ManaRegenPct) / 100f);
-            mana = Mathf.Min(Cfg.maxMana, mana + regen * dt);
+            mana = Mathf.Min(Cfg.maxMana, mana + ManaRegenNow * dt);
             float cdMul = 1f + blessings.Sum(BlessingEffect.SummonCooldownPct) / 100f;
             for (int i = 0; i < cardCooldowns.Length; i++) if (cardCooldowns[i] > 0) cardCooldowns[i] -= dt * cdMul;
         }
@@ -202,6 +225,9 @@ namespace OneGodArmy
         {
             wave = i;
             plan = WaveDirector.Build(setup, i);
+            modifiers = plan.modifiers;
+            modifierStrength = plan.modifierStrength;
+            bossWarned = false;
             waveTime = 0f;
             spawnIndex = 0;
             state = State.Fighting;
@@ -218,12 +244,13 @@ namespace OneGodArmy
         {
             if (state != State.Fighting || plan == null) return;
             waveTime += dt;
+            TickBossWarning();
             while (spawnIndex < plan.spawns.Count && plan.spawns[spawnIndex].delay <= waveTime)
             {
                 var e = plan.spawns[spawnIndex++];
-                if (e.boss != null) SpawnBoss(e.boss, e.power, false, null);
-                else if (e.champion) SpawnBoss(null, e.power, true, e.enemy);
-                else SpawnEnemy(e.enemy, e.power, new Vector2(Random.Range(-HalfWidth + 0.7f, HalfWidth - 0.7f), TopY + Random.Range(0.2f, 1f)));
+                if (e.boss != null || e.champion) SpawnBoss(e);
+                else if (e.pos.HasValue) SpawnEnemy(e, new Vector2(e.pos.Value.x * (HalfWidth - 0.8f), TopY + 0.4f + e.pos.Value.y));
+                else SpawnEnemy(e, new Vector2(Random.Range(-HalfWidth + 0.7f, HalfWidth - 0.7f), TopY + Random.Range(0.2f, 1f)));
             }
             if (spawnIndex >= plan.spawns.Count && enemies.Count(u => u.Alive) == 0) WaveCleared();
         }
@@ -237,61 +264,9 @@ namespace OneGodArmy
                 Finish(true);
                 return;
             }
-            // heroes catch their breath
-            foreach (var p in players) if (p.Alive && !p.isGod) Heal(p, p.maxHp * 0.15f, false);
-            var offers = blessings.RollOffers(GameDatabase.Instance.blessings, setup.god, 3, wave >= 2);
-            if (offers.Count == 0)
-            {
-                Schedule(Cfg.waveIntermission, () => StartWave(wave + 1));
-                return;
-            }
-            state = State.Blessing;
-            ApplyTimeScale();
-            BlessingOffered?.Invoke(offers);
-        }
-
-        public void ChooseBlessing(BlessingDefinition b)
-        {
-            if (state != State.Blessing) return;
-            blessings.Add(b);
-            Profile.Data.stats.blessingsPicked++;
-            Profile.Track(QuestType.PickBlessings, 1);
-            ApplyImmediateBlessing(b);
-            state = State.Intro;
-            ApplyTimeScale();
-            Schedule(Cfg.waveIntermission, () => StartWave(wave + 1));
-        }
-
-        void ApplyImmediateBlessing(BlessingDefinition b)
-        {
-            switch (b.effect)
-            {
-                case BlessingEffect.StartMana:
-                    mana = Mathf.Min(Cfg.maxMana, mana + b.value);
-                    break;
-                case BlessingEffect.GodHealthPct:
-                {
-                    float add = god.maxHp * b.value / 100f;
-                    god.maxHp += add; god.hp += add; god.RefreshBar();
-                    break;
-                }
-                case BlessingEffect.GodRangePct:
-                    god.range *= 1f + b.value / 100f;
-                    break;
-                case BlessingEffect.GodDamagePct:
-                    god.damage *= 1f + b.value / 100f;
-                    break;
-                case BlessingEffect.HeroHealthPct:
-                case BlessingEffect.HeroDamagePct:
-                case BlessingEffect.AttackSpeedPct:
-                case BlessingEffect.MoveSpeedPct:
-                case BlessingEffect.CritChance:
-                case BlessingEffect.HumbleHeroes:
-                    foreach (var u in players.ToList()) if (u.Alive && u.hero != null) RecalculateHero(u, true);
-                    break;
-            }
-            Fx.Flash(god.view.CenterWorld, Palette.Of(b.rarity), 4f, 0.6f);
-            Fx.Burst(god.view.CenterWorld, Palette.Of(b.rarity), 20, 5f, 0.3f, 0.8f, 1f);
+            // heroes catch their breath (the god does not)
+            foreach (var p in players) if (p.Alive && !p.isGod) Heal(p, p.maxHp * Bal.waveHeal, false, true);
+            Intermission();
         }
 
         // ------------------------------------------------------------ blessings over time
@@ -304,36 +279,36 @@ namespace OneGodArmy
 
             if (blessings.Has(BlessingEffect.PeriodicShield) && (shieldTimer -= dt) <= 0)
             {
-                shieldTimer = 8f;
+                shieldTimer = 10f;
                 float pct = blessings.Sum(BlessingEffect.PeriodicShield) / 100f;
                 foreach (var u in players) if (u.Alive && !u.isGod) AddShield(u, u.maxHp * pct);
             }
             if (blessings.Has(BlessingEffect.HealingRain) && (rainTimer -= dt) <= 0)
             {
-                rainTimer = 5f;
+                rainTimer = 8f;
                 float pct = blessings.Sum(BlessingEffect.HealingRain) / 100f;
-                foreach (var u in players) if (u.Alive) { Heal(u, u.maxHp * pct, true); Fx.Burst(u.view.CenterWorld + Vector3.up * 0.8f, new Color(0.5f, 1f, 0.6f), 4, 1f, 0.15f, 0.6f, 3f); }
+                foreach (var u in players) if (u.Alive) { Heal(u, u.maxHp * pct * (u.isGod ? 0.25f : 1f), true); Fx.Burst(u.view.CenterWorld + Vector3.up * 0.8f, new Color(0.5f, 1f, 0.6f), 4, 1f, 0.15f, 0.6f, 3f); }
             }
             if (blessings.Has(BlessingEffect.FrozenTime) && (frozenTimer -= dt) <= 0)
             {
-                frozenTimer = 15f;
+                frozenTimer = 20f;
                 float dur = blessings.Sum(BlessingEffect.FrozenTime);
                 foreach (var e in enemies) if (e.Alive) e.AddStatus(StatusType.Freeze, dur, 1f);
                 Fx.Flash(new Vector3(0, field.midY + 3, 0), new Color(0.6f, 0.9f, 1f), 14f, 0.6f);
             }
             if (blessings.Has(BlessingEffect.StormCaller) && (stormTimer -= dt) <= 0)
             {
-                stormTimer = Mathf.Max(1f, 3f - (blessings.Stacks(GameDatabase.Instance.blessings.First(b => b.effect == BlessingEffect.StormCaller)) - 1) * 0.6f);
+                stormTimer = 6f;
                 var t = RandomEnemy();
                 if (t != null)
                 {
                     SkyBolt(t.view.CenterWorld, godDef.visual.glow, 1.1f);
-                    DealDamage(god, t, god.damage * 1.5f, Element.Lightning, true, true);
+                    DealDamage(god, t, god.damage * blessings.Sum(BlessingEffect.StormCaller) / 100f, Element.Lightning, true, true);
                 }
             }
             if (blessings.Has(BlessingEffect.TidalPulse) && (tidalTimer -= dt) <= 0)
             {
-                tidalTimer = 6f;
+                tidalTimer = 8f;
                 float pct = blessings.Sum(BlessingEffect.TidalPulse) / 100f;
                 Vector2 c = ArmyCenter();
                 Fx.Ring(c, new Color(0.4f, 0.9f, 1f, 0.9f), 6f, 0.6f);
@@ -392,20 +367,10 @@ namespace OneGodArmy
         // ------------------------------------------------------------ helpers for UI
 
         public int FieldHeroes => players.Count(p => (p.Alive || p.spawning) && !p.isGod && !p.isSummon);
-        public bool ArmyFull => FieldHeroes >= Cfg.maxFieldHeroes;
-        public int Minions => players.Count(p => p.Alive && p.isSummon);
-
-        public bool CanSummon(int card)
-        {
-            if (state != State.Fighting && state != State.Intro) return false;
-            if (card < 0 || card >= setup.deck.Count) return false;
-            if (ArmyFull) return false;
-            var h = setup.deck[card];
-            return mana >= h.manaCost && cardCooldowns[card] <= 0f;
-        }
+        public bool ArmyFull => UsedCapacity >= MaxCapacity || FieldHeroes >= Cfg.maxFieldHeroes;
 
         public bool ActiveReady => activeCooldown <= 0f && state == State.Fighting && enemies.Any(e => e.Alive);
-        public bool UltimateReady => ultCharge >= 1f && state == State.Fighting && enemies.Any(e => e.Alive);
+        public bool UltimateReady => ultCharge >= 1f && !UltimateActive && state == State.Fighting && enemies.Any(e => e.Alive);
 
         public int HeroLevel(HeroDefinition h)
         {

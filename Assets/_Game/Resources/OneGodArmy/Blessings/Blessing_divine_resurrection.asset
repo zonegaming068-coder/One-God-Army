@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: divine_resurrection
   displayName: Divine Resurrection
-  description: Fallen heroes have a {0}% chance to revive
+  description: Each fallen hero has a {0}% chance to revive, once
   rarity: 3
   effect: 15
-  value: 30
+  value: 10
   maxStacks: 2
   hasGodRestriction: 0
   exclusiveGod: 0

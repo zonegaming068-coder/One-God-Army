@@ -23,6 +23,8 @@ namespace OneGodArmy
 
         public static bool HighQuality = true;
         public static bool DamageNumbers = true;
+        /// <summary>Headless battle simulation: no effect is spawned at all.</summary>
+        public static bool Suppressed;
         public static float TimeScale = 1f;
 
         class SpriteFx
@@ -125,6 +127,7 @@ namespace OneGodArmy
 
         public static void Shake(float amplitude, float duration = 0.3f)
         {
+            if (Suppressed) return;
             var f = Instance;
             f.shakeAmp = Mathf.Max(f.shakeAmp * (f.shakeT > 0 ? 1 : 0), amplitude);
             f.shakeT = Mathf.Max(f.shakeT, duration);
@@ -155,6 +158,7 @@ namespace OneGodArmy
 
         public static void Sprite(Sprite sp, Vector3 pos, Color color, float life, float startScale, float endScale, Vector3 vel = default, bool additive = true, float gravity = 0, float spin = 0, int order = 20000)
         {
+            if (Suppressed) return;
             var f = Instance.GetSprite();
             f.active = true;
             f.t = 0; f.life = life; f.vel = vel; f.startScale = startScale; f.endScale = endScale; f.color = color; f.gravity = gravity; f.spin = spin;
@@ -176,6 +180,7 @@ namespace OneGodArmy
 
         public static void Burst(Vector3 pos, Color color, int count, float speed = 3f, float size = 0.25f, float life = 0.5f, float gravity = 4f)
         {
+            if (Suppressed) return;
             if (!HighQuality) count = Mathf.Max(1, count / 2);
             for (int i = 0; i < count; i++)
             {
@@ -213,6 +218,7 @@ namespace OneGodArmy
 
         public static void Lightning(Vector3 from, Vector3 to, Color color, float width = 0.18f, float life = 0.22f, int segments = 9)
         {
+            if (Suppressed) return;
             var b = Instance.GetBolt();
             b.active = true; b.t = 0; b.life = life; b.color = color;
             var lr = b.lr;
@@ -275,7 +281,7 @@ namespace OneGodArmy
 
         public static void Number(Vector3 pos, string text, Color color, float scale = 1f, float life = 0.8f)
         {
-            if (!DamageNumbers) return;
+            if (!DamageNumbers || Suppressed) return;
             var n = Instance.GetNumber();
             n.active = true; n.t = 0; n.life = life; n.scale = scale;
             n.vel = new Vector3(Random.Range(-0.6f, 0.6f), 2.2f, 0);

@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: storm_caller
   displayName: Storm Caller
-  description: A lightning bolt strikes a random enemy every {0} seconds
+  description: Every 6 seconds a bolt strikes a random enemy for {0}% god damage
   rarity: 2
   effect: 32
-  value: 3
+  value: 70
   maxStacks: 3
   hasGodRestriction: 1
   exclusiveGod: 0

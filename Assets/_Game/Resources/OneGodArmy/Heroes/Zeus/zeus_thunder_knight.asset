@@ -20,8 +20,8 @@ MonoBehaviour:
   description: Olympus' front-line guard in storm-forged plate.
   manaCost: 3
   summonCooldown: 2.55
-  health: 640
-  damage: 32
+  health: 580
+  damage: 30
   attackSpeed: 0.9
   range: 0.9
   moveSpeed: 1.5

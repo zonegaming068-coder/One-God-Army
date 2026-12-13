@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: offering
   displayName: Offering
-  description: +{0} mana immediately and at the start of each wave
+  description: +{0} mana at the start of each wave
   rarity: 0
   effect: 22
-  value: 2
+  value: 0.5
   maxStacks: 3
   hasGodRestriction: 0
   exclusiveGod: 0

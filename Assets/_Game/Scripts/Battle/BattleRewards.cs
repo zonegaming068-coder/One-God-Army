@@ -72,7 +72,7 @@ namespace OneGodArmy
                     r.gold = Mathf.RoundToInt(cfg.endlessGoldPerWave * waves * rewardMul) + bm.goldFromKills;
                     r.crystals = waves / 10 * cfg.endlessCrystalsPer10Waves;
                     r.playerXp = 10 + waves * 6;
-                    r.godXp = 20 + waves * 8;
+                    r.godXp = 20 + waves * cfg.endlessGodXpPerWave;
                     r.essence = waves / 3;
                     if (waves > Profile.Data.endlessBestWave) { Profile.Data.endlessBestWave = waves; r.crystals += 10; }
                     if (waves >= 10) r.chest = ChestId.Battle;

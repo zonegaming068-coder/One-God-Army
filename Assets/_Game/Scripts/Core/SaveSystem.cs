@@ -21,7 +21,7 @@ namespace OneGodArmy
                     if (!File.Exists(p)) continue;
                     var json = File.ReadAllText(p);
                     var data = JsonUtility.FromJson<SaveData>(json);
-                    if (data != null) return data;
+                    if (data != null) { Migrate(data); return data; }
                 }
                 catch (Exception e)
                 {
@@ -31,8 +31,26 @@ namespace OneGodArmy
             return null;
         }
 
+        public const int CurrentVersion = 2;
+
+        /// <summary>Upgrades older saves in memory. Nothing is ever removed.</summary>
+        public static void Migrate(SaveData d)
+        {
+            if (d.version < 2)
+            {
+                // Divine Progression: Endless has new rules, so the record starts again; the old one is kept beside it.
+                d.endlessBestWaveLegacy = Mathf.Max(d.endlessBestWaveLegacy, d.endlessBestWave);
+                d.endlessBestWave = 0;
+            }
+            d.version = Mathf.Max(d.version, CurrentVersion);
+        }
+
+        /// <summary>While true nothing is written to disk (battle simulations run on a sandbox profile).</summary>
+        public static bool Suspended;
+
         public static void Save(SaveData data)
         {
+            if (Suspended) return;
             try
             {
                 data.lastSaveTicks = DateTime.UtcNow.Ticks;

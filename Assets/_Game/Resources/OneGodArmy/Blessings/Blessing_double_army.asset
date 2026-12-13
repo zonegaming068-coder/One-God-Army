@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: double_army
   displayName: Double Army
-  description: '{0}% chance to summon an additional unit'
+  description: '{0}% chance to summon a second unit if Army Capacity allows'
   rarity: 2
   effect: 6
-  value: 20
+  value: 8
   maxStacks: 3
   hasGodRestriction: 0
   exclusiveGod: 0

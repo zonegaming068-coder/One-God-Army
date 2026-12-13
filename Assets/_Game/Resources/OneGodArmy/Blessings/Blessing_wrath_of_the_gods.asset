@@ -17,8 +17,8 @@ MonoBehaviour:
   description: +{0}% god damage
   rarity: 0
   effect: 1
-  value: 25
-  maxStacks: 4
+  value: 8
+  maxStacks: 5
   hasGodRestriction: 0
   exclusiveGod: 0
   glyph: "\u26A1"

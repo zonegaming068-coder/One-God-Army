@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: chain_reaction
   displayName: Chain Reaction
-  description: Lightning jumps to {0} additional enemies
+  description: Lightning jumps to {0} more enemies
   rarity: 2
   effect: 11
-  value: 2
-  maxStacks: 3
+  value: 1
+  maxStacks: 2
   hasGodRestriction: 0
   exclusiveGod: 0
   glyph: "\u03DF"

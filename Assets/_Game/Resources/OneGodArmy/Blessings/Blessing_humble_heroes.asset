@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: humble_heroes
   displayName: Humble Heroes
-  description: Rare and Super Rare heroes gain +{0}% stats
+  description: Rare and Super Rare heroes gain +{0}% damage and health
   rarity: 1
   effect: 29
-  value: 30
+  value: 10
   maxStacks: 3
   hasGodRestriction: 0
   exclusiveGod: 0

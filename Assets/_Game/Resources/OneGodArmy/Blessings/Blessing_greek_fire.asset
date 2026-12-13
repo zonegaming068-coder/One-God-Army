@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: greek_fire
   displayName: Greek Fire
-  description: Hero attacks burn enemies for {0}% damage per second
+  description: Hero attacks burn for {0}% of their damage per second
   rarity: 1
   effect: 25
-  value: 20
+  value: 6
   maxStacks: 3
   hasGodRestriction: 0
   exclusiveGod: 0

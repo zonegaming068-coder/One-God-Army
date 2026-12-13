@@ -33,10 +33,34 @@ namespace OneGodArmy
             Save();
         }
 
+        // ------------------------------------------------------------ sandbox (simulations / tests)
+
+        static SaveData realData;
+        public static bool InSandbox => realData != null;
+
+        /// <summary>Swaps in a throw-away profile. The player's data stays in memory untouched and saving is off until <see cref="EndSandbox"/>.</summary>
+        public static SaveData BeginSandbox()
+        {
+            if (realData == null) realData = Data;
+            SaveSystem.Suspended = true;
+            Data = CreateNew();
+            Migrate();
+            return Data;
+        }
+
+        public static void EndSandbox()
+        {
+            if (realData == null) return;
+            Data = realData;
+            realData = null;
+            SaveSystem.Suspended = false;
+        }
+
         static SaveData CreateNew()
         {
             var d = new SaveData
             {
+                version = SaveSystem.CurrentVersion,
                 gold = Cfg.startGold,
                 crystals = Cfg.startCrystals,
                 createdTicks = DateTime.UtcNow.Ticks,
@@ -81,7 +105,7 @@ namespace OneGodArmy
 
         public static void SaveIfDirty() { if (dirty) Save(); }
 
-        public static void Notify(string msg) => Toast?.Invoke(msg);
+        public static void Notify(string msg) { if (!InSandbox) Toast?.Invoke(msg); }
 
         public static void ResetAll()
         {
@@ -143,7 +167,7 @@ namespace OneGodArmy
                 Data.playerLevel++;
                 Add(Currency.Crystals, Cfg.playerLevelUpCrystals);
                 Notify($"Player level {Data.playerLevel}! +{Cfg.playerLevelUpCrystals} Crystals");
-                PlayerLevelUp?.Invoke(Data.playerLevel);
+                if (!InSandbox) PlayerLevelUp?.Invoke(Data.playerLevel);
             }
             MarkDirty();
         }

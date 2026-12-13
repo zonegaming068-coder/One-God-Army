@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: thorned_armor
   displayName: Thorned Armor
-  description: Heroes reflect {0}% melee damage
+  description: Heroes reflect {0}% of melee damage
   rarity: 1
   effect: 23
-  value: 20
+  value: 8
   maxStacks: 3
   hasGodRestriction: 0
   exclusiveGod: 0

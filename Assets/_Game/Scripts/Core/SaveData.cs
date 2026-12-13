@@ -83,6 +83,7 @@ namespace OneGodArmy
     [Serializable]
     public class SaveData
     {
+        /// <summary>Saves written before versioning mattered read as 1. Kept at 1 here so a missing field is migrated too.</summary>
         public int version = 1;
         public string playerName = "Demigod";
         public int playerLevel = 1;
@@ -99,6 +100,10 @@ namespace OneGodArmy
         public List<WorldProgress> worlds = new List<WorldProgress>();
         public int selectedWorld;
         public int endlessBestWave;
+        /// <summary>Best Endless wave under the rules before the Divine Progression rebalance (kept, not comparable).</summary>
+        public int endlessBestWaveLegacy;
+        /// <summary>EnemyTrait bits the player has already been told about.</summary>
+        public int seenThreats;
         public int titanHuntBest;
         public int towerFloor;
         public int dungeonBest;

@@ -2,6 +2,30 @@
 
 Branch: `claude/one-god-army-v1` · Unity 6000.6.12f1 (URP 2D)
 
+## 2026-12-14: Divine Progression Update, Phase 1 (combat rebalance)
+
+Measured results and remaining problems: `BALANCE_REPORT.md`.
+
+**Where things are.** All tuning values: `Data/BalanceConfig.cs` (inside `GameConfig.asset`). Rules: `Battle/
+BattleManager.Progression.cs` (Battle Level, Ultimate charge, Army Capacity, modifiers, special enemies),
+`Battle/BattleProgress.cs` (XP), `Battle/EndlessDirector.cs` (Endless waves, formations, modifiers),
+`Battle/BlessingState.cs` (ranks). HUD: `UI/BattleHudProgress.cs`. Combat Power: `Meta/CombatPower.cs`.
+
+**Endless.** Modifiers at waves 5 Blood Moon, 10 Mana Curse, 15 Divine Silence, 20 Undead Legion, 25 Titan Invasion,
+30 Apocalypse, then rotating combinations. Special enemies with icons: elite, shielded, healer, wounding (anti-heal),
+mana drainer, infiltrator, undying. Bosses call reinforcements at 66% and 33% health.
+
+**Future systems: interfaces only** (`Meta/FutureSystems.cs`): equipment, talents, god evolution, Divine Temple,
+content unlocks, rewarded ads. Nothing is registered, every bonus is 0, no ad SDK.
+
+**Saves.** Version 2. Old saves load with everything kept; the old Endless record moves to `endlessBestWaveLegacy`
+(shown as "old rules") because the two are not comparable.
+
+**Content edits.** After changing `DefaultContent.cs` or config defaults run One God Army > Update Content Assets In
+Place. It keeps GUIDs and references.
+
+**Testing tools** (Editor and development builds only): `Simulation/BattleSimulator.cs`, `BattleBot.cs`, `RuleTests.cs`.
+
 ## 2026-12-11: Hades Final Asset Pack (approved dark-haired 2D cartoon Hades)
 
 Source: `ONE_GOD_ARMY_Hades_Final_Asset_Pack.zip` (manifest.json, README.md, VALIDATION.json: unity_tested false,

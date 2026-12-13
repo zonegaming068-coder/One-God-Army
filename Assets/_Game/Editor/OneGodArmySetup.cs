@@ -55,6 +55,39 @@ namespace OneGodArmy.EditorTools
             Debug.Log($"[OneGodArmy] Wrote {db.gods.Count} gods, {db.gods.Sum(g => g.heroes.Count)} heroes, {db.blessings.Count} blessings, {db.chests.Count} chests, {db.worlds.Count} worlds to {ContentRoot}");
         }
 
+        /// <summary>
+        /// Writes the current defaults into the existing assets in place (GUIDs, names and references survive) and
+        /// creates assets that are new. Use this after editing DefaultContent / GameConfig defaults.
+        /// </summary>
+        [MenuItem("One God Army/Update Content Assets In Place")]
+        public static void SyncContent()
+        {
+            var def = DefaultContent.Build();
+            T Put<T>(T src, string path) where T : ScriptableObject
+            {
+                var dst = AssetDatabase.LoadAssetAtPath<T>(path);
+                if (dst == null) { AssetDatabase.CreateAsset(src, path); return src; }
+                string n = dst.name;
+                EditorUtility.CopySerialized(src, dst);
+                dst.name = n;
+                EditorUtility.SetDirty(dst);
+                return dst;
+            }
+            foreach (var g in def.gods)
+            {
+                Ensure(ContentRoot + "/Heroes", g.id.ToString());
+                g.heroes = g.heroes.Select(h => Put(h, $"{ContentRoot}/Heroes/{g.id}/{h.id}.asset")).ToList();
+            }
+            def.config = Put(def.config, ContentRoot + "/GameConfig.asset");
+            def.gods = def.gods.Select(g => Put(g, $"{ContentRoot}/Gods/{g.id}.asset")).ToList();
+            def.blessings = def.blessings.Select(b => Put(b, $"{ContentRoot}/Blessings/{Safe(b.name, b.displayName)}.asset")).ToList();
+            def.chests = def.chests.Select(c => Put(c, $"{ContentRoot}/Chests/{c.id}.asset")).ToList();
+            def.worlds = def.worlds.Select(w => Put(w, $"{ContentRoot}/Worlds/{w.index:00}_{Safe(w.name, w.displayName)}.asset")).ToList();
+            Put(def, ContentRoot + "/GameDatabase.asset");
+            AssetDatabase.SaveAssets();
+            Debug.Log("[OneGodArmy] Content assets updated in place.");
+        }
+
         static string Safe(string a, string b)
         {
             var s = string.IsNullOrEmpty(a) ? b : a;

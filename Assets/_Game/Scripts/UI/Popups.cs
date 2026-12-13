@@ -345,6 +345,7 @@ namespace OneGodArmy
                     dot.rectTransform.Place(new Vector2(0.5f, 0), Vector2.Lerp(a, bpos, k / 5f), new Vector2(16, 16));
                 }
             }
+            int myPower = CombatPower.Player();
             for (int i = 0; i < n; i++)
             {
                 int stage = i;
@@ -362,6 +363,9 @@ namespace OneGodArmy
                 }, size, size, boss ? 40 : 52);
                 node.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), Pos(i), new Vector2(size, size));
                 if (open && !cleared) UIAnimator.On(node).pulse = 0.06f;
+                int need = CombatPower.Recommended(mapWorld, i);
+                var pw = UI.Text(area, $"POWER {need}", 24, open ? CombatPower.Rating(myPower, need) : Palette.TextDim, true);
+                pw.rectTransform.Place(new Vector2(0.5f, 0), Pos(i) + new Vector2(Pos(i).x > 0 ? -(size / 2 + 90) : size / 2 + 90, 0), new Vector2(170, 34));
                 if (cleared && i < wp.stars.Count)
                 {
                     for (int sIdx = 0; sIdx < 3; sIdx++)

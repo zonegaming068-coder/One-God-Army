@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: golden_army
   displayName: Golden Army
-  description: +{0}% battle rewards
+  description: +{0}% battle gold
   rarity: 0
   effect: 7
-  value: 25
-  maxStacks: 4
+  value: 10
+  maxStacks: 3
   hasGodRestriction: 0
   exclusiveGod: 0
   glyph: "\u25C9"

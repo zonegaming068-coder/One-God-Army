@@ -17,7 +17,7 @@ MonoBehaviour:
   description: +{0}% critical damage
   rarity: 1
   effect: 17
-  value: 40
+  value: 12
   maxStacks: 3
   hasGodRestriction: 0
   exclusiveGod: 0

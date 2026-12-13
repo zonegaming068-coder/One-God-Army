@@ -85,7 +85,7 @@ namespace OneGodArmy
             Color blue = C("2F6FE0"), gold = C("F7C948"), white = C("E8F1FF"), sky = C("7CC4FF"), storm = C("4B5BA8");
             return new List<HeroDefinition>
             {
-                H(g, "Thunder Knight", Rarity.Rare, CombatRole.Tank, 3, 640, 32, 0.9f, 0.9f, 1.5f, AttackStyle.Melee, ProjectileStyle.Arrow,
+                H(g, "Thunder Knight", Rarity.Rare, CombatRole.Tank, 3, 580, 30, 0.9f, 0.9f, 1.5f, AttackStyle.Melee, ProjectileStyle.Arrow,
                     HeroAbility.ShieldAllies, 0.12f, 1.8f, 5, "Aegis Charge", "Every 5th strike shields nearby allies for 12% of their max health.",
                     BodyShape.Knight, WeaponType.Sword, blue, gold, 1f, false, "Olympus' front-line guard in storm-forged plate."),
                 H(g, "Storm Archer", Rarity.Rare, CombatRole.RangedDPS, 2, 230, 29, 1.1f, 4.2f, 1.6f, AttackStyle.Projectile, ProjectileStyle.Arrow,
@@ -131,14 +131,14 @@ namespace OneGodArmy
             Color bone = C("E7E2D3"), soul = C("62F5B5"), dark = C("2B2340"), purple = C("7C3AED"), ember = C("FF6B3D");
             return new List<HeroDefinition>
             {
-                H(g, "Skeleton Warrior", Rarity.Rare, CombatRole.MeleeDPS, 2, 210, 25, 1.0f, 0.85f, 1.6f, AttackStyle.Melee, ProjectileStyle.Bone,
+                H(g, "Skeleton Warrior", Rarity.Rare, CombatRole.MeleeDPS, 2, 330, 27, 1.0f, 0.85f, 1.6f, AttackStyle.Melee, ProjectileStyle.Bone,
                     HeroAbility.ReviveOnce, 0.4f, 0, 0, "Restless Bones", "Reassembles once after death with 40% health. Summons 2.",
                     BodyShape.Skeleton, WeaponType.Sword, bone, dark, 0.9f, false, "Cheap, numerous and annoyingly persistent.").Units(2),
                 H(g, "Soul Archer", Rarity.Rare, CombatRole.RangedDPS, 3, 230, 30, 1.0f, 4.2f, 1.5f, AttackStyle.Projectile, ProjectileStyle.Bone,
-                    HeroAbility.CurseHit, 0.15f, 3f, 0, "Soul Mark", "Cursed targets take 15% more damage for 3s.",
+                    HeroAbility.CurseHit, 0.2f, 3f, 0, "Soul Mark", "Cursed targets take 20% more damage for 3s.",
                     BodyShape.Skeleton, WeaponType.Bow, bone, soul, 0.95f, false, "Fires arrows carved from the souls of the damned."),
                 H(g, "Necromancer", Rarity.SuperRare, CombatRole.Summoner, 4, 280, 34, 0.8f, 3.4f, 1.3f, AttackStyle.Projectile, ProjectileStyle.Orb,
-                    HeroAbility.Summon, 1, 0.6f, 3, "Raise Dead", "Every 3rd attack raises a skeleton.",
+                    HeroAbility.Summon, 1, 0.7f, 5, "Raise Dead", "Every 5th attack raises a short-lived skeleton.",
                     BodyShape.Mage, WeaponType.Staff, dark, soul, 1f, false, "Speaks the forbidden names of the dead."),
                 H(g, "Hellhound", Rarity.SuperRare, CombatRole.MeleeDPS, 3, 360, 34, 1.3f, 0.8f, 2.6f, AttackStyle.Melee, ProjectileStyle.Fireball,
                     HeroAbility.BurnHit, 0.35f, 3f, 0, "Hellfire Bite", "Bites set enemies ablaze.",
@@ -147,19 +147,19 @@ namespace OneGodArmy
                     HeroAbility.Execute, 0.2f, 0, 0, "Final Harvest", "Instantly kills non-boss enemies below 20% health.",
                     BodyShape.Ghost, WeaponType.Scythe, C("1E1B2E"), purple, 1.05f, true, "Collects what is owed to the Underworld.")
                     .Sec(HeroAbility.Dash, 0),
-                H(g, "Death Knight", Rarity.Epic, CombatRole.Tank, 5, 1400, 48, 0.75f, 1.0f, 1.2f, AttackStyle.Melee, ProjectileStyle.Bone,
-                    HeroAbility.Lifesteal, 0.3f, 0, 0, "Soul Drinker", "Heals for 30% of damage dealt.",
+                H(g, "Death Knight", Rarity.Epic, CombatRole.Tank, 5, 1750, 52, 0.75f, 1.0f, 1.2f, AttackStyle.Melee, ProjectileStyle.Bone,
+                    HeroAbility.Lifesteal, 0.28f, 0, 0, "Soul Drinker", "Heals for 28% of damage dealt.",
                     BodyShape.Knight, WeaponType.Sword, C("2A2A3A"), soul, 1.15f, false, "A fallen champion bound to Hades' will.")
                     .Sec(HeroAbility.Taunt, 2.2f),
                 H(g, "Cerberus", Rarity.Mythic, CombatRole.MeleeDPS, 6, 1700, 70, 1.0f, 1.1f, 1.8f, AttackStyle.Melee, ProjectileStyle.Fireball,
                     HeroAbility.Cleave, 1.6f, 0.75f, 0, "Three Jaws", "Each bite strikes all nearby enemies.",
                     BodyShape.Beast, WeaponType.Claws, C("2E1A24"), ember, 1.5f, false, "The guardian of the gate, now unleashed.")
                     .Sec(HeroAbility.BurnHit, 0.3f, 3f),
-                H(g, "Bone Titan", Rarity.Mythic, CombatRole.Tank, 7, 2900, 80, 0.5f, 1.3f, 0.85f, AttackStyle.Melee, ProjectileStyle.Bone,
-                    HeroAbility.Summon, 2, 0.6f, 4, "Ossuary", "Every 4th slam raises 2 skeletons.",
+                H(g, "Bone Titan", Rarity.Mythic, CombatRole.Tank, 7, 3300, 88, 0.5f, 1.3f, 0.85f, AttackStyle.Melee, ProjectileStyle.Bone,
+                    HeroAbility.Summon, 2, 0.7f, 5, "Ossuary", "Every 5th slam raises 2 short-lived skeletons.",
                     BodyShape.Titan, WeaponType.Hammer, bone, soul, 1.7f, false, "Built from the bones of a thousand armies.")
                     .Sec(HeroAbility.Thorns, 0.25f),
-                H(g, "Undead Dragon", Rarity.Legendary, CombatRole.RangedDPS, 8, 2050, 78, 0.8f, 3.6f, 1.4f, AttackStyle.Projectile, ProjectileStyle.Orb,
+                H(g, "Undead Dragon", Rarity.Legendary, CombatRole.RangedDPS, 8, 2150, 90, 0.8f, 3.6f, 1.4f, AttackStyle.Projectile, ProjectileStyle.Orb,
                     HeroAbility.Splash, 1.7f, 0.75f, 0, "Plague Breath", "Toxic breath explodes and poisons the area.",
                     BodyShape.Dragon, WeaponType.None, C("3A3550"), soul, 1.6f, true, "Death could not keep it from the sky.")
                     .Sec(HeroAbility.PoisonHit, 0.4f, 4f),
@@ -176,7 +176,7 @@ namespace OneGodArmy
             Color teal = C("0EA5A4"), deep = C("0B3B66"), coral = C("FF7A7A"), pearl = C("E9FBFF"), aqua = C("5EEAD4"), gold = C("F5C451");
             return new List<HeroDefinition>
             {
-                H(g, "Ocean Warrior", Rarity.Rare, CombatRole.MeleeDPS, 2, 300, 30, 1.0f, 0.9f, 1.6f, AttackStyle.Melee, ProjectileStyle.Water,
+                H(g, "Ocean Warrior", Rarity.Rare, CombatRole.MeleeDPS, 2, 460, 31, 1.0f, 0.9f, 1.6f, AttackStyle.Melee, ProjectileStyle.Water,
                     HeroAbility.Knockback, 0.6f, 0, 3, "Riptide Strike", "Every 3rd strike knocks the enemy back.",
                     BodyShape.Knight, WeaponType.Spear, teal, gold, 1f, false, "Shield-wall fighter of the Atlantean guard."),
                 H(g, "Coral Archer", Rarity.Rare, CombatRole.RangedDPS, 3, 220, 28, 1.05f, 4.2f, 1.5f, AttackStyle.Projectile, ProjectileStyle.Arrow,
@@ -257,7 +257,7 @@ namespace OneGodArmy
             g.evolutionPerks = new[]
             {
                 "Mortal God: passive, active ability and ultimate.",
-                "Awakened God: +15% stats, divine aura and faster ultimate charge.",
+                "Awakened God: +15% stats, divine aura and 5% faster ultimate recharge.",
                 "Ascended God: empowered active ability and halo of light.",
                 "Supreme God: empowered ultimate and the supreme crown.",
             };
@@ -270,30 +270,30 @@ namespace OneGodArmy
 
             var zeus = God(GodId.Zeus, "ZEUS", "King of Olympus", Element.Lightning, 0, true, C("3B82F6"), C("FACC15"), C("4F7DF0"), C("101B45"));
             zeus.lore = "Ruler of the sky. His storms answer only to him.";
-            zeus.health = 2600; zeus.damage = 58; zeus.attackSpeed = 1.15f; zeus.range = 6.8f; zeus.projectile = ProjectileStyle.Bolt;
-            zeus.passive = new GodPassiveSpec { type = GodPassiveType.StaticCharge, name = "Static Charge", value1 = 2, value2 = 0.45f, description = "Zeus' bolts chain to 2 extra enemies for 45% damage." };
-            zeus.active = new GodAbilitySpec { type = GodAbilityType.Thunderbolt, name = "Thunderbolt", cooldown = 9f, power = 4.5f, radius = 1.8f, duration = 1.2f, description = "Calls down a massive bolt that damages and stuns enemies in an area." };
-            zeus.ultimate = new GodAbilitySpec { type = GodAbilityType.WrathOfOlympus, name = "Wrath of Olympus", cooldown = 0, power = 3.0f, radius = 0, duration = 3f, description = "A storm of lightning strikes every enemy on the battlefield repeatedly." };
+            zeus.health = 2600; zeus.damage = 55; zeus.attackSpeed = 1.15f; zeus.range = 6.8f; zeus.projectile = ProjectileStyle.Bolt;
+            zeus.passive = new GodPassiveSpec { type = GodPassiveType.StaticCharge, name = "Static Charge", value1 = 2, value2 = 0.25f, description = "Zeus' bolts chain to 2 extra enemies for 25% damage." };
+            zeus.active = new GodAbilitySpec { type = GodAbilityType.Thunderbolt, name = "Thunderbolt", cooldown = 12f, power = 4.5f, radius = 1.8f, duration = 1.2f, description = "Calls down a massive bolt that damages and stuns enemies in an area." };
+            zeus.ultimate = new GodAbilitySpec { type = GodAbilityType.WrathOfOlympus, name = "Wrath of Olympus", cooldown = 75f, power = 4.0f, radius = 0, duration = 3f, description = "A storm of lightning strikes random enemies for 3 seconds. Bosses lose at most 20% of their health." };
             zeus.visual.body = BodyShape.Emperor; zeus.visual.weapon = WeaponType.Bolt; zeus.visual.primary = C("F1F5FF"); zeus.visual.secondary = C("FACC15"); zeus.visual.glow = C("7DD3FC"); zeus.visual.animSet = "Zeus";
             zeus.heroes = ZeusHeroes();
             list.Add(zeus);
 
             var hades = God(GodId.Hades, "HADES", "Lord of the Underworld", Element.Undead, 500, true, C("7C3AED"), C("34D399"), C("3B1F5C"), C("0C0814"));
             hades.lore = "Every soul eventually comes home to him.";
-            hades.health = 2900; hades.damage = 52; hades.attackSpeed = 1.0f; hades.range = 6.3f; hades.projectile = ProjectileStyle.Orb;
-            hades.passive = new GodPassiveSpec { type = GodPassiveType.SoulReap, name = "Soul Reap", value1 = 0.22f, value2 = 0.5f, description = "Slain enemies have a 22% chance to rise as skeleton warriors fighting for Hades." };
-            hades.active = new GodAbilitySpec { type = GodAbilityType.GraspOfTheDead, name = "Grasp of the Dead", cooldown = 10f, power = 1.4f, radius = 2.2f, duration = 2.5f, description = "Skeletal hands erupt, rooting and poisoning enemies in an area." };
-            hades.ultimate = new GodAbilitySpec { type = GodAbilityType.ArmyOfTheDamned, name = "Army of the Damned", power = 1.0f, duration = 0, radius = 0, description = "Raises 6 empowered skeletons and drains life from every enemy." };
+            hades.health = 2900; hades.damage = 56; hades.attackSpeed = 1.0f; hades.range = 6.3f; hades.projectile = ProjectileStyle.Orb;
+            hades.passive = new GodPassiveSpec { type = GodPassiveType.SoulReap, name = "Soul Reap", value1 = 0.2f, value2 = 0.85f, description = "Slain enemies have a 20% chance to rise as skeletons that fight for Hades for 14 seconds." };
+            hades.active = new GodAbilitySpec { type = GodAbilityType.GraspOfTheDead, name = "Grasp of the Dead", cooldown = 12f, power = 1.9f, radius = 2.2f, duration = 2.5f, description = "Skeletal hands erupt, rooting and poisoning enemies in an area." };
+            hades.ultimate = new GodAbilitySpec { type = GodAbilityType.ArmyOfTheDamned, name = "Army of the Damned", cooldown = 90f, power = 2.5f, duration = 3f, radius = 0, description = "Raises 6 empowered skeletons for 18 seconds and drains life from every enemy." };
             hades.visual.weapon = WeaponType.Scythe; hades.visual.primary = C("2B2340"); hades.visual.secondary = C("34D399"); hades.visual.glow = C("A78BFA"); hades.visual.horns = true; hades.visual.animSet = "Hades";
             hades.heroes = HadesHeroes();
             list.Add(hades);
 
             var pos = God(GodId.Poseidon, "POSEIDON", "Lord of the Seas", Element.Water, 750, true, C("06B6D4"), C("FDE68A"), C("0E7490"), C("031B2E"));
             pos.lore = "The ocean rises when he is angry. He is often angry.";
-            pos.health = 3100; pos.damage = 50; pos.attackSpeed = 1.05f; pos.range = 6.5f; pos.projectile = ProjectileStyle.Water;
-            pos.passive = new GodPassiveSpec { type = GodPassiveType.TidalBlessing, name = "Tidal Blessing", value1 = 0.015f, value2 = 0.25f, description = "Heroes regenerate 1.5% health per second. Poseidon's attacks slow by 25%." };
-            pos.active = new GodAbilitySpec { type = GodAbilityType.TidalWave, name = "Tidal Wave", cooldown = 10f, power = 2.4f, radius = 1.4f, duration = 1.6f, description = "A great wave sweeps up the field, damaging and pushing back every enemy it hits." };
-            pos.ultimate = new GodAbilitySpec { type = GodAbilityType.Maelstrom, name = "Maelstrom", power = 3.5f, duration = 3.5f, description = "A vast whirlpool freezes all enemies and crushes them with the weight of the sea." };
+            pos.health = 3100; pos.damage = 54; pos.attackSpeed = 1.05f; pos.range = 6.5f; pos.projectile = ProjectileStyle.Water;
+            pos.passive = new GodPassiveSpec { type = GodPassiveType.TidalBlessing, name = "Tidal Blessing", value1 = 0.007f, value2 = 0.2f, description = "Heroes regenerate 0.7% health per second. Poseidon's attacks slow by 20%." };
+            pos.active = new GodAbilitySpec { type = GodAbilityType.TidalWave, name = "Tidal Wave", cooldown = 13f, power = 2.4f, radius = 1.4f, duration = 1.6f, description = "A great wave sweeps up the field, damaging and pushing back every enemy it hits." };
+            pos.ultimate = new GodAbilitySpec { type = GodAbilityType.Maelstrom, name = "Maelstrom", cooldown = 80f, power = 5f, duration = 3f, description = "A vast whirlpool freezes all enemies and crushes them with the weight of the sea." };
             pos.visual.weapon = WeaponType.Trident; pos.visual.primary = C("0E4D92"); pos.visual.secondary = C("FDE68A"); pos.visual.glow = C("67E8F9");
             pos.heroes = PoseidonHeroes();
             list.Add(pos);
@@ -334,43 +334,56 @@ namespace OneGodArmy
 
         static List<BlessingDefinition> BuildBlessings() => new List<BlessingDefinition>
         {
-            B("Divine Lightning", "+{0}% lightning damage", Rarity.SuperRare, BlessingEffect.ElementDamagePct, 30, 3, "ϟ"),
-            B("Double Army", "{0}% chance to summon an additional unit", Rarity.Epic, BlessingEffect.ExtraSummonChance, 20, 3, "⚔"),
-            B("Golden Army", "+{0}% battle rewards", Rarity.Rare, BlessingEffect.RewardPct, 25, 4, "◉"),
-            B("Immortality", "Your god revives once with 50% health", Rarity.Legendary, BlessingEffect.GodRevive, 50, 1, "✚"),
-            B("Eternal Rage", "+{0}% attack speed for all heroes", Rarity.SuperRare, BlessingEffect.AttackSpeedPct, 15, 4, "»"),
-            B("Divine Protection", "All heroes gain a {0}% shield every 8 seconds", Rarity.Epic, BlessingEffect.PeriodicShield, 15, 3, "◈"),
-            B("Mana Overflow", "+{0}% mana regeneration", Rarity.SuperRare, BlessingEffect.ManaRegenPct, 20, 4, "✧"),
-            B("Giant Army", "+{0}% hero health and size", Rarity.Epic, BlessingEffect.HeroHealthPct, 25, 3, "▲"),
-            B("Chain Reaction", "Lightning jumps to {0} additional enemies", Rarity.Epic, BlessingEffect.ChainJumps, 2, 3, "ϟ"),
-            B("Final Judgment", "Enemies below {0}% health are executed", Rarity.Mythic, BlessingEffect.ExecuteThreshold, 10, 2, "☠"),
-            B("Healing Rain", "Heals all friendly units for {0}% every 5 seconds", Rarity.Epic, BlessingEffect.HealingRain, 8, 3, "☂"),
-            B("Frozen Time", "Freezes all enemies for {0}s every 15 seconds", Rarity.Mythic, BlessingEffect.FrozenTime, 1.5f, 2, "❄"),
-            B("Divine Resurrection", "Fallen heroes have a {0}% chance to revive", Rarity.Mythic, BlessingEffect.HeroResurrection, 30, 2, "✟"),
-            B("Critical Army", "+{0}% critical chance", Rarity.SuperRare, BlessingEffect.CritChance, 10, 4, "✸"),
-            B("Legendary Awakening", "Legendary heroes deal +{0}% damage", Rarity.Epic, BlessingEffect.LegendaryAwakening, 50, 2, "♛"),
-            B("Wrath of the Gods", "+{0}% god damage", Rarity.Rare, BlessingEffect.GodDamagePct, 25, 4, "⚡"),
-            B("Heroic Might", "+{0}% hero damage", Rarity.Rare, BlessingEffect.HeroDamagePct, 15, 5, "⚔"),
-            B("Titan Blood", "+{0}% god health", Rarity.Rare, BlessingEffect.GodHealthPct, 25, 4, "♥"),
-            B("Brutal Strikes", "+{0}% critical damage", Rarity.SuperRare, BlessingEffect.CritDamage, 40, 3, "✸"),
-            B("Hermes' Sandals", "+{0}% hero movement speed", Rarity.Rare, BlessingEffect.MoveSpeedPct, 20, 3, "➶"),
-            B("Divine Focus", "-{0}% god ability cooldown", Rarity.SuperRare, BlessingEffect.AbilityCooldownPct, 15, 3, "◷"),
-            B("Ascension", "+{0}% ultimate charge rate", Rarity.SuperRare, BlessingEffect.UltChargePct, 30, 3, "☀"),
-            B("Offering", "+{0} mana immediately and at the start of each wave", Rarity.Rare, BlessingEffect.StartMana, 2, 3, "✧"),
-            B("Thorned Armor", "Heroes reflect {0}% melee damage", Rarity.SuperRare, BlessingEffect.Thorns, 20, 3, "✷"),
-            B("Vampiric Pact", "Heroes heal for {0}% of damage dealt", Rarity.Epic, BlessingEffect.Lifesteal, 12, 3, "♥"),
-            B("Greek Fire", "Hero attacks burn enemies for {0}% damage per second", Rarity.SuperRare, BlessingEffect.BurnOnHit, 20, 3, "♨"),
-            B("Hydra Venom", "Hero attacks poison enemies for {0}% damage per second", Rarity.SuperRare, BlessingEffect.PoisonOnHit, 20, 3, "☣"),
-            B("Gorgon's Gaze", "Hero attacks slow enemies by {0}%", Rarity.Rare, BlessingEffect.SlowOnHit, 15, 3, "◎"),
-            B("Far Sight", "+{0}% god attack range", Rarity.Rare, BlessingEffect.GodRangePct, 15, 2, "◎"),
-            B("Humble Heroes", "Rare and Super Rare heroes gain +{0}% stats", Rarity.SuperRare, BlessingEffect.HumbleHeroes, 30, 3, "✦"),
-            B("Swift Summons", "-{0}% summon cooldowns", Rarity.Rare, BlessingEffect.SummonCooldownPct, 25, 3, "◷"),
-            B("Midas Touch", "Each kill grants +{0} gold", Rarity.Rare, BlessingEffect.GoldOnKill, 2, 4, "◉"),
-            B("Divine Regeneration", "Your god regenerates {0}% health per second", Rarity.SuperRare, BlessingEffect.GodRegen, 1, 3, "✚"),
-            B("Soul Siphon", "Each kill restores {0} mana", Rarity.Epic, BlessingEffect.ManaOnKill, 0.3f, 3, "✧"),
-            B("Storm Caller", "A lightning bolt strikes a random enemy every {0} seconds", Rarity.Epic, BlessingEffect.StormCaller, 3, 3, "ϟ", GodId.Zeus),
-            B("Soul Harvest", "Soul Reap chance +{0}%", Rarity.Epic, BlessingEffect.SoulHarvest, 15, 3, "☠", GodId.Hades),
-            B("Tidal Pulse", "Every 6s a wave pushes back and slows enemies near your army ({0}% damage)", Rarity.Epic, BlessingEffect.TidalPulse, 60, 3, "≋", GodId.Poseidon),
+            // Core ranks (caps from the Divine Progression design)
+            B("Heroic Might", "+{0}% hero damage", Rarity.Rare, BlessingEffect.HeroDamagePct, 8, 5, "⚔"),
+            B("Wrath of the Gods", "+{0}% god damage", Rarity.Rare, BlessingEffect.GodDamagePct, 8, 5, "⚡"),
+            B("Giant Army", "+{0}% hero max health", Rarity.Rare, BlessingEffect.HeroHealthPct, 10, 5, "▲"),
+            B("Titan Blood", "+{0}% god max health", Rarity.Rare, BlessingEffect.GodHealthPct, 10, 5, "♥"),
+            B("Eternal Rage", "+{0}% hero attack speed", Rarity.SuperRare, BlessingEffect.AttackSpeedPct, 5, 5, "»"),
+            B("Mana Overflow", "+{0}% mana regeneration", Rarity.SuperRare, BlessingEffect.ManaRegenPct, 5, 4, "✧"),
+            B("Ascension", "-{0}% ultimate recharge time", Rarity.SuperRare, BlessingEffect.UltChargePct, 5, 3, "☀"),
+            B("Critical Army", "+{0}% hero critical chance", Rarity.SuperRare, BlessingEffect.CritChance, 3, 5, "✸"),
+            B("Vampiric Pact", "Heroes heal for {0}% of damage dealt", Rarity.Epic, BlessingEffect.Lifesteal, 2, 5, "♥"),
+            B("Aegis Ward", "Your god and heroes take {0}% less damage", Rarity.SuperRare, BlessingEffect.DamageReduction, 4, 5, "◈"),
+            // Army composition
+            B("Bulwark of Ajax", "Tanks gain +{0}% max health", Rarity.SuperRare, BlessingEffect.TankHealthPct, 12, 3, "◈"),
+            B("Eagle Eye", "Archers, mages and summoners deal +{0}% damage", Rarity.SuperRare, BlessingEffect.RangedDamagePct, 8, 3, "➶"),
+            B("Asclepius' Gift", "Heals and shields from your heroes are {0}% stronger", Rarity.SuperRare, BlessingEffect.HealingPct, 12, 3, "✚"),
+            B("Wings of Nike", "Flying heroes gain +{0}% damage and attack speed", Rarity.SuperRare, BlessingEffect.FlyingPct, 8, 3, "➶"),
+            B("Elemental Resonance", "Enemies that burn, freeze, are poisoned, slowed, stunned or cursed take +{0}% damage", Rarity.Epic, BlessingEffect.ElementalResonance, 6, 3, "✦"),
+            B("Phalanx", "With a front-liner, a ranged hero and a healer or support alive, all heroes deal +{0}% damage and take that much less", Rarity.Epic, BlessingEffect.Phalanx, 5, 3, "⚔"),
+            B("Humble Heroes", "Rare and Super Rare heroes gain +{0}% damage and health", Rarity.SuperRare, BlessingEffect.HumbleHeroes, 10, 3, "✦"),
+            B("Legendary Awakening", "Legendary heroes deal +{0}% damage", Rarity.Epic, BlessingEffect.LegendaryAwakening, 12, 2, "♛"),
+            // Offence
+            B("Divine Lightning", "+{0}% lightning damage", Rarity.SuperRare, BlessingEffect.ElementDamagePct, 6, 3, "ϟ"),
+            B("Chain Reaction", "Lightning jumps to {0} more enemies", Rarity.Epic, BlessingEffect.ChainJumps, 1, 2, "ϟ"),
+            B("Brutal Strikes", "+{0}% critical damage", Rarity.SuperRare, BlessingEffect.CritDamage, 12, 3, "✸"),
+            B("Final Judgment", "Normal enemies below {0}% health are executed", Rarity.Mythic, BlessingEffect.ExecuteThreshold, 4, 2, "☠"),
+            B("Greek Fire", "Hero attacks burn for {0}% of their damage per second", Rarity.SuperRare, BlessingEffect.BurnOnHit, 6, 3, "♨"),
+            B("Hydra Venom", "Hero attacks poison for {0}% of their damage per second", Rarity.SuperRare, BlessingEffect.PoisonOnHit, 6, 3, "☣"),
+            B("Thorned Armor", "Heroes reflect {0}% of melee damage", Rarity.SuperRare, BlessingEffect.Thorns, 8, 3, "✷"),
+            // Defence and control
+            B("Immortality", "Your god revives once per battle with {0}% health", Rarity.Legendary, BlessingEffect.GodRevive, 35, 1, "✚"),
+            B("Divine Protection", "Every 10 seconds heroes gain a shield of {0}% max health", Rarity.Epic, BlessingEffect.PeriodicShield, 4, 3, "◈"),
+            B("Healing Rain", "Every 8 seconds heroes heal {0}% of max health (your god a quarter of that)", Rarity.Epic, BlessingEffect.HealingRain, 3, 3, "☂"),
+            B("Divine Regeneration", "Your god regenerates {0}% health per second", Rarity.SuperRare, BlessingEffect.GodRegen, 0.12f, 3, "✚"),
+            B("Divine Resurrection", "Each fallen hero has a {0}% chance to revive, once", Rarity.Mythic, BlessingEffect.HeroResurrection, 10, 2, "✟"),
+            B("Frozen Time", "Every 20 seconds all enemies freeze for {0}s", Rarity.Mythic, BlessingEffect.FrozenTime, 0.8f, 2, "❄"),
+            B("Gorgon's Gaze", "Hero attacks slow enemies by {0}%", Rarity.Rare, BlessingEffect.SlowOnHit, 6, 3, "◎"),
+            // Economy and utility
+            B("Double Army", "{0}% chance to summon a second unit if Army Capacity allows", Rarity.Epic, BlessingEffect.ExtraSummonChance, 8, 3, "⚔"),
+            B("Offering", "+{0} mana at the start of each wave", Rarity.Rare, BlessingEffect.StartMana, 0.5f, 3, "✧"),
+            B("Soul Siphon", "Each kill restores {0} mana", Rarity.Epic, BlessingEffect.ManaOnKill, 0.04f, 3, "✧"),
+            B("Swift Summons", "+{0}% faster summon cooldowns", Rarity.Rare, BlessingEffect.SummonCooldownPct, 8, 3, "◷"),
+            B("Divine Focus", "-{0}% god ability cooldown", Rarity.SuperRare, BlessingEffect.AbilityCooldownPct, 5, 3, "◷"),
+            B("Hermes' Sandals", "+{0}% hero movement speed", Rarity.Rare, BlessingEffect.MoveSpeedPct, 8, 3, "➶"),
+            B("Far Sight", "+{0}% god attack range", Rarity.Rare, BlessingEffect.GodRangePct, 8, 2, "◎"),
+            B("Golden Army", "+{0}% battle gold", Rarity.Rare, BlessingEffect.RewardPct, 10, 3, "◉"),
+            B("Midas Touch", "Each kill grants +{0} gold", Rarity.Rare, BlessingEffect.GoldOnKill, 1, 3, "◉"),
+            // God specific
+            B("Storm Caller", "Every 6 seconds a bolt strikes a random enemy for {0}% god damage", Rarity.Epic, BlessingEffect.StormCaller, 70, 3, "ϟ", GodId.Zeus),
+            B("Soul Harvest", "Soul Reap chance +{0}%", Rarity.Epic, BlessingEffect.SoulHarvest, 4, 3, "☠", GodId.Hades),
+            B("Tidal Pulse", "Every 8 seconds a wave slows and pushes back enemies near your army ({0}% god damage)", Rarity.Epic, BlessingEffect.TidalPulse, 30, 3, "≋", GodId.Poseidon),
         };
 
         // ------------------------------------------------------------------ chests
@@ -447,7 +460,7 @@ namespace OneGodArmy
                         E("Oracle of Rebellion", EnemyArchetype.Shaman, 160, 10, 0.7f, 3.0f, 0.9f, BodyShape.Mage, WeaponType.Staff, C("6D28D9"), C("FDE047"), 1f, AttackStyle.Projectile, ProjectileStyle.Orb, 5),
                     },
                     Boss("Minotaur King", 5200, 70, 1.4f, BodyShape.Brute, WeaponType.Axe, "7A3E1D", "F2C14E", 2.3f, BossMechanic.Charge, BossMechanic.GroundSlam, BossMechanic.Enrage)),
-                W(1, "Underworld", "The dead have broken loose from the river Styx.", 1.6f, "2A1B3D", "5B2A4A", "3A2B36", "2A1F29", "34D399", "7C3AED", "Embers",
+                W(1, "Underworld", "The dead have broken loose from the river Styx.", 1.25f, "2A1B3D", "5B2A4A", "3A2B36", "2A1F29", "34D399", "7C3AED", "Embers",
                     new List<EnemySpec>
                     {
                         E("Restless Shade", EnemyArchetype.Grunt, 150, 15, 1f, 0.85f, 1.2f, BodyShape.Ghost, WeaponType.Claws, C("4C3D66"), C("A7F3D0")),
@@ -457,7 +470,7 @@ namespace OneGodArmy
                         E("Fury", EnemyArchetype.Runner, 180, 20, 1.3f, 0.8f, 2.4f, BodyShape.Imp, WeaponType.Claws, C("7F1D1D"), C("F97316"), 0.95f),
                     },
                     Boss("Cerberus", 8000, 85, 1.5f, BodyShape.Beast, WeaponType.Claws, "2E1A24", "FF6B3D", 2.4f, BossMechanic.Barrage, BossMechanic.Charge, BossMechanic.Enrage)),
-                W(2, "Atlantis", "The drowned city rises with its monstrous guardians.", 2.4f, "0E7490", "67E8F9", "1F6E7A", "17545E", "FDE68A", "A5F3FC", "Bubbles",
+                W(2, "Atlantis", "The drowned city rises with its monstrous guardians.", 1.32f, "0E7490", "67E8F9", "1F6E7A", "17545E", "FDE68A", "A5F3FC", "Bubbles",
                     new List<EnemySpec>
                     {
                         E("Fishman Raider", EnemyArchetype.Grunt, 170, 17, 1f, 0.85f, 1.15f, BodyShape.Imp, WeaponType.Spear, C("0F766E"), C("99F6E4")),
@@ -467,7 +480,7 @@ namespace OneGodArmy
                         E("Abyss Archer", EnemyArchetype.Archer, 150, 19, 0.75f, 3.6f, 1f, BodyShape.Archer, WeaponType.Bow, C("164E63"), C("67E8F9"), 1f, AttackStyle.Projectile, ProjectileStyle.Water),
                     },
                     Boss("Kraken", 11000, 95, 2.2f, BodyShape.Kraken, WeaponType.None, "7C2D5A", "F9A8D4", 2.6f, BossMechanic.SummonMinions, BossMechanic.GroundSlam, BossMechanic.Regenerate)),
-                W(3, "Spartan Kingdom", "Fallen titans march on the warrior city.", 3.3f, "B45309", "FCD34D", "A16207", "854D0E", "DC2626", "FDE68A", "Dust",
+                W(3, "Spartan Kingdom", "Fallen titans march on the warrior city.", 1.26f, "B45309", "FCD34D", "A16207", "854D0E", "DC2626", "FDE68A", "Dust",
                     new List<EnemySpec>
                     {
                         E("Rogue Hoplite", EnemyArchetype.Grunt, 220, 20, 1f, 0.9f, 1.1f, BodyShape.Knight, WeaponType.Spear, C("991B1B"), C("FBBF24")),
@@ -477,7 +490,7 @@ namespace OneGodArmy
                         E("Berserker", EnemyArchetype.Runner, 260, 26, 1.3f, 0.85f, 2.2f, BodyShape.Imp, WeaponType.Axe, C("450A0A"), C("F87171"), 1f),
                     },
                     Boss("Fallen Titan", 15000, 110, 1.8f, BodyShape.Titan, WeaponType.Hammer, "57534E", "F97316", 2.7f, BossMechanic.GroundSlam, BossMechanic.SummonMinions, BossMechanic.Enrage)),
-                W(4, "Ancient Egypt", "Curses spill out of the desert tombs.", 4.3f, "F59E0B", "FEF3C7", "E7C27D", "C9A15B", "1E3A8A", "FDE68A", "Sand",
+                W(4, "Ancient Egypt", "Curses spill out of the desert tombs.", 1.22f, "F59E0B", "FEF3C7", "E7C27D", "C9A15B", "1E3A8A", "FDE68A", "Sand",
                     new List<EnemySpec>
                     {
                         E("Mummy", EnemyArchetype.Grunt, 280, 22, 0.9f, 0.85f, 0.95f, BodyShape.Ghost, WeaponType.Claws, C("D6CFB4"), C("1E3A8A")),
@@ -487,7 +500,7 @@ namespace OneGodArmy
                         E("Cult Priest", EnemyArchetype.Shaman, 230, 16, 0.8f, 3.2f, 0.9f, BodyShape.Mage, WeaponType.Staff, C("1E3A8A"), C("FBBF24"), 1f, AttackStyle.Projectile, ProjectileStyle.Orb),
                     },
                     Boss("Sphinx Pharaoh", 20000, 120, 2f, BodyShape.Beast, WeaponType.None, "CA8A04", "1E40AF", 2.6f, BossMechanic.Barrage, BossMechanic.SummonMinions, BossMechanic.Regenerate)),
-                W(5, "Asgard", "Frost giants climb the rainbow bridge.", 5.5f, "1E40AF", "C7D2FE", "CBD5E1", "94A3B8", "60A5FA", "E0F2FE", "Snow",
+                W(5, "Asgard", "Frost giants climb the rainbow bridge.", 1.2f, "1E40AF", "C7D2FE", "CBD5E1", "94A3B8", "60A5FA", "E0F2FE", "Snow",
                     new List<EnemySpec>
                     {
                         E("Draugr", EnemyArchetype.Grunt, 340, 25, 0.9f, 0.9f, 1f, BodyShape.Skeleton, WeaponType.Axe, C("94A3B8"), C("38BDF8")),
@@ -497,7 +510,7 @@ namespace OneGodArmy
                         E("Ice Wraith", EnemyArchetype.Flyer, 220, 20, 1.1f, 0.8f, 1.8f, BodyShape.Ghost, WeaponType.Claws, C("BAE6FD"), C("0EA5E9"), 0.9f),
                     },
                     Boss("Frost Jotun", 26000, 135, 1.8f, BodyShape.Titan, WeaponType.Axe, "BAE6FD", "1D4ED8", 2.8f, BossMechanic.GroundSlam, BossMechanic.Barrage, BossMechanic.Enrage)),
-                W(6, "Realm of Titans", "Kronos stirs in his prison beyond time.", 7f, "4C1D95", "F0ABFC", "6B21A8", "3B0764", "F59E0B", "E9D5FF", "Stars",
+                W(6, "Realm of Titans", "Kronos stirs in his prison beyond time.", 1.18f, "4C1D95", "F0ABFC", "6B21A8", "3B0764", "F59E0B", "E9D5FF", "Stars",
                     new List<EnemySpec>
                     {
                         E("Titan Spawn", EnemyArchetype.Grunt, 420, 30, 0.9f, 0.9f, 1f, BodyShape.Brute, WeaponType.Claws, C("6B21A8"), C("F59E0B"), 1.1f),
@@ -507,7 +520,7 @@ namespace OneGodArmy
                         E("Time Priest", EnemyArchetype.Shaman, 300, 22, 0.8f, 3.2f, 0.9f, BodyShape.Mage, WeaponType.Staff, C("4338CA"), C("F59E0B"), 1f, AttackStyle.Projectile, ProjectileStyle.Orb),
                     },
                     Boss("Kronos", 34000, 150, 2f, BodyShape.Emperor, WeaponType.Scythe, "4C1D95", "F59E0B", 2.7f, BossMechanic.TimeStop, BossMechanic.SummonMinions, BossMechanic.Barrage, BossMechanic.Enrage)),
-                W(7, "Primordial Chaos", "Before the gods, there was only Chaos.", 9f, "020617", "7E22CE", "1E1B4B", "0F172A", "F43F5E", "C084FC", "Void",
+                W(7, "Primordial Chaos", "Before the gods, there was only Chaos.", 1.14f, "020617", "7E22CE", "1E1B4B", "0F172A", "F43F5E", "C084FC", "Void",
                     new List<EnemySpec>
                     {
                         E("Void Spawn", EnemyArchetype.Grunt, 520, 34, 1f, 0.9f, 1.1f, BodyShape.Ghost, WeaponType.Claws, C("1E1B4B"), C("F43F5E")),

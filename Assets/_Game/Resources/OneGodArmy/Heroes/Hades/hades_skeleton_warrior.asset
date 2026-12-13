@@ -20,8 +20,8 @@ MonoBehaviour:
   description: Cheap, numerous and annoyingly persistent.
   manaCost: 2
   summonCooldown: 2.2
-  health: 210
-  damage: 25
+  health: 330
+  damage: 27
   attackSpeed: 1
   range: 0.85
   moveSpeed: 1.6

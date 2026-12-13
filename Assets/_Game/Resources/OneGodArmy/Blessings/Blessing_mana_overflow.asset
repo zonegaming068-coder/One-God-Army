@@ -17,7 +17,7 @@ MonoBehaviour:
   description: +{0}% mana regeneration
   rarity: 1
   effect: 10
-  value: 20
+  value: 5
   maxStacks: 4
   hasGodRestriction: 0
   exclusiveGod: 0

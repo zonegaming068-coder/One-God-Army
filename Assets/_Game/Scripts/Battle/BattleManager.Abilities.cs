@@ -188,20 +188,19 @@ namespace OneGodArmy
             return true;
         }
 
-        /// <summary>Army of the Damned (unchanged mechanics: 6 empowered summons, drain every enemy, heal the god).</summary>
+        /// <summary>Army of the Damned: 6 empowered temporary summons (own pool), drains every enemy, limited heal for the god.</summary>
         void ArmyOfTheDamned(GodAbilitySpec u, float dmg)
         {
-            for (int i = 0; i < 6; i++)
-
+            for (int i = 0; i < Bal.maxUltimateSummons; i++)
                     {
-                        var pos = new Vector2(Mathf.Lerp(-HalfWidth + 1f, HalfWidth - 1f, i / 5f), Mathf.Lerp(DeployMinY, DeployMaxY, 0.6f));
+                        var pos = new Vector2(Mathf.Lerp(-HalfWidth + 1f, HalfWidth - 1f, i / Mathf.Max(1f, Bal.maxUltimateSummons - 1f)), Mathf.Lerp(DeployMinY, DeployMaxY, 0.6f));
                         Schedule(i * 0.1f, () =>
                         {
                             Fx.Smoke(pos, new Color(0.3f, 1f, 0.7f, 0.7f), 4, 0.6f);
                             HeroFx.GodAbility("army_of_the_damned", pos, 0.9f, new Color(0.4f, 1f, 0.7f));
                             Fx.Flash(pos, new Color(0.3f, 1f, 0.7f), 1.5f, 0.4f);
-                            if (Minions >= Cfg.maxMinions + 6) return;
-                            var s = SpawnSummon(null, pos, 1.2f * u.power * (evolution >= EvolutionStage.Supreme ? 1.4f : 1f));
+                            if (UltimateSummons >= Bal.maxUltimateSummons) return;
+                            var s = SpawnSummon(null, pos, 1.6f * (evolution >= EvolutionStage.Supreme ? 1.25f : 1f), SummonPool.Ultimate);
                             s.view.SetStars(2, Color.green);
                         });
                     }
@@ -212,15 +211,17 @@ namespace OneGodArmy
                         if (!e.Alive) continue;
                         if (HadesFx.Ready && souls++ < 10) HadesFx.SoulDrain(e, () => god != null && god.view != null ? god.view.CenterWorld : Vector3.zero, Color.white);
                         else Fx.Lightning(e.view.CenterWorld, god.view.CenterWorld, new Color(0.4f, 1f, 0.7f, 0.8f), 0.08f, 0.5f, 6);
-                        drained += DealDamage(god, e, dmg * 0.6f, Element.Undead, false, true);
+                        drained += UltHit(e, dmg * 0.6f, Element.Undead, false);
                     }
-                    Heal(god, drained * 0.5f, true);
+                    Heal(god, Mathf.Min(drained * 0.25f, god.maxHp * Bal.ultMaxGodHeal), true, true);
         }
 
         public bool CastUltimate()
         {
             if (!UltimateReady) return false;
             ultCharge = 0f;
+            ultActiveUntil = simTime + godDef.ultimate.duration + 0.5f;
+            foreach (var e in enemies) e.ultDamageLeft = e.maxHp * Bal.ultBossDamageCap;
             Profile.Data.stats.ultimatesUsed++;
             Profile.Track(QuestType.UseUltimate, 1);
             var u = godDef.ultimate;
@@ -243,7 +244,7 @@ namespace OneGodArmy
                             {
                                 SkyBolt(e.view.CenterWorld, new Color(0.65f, 0.9f, 1f), 1.1f);
                                 HeroFx.GodAbility("wrath_of_olympus", e.view.CenterWorld + Vector3.up * 1.2f, 1.2f, new Color(0.65f, 0.9f, 1f));
-                                DealDamage(god, e, dmg * 0.35f, Element.Lightning, true, true);
+                                UltHit(e, dmg * 0.35f, Element.Lightning, true);
                                 if (e.Alive) e.AddStatus(StatusType.Stun, 0.3f, 1f);
                             }
                             if (alive.Count > 0) Fx.Shake(0.12f, 0.15f);
@@ -255,7 +256,7 @@ namespace OneGodArmy
                 {
                     // Hades' Ultimate clip: the army rises and the drain hits on its cast frame.
                     float cast = GodGesture("ultimate") ? GodCastTime("ultimate") : 0f;
-                    if (cast > 0f) { Schedule(cast, () => { if (state == State.Fighting) ArmyOfTheDamned(u, dmg); }); break; }
+                    if (cast > 0f) { Schedule(cast, () => { if (state == State.Fighting || state == State.Intro) ArmyOfTheDamned(u, dmg); }); break; }
                     ArmyOfTheDamned(u, dmg);
                     break;
                 }
@@ -279,12 +280,12 @@ namespace OneGodArmy
                         Schedule(0.3f + i * (u.duration / ticks), () =>
                         {
                             foreach (var e in enemies.ToList())
-                                if (e.Alive) DealDamage(god, e, dmg / ticks, Element.Water, false, true, true);
+                                if (e.Alive) UltHit(e, dmg / ticks, Element.Water, false, true);
                         });
                     break;
                 }
                 default:
-                    foreach (var e in enemies.ToList()) if (e.Alive) DealDamage(god, e, dmg, godDef.element, true, true);
+                    foreach (var e in enemies.ToList()) if (e.Alive) UltHit(e, dmg, godDef.element, true);
                     break;
             }
             Sfx.Play("ultimate");
@@ -317,6 +318,7 @@ namespace OneGodArmy
                 Fx.Shake(0.3f, 0.5f);
             }
 
+            TickReinforcements(b);
             b.bossMechanicTimer -= dt;
             if (b.bossMechanicTimer > 0) return;
             b.bossMechanicTimer = b.enraged ? Random.Range(4f, 5.5f) : Random.Range(6f, 8f);
@@ -359,14 +361,7 @@ namespace OneGodArmy
                 }
                 case BossMechanic.SummonMinions:
                 {
-                    var pool = setup.World.enemies.Where(e => e.archetype != EnemyArchetype.Brute).ToList();
-                    for (int i = 0; i < 3; i++)
-                    {
-                        var spec = pool[Random.Range(0, pool.Count)];
-                        var pos = b.Pos + new Vector2(Random.Range(-1.5f, 1.5f), Random.Range(0.3f, 1f));
-                        Fx.Smoke(pos, new Color(0.5f, 0.2f, 0.2f, 0.6f), 3, 0.6f);
-                        SpawnEnemy(spec, setup.power * 0.8f, pos);
-                    }
+                    SpawnBossMinions(b, 3, 0.8f);
                     Fx.Number(b.view.HeadWorld, "MINIONS!", new Color(1f, 0.5f, 0.3f), 1f);
                     break;
                 }

@@ -24,7 +24,7 @@ MonoBehaviour:
   backgroundTop: {r: 0.30980393, g: 0.49019608, b: 0.9411765, a: 1}
   backgroundBottom: {r: 0.0627451, g: 0.105882354, b: 0.27058825, a: 1}
   health: 2600
-  damage: 58
+  damage: 55
   attackSpeed: 1.15
   range: 6.8
   critChance: 0.1
@@ -34,28 +34,28 @@ MonoBehaviour:
   passive:
     type: 0
     name: Static Charge
-    description: Zeus' bolts chain to 2 extra enemies for 45% damage.
+    description: Zeus' bolts chain to 2 extra enemies for 25% damage.
     value1: 2
-    value2: 0.45
+    value2: 0.25
   active:
     type: 0
     name: Thunderbolt
     description: Calls down a massive bolt that damages and stuns enemies in an area.
-    cooldown: 9
+    cooldown: 12
     power: 4.5
     radius: 1.8
     duration: 1.2
   ultimate:
     type: 1
     name: Wrath of Olympus
-    description: A storm of lightning strikes every enemy on the battlefield repeatedly.
-    cooldown: 0
-    power: 3
+    description: A storm of lightning strikes random enemies for 3 seconds. Bosses lose at most 20% of their health.
+    cooldown: 75
+    power: 4
     radius: 0
     duration: 3
   evolutionPerks:
   - 'Mortal God: passive, active ability and ultimate.'
-  - 'Awakened God: +15% stats, divine aura and faster ultimate charge.'
+  - 'Awakened God: +15% stats, divine aura and 5% faster ultimate recharge.'
   - 'Ascended God: empowered active ability and halo of light.'
   - 'Supreme God: empowered ultimate and the supreme crown.'
   heroes:

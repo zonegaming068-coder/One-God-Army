@@ -23,32 +23,108 @@ MonoBehaviour:
   - zeus_divine_guardian
   - zeus_lightning_golem
   maxMana: 10
-  manaRegenPerSecond: 0.55
-  startMana: 5
+  manaRegenPerSecond: 0.42
+  startMana: 4
   deckSize: 6
   maxFieldHeroes: 16
-  maxMinions: 12
+  maxMinions: 4
   handSize: 4
   waveIntermission: 1.2
   campaignWaves: 5
   starHealthMult:
   - 1
-  - 1.8
-  - 3.2
+  - 1.6
+  - 2.35
   starDamageMult:
   - 1
-  - 1.7
-  - 3
+  - 1.5
+  - 2.05
   starAttackSpeedMult:
   - 1
-  - 1.15
-  - 1.35
+  - 1.08
+  - 1.18
   starAbilityMult:
   - 1
-  - 1.4
-  - 2
-  ultimateChargePerDamage: 0.0009
-  ultimateChargePerKill: 0.025
+  - 1.25
+  - 1.6
+  balance:
+    battleXp: 64000000a0000000fa0000007c01000026020000ee020000e80300004605000008070000a2080000960a0000f80c0000e60f00008813000048170000bc1b00000221000056270000e02e0000i
+    xpGrunt: 10
+    xpFlyer: 10
+    xpRunner: 12
+    xpArcher: 12
+    xpShaman: 16
+    xpBrute: 28
+    xpChampion: 110
+    xpBoss: 220
+    xpEliteMult: 3
+    xpTraitBonus: 0.25
+    xpPerEndlessWave: 0.12
+    maxOverflowRewards: 10
+    overflowGodHeal: 0.05
+    overflowGold: 25
+    levelUpDelay: 0.35
+    maxUltCooldownReduction: 0.25
+    awakenedUltCooldownReduction: 0.05
+    ultBossDamageCap: 0.2
+    ultSummonLifetime: 18
+    maxUltimateSummons: 6
+    ultMaxGodHeal: 0.2
+    heroHealPerSecond: 0.05
+    heroHealBurst: 0.15
+    godHealPerSecond: 0.008
+    godHealBurst: 0.04
+    maxLifesteal: 0.3
+    maxDamageReduction: 0.4
+    woundHealing: 0.4
+    waveHeal: 0.1
+    maxHardControl: 3.5
+    controlImmunity: 2
+    bossControlImmunity: 6
+    maxSlow: 0.5
+    maxBossSlow: 0.2
+    knockbackRecovery: 2
+    capacityStart: 6
+    capacityMax: 16
+    capacityCost: 0100000001000000020000000300000004000000i
+    minionLifetime: 14
+    hadesMinionBonus: 3
+    repeatCooldown: 0.6
+    maxRepeatStacks: 4
+    endlessBaseHp: 2.2
+    endlessBaseDamage: 1.9
+    endlessHpGrowth: 1.12
+    endlessDamageGrowth: 1.08
+    endlessHpGrowthLate: 1.025
+    endlessDamageGrowthLate: 1.014
+    taperStart: 5
+    taperEnd: 18
+    endlessBossShareLate: 0.55
+    endlessBaseCount: 7
+    endlessCountPerWave: 0.7
+    endlessMaxCount: 28
+    intermission: 1.6
+    modifierIntermission: 3.6
+    bloodMoonAttackSpeed: 0.3
+    manaCurse: 0.35
+    divineSilence: 0.5
+    undeadLegionChance: 0.35
+    undeadLegionHealth: 0.4
+    apocalypseStrength: 0.75
+    eliteHealth: 2.6
+    eliteDamage: 1.35
+    shieldedShare: 0.5
+    healerInterval: 4.5
+    healerAmount: 0.07
+    healerRadius: 2.6
+    woundDuration: 4
+    drainPerEnemy: 0.15
+    maxDrain: 0.45
+    bossWarningTime: 2.5
+    stagePowerStep: 0.055
+    towerPowerStep: 0.045
+    campaignGodLevelEnd: 28
+    campaignHeroLevelEnd: 8
   maxHeroLevel: 15
   heroCardsPerLevel: 02000000040000000a000000140000003200000064000000c80000009001000020030000e8030000dc050000d0070000b80b000088130000i
   heroGoldPerLevel: 14000000320000009600000090010000e8030000d0070000a00f0000401f0000983a0000a8610000409c000060ea000080380100a0860100i
@@ -89,8 +165,9 @@ MonoBehaviour:
   bossStageCrystals: 40
   trophiesPerWin: 12
   trophiesPerLoss: 4
-  endlessGoldPerWave: 25
-  endlessCrystalsPer10Waves: 15
+  endlessGoldPerWave: 45
+  endlessCrystalsPer10Waves: 20
+  endlessGodXpPerWave: 16
   dailyFreeGold: 200
   dailyFreeCrystals: 10
   loginRewardsGold: 6400000096000000c80000002c01000090010000f401000000000000i

@@ -8,33 +8,34 @@ namespace OneGodArmy
     public class BlessingState
     {
         readonly Dictionary<BlessingDefinition, int> stacks = new Dictionary<BlessingDefinition, int>();
+        // summed values per effect: read many times per hit, changed only when a blessing is picked
+        readonly float[] sums = new float[System.Enum.GetValues(typeof(BlessingEffect)).Length];
         public IEnumerable<KeyValuePair<BlessingDefinition, int>> All => stacks;
-        public int Count => stacks.Values.Sum();
+        public int Count { get; private set; }
 
         public int Stacks(BlessingDefinition b) => stacks.TryGetValue(b, out var n) ? n : 0;
+        public bool Maxed(BlessingDefinition b) => Stacks(b) >= b.maxStacks;
 
-        public float Sum(BlessingEffect e)
+        /// <summary>Total bonus of an effect. Ranks always add up, they never multiply each other.</summary>
+        public float Sum(BlessingEffect e) => sums[(int)e];
+
+        public bool Has(BlessingEffect e) => sums[(int)e] > 0f;
+
+        /// <summary>Adds one rank. Returns false (and changes nothing) at the maximum rank.</summary>
+        public bool Add(BlessingDefinition b)
         {
-            float v = 0;
-            foreach (var kv in stacks) if (kv.Key.effect == e) v += kv.Key.value * kv.Value;
-            return v;
-        }
-
-        public bool Has(BlessingEffect e) => stacks.Keys.Any(b => b.effect == e);
-
-        public void Add(BlessingDefinition b)
-        {
+            if (b == null || Maxed(b)) return false;
             stacks.TryGetValue(b, out var n);
             stacks[b] = n + 1;
+            sums[(int)b.effect] += b.value;
+            Count++;
+            return true;
         }
 
-        /// <summary>Rolls three distinct offers, weighted by rarity, respecting stack limits and god restrictions.</summary>
-        public List<BlessingDefinition> RollOffers(IList<BlessingDefinition> pool, GodId god, int count, bool luckyBoost)
+        /// <summary>Rolls distinct offers, weighted by rarity. Maxed blessings and those useless for this god / deck are left out.</summary>
+        public List<BlessingDefinition> RollOffers(IList<BlessingDefinition> pool, GodId god, IList<HeroDefinition> deck, int count, bool luckyBoost)
         {
-            var valid = pool.Where(b => (!b.hasGodRestriction || b.exclusiveGod == god) && Stacks(b) < b.maxStacks).ToList();
-            // Only offer element-specific damage when it matters.
-            valid.RemoveAll(b => b.effect == BlessingEffect.ElementDamagePct && god != GodId.Zeus);
-            valid.RemoveAll(b => b.effect == BlessingEffect.ChainJumps && god != GodId.Zeus);
+            var valid = pool.Where(b => b != null && (!b.hasGodRestriction || b.exclusiveGod == god) && !Maxed(b) && Useful(b, god, deck)).ToList();
             var result = new List<BlessingDefinition>();
             for (int i = 0; i < count && valid.Count > 0; i++)
             {
@@ -53,10 +54,30 @@ namespace OneGodArmy
             return result;
         }
 
+        static bool Useful(BlessingDefinition b, GodId god, IList<HeroDefinition> deck)
+        {
+            bool Any(System.Func<HeroDefinition, bool> f) => deck != null && deck.Any(f);
+            return b.effect switch
+            {
+                BlessingEffect.ElementDamagePct or BlessingEffect.ChainJumps => god == GodId.Zeus,
+                BlessingEffect.LegendaryAwakening => Any(h => h.rarity == Rarity.Legendary),
+                BlessingEffect.HumbleHeroes => Any(h => h.rarity <= Rarity.SuperRare),
+                BlessingEffect.TankHealthPct => Any(h => h.role == CombatRole.Tank),
+                BlessingEffect.RangedDamagePct => Any(h => IsRanged(h.role)),
+                BlessingEffect.HealingPct => Any(h => h.ability == HeroAbility.HealAllies || h.ability == HeroAbility.ShieldAllies || h.secondary == HeroAbility.ShieldAllies),
+                BlessingEffect.FlyingPct => Any(h => h.visual.flying),
+                BlessingEffect.Phalanx => Any(h => IsFront(h.role)) && Any(h => IsRanged(h.role)),
+                _ => true,
+            };
+        }
+
+        public static bool IsRanged(CombatRole r) => r == CombatRole.RangedDPS || r == CombatRole.Mage || r == CombatRole.Summoner;
+        public static bool IsFront(CombatRole r) => r == CombatRole.Tank || r == CombatRole.MeleeDPS;
+
         static float Weight(BlessingDefinition b, bool lucky)
         {
             float w = b.rarity switch { Rarity.Rare => 10f, Rarity.SuperRare => 7f, Rarity.Epic => 4.5f, Rarity.Mythic => 2f, _ => 0.8f };
-            if (lucky && b.rarity >= Rarity.Epic) w *= 2f;
+            if (lucky && b.rarity >= Rarity.Epic) w *= 1.5f;
             if (b.hasGodRestriction) w *= 1.6f;
             return w;
         }

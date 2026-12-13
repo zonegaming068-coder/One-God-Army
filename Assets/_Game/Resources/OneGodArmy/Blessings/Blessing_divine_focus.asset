@@ -17,7 +17,7 @@ MonoBehaviour:
   description: -{0}% god ability cooldown
   rarity: 1
   effect: 20
-  value: 15
+  value: 5
   maxStacks: 3
   hasGodRestriction: 0
   exclusiveGod: 0

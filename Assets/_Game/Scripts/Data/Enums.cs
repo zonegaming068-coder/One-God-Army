@@ -14,7 +14,7 @@ namespace OneGodArmy
 
     public enum ProjectileStyle { Arrow, Orb, Bolt, Bone, Water, Fireball, Spear, Feather }
 
-    public enum StatusType { Poison, Burn, Freeze, Slow, Stun, Curse, AttackSpeedBuff, DamageBuff }
+    public enum StatusType { Poison, Burn, Freeze, Slow, Stun, Curse, AttackSpeedBuff, DamageBuff, Wound }
 
     public enum TargetPriority { Nearest, LowestHealth, Backline, Strongest, God }
 
@@ -73,7 +73,9 @@ namespace OneGodArmy
         ExecuteThreshold, HealingRain, FrozenTime, HeroResurrection, CritChance, CritDamage,
         LegendaryAwakening, MoveSpeedPct, AbilityCooldownPct, UltChargePct, StartMana, Thorns,
         Lifesteal, BurnOnHit, PoisonOnHit, SlowOnHit, GodRangePct, HumbleHeroes, SummonCooldownPct,
-        GoldOnKill, StormCaller, SoulHarvest, TidalPulse, GodRegen, ManaOnKill
+        GoldOnKill, StormCaller, SoulHarvest, TidalPulse, GodRegen, ManaOnKill,
+        // Divine Progression update (append only: values are stored in assets)
+        DamageReduction, TankHealthPct, RangedDamagePct, HealingPct, FlyingPct, ElementalResonance, Phalanx
     }
 
     public enum GameMode { Campaign, EndlessSurvival, TitanHunt, TowerOfGods, DivineDungeon, GodVsGod }

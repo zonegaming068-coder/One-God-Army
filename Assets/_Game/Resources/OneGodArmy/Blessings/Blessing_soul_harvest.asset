@@ -17,7 +17,7 @@ MonoBehaviour:
   description: Soul Reap chance +{0}%
   rarity: 2
   effect: 33
-  value: 15
+  value: 4
   maxStacks: 3
   hasGodRestriction: 1
   exclusiveGod: 1

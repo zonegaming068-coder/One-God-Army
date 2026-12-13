@@ -17,8 +17,8 @@ MonoBehaviour:
   description: Each kill grants +{0} gold
   rarity: 0
   effect: 31
-  value: 2
-  maxStacks: 4
+  value: 1
+  maxStacks: 3
   hasGodRestriction: 0
   exclusiveGod: 0
   glyph: "\u25C9"

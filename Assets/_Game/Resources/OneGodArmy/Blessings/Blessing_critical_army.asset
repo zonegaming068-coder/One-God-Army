@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneGodArmy.BlessingDefinition
   id: critical_army
   displayName: Critical Army
-  description: +{0}% critical chance
+  description: +{0}% hero critical chance
   rarity: 1
   effect: 16
-  value: 10
-  maxStacks: 4
+  value: 3
+  maxStacks: 5
   hasGodRestriction: 0
   exclusiveGod: 0
   glyph: "\u2738"

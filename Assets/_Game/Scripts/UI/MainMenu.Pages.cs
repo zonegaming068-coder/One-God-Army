@@ -530,7 +530,7 @@ namespace OneGodArmy
                 ("Battles won", $"{d.stats.battlesWon}/{d.stats.battlesPlayed}"),
                 ("Enemies defeated", UI.Format(d.stats.enemiesKilled)),
                 ("Bosses defeated", d.stats.bossesDefeated.ToString()),
-                ("Endless best wave", d.endlessBestWave.ToString()),
+                ("Endless best wave", d.endlessBestWave + (d.endlessBestWaveLegacy > 0 ? $"  (old rules: {d.endlessBestWaveLegacy})" : "")),
                 ("Tower of Gods floor", (d.towerFloor + 1).ToString()),
                 ("Titans hunted", d.titanHuntBest.ToString()),
                 ("Heroes merged", d.stats.merges.ToString()),
