@@ -20,8 +20,8 @@ MonoBehaviour:
   description: Keeper of the sacred trident vault.
   manaCost: 5
   summonCooldown: 3.25
-  health: 900
-  damage: 40
+  health: 1000
+  damage: 45
   attackSpeed: 0.9
   range: 1.4
   moveSpeed: 1.3

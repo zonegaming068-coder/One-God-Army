@@ -20,8 +20,8 @@ MonoBehaviour:
   description: Death could not keep it from the sky.
   manaCost: 8
   summonCooldown: 4.3
-  health: 2150
-  damage: 90
+  health: 2750
+  damage: 116
   attackSpeed: 0.8
   range: 3.6
   moveSpeed: 1.4

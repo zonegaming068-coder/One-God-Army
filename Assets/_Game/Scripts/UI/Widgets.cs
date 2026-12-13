@@ -184,7 +184,10 @@ namespace OneGodArmy
             close.GetComponent<RectTransform>().Place(new Vector2(1, 1), new Vector2(-10, -10), new Vector2(90, 90));
             root.Group().alpha = 0;
             UI.TweenAlpha(root.Group(), 0, 1, 0.15f);
-            UI.TweenScale(panel.transform, Vector3.one * 0.85f, Vector3.one, 0.3f, Ease.OutBack);
+            // tall, narrow phones: shrink the panel so its edge and the close button stay on screen
+            float room = ((RectTransform)root.GetComponentInParent<Canvas>().transform).rect.width;
+            var fit = Vector3.one * (room > 0f ? Mathf.Min(1f, (room - 80f) / w) : 1f);
+            UI.TweenScale(panel.transform, fit * 0.85f, fit, 0.3f, Ease.OutBack);
             return p;
         }
 

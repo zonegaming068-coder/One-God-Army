@@ -20,8 +20,8 @@ MonoBehaviour:
   description: A living wave that refuses to break.
   manaCost: 5
   summonCooldown: 3.25
-  health: 1500
-  damage: 44
+  health: 1700
+  damage: 49
   attackSpeed: 0.7
   range: 1
   moveSpeed: 1

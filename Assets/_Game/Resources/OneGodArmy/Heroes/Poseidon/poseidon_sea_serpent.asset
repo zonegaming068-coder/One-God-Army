@@ -20,8 +20,8 @@ MonoBehaviour:
   description: Coils, waits, then fires.
   manaCost: 4
   summonCooldown: 2.9
-  health: 380
-  damage: 40
+  health: 430
+  damage: 46
   attackSpeed: 0.9
   range: 3.6
   moveSpeed: 1.5

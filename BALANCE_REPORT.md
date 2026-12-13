@@ -35,7 +35,7 @@ battles were won.
 | Temporary summons | 12, permanent | 4 for 14 s (Hades 7); Ultimate army separate: 6 for 18 s |
 | Mana | start 5, 0.55/s | start 4, 0.42/s |
 | Star 3 unit | HP x3.2, damage x3.0, speed x1.35 | HP x2.35, damage x2.05, speed x1.18 |
-| Same card repeatedly | no cost | +60% cooldown per repeat, up to 4 repeats |
+| Same card repeatedly | no cost | +60% cooldown per repeat, up to 6 repeats |
 | Healing | unlimited | heroes 5%/s, god 0.8%/s of max health, all sources together |
 | Stuns and freezes | could be permanent | max 3.5 s, then 2 s immunity (bosses 6 s) |
 | Heal between waves | 15% | 10%, heroes only |
@@ -65,31 +65,36 @@ The design values 1.12 and 1.08 are the growth per wave up to wave 6. They then 
 not be reached with capped blessings. Wave 1 starts at 2.2x / 1.9x because level 1 gods were still reaching wave 19.
 Everything is in `GameConfig.asset` > Balance.
 
-## 4. Endless results (skilled bot, two runs per cell)
+## 4. Endless results (final values, skilled bot, four runs per cell)
+
+Average wave, lowest and highest run in brackets:
 
 | God level | Target | Zeus | Hades | Poseidon |
 |---|---|---|---|---|
-| 1 | 5-10 | 12, 10 | 10, 10 | 10, 9 |
-| 5 | 10-15 | 18, 10 * | 10, 10 | 10, 10 * |
-| 10 | 15-25 | 18, 19 | 17, 15 | 13, 15 |
-| 20 | 25-40 | 30, 35 | 26, 30 | 24, 29 |
-| 30 | 40-60 | 51, 50 | 49, 40 | 55, 50 |
-| 50 | 70+ | 76, 80 | **65, 61** | 80, 85 |
+| 1 | 5-10 | 10.0 (10-10) | 9.8 (9-10) | 9.2 (8-10) |
+| 5 | 10-15 | 10.0 (10-10) | 10.0 (10-10) | 11.5 (10-16) |
+| 10 | 15-25 | 17.2 (13-20) | 20.2 (19-23) | 15.0 (14-16) |
+| 20 | 25-40 | 38.0 (28-47) | 26.0 (24-30) | 31.0 (24-39) |
+| 30 | 40-60 | 50.2 (50-51) | 45.8 (33-50) | 50.0 (50-50) |
+| 50 | 70+ | 81.5 (65-101) | 71.2 (62-80) | 78.8 (70-90) |
 
-\* measured one tuning step earlier (bosses slightly stronger, late growth slightly higher).
-Every run ended in a defeat; none hit the wave or time limit.
+All 18 averages are inside their target. Single runs can still fall outside it.
 
-Other play styles (one run each, Zeus / Hades / Poseidon):
+Other play styles (two runs each, averages, Zeus / Hades / Poseidon):
 
 | Bot | Level 1 | Level 20 |
 |---|---|---|
-| Casual | 9 / 8 / 6 | 28 / 21 / 16 |
-| Spam one card | 10 / 9 / 5 | 28 / 18 / 12 |
-| Afk | 3 / 3 / 4 | 9 / 9 / 10 |
+| Casual | 10 / 10 / 6.5 | 23.5 / 20.5 / 17.5 |
+| Spam one card | 6 / 6.5 / 5 | 19 / 14 / 10 |
+| Afk (measured before the final tuning) | 3 / 3 / 4 | 9 / 9 / 10 |
+
+Changes in the final tuning round: Thunder Knight weaker (510 health, 28 damage); Water Golem, Trident Guardian, Sea
+Serpent, Tide Mage, Cerberus, Bone Titan, Undead Dragon and Soul Emperor stronger; the repeated-card cooldown grows for
+up to 6 repeats instead of 4; campaign worlds 2 to 7 harder, world 8 slightly easier.
 
 ## 5. Ultimate frequency
 
-Average seconds between casts for the skilled bot: Zeus 83 to 142, Poseidon 89 to 120, Hades 114 to 141. This is longer
+Average seconds between casts for the skilled bot: Zeus 78 to 198, Poseidon 83 to 124, Hades 109 to 150. This is longer
 than the recharge time because charging stops between waves, and because Hades' charge waits until his temporary army is
 gone. Before: 10, 4 and 13 s.
 
@@ -99,14 +104,14 @@ Recommended Combat Power is shown on the home screen and for each stage on the m
 
 | Test | Result |
 |---|---|
-| Skilled, recommended level, stage 1-1 and all 8 world bosses, 3 gods | 27 of 27 won |
-| Casual, recommended level, 7 stages, 3 gods (before the last Hades and Poseidon buffs) | 18 of 21 won |
-| Skilled, half the recommended levels, 4 world bosses, 3 gods (same note) | 2 of 12 won |
+| Skilled, recommended level, 17 stages in all 8 worlds, 3 gods | 50 of 51 won (Zeus lost the last stage) |
+| Casual, recommended level, 12 stages, 3 gods | 32 of 36 won (all 4 losses with Poseidon at world bosses) |
+| Skilled, half the recommended level, 4 world bosses, 3 gods | 3 of 12 won |
 
 The reference player has god level 28 and hero level 8 at the last stage. That these levels are reached without
-purchases is an estimate from the reward formulas, not a measured play-through. Titan Hunt (2), Tower floors 1 and 10
-and the Dungeon were won at fitting levels; Tower floor 25 was lost at god level 22, after which Tower growth was
-lowered from 6% to 4.5% per floor (not simulated again).
+purchases is an estimate from the reward formulas, not a measured play-through. Tower floors 5, 10, 15 and 25 were won
+with all three gods at god levels 5, 12, 16 and 22; floor 40 was lost at god level 28. Titan Hunt (2) and the Dungeon
+were won at fitting levels. Tower, Titan Hunt and Dungeon were measured before the last hero changes.
 
 ## 7. Rule tests
 
@@ -119,20 +124,19 @@ being exceeded slightly by damage bonuses, and an error when a battle closed whi
 
 A live Hades battle at 2x speed ran at about 60 FPS in the Editor with no console errors.
 
-The WebGL build finishes with 0 errors (about 40 MB) and was started in a browser at phone size: home screen, Endless
-battle, summoning, XP bar, Ultimate and capacity work, with mouse and with simulated touch. Speed in the browser could
-not be judged because the window was in the background.
+The WebGL build finishes with 0 errors and was started in a browser at phone size (375 x 812): home screen, popups,
+Endless battle and summoning work with simulated touch, with no console errors. Speed in the browser could not be judged
+because the window was in the background. The build is about 75 MB since the sound and music were added (41 MB before).
+
+The `InputUpdateType.None` error of the previous build came from Unity's App UI package, which the game does not use. The
+define `APP_UI_EDITOR_ONLY` (WebGL, Android, iOS) now keeps that package out of builds. No package was changed.
 
 ## 8. Remaining problems
 
-- **Hades at level 50** reaches 61 to 65, below the 70+ target.
-- **Level 1** is at the top edge of its target with perfect play (one Zeus run reached 12).
-- **Waves 10, 20, 30...** are where many runs end: a boss and a modifier meet there.
-- **One-card play** with Zeus (Thunder Knight) still reaches wave 28 at level 20, close to a balanced army.
-- **Long runs:** a level 50 run lasts 43 to 59 minutes at 1x speed.
-- **Campaign is comfortable** for a skilled player at the recommended level (god usually near 100% health).
-- Two runs per cell show the range only roughly. Real players on real phones have not tested this balance yet.
+- **Single runs vary:** Hades at level 50 fell at wave 62 once, Zeus at 65; Hades at level 30 fell at wave 33 once.
+- **Level 1 and 5** runs mostly end at the first boss (wave 10).
+- **Casual players with Poseidon** have the hardest time: wave 17.5 at level 20, and all casual campaign losses.
+- **Long runs:** a level 50 run lasts 41 to 82 minutes at 1x speed.
+- **Tower floor 40** needs more than god level 28.
+- Four runs per cell show the range only roughly. Real players on real phones have not tested this balance yet.
 - Frame rate was not measured on a phone, and the new build was not tried on a real iPhone.
-- **One browser console error at start:** `InputUpdateType.None is not a valid update mask`. It was not in the 11 December
-  build. It appears while Unity's App UI package (installed through `com.unity.ai.inference`) starts its touch support;
-  that is the likely source, not proven. Clicks and simulated touch worked in spite of it. No package was changed.

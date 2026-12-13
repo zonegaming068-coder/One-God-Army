@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: Realm of Titans
   description: Kronos stirs in his prison beyond time.
   stageCount: 10
-  difficulty: 1.18
+  difficulty: 1.2
   skyTop: {r: 0.29803923, g: 0.11372549, b: 0.58431375, a: 1}
   skyBottom: {r: 0.9411765, g: 0.67058825, b: 0.9882353, a: 1}
   groundA: {r: 0.41960785, g: 0.12941177, b: 0.65882355, a: 1}

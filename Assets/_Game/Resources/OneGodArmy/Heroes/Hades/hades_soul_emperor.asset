@@ -20,8 +20,8 @@ MonoBehaviour:
   description: Rules the souls Hades does not bother with.
   manaCost: 8
   summonCooldown: 4.3
-  health: 1600
-  damage: 60
+  health: 2500
+  damage: 96
   attackSpeed: 0.85
   range: 3.4
   moveSpeed: 1.2

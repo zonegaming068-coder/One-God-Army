@@ -90,7 +90,7 @@ MonoBehaviour:
     minionLifetime: 14
     hadesMinionBonus: 3
     repeatCooldown: 0.6
-    maxRepeatStacks: 4
+    maxRepeatStacks: 6
     endlessBaseHp: 2.2
     endlessBaseDamage: 1.9
     endlessHpGrowth: 1.12

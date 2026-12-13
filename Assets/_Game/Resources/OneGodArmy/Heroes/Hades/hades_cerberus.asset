@@ -20,8 +20,8 @@ MonoBehaviour:
   description: The guardian of the gate, now unleashed.
   manaCost: 6
   summonCooldown: 3.6
-  health: 1700
-  damage: 70
+  health: 2200
+  damage: 90
   attackSpeed: 1
   range: 1.1
   moveSpeed: 1.8

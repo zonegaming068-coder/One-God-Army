@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: Spartan Kingdom
   description: Fallen titans march on the warrior city.
   stageCount: 10
-  difficulty: 1.26
+  difficulty: 1.4
   skyTop: {r: 0.7058824, g: 0.3254902, b: 0.03529412, a: 1}
   skyBottom: {r: 0.9882353, g: 0.827451, b: 0.3019608, a: 1}
   groundA: {r: 0.6313726, g: 0.38431373, b: 0.02745098, a: 1}

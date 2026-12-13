@@ -20,8 +20,8 @@ MonoBehaviour:
   description: Bends the healing waters of the deep.
   manaCost: 4
   summonCooldown: 2.9
-  health: 270
-  damage: 26
+  health: 290
+  damage: 28
   attackSpeed: 0.85
   range: 3.4
   moveSpeed: 1.3

@@ -56,7 +56,7 @@ namespace OneGodArmy
         public float minionLifetime = 14f;
         public int hadesMinionBonus = 3;
         [Tooltip("Summoning the same card again and again lengthens its cooldown by this much per repeat")] public float repeatCooldown = 0.6f;
-        public int maxRepeatStacks = 4;
+        public int maxRepeatStacks = 6;
 
         [Header("Endless")]
         [Tooltip("Strength of wave 1 compared with the first campaign stage")] public float endlessBaseHp = 2.2f;

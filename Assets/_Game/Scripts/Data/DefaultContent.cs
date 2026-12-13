@@ -85,7 +85,7 @@ namespace OneGodArmy
             Color blue = C("2F6FE0"), gold = C("F7C948"), white = C("E8F1FF"), sky = C("7CC4FF"), storm = C("4B5BA8");
             return new List<HeroDefinition>
             {
-                H(g, "Thunder Knight", Rarity.Rare, CombatRole.Tank, 3, 580, 30, 0.9f, 0.9f, 1.5f, AttackStyle.Melee, ProjectileStyle.Arrow,
+                H(g, "Thunder Knight", Rarity.Rare, CombatRole.Tank, 3, 510, 28, 0.9f, 0.9f, 1.5f, AttackStyle.Melee, ProjectileStyle.Arrow,
                     HeroAbility.ShieldAllies, 0.12f, 1.8f, 5, "Aegis Charge", "Every 5th strike shields nearby allies for 12% of their max health.",
                     BodyShape.Knight, WeaponType.Sword, blue, gold, 1f, false, "Olympus' front-line guard in storm-forged plate."),
                 H(g, "Storm Archer", Rarity.Rare, CombatRole.RangedDPS, 2, 230, 29, 1.1f, 4.2f, 1.6f, AttackStyle.Projectile, ProjectileStyle.Arrow,
@@ -151,19 +151,19 @@ namespace OneGodArmy
                     HeroAbility.Lifesteal, 0.28f, 0, 0, "Soul Drinker", "Heals for 28% of damage dealt.",
                     BodyShape.Knight, WeaponType.Sword, C("2A2A3A"), soul, 1.15f, false, "A fallen champion bound to Hades' will.")
                     .Sec(HeroAbility.Taunt, 2.2f),
-                H(g, "Cerberus", Rarity.Mythic, CombatRole.MeleeDPS, 6, 1700, 70, 1.0f, 1.1f, 1.8f, AttackStyle.Melee, ProjectileStyle.Fireball,
+                H(g, "Cerberus", Rarity.Mythic, CombatRole.MeleeDPS, 6, 2200, 90, 1.0f, 1.1f, 1.8f, AttackStyle.Melee, ProjectileStyle.Fireball,
                     HeroAbility.Cleave, 1.6f, 0.75f, 0, "Three Jaws", "Each bite strikes all nearby enemies.",
                     BodyShape.Beast, WeaponType.Claws, C("2E1A24"), ember, 1.5f, false, "The guardian of the gate, now unleashed.")
                     .Sec(HeroAbility.BurnHit, 0.3f, 3f),
-                H(g, "Bone Titan", Rarity.Mythic, CombatRole.Tank, 7, 3300, 88, 0.5f, 1.3f, 0.85f, AttackStyle.Melee, ProjectileStyle.Bone,
+                H(g, "Bone Titan", Rarity.Mythic, CombatRole.Tank, 7, 3500, 94, 0.5f, 1.3f, 0.85f, AttackStyle.Melee, ProjectileStyle.Bone,
                     HeroAbility.Summon, 2, 0.7f, 5, "Ossuary", "Every 5th slam raises 2 short-lived skeletons.",
                     BodyShape.Titan, WeaponType.Hammer, bone, soul, 1.7f, false, "Built from the bones of a thousand armies.")
                     .Sec(HeroAbility.Thorns, 0.25f),
-                H(g, "Undead Dragon", Rarity.Legendary, CombatRole.RangedDPS, 8, 2150, 90, 0.8f, 3.6f, 1.4f, AttackStyle.Projectile, ProjectileStyle.Orb,
+                H(g, "Undead Dragon", Rarity.Legendary, CombatRole.RangedDPS, 8, 2750, 116, 0.8f, 3.6f, 1.4f, AttackStyle.Projectile, ProjectileStyle.Orb,
                     HeroAbility.Splash, 1.7f, 0.75f, 0, "Plague Breath", "Toxic breath explodes and poisons the area.",
                     BodyShape.Dragon, WeaponType.None, C("3A3550"), soul, 1.6f, true, "Death could not keep it from the sky.")
                     .Sec(HeroAbility.PoisonHit, 0.4f, 4f),
-                H(g, "Soul Emperor", Rarity.Legendary, CombatRole.Summoner, 8, 1600, 60, 0.85f, 3.4f, 1.2f, AttackStyle.Beam, ProjectileStyle.Orb,
+                H(g, "Soul Emperor", Rarity.Legendary, CombatRole.Summoner, 8, 2500, 96, 0.85f, 3.4f, 1.2f, AttackStyle.Beam, ProjectileStyle.Orb,
                     HeroAbility.ChainLightning, 3, 0.65f, 0, "Soul Chain", "Soul beams chain between 4 enemies.",
                     BodyShape.Emperor, WeaponType.Staff, C("1B1530"), soul, 1.3f, false, "Rules the souls Hades does not bother with.")
                     .Sec(HeroAbility.Summon, 2, 0.8f),
@@ -182,17 +182,17 @@ namespace OneGodArmy
                 H(g, "Coral Archer", Rarity.Rare, CombatRole.RangedDPS, 3, 220, 28, 1.05f, 4.2f, 1.5f, AttackStyle.Projectile, ProjectileStyle.Arrow,
                     HeroAbility.SlowHit, 0.3f, 2f, 0, "Coral Barbs", "Arrows slow enemies by 30% for 2s.",
                     BodyShape.Archer, WeaponType.Bow, coral, pearl, 0.95f, false, "Her coral arrows never miss a tide."),
-                H(g, "Tide Mage", Rarity.SuperRare, CombatRole.Healer, 4, 270, 26, 0.85f, 3.4f, 1.3f, AttackStyle.Projectile, ProjectileStyle.Water,
+                H(g, "Tide Mage", Rarity.SuperRare, CombatRole.Healer, 4, 290, 28, 0.85f, 3.4f, 1.3f, AttackStyle.Projectile, ProjectileStyle.Water,
                     HeroAbility.HealAllies, 1.6f, 2.8f, 2, "Healing Tide", "Every 2nd cast heals nearby allies.",
                     BodyShape.Mage, WeaponType.Staff, deep, aqua, 1f, false, "Bends the healing waters of the deep."),
-                H(g, "Sea Serpent", Rarity.SuperRare, CombatRole.RangedDPS, 4, 380, 40, 0.9f, 3.6f, 1.5f, AttackStyle.Projectile, ProjectileStyle.Water,
+                H(g, "Sea Serpent", Rarity.SuperRare, CombatRole.RangedDPS, 4, 430, 46, 0.9f, 3.6f, 1.5f, AttackStyle.Projectile, ProjectileStyle.Water,
                     HeroAbility.Pierce, 2, 0, 0, "Pressure Jet", "Water jets pierce through 2 enemies.",
                     BodyShape.Serpent, WeaponType.None, C("14B8A6"), C("FDE68A"), 1.1f, false, "Coils, waits, then fires."),
-                H(g, "Water Golem", Rarity.Epic, CombatRole.Tank, 5, 1500, 44, 0.7f, 1.0f, 1.0f, AttackStyle.Melee, ProjectileStyle.Water,
+                H(g, "Water Golem", Rarity.Epic, CombatRole.Tank, 5, 1700, 49, 0.7f, 1.0f, 1.0f, AttackStyle.Melee, ProjectileStyle.Water,
                     HeroAbility.Taunt, 2.4f, 0, 0, "Undertow", "Pulls enemy attention to itself.",
                     BodyShape.Golem, WeaponType.None, C("38BDF8"), pearl, 1.35f, false, "A living wave that refuses to break.")
                     .Sec(HeroAbility.SlowHit, 0.35f, 2.5f),
-                H(g, "Trident Guardian", Rarity.Epic, CombatRole.Support, 5, 900, 40, 0.9f, 1.4f, 1.3f, AttackStyle.Melee, ProjectileStyle.Spear,
+                H(g, "Trident Guardian", Rarity.Epic, CombatRole.Support, 5, 1000, 45, 0.9f, 1.4f, 1.3f, AttackStyle.Melee, ProjectileStyle.Spear,
                     HeroAbility.RallyAura, 0.25f, 2.6f, 0, "War Conch", "Nearby allies attack 25% faster.",
                     BodyShape.Knight, WeaponType.Trident, deep, gold, 1.1f, false, "Keeper of the sacred trident vault.")
                     .Sec(HeroAbility.Knockback, 0.5f),
@@ -460,7 +460,7 @@ namespace OneGodArmy
                         E("Oracle of Rebellion", EnemyArchetype.Shaman, 160, 10, 0.7f, 3.0f, 0.9f, BodyShape.Mage, WeaponType.Staff, C("6D28D9"), C("FDE047"), 1f, AttackStyle.Projectile, ProjectileStyle.Orb, 5),
                     },
                     Boss("Minotaur King", 5200, 70, 1.4f, BodyShape.Brute, WeaponType.Axe, "7A3E1D", "F2C14E", 2.3f, BossMechanic.Charge, BossMechanic.GroundSlam, BossMechanic.Enrage)),
-                W(1, "Underworld", "The dead have broken loose from the river Styx.", 1.25f, "2A1B3D", "5B2A4A", "3A2B36", "2A1F29", "34D399", "7C3AED", "Embers",
+                W(1, "Underworld", "The dead have broken loose from the river Styx.", 1.36f, "2A1B3D", "5B2A4A", "3A2B36", "2A1F29", "34D399", "7C3AED", "Embers",
                     new List<EnemySpec>
                     {
                         E("Restless Shade", EnemyArchetype.Grunt, 150, 15, 1f, 0.85f, 1.2f, BodyShape.Ghost, WeaponType.Claws, C("4C3D66"), C("A7F3D0")),
@@ -470,7 +470,7 @@ namespace OneGodArmy
                         E("Fury", EnemyArchetype.Runner, 180, 20, 1.3f, 0.8f, 2.4f, BodyShape.Imp, WeaponType.Claws, C("7F1D1D"), C("F97316"), 0.95f),
                     },
                     Boss("Cerberus", 8000, 85, 1.5f, BodyShape.Beast, WeaponType.Claws, "2E1A24", "FF6B3D", 2.4f, BossMechanic.Barrage, BossMechanic.Charge, BossMechanic.Enrage)),
-                W(2, "Atlantis", "The drowned city rises with its monstrous guardians.", 1.32f, "0E7490", "67E8F9", "1F6E7A", "17545E", "FDE68A", "A5F3FC", "Bubbles",
+                W(2, "Atlantis", "The drowned city rises with its monstrous guardians.", 1.45f, "0E7490", "67E8F9", "1F6E7A", "17545E", "FDE68A", "A5F3FC", "Bubbles",
                     new List<EnemySpec>
                     {
                         E("Fishman Raider", EnemyArchetype.Grunt, 170, 17, 1f, 0.85f, 1.15f, BodyShape.Imp, WeaponType.Spear, C("0F766E"), C("99F6E4")),
@@ -480,7 +480,7 @@ namespace OneGodArmy
                         E("Abyss Archer", EnemyArchetype.Archer, 150, 19, 0.75f, 3.6f, 1f, BodyShape.Archer, WeaponType.Bow, C("164E63"), C("67E8F9"), 1f, AttackStyle.Projectile, ProjectileStyle.Water),
                     },
                     Boss("Kraken", 11000, 95, 2.2f, BodyShape.Kraken, WeaponType.None, "7C2D5A", "F9A8D4", 2.6f, BossMechanic.SummonMinions, BossMechanic.GroundSlam, BossMechanic.Regenerate)),
-                W(3, "Spartan Kingdom", "Fallen titans march on the warrior city.", 1.26f, "B45309", "FCD34D", "A16207", "854D0E", "DC2626", "FDE68A", "Dust",
+                W(3, "Spartan Kingdom", "Fallen titans march on the warrior city.", 1.4f, "B45309", "FCD34D", "A16207", "854D0E", "DC2626", "FDE68A", "Dust",
                     new List<EnemySpec>
                     {
                         E("Rogue Hoplite", EnemyArchetype.Grunt, 220, 20, 1f, 0.9f, 1.1f, BodyShape.Knight, WeaponType.Spear, C("991B1B"), C("FBBF24")),
@@ -490,7 +490,7 @@ namespace OneGodArmy
                         E("Berserker", EnemyArchetype.Runner, 260, 26, 1.3f, 0.85f, 2.2f, BodyShape.Imp, WeaponType.Axe, C("450A0A"), C("F87171"), 1f),
                     },
                     Boss("Fallen Titan", 15000, 110, 1.8f, BodyShape.Titan, WeaponType.Hammer, "57534E", "F97316", 2.7f, BossMechanic.GroundSlam, BossMechanic.SummonMinions, BossMechanic.Enrage)),
-                W(4, "Ancient Egypt", "Curses spill out of the desert tombs.", 1.22f, "F59E0B", "FEF3C7", "E7C27D", "C9A15B", "1E3A8A", "FDE68A", "Sand",
+                W(4, "Ancient Egypt", "Curses spill out of the desert tombs.", 1.36f, "F59E0B", "FEF3C7", "E7C27D", "C9A15B", "1E3A8A", "FDE68A", "Sand",
                     new List<EnemySpec>
                     {
                         E("Mummy", EnemyArchetype.Grunt, 280, 22, 0.9f, 0.85f, 0.95f, BodyShape.Ghost, WeaponType.Claws, C("D6CFB4"), C("1E3A8A")),
@@ -500,7 +500,7 @@ namespace OneGodArmy
                         E("Cult Priest", EnemyArchetype.Shaman, 230, 16, 0.8f, 3.2f, 0.9f, BodyShape.Mage, WeaponType.Staff, C("1E3A8A"), C("FBBF24"), 1f, AttackStyle.Projectile, ProjectileStyle.Orb),
                     },
                     Boss("Sphinx Pharaoh", 20000, 120, 2f, BodyShape.Beast, WeaponType.None, "CA8A04", "1E40AF", 2.6f, BossMechanic.Barrage, BossMechanic.SummonMinions, BossMechanic.Regenerate)),
-                W(5, "Asgard", "Frost giants climb the rainbow bridge.", 1.2f, "1E40AF", "C7D2FE", "CBD5E1", "94A3B8", "60A5FA", "E0F2FE", "Snow",
+                W(5, "Asgard", "Frost giants climb the rainbow bridge.", 1.3f, "1E40AF", "C7D2FE", "CBD5E1", "94A3B8", "60A5FA", "E0F2FE", "Snow",
                     new List<EnemySpec>
                     {
                         E("Draugr", EnemyArchetype.Grunt, 340, 25, 0.9f, 0.9f, 1f, BodyShape.Skeleton, WeaponType.Axe, C("94A3B8"), C("38BDF8")),
@@ -510,7 +510,7 @@ namespace OneGodArmy
                         E("Ice Wraith", EnemyArchetype.Flyer, 220, 20, 1.1f, 0.8f, 1.8f, BodyShape.Ghost, WeaponType.Claws, C("BAE6FD"), C("0EA5E9"), 0.9f),
                     },
                     Boss("Frost Jotun", 26000, 135, 1.8f, BodyShape.Titan, WeaponType.Axe, "BAE6FD", "1D4ED8", 2.8f, BossMechanic.GroundSlam, BossMechanic.Barrage, BossMechanic.Enrage)),
-                W(6, "Realm of Titans", "Kronos stirs in his prison beyond time.", 1.18f, "4C1D95", "F0ABFC", "6B21A8", "3B0764", "F59E0B", "E9D5FF", "Stars",
+                W(6, "Realm of Titans", "Kronos stirs in his prison beyond time.", 1.2f, "4C1D95", "F0ABFC", "6B21A8", "3B0764", "F59E0B", "E9D5FF", "Stars",
                     new List<EnemySpec>
                     {
                         E("Titan Spawn", EnemyArchetype.Grunt, 420, 30, 0.9f, 0.9f, 1f, BodyShape.Brute, WeaponType.Claws, C("6B21A8"), C("F59E0B"), 1.1f),
@@ -520,7 +520,7 @@ namespace OneGodArmy
                         E("Time Priest", EnemyArchetype.Shaman, 300, 22, 0.8f, 3.2f, 0.9f, BodyShape.Mage, WeaponType.Staff, C("4338CA"), C("F59E0B"), 1f, AttackStyle.Projectile, ProjectileStyle.Orb),
                     },
                     Boss("Kronos", 34000, 150, 2f, BodyShape.Emperor, WeaponType.Scythe, "4C1D95", "F59E0B", 2.7f, BossMechanic.TimeStop, BossMechanic.SummonMinions, BossMechanic.Barrage, BossMechanic.Enrage)),
-                W(7, "Primordial Chaos", "Before the gods, there was only Chaos.", 1.14f, "020617", "7E22CE", "1E1B4B", "0F172A", "F43F5E", "C084FC", "Void",
+                W(7, "Primordial Chaos", "Before the gods, there was only Chaos.", 1.12f, "020617", "7E22CE", "1E1B4B", "0F172A", "F43F5E", "C084FC", "Void",
                     new List<EnemySpec>
                     {
                         E("Void Spawn", EnemyArchetype.Grunt, 520, 34, 1f, 0.9f, 1.1f, BodyShape.Ghost, WeaponType.Claws, C("1E1B4B"), C("F43F5E")),
