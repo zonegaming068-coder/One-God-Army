@@ -24,6 +24,8 @@ namespace OneGodArmy.Simulation
         public int seed = 1;
         public int maxWave = 90;
         public float maxMinutes = 45f;
+        /// <summary>Endless: wave to start from (a checkpoint).</summary>
+        public int startWave = 1;
     }
 
     /// <summary>
@@ -158,7 +160,7 @@ namespace OneGodArmy.Simulation
                 GameMode.TitanHunt => BattleSetup.TitanHunt(j.world),
                 GameMode.TowerOfGods => BattleSetup.Tower(j.stage),
                 GameMode.DivineDungeon => BattleSetup.Dungeon(),
-                _ => BattleSetup.Endless(),
+                _ => BattleSetup.Endless(j.startWave),
             };
             var bm = BattleManager.Create();
             bm.manualStep = true;

@@ -54,7 +54,7 @@ namespace OneGodArmy
             var stats = UI.Rect(b, "stats");
             stats.Place(new Vector2(0.5f, 1), new Vector2(0, -760), new Vector2(880, 230));
             string Stat(string n, string v) => $"<color=#A9B4D6>{n}</color>  {v}";
-            var left = UI.Text(stats, Stat("Health", $"{h.health * mult:0}") + "\n" + Stat("Damage", $"{h.damage * mult:0}") + "\n" + Stat("Attack speed", $"{h.attackSpeed:0.0}/s"), 34, Color.white, false, TextAlignmentOptions.TopLeft);
+            var left = UI.Text(stats, Stat("Health", $"{h.health * mult * GameDatabase.Instance.config.balance.heroHealth:0}") + "\n" + Stat("Damage", $"{h.damage * mult:0}") + "\n" + Stat("Attack speed", $"{h.attackSpeed:0.0}/s"), 34, Color.white, false, TextAlignmentOptions.TopLeft);
             left.rectTransform.Stretch(20, 0, 450, 0);
             var right = UI.Text(stats, Stat("Range", h.range > 1.5f ? "Ranged" : "Melee") + "\n" + Stat("Units", h.unitsPerSummon.ToString()) + "\n" + Stat("Cooldown", $"{h.summonCooldown:0.#}s"), 34, Color.white, false, TextAlignmentOptions.TopLeft);
             right.rectTransform.Stretch(470, 0, 10, 0);
@@ -63,7 +63,9 @@ namespace OneGodArmy
             ab.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -1010), new Vector2(880, 250));
             var at = UI.Text(ab.transform, (h.abilityName ?? "Ability").ToUpperInvariant(), 40, Palette.Gold, true, TextAlignmentOptions.TopLeft);
             at.rectTransform.Stretch(24, 16, 24, 180);
-            var ad = UI.Text(ab.transform, string.IsNullOrEmpty(h.abilityDescription) ? h.description : h.abilityDescription, 30, Palette.TextLight, false, TextAlignmentOptions.TopLeft);
+            var evo = MergePowers.Evolved(h); var div = MergePowers.Divine(h);
+            string merges = (evo.Valid ? $"\n<color=#8FD8FF>2 stars:</color> {evo.name}. {evo.description}" : "") + (div.Valid ? $"\n<color=#FFD54A>3 stars:</color> {div.name}. {div.description}" : "");
+            var ad = UI.Text(ab.transform, (string.IsNullOrEmpty(h.abilityDescription) ? h.description : h.abilityDescription) + merges, 30, Palette.TextLight, false, TextAlignmentOptions.TopLeft);
             ad.rectTransform.Stretch(24, 70, 24, 14);
             ad.enableAutoSizing = true; ad.fontSizeMin = 18; ad.fontSizeMax = 30;
 
@@ -383,6 +385,27 @@ namespace OneGodArmy
         }
 
         // ------------------------------------------------------------ titan hunt
+
+        /// <summary>Endless start: wave 1, or a checkpoint the record has unlocked (shorter runs for strong gods).</summary>
+        public static void Endless(MainMenu m)
+        {
+            var points = BattleSetup.EndlessCheckpoints(Profile.Data.endlessBestWave);
+            if (points.Count <= 1) { App.StartBattle(BattleSetup.Endless()); return; }
+            var p = Popup.Open(Root(m), "ENDLESS", 980, 1400, new Color(0.18f, 0.1f, 0.3f));
+            var content = Scroll(p);
+            Line(content, $"Record: wave {Profile.Data.endlessBestWave}. Start from a later wave: you get the blessings and the army a full run would have by then, and a few calm seconds to place it.", 30, Palette.TextLight, 120);
+            for (int i = points.Count - 1; i >= 0; i--)
+            {
+                int w = points[i];
+                var row = UI.Row(content, 170);
+                var panel = UI.Panel(row, Color.Lerp(Palette.PanelDark, Palette.ButtonPurple, i == points.Count - 1 ? 0.35f : 0.15f), "start", true);
+                panel.rectTransform.Stretch();
+                string sub = w == 1 ? "The full run" : i == points.Count - 1 ? "Your furthest checkpoint" : "Checkpoint";
+                UI.Text(panel.transform, $"WAVE {w}\n<size=60%>{sub}</size>", 46, Color.white, true, TextAlignmentOptions.Left).rectTransform.Stretch(40, 10, 280, 10);
+                var b = UI.Button(panel.transform, "START", Palette.ButtonGreen, () => { p.Close(); App.StartBattle(BattleSetup.Endless(w)); }, 230, 110, 44);
+                b.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-140, 0), new Vector2(230, 110));
+            }
+        }
 
         public static void TitanHunt(MainMenu m)
         {

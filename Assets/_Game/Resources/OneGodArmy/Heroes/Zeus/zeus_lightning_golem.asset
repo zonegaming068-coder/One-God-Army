@@ -20,8 +20,8 @@ MonoBehaviour:
   description: A walking storm cloud bound in marble.
   manaCost: 5
   summonCooldown: 3.25
-  health: 1550
-  damage: 52
+  health: 1750
+  damage: 54
   attackSpeed: 0.6
   range: 1
   moveSpeed: 1

@@ -20,8 +20,8 @@ MonoBehaviour:
   description: Each head breathes a different storm.
   manaCost: 6
   summonCooldown: 3.6
-  health: 1150
-  damage: 50
+  health: 1250
+  damage: 55
   attackSpeed: 1
   range: 3.6
   moveSpeed: 1.1

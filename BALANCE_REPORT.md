@@ -8,6 +8,48 @@ a bot through the same calls the HUD uses (1/30 s steps, no effects). Raw result
 random cards and blessings), **Spam** (first card only, no merging), **Afk** (never summons). A bot is not a person:
 use these waves to compare settings, not as a promise for a real player.
 
+## 2026-12-24 update: equal Army Capacity, merge abilities, shorter Endless
+
+Changes, then one retune with all of them in (skilled bot, two runs per cell unless noted):
+
+| | Before | Now |
+|---|---|---|
+| Army Capacity cost | 1 / 1 / 2 / 3 / 4 by rarity | 1 place for every hero; the maximum still grows 6 to 16 with god level |
+| Merge 2 stars | more stats | more stats + a second ability (the hero's own, or a role skill) |
+| Merge 3 stars | more stats | more stats + a Divine power by role (e.g. Whirlwind, Arc Surge, Divine Aegis, Death Mark) |
+| Card hero health | 100% | 85% (`heroHealth`) |
+| Temporary summons (minions, skeletons, Ultimate army) | 60% of the copied hero | 42% (`summonHealth`) |
+| Endless growth after the taper | HP x1.025, damage x1.014 per wave | HP x1.07, damage x1.07 per wave, taper to wave 25 |
+| Endless squads | gap 5.2 s, up to 28 enemies, +0.7 per wave | gap 4.2 s down to 2.4 s, up to 22, +0.5 per wave; pause between waves 1.2 s |
+| A wave that drags on | nothing | after 32 s (62 s on a boss wave) enemies deal +3.5% damage per second |
+| Endless start | wave 1 only | wave 1 or a checkpoint (11, 21, 31...) once the record is 5 waves past it |
+| Checkpoint start | | all Battle XP of the skipped waves (blessings first), the army filled and merged (2 stars, 3 stars from wave 31), full mana and Ultimate, 8 calm seconds; rewards pay played waves fully and skipped ones at 25% |
+| Zeus | | god health 2900, Ultimate power 4.6, Lightning Golem / Thunder Hydra / Sky Titan / Storm Dragon / Divine Guardian a little stronger |
+| Poseidon | | Tidal Blessing regeneration 0.9%/s |
+| Campaign worlds 4 to 6 | difficulty 1.40 / 1.36 / 1.30 | 1.34 / 1.30 / 1.25 |
+
+Equal capacity alone made armies much stronger: Endless at god level 20 went from about wave 30 to wave 70 to 83, and
+level 10 from 17 to 36 to 48 (one run each took up to an hour). After the retune:
+
+| God level | Zeus | Hades | Poseidon | Run length from wave 1 |
+|---|---|---|---|---|
+| 1 | 10 | 10 | 7.5 | 4 to 5 min |
+| 5 | 16.5 | 10.5 | 11.5 | 6 to 10 min |
+| 10 | 24 (3 runs) | 23 | 24.5 | 12 to 15 min |
+| 20 | 35 (3 runs) | 40.5 | 48.5 | 23 to 34 min |
+| 30 | 42 (3 runs) | 47 | 52.5 | 29 to 35 min |
+| 50 | 49 (3 runs) | 54 | 57.5 | 34 to 37 min |
+
+Short battles come from the checkpoints: a run from the furthest checkpoint reaches the same record as a full run
+(level 20 from wave 21: Zeus 33, Hades 40, Poseidon 47; level 50 from wave 41: 48.5 / 52 / 54) in a fraction of the
+time, because it starts 5 to 14 waves below the record. A full run from wave 1 is still there for players who want it.
+Zeus stays about 10% behind the other two at high levels, inside the spread of earlier versions.
+
+Campaign at the recommended level: skilled bot **51 of 51** wins, casual bot **31 of 36** (losses only on world
+bosses; before this update 32 of 36). Rule tests: **56 of 56** pass, 6 of them new (every hero learns two new
+abilities, 2-star and 3-star merges teach them, card heroes and summons have less health, checkpoints open 5 waves
+after them, a checkpoint start brings its wave, mana and Battle XP, and calm seconds before its enemies).
+
 ## 1. What was wrong
 
 | Cause found in the code | Effect measured before the change (god level 1, Endless) |

@@ -67,6 +67,52 @@ namespace OneGodArmy
             XpGained?.Invoke(x);
         }
 
+        /// <summary>Endless from a later wave: the Battle XP a full run would have earned by then (its blessings are
+        /// chosen before the first wave), full mana and a calm first wave to build the army.</summary>
+        void StartFromCheckpoint(int firstWave)
+        {
+            var rng = Random.state;
+            float xp = 0f;
+            for (int i = 0; i < firstWave; i++)
+                foreach (var sp in WaveDirector.Build(setup, i).spawns)
+                    xp += sp.boss != null || sp.champion ? (sp.champion ? Bal.xpChampion : Bal.xpBoss) * sp.xpMult : sp.enemy != null ? XpOf(sp.enemy, sp.traits, sp.xpMult) : 0f;
+            Random.state = rng;
+            progress.Add(xp * Bal.checkpointXpShare);
+            mana = Cfg.maxMana;
+            checkpointCalm = Bal.checkpointCalm;
+        }
+
+        /// <summary>A checkpoint start comes with the army a full run would have built by then: the deck fills the
+        /// Army Capacity and twins merge (2 stars from wave 11, 3 stars from wave 31). The player still commands it.</summary>
+        void BuildCheckpointArmy(int firstWave)
+        {
+            int maxStars = firstWave >= 30 ? 3 : 2;
+            buildingArmy = true;
+            for (int round = 0; round < 30; round++)
+            {
+                bool any = false;
+                foreach (int c in Enumerable.Range(0, setup.deck.Count).OrderByDescending(i => setup.deck[i].manaCost))
+                {
+                    cardCooldowns[c] = 0f; mana = Cfg.maxMana;
+                    if (Summon(c)) any = true;
+                }
+                foreach (var p in players) p.spawning = false;
+                foreach (var (a, b) in MergeablePairs().ToList())
+                    if (a.Alive && b.Alive && a.stars < maxStars && Merge(a, b)) any = true;
+                if (!any) break;
+            }
+            buildingArmy = false;
+            for (int c = 0; c < cardCooldowns.Length; c++) cardCooldowns[c] = 0f;
+            lastCard = -1; repeats = 0;
+            mana = Cfg.maxMana;
+            ultCharge = 1f;
+        }
+
+        bool buildingArmy;
+
+        /// <summary>Seconds of the checkpoint's first wave before its enemies start to arrive.</summary>
+        float checkpointCalm;
+
         void TickProgress(float dt)
         {
             if (progress.Pending == 0 || state == State.Blessing || !god.Alive) return;
@@ -219,6 +265,9 @@ namespace OneGodArmy
 
         // ------------------------------------------------------------ army capacity
 
+        /// <summary>A merge unlocked a new ability (the HUD shows it).</summary>
+        public event System.Action<Unit, MergePowers.Power> MergeUnlocked;
+
         public enum SummonBlock { None, State, Capacity, Cooldown, Mana }
 
         public int MaxCapacity => Cfg.ArmyCapacity(godProg.level) + Mathf.RoundToInt(ProgressionBonuses.Get(setup.god, MetaStat.ArmyCapacity));
@@ -231,7 +280,8 @@ namespace OneGodArmy
                 return n;
             }
         }
-        public int CapacityCost(HeroDefinition h) => Bal.CapacityOf(h.rarity);
+        /// <summary>Every hero takes one place in the army, whatever its rarity.</summary>
+        public int CapacityCost(HeroDefinition h) => 1;
         /// <summary>Points one press of the card needs (cards that summon two units need room for both).</summary>
         public int CardCapacity(HeroDefinition h) => CapacityCost(h) * Mathf.Max(1, h.unitsPerSummon);
 

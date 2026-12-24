@@ -160,7 +160,8 @@ namespace OneGodArmy
             int s = Mathf.Clamp(u.stars, 1, 3) - 1;
             float lvl = Profile.HeroLevelMultiplier(u.heroLevel);
             float summonMul = u.isSummon ? 0.6f * u.summonPower : 1f;
-            u.maxHp = h.health * lvl * Cfg.starHealthMult[s] * (1f + HealthBonusPct(h) / 100f) * summonMul;
+            float healthMul = u.isSummon ? Bal.summonHealth * u.summonPower : Bal.heroHealth;
+            u.maxHp = h.health * lvl * Cfg.starHealthMult[s] * (1f + HealthBonusPct(h) / 100f) * healthMul;
             u.damage = h.damage * lvl * Cfg.starDamageMult[s] * (1f + DamageBonusPct(u) / 100f) * summonMul;
             u.attackSpeed = h.attackSpeed * Cfg.starAttackSpeedMult[s] * (1f + (blessings.Sum(BlessingEffect.AttackSpeedPct) + (h.visual.flying ? blessings.Sum(BlessingEffect.FlyingPct) : 0f)) / 100f);
             u.moveSpeed = h.moveSpeed * (1f + blessings.Sum(BlessingEffect.MoveSpeedPct) / 100f);
@@ -175,10 +176,15 @@ namespace OneGodArmy
             u.rarity = h.rarity;
             u.ability = h.ability; u.abilityV1 = h.abilityValue1; u.abilityV2 = h.abilityValue2;
             u.abilityEvery = h.abilityEveryNAttacks; u.abilityChance = h.abilityChance;
-            u.secondary = h.secondary; u.secondaryV1 = h.secondaryValue1; u.secondaryV2 = h.secondaryValue2;
+            // merges unlock abilities: 2 stars the second ability, 3 stars a Divine power (summoned units get neither)
+            var evo = MergePowers.Evolved(h);
+            bool evolved = u.stars >= 2 && !u.isSummon && evo.Valid;
+            u.secondary = evolved ? evo.ability : HeroAbility.None; u.secondaryV1 = evolved ? evo.v1 : 0f; u.secondaryV2 = evolved ? evo.v2 : 0f;
+            var div = u.stars >= 3 && !u.isSummon ? MergePowers.Divine(h) : default;
+            u.divine = div.ability; u.divineV1 = div.v1; u.divineV2 = div.v2;
             u.abilityMult = Cfg.starAbilityMult[s];
             u.radius = 0.3f * h.visual.size;
-            u.tauntRadius = h.ability == HeroAbility.Taunt ? h.abilityValue1 : h.secondary == HeroAbility.Taunt ? h.secondaryValue1 : 0f;
+            u.tauntRadius = h.ability == HeroAbility.Taunt ? h.abilityValue1 : u.secondary == HeroAbility.Taunt ? u.secondaryV1 : 0f;
             u.aggroRange = 99f;
             u.hp = u.maxHp * frac;
             float giant = 1f + blessings.Sum(BlessingEffect.HeroHealthPct) / 100f * 0.35f;
@@ -610,6 +616,7 @@ namespace OneGodArmy
                 bool cc = u.secondary == HeroAbility.StunHit || u.secondary == HeroAbility.FreezeHit || u.secondary == HeroAbility.Knockback || u.secondary == HeroAbility.Summon || u.secondary == HeroAbility.ShieldAllies || u.secondary == HeroAbility.ChainLightning;
                 if (!cc || u.attackCount % 3 == 0) ApplyAbility(u, u.secondary, u.secondaryV1, u.secondaryV2, t, dealt);
             }
+            if (u.divine != HeroAbility.None && u.attackCount % MergePowers.Every(u.divine) == 0) ApplyAbility(u, u.divine, u.divineV1, u.divineV2, t, dealt);
             if (u.team == Team.Player && !u.isGod)
             {
                 float burn = blessings.Sum(BlessingEffect.BurnOnHit) / 100f;
@@ -768,7 +775,7 @@ namespace OneGodArmy
             {
                 amount *= OutgoingMul(src, t, el);
             }
-            if (t.team == Team.Player) amount *= IncomingMul(t);
+            if (t.team == Team.Player) amount *= IncomingMul(t) * HordeFury;
             if (t.Has(StatusType.Curse)) amount *= 1f + t.StatusValue(StatusType.Curse);
             if (t.isGod && setup.mode == GameMode.Campaign && setup.stage == 0 && setup.world == 0) amount *= 0.6f; // gentle first battle
             amount *= Random.Range(0.92f, 1.08f);
@@ -887,7 +894,7 @@ namespace OneGodArmy
             if (u.rebirthAvailable)
             {
                 u.rebirthAvailable = false;
-                float mult = u.ability == HeroAbility.Rebirth ? u.abilityV1 : u.secondaryV1;
+                float mult = u.ability == HeroAbility.Rebirth ? u.abilityV1 : u.hero != null ? u.hero.secondaryValue1 : 1f;
                 foreach (var e in InRadius(enemies, u.Pos, 2.4f)) DealDamage(u, e, u.damage * mult * 3f, Element.Fire, false, true);
                 Fx.Flash(u.view.CenterWorld, new Color(1f, 0.6f, 0.2f), 5f, 0.6f);
                 Fx.Burst(u.view.CenterWorld, new Color(1f, 0.6f, 0.2f), 30, 5f, 0.3f, 0.8f, 1f);
@@ -1016,7 +1023,10 @@ namespace OneGodArmy
             Fx.Burst(keep.view.CenterWorld, col, keep.stars == 3 ? 30 : 16, 4f, 0.25f, 0.7f, 2f);
             if (keep.stars == 3) { Fx.Shake(0.15f, 0.3f); SkyBolt(keep.view.CenterWorld, col, 1f); }
             HeroFx.Merge(keep);
-            Fx.Number(keep.view.HeadWorld + Vector3.up * 0.3f, keep.stars == 3 ? "3 STARS - DIVINE!" : "2 STARS - EVOLVED!", col, 1f, 1.1f);
+            var gained = keep.stars == 3 ? MergePowers.Divine(keep.hero) : MergePowers.Evolved(keep.hero);
+            Fx.Number(keep.view.HeadWorld + Vector3.up * 0.3f, keep.stars == 3 ? "DIVINE!" : "EVOLVED!", col, 1f, 1.1f);
+            if (gained.Valid) Fx.Number(keep.view.HeadWorld + Vector3.up * 0.75f, "NEW: " + gained.name.ToUpperInvariant(), Color.Lerp(col, Color.white, 0.4f), 0.85f, 1.6f);
+            if (!buildingArmy) MergeUnlocked?.Invoke(keep, gained);
             Profile.Data.stats.merges++;
             Profile.Track(QuestType.MergeHeroes, 1);
             Sfx.Play("merge");

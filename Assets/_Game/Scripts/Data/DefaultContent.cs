@@ -98,23 +98,23 @@ namespace OneGodArmy
                     HeroAbility.Dash, 0, 0, 6, "Dive Strike", "Dives onto the enemy back line. Repeats every 6 attacks.",
                     BodyShape.Bird, WeaponType.Claws, white, gold, 0.9f, true, "Zeus' sacred eagle hunts the weakest prey.")
                     .Sec(HeroAbility.StunHit, 0.4f),
-                H(g, "Lightning Golem", Rarity.Epic, CombatRole.Tank, 5, 1550, 52, 0.6f, 1.0f, 1.0f, AttackStyle.Melee, ProjectileStyle.Arrow,
+                H(g, "Lightning Golem", Rarity.Epic, CombatRole.Tank, 5, 1750, 54, 0.6f, 1.0f, 1.0f, AttackStyle.Melee, ProjectileStyle.Arrow,
                     HeroAbility.Thorns, 0.35f, 0, 0, "Static Hull", "Reflects 35% of melee damage taken.",
                     BodyShape.Golem, WeaponType.None, C("5B6C9E"), sky, 1.35f, false, "A walking storm cloud bound in marble.")
                     .Sec(HeroAbility.Cleave, 1.4f, 0.6f),
-                H(g, "Divine Guardian", Rarity.Epic, CombatRole.Support, 4, 720, 30, 0.8f, 2.6f, 1.3f, AttackStyle.Projectile, ProjectileStyle.Spear,
+                H(g, "Divine Guardian", Rarity.Epic, CombatRole.Support, 4, 800, 32, 0.8f, 2.6f, 1.3f, AttackStyle.Projectile, ProjectileStyle.Spear,
                     HeroAbility.ShieldAllies, 0.2f, 2.6f, 3, "Sacred Bulwark", "Every 3rd attack shields allies for 20% of max health.",
                     BodyShape.Knight, WeaponType.Spear, white, gold, 1.05f, false, "Temple sentinel blessed with an unbreakable aegis.")
                     .Sec(HeroAbility.Taunt, 2f),
-                H(g, "Thunder Hydra", Rarity.Mythic, CombatRole.Mage, 6, 1150, 50, 1.0f, 3.6f, 1.1f, AttackStyle.Projectile, ProjectileStyle.Bolt,
+                H(g, "Thunder Hydra", Rarity.Mythic, CombatRole.Mage, 6, 1250, 55, 1.0f, 3.6f, 1.1f, AttackStyle.Projectile, ProjectileStyle.Bolt,
                     HeroAbility.Multishot, 2, 0, 0, "Three Heads", "Every attack hits 3 different enemies.",
                     BodyShape.Hydra, WeaponType.None, C("3D5AFE"), sky, 1.4f, false, "Each head breathes a different storm.")
                     .Sec(HeroAbility.StunHit, 0.25f),
-                H(g, "Sky Titan", Rarity.Mythic, CombatRole.Tank, 7, 2700, 92, 0.5f, 1.3f, 0.9f, AttackStyle.Melee, ProjectileStyle.Arrow,
+                H(g, "Sky Titan", Rarity.Mythic, CombatRole.Tank, 7, 3100, 96, 0.5f, 1.3f, 0.9f, AttackStyle.Melee, ProjectileStyle.Arrow,
                     HeroAbility.Cleave, 2.0f, 1.0f, 0, "Heaven Splitter", "Every blow crushes all enemies around the target.",
                     BodyShape.Titan, WeaponType.Hammer, C("8EA2D8"), gold, 1.7f, false, "A titan who chose to defend Olympus.")
                     .Sec(HeroAbility.Knockback, 1.0f),
-                H(g, "Storm Dragon", Rarity.Legendary, CombatRole.RangedDPS, 8, 2000, 82, 0.8f, 3.6f, 1.4f, AttackStyle.Projectile, ProjectileStyle.Bolt,
+                H(g, "Storm Dragon", Rarity.Legendary, CombatRole.RangedDPS, 8, 2200, 90, 0.8f, 3.6f, 1.4f, AttackStyle.Projectile, ProjectileStyle.Bolt,
                     HeroAbility.Splash, 1.6f, 0.8f, 0, "Tempest Breath", "Lightning breath explodes on impact.",
                     BodyShape.Dragon, WeaponType.None, C("2541B2"), C("9BE7FF"), 1.6f, true, "Ancient dragon of the high storms.")
                     .Sec(HeroAbility.ChainLightning, 2, 0.5f),
@@ -270,10 +270,10 @@ namespace OneGodArmy
 
             var zeus = God(GodId.Zeus, "ZEUS", "King of Olympus", Element.Lightning, 0, true, C("3B82F6"), C("FACC15"), C("4F7DF0"), C("101B45"));
             zeus.lore = "Ruler of the sky. His storms answer only to him.";
-            zeus.health = 2600; zeus.damage = 55; zeus.attackSpeed = 1.15f; zeus.range = 6.8f; zeus.projectile = ProjectileStyle.Bolt;
+            zeus.health = 2900; zeus.damage = 55; zeus.attackSpeed = 1.15f; zeus.range = 6.8f; zeus.projectile = ProjectileStyle.Bolt;
             zeus.passive = new GodPassiveSpec { type = GodPassiveType.StaticCharge, name = "Static Charge", value1 = 2, value2 = 0.25f, description = "Zeus' bolts chain to 2 extra enemies for 25% damage." };
             zeus.active = new GodAbilitySpec { type = GodAbilityType.Thunderbolt, name = "Thunderbolt", cooldown = 12f, power = 4.5f, radius = 1.8f, duration = 1.2f, description = "Calls down a massive bolt that damages and stuns enemies in an area." };
-            zeus.ultimate = new GodAbilitySpec { type = GodAbilityType.WrathOfOlympus, name = "Wrath of Olympus", cooldown = 75f, power = 4.0f, radius = 0, duration = 3f, description = "A storm of lightning strikes random enemies for 3 seconds. Bosses lose at most 20% of their health." };
+            zeus.ultimate = new GodAbilitySpec { type = GodAbilityType.WrathOfOlympus, name = "Wrath of Olympus", cooldown = 75f, power = 4.6f, radius = 0, duration = 3f, description = "A storm of lightning strikes random enemies for 3 seconds. Bosses lose at most 20% of their health." };
             zeus.visual.body = BodyShape.Emperor; zeus.visual.weapon = WeaponType.Bolt; zeus.visual.primary = C("F1F5FF"); zeus.visual.secondary = C("FACC15"); zeus.visual.glow = C("7DD3FC"); zeus.visual.animSet = "Zeus";
             zeus.heroes = ZeusHeroes();
             list.Add(zeus);
@@ -291,7 +291,7 @@ namespace OneGodArmy
             var pos = God(GodId.Poseidon, "POSEIDON", "Lord of the Seas", Element.Water, 750, true, C("06B6D4"), C("FDE68A"), C("0E7490"), C("031B2E"));
             pos.lore = "The ocean rises when he is angry. He is often angry.";
             pos.health = 3100; pos.damage = 54; pos.attackSpeed = 1.05f; pos.range = 6.5f; pos.projectile = ProjectileStyle.Water;
-            pos.passive = new GodPassiveSpec { type = GodPassiveType.TidalBlessing, name = "Tidal Blessing", value1 = 0.007f, value2 = 0.2f, description = "Heroes regenerate 0.7% health per second. Poseidon's attacks slow by 20%." };
+            pos.passive = new GodPassiveSpec { type = GodPassiveType.TidalBlessing, name = "Tidal Blessing", value1 = 0.009f, value2 = 0.2f, description = "Heroes regenerate 0.9% health per second. Poseidon's attacks slow by 20%." };
             pos.active = new GodAbilitySpec { type = GodAbilityType.TidalWave, name = "Tidal Wave", cooldown = 13f, power = 2.4f, radius = 1.4f, duration = 1.6f, description = "A great wave sweeps up the field, damaging and pushing back every enemy it hits." };
             pos.ultimate = new GodAbilitySpec { type = GodAbilityType.Maelstrom, name = "Maelstrom", cooldown = 80f, power = 5f, duration = 3f, description = "A vast whirlpool freezes all enemies and crushes them with the weight of the sea." };
             pos.visual.weapon = WeaponType.Trident; pos.visual.primary = C("0E4D92"); pos.visual.secondary = C("FDE68A"); pos.visual.glow = C("67E8F9");
@@ -480,7 +480,7 @@ namespace OneGodArmy
                         E("Abyss Archer", EnemyArchetype.Archer, 150, 19, 0.75f, 3.6f, 1f, BodyShape.Archer, WeaponType.Bow, C("164E63"), C("67E8F9"), 1f, AttackStyle.Projectile, ProjectileStyle.Water),
                     },
                     Boss("Kraken", 11000, 95, 2.2f, BodyShape.Kraken, WeaponType.None, "7C2D5A", "F9A8D4", 2.6f, BossMechanic.SummonMinions, BossMechanic.GroundSlam, BossMechanic.Regenerate)),
-                W(3, "Spartan Kingdom", "Fallen titans march on the warrior city.", 1.4f, "B45309", "FCD34D", "A16207", "854D0E", "DC2626", "FDE68A", "Dust",
+                W(3, "Spartan Kingdom", "Fallen titans march on the warrior city.", 1.34f, "B45309", "FCD34D", "A16207", "854D0E", "DC2626", "FDE68A", "Dust",
                     new List<EnemySpec>
                     {
                         E("Rogue Hoplite", EnemyArchetype.Grunt, 220, 20, 1f, 0.9f, 1.1f, BodyShape.Knight, WeaponType.Spear, C("991B1B"), C("FBBF24")),
@@ -490,7 +490,7 @@ namespace OneGodArmy
                         E("Berserker", EnemyArchetype.Runner, 260, 26, 1.3f, 0.85f, 2.2f, BodyShape.Imp, WeaponType.Axe, C("450A0A"), C("F87171"), 1f),
                     },
                     Boss("Fallen Titan", 15000, 110, 1.8f, BodyShape.Titan, WeaponType.Hammer, "57534E", "F97316", 2.7f, BossMechanic.GroundSlam, BossMechanic.SummonMinions, BossMechanic.Enrage)),
-                W(4, "Ancient Egypt", "Curses spill out of the desert tombs.", 1.36f, "F59E0B", "FEF3C7", "E7C27D", "C9A15B", "1E3A8A", "FDE68A", "Sand",
+                W(4, "Ancient Egypt", "Curses spill out of the desert tombs.", 1.3f, "F59E0B", "FEF3C7", "E7C27D", "C9A15B", "1E3A8A", "FDE68A", "Sand",
                     new List<EnemySpec>
                     {
                         E("Mummy", EnemyArchetype.Grunt, 280, 22, 0.9f, 0.85f, 0.95f, BodyShape.Ghost, WeaponType.Claws, C("D6CFB4"), C("1E3A8A")),
@@ -500,7 +500,7 @@ namespace OneGodArmy
                         E("Cult Priest", EnemyArchetype.Shaman, 230, 16, 0.8f, 3.2f, 0.9f, BodyShape.Mage, WeaponType.Staff, C("1E3A8A"), C("FBBF24"), 1f, AttackStyle.Projectile, ProjectileStyle.Orb),
                     },
                     Boss("Sphinx Pharaoh", 20000, 120, 2f, BodyShape.Beast, WeaponType.None, "CA8A04", "1E40AF", 2.6f, BossMechanic.Barrage, BossMechanic.SummonMinions, BossMechanic.Regenerate)),
-                W(5, "Asgard", "Frost giants climb the rainbow bridge.", 1.3f, "1E40AF", "C7D2FE", "CBD5E1", "94A3B8", "60A5FA", "E0F2FE", "Snow",
+                W(5, "Asgard", "Frost giants climb the rainbow bridge.", 1.25f, "1E40AF", "C7D2FE", "CBD5E1", "94A3B8", "60A5FA", "E0F2FE", "Snow",
                     new List<EnemySpec>
                     {
                         E("Draugr", EnemyArchetype.Grunt, 340, 25, 0.9f, 0.9f, 1f, BodyShape.Skeleton, WeaponType.Axe, C("94A3B8"), C("38BDF8")),

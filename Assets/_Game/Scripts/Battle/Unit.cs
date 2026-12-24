@@ -78,6 +78,9 @@ namespace OneGodArmy
         public float traitTimer;
         /// <summary>Boss health the current Ultimate may still remove.</summary>
         public float ultDamageLeft;
+        /// <summary>3-star Divine power (see MergePowers).</summary>
+        public HeroAbility divine;
+        public float divineV1, divineV2;
         public int reinforcementsCalled;
         public float attackSpeedMul = 1f;
         float hardControlTime, controlImmune, knockRecovery;

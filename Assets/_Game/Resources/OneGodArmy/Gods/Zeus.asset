@@ -23,7 +23,7 @@ MonoBehaviour:
   accentColor: {r: 0.98039216, g: 0.8, b: 0.08235294, a: 1}
   backgroundTop: {r: 0.30980393, g: 0.49019608, b: 0.9411765, a: 1}
   backgroundBottom: {r: 0.0627451, g: 0.105882354, b: 0.27058825, a: 1}
-  health: 2600
+  health: 2900
   damage: 55
   attackSpeed: 1.15
   range: 6.8
@@ -50,7 +50,7 @@ MonoBehaviour:
     name: Wrath of Olympus
     description: A storm of lightning strikes random enemies for 3 seconds. Bosses lose at most 20% of their health.
     cooldown: 75
-    power: 4
+    power: 4.6
     radius: 0
     duration: 3
   evolutionPerks:

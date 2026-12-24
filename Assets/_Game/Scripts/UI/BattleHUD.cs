@@ -64,6 +64,7 @@ namespace OneGodArmy
             Toaster.Init(root);
             bm.WaveStarted += _ => { };
             bm.Banner += ShowBanner;
+            bm.MergeUnlocked += OnMergeUnlocked;
             bm.BlessingOffered += ShowBlessings;
             bm.BossSpawned += ShowBoss;
             bm.Ended += ShowResult;
@@ -74,6 +75,7 @@ namespace OneGodArmy
             if (bm == null) return;
             extra.Unbind();
             bm.Banner -= ShowBanner;
+            bm.MergeUnlocked -= OnMergeUnlocked;
             bm.BlessingOffered -= ShowBlessings;
             bm.BossSpawned -= ShowBoss;
             bm.Ended -= ShowResult;
@@ -141,7 +143,6 @@ namespace OneGodArmy
                 cv.levelText.text = "LV " + bm.HeroLevel(cv.hero);
                 var slot = cv.gameObject.AddComponent<CardSlot>();
                 slot.Init(this, bm, i, cv);
-                BattleHudProgress.CapacityBadge(cv, bm.CardCapacity(cv.hero));
                 cards.Add(cv);
             }
 
@@ -444,6 +445,40 @@ namespace OneGodArmy
 
         // ------------------------------------------------------------ results
 
+        void OnMergeUnlocked(Unit u, MergePowers.Power p)
+        {
+            if (!p.Valid || u == null || u.hero == null) return;
+            Toaster.Show($"{u.hero.displayName} ({u.stars} stars) learned {p.name}: {p.description}");
+        }
+
+        /// <summary>After a defeat: how close the next goals are, so one more battle feels worth it.</summary>
+        void OneMoreTry(Transform o, BattleResult r)
+        {
+            var lines = new List<string>();
+            if (bm.setup.mode == GameMode.EndlessSurvival)
+            {
+                int gap = r.previousBest - r.wavesCleared;
+                if (r.wavesCleared > r.previousBest) lines.Add($"<color=#FFD54A>NEW RECORD: WAVE {r.wavesCleared}!</color>");
+                else if (gap == 0) lines.Add($"You matched your record of <color=#FFD54A>{r.previousBest}</color> waves");
+                else lines.Add($"Only <color=#FFD54A>{gap} wave{(gap == 1 ? "" : "s")}</color> to your record ({r.previousBest})");
+            }
+            else if (bm.setup.mode == GameMode.Campaign || bm.setup.mode == GameMode.TowerOfGods)
+            {
+                int total = Mathf.Max(1, bm.setup.waveCount);
+                lines.Add(bm.wave >= total - 1 ? "You reached the <color=#FFD54A>final wave</color>!" : $"You reached wave <color=#FFD54A>{bm.wave + 1}/{total}</color>");
+            }
+            var gp = Profile.God(bm.setup.god);
+            int need = GameDatabase.Instance.config.GodXpForLevel(gp.level) - gp.xp;
+            lines.Add(need <= 0 ? $"<color=#7CFFB2>God level {gp.level + 1} is ready: level up!</color>" : $"<color=#8FD8FF>{UI.Format(need)} XP</color> to god level {gp.level + 1}");
+            var strip = UI.Panel(o, new Color(0.14f, 0.1f, 0.26f, 0.95f), "oneMoreTry");
+            strip.rectTransform.Place(new Vector2(0.5f, 0.183f), Vector2.zero, new Vector2(900, 150));
+            var t = UI.Text(strip.transform, string.Join("\n", lines), 40, Color.white, true);
+            t.rectTransform.Stretch(24, 12, 24, 12);
+            t.enableAutoSizing = true; t.fontSizeMin = 20; t.fontSizeMax = 40;
+            strip.transform.localScale = Vector3.zero;
+            UI.TweenScale(strip.transform, Vector3.zero, Vector3.one, 0.35f, Ease.OutBack, 1.4f);
+        }
+
         void ShowResult(BattleResult r)
         {
             StartCoroutine(ResultRoutine(r));
@@ -530,6 +565,8 @@ namespace OneGodArmy
             TextReward($"BATTLE LV {bm.progress.Level}", new Color(1f, 0.85f, 0.4f));
             foreach (var h in r.newHeroes) TextReward("NEW HERO\n" + h.displayName.ToUpper(), Palette.Of(h.rarity));
 
+            if (!r.victory) OneMoreTry(o, r);
+
             var btnRow = UI.Rect(o, "buttons");
             btnRow.HBand(0.08f, 40, 160, 40, 40);
             var home = UI.Button(btnRow, "CONTINUE", Palette.ButtonGreen, () => App.ReturnToMenu(), 440, 150, 60);
@@ -538,7 +575,7 @@ namespace OneGodArmy
             if (canNext || canRetry || bm.setup.mode == GameMode.TowerOfGods || bm.setup.mode == GameMode.EndlessSurvival)
             {
                 home.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), new Vector2(-240, 0), new Vector2(440, 150));
-                string label = canNext ? "NEXT" : "RETRY";
+                string label = canNext ? "NEXT" : r.victory ? "PLAY AGAIN" : "ONE MORE TRY";
                 var setup = bm.setup;
                 var next = UI.Button(btnRow, label, Palette.ButtonOrange, () =>
                 {
@@ -554,9 +591,10 @@ namespace OneGodArmy
                         s = BattleSetup.Campaign(world, stage);
                     }
                     else if (setup.mode == GameMode.TowerOfGods) s = BattleSetup.Tower(Profile.Data.towerFloor);
-                    else if (setup.mode == GameMode.EndlessSurvival) s = BattleSetup.Endless();
+                    else if (setup.mode == GameMode.EndlessSurvival) s = BattleSetup.Endless(setup.startWave);
                     App.StartBattle(s);
-                }, 440, 150, 60);
+                }, 440, 150, r.victory ? 60 : 52);
+                if (!r.victory) UIAnimator.On(next.transform).pulse = 0.05f;
                 next.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), new Vector2(240, 0), new Vector2(440, 150));
             }
             else home.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(520, 150));
@@ -644,7 +682,7 @@ namespace OneGodArmy
         void Refuse()
         {
             if (bm.CheckSummon(index) == BattleManager.SummonBlock.Capacity)
-                Toaster.Show($"Army Capacity {bm.UsedCapacity}/{bm.MaxCapacity}: {card.hero.displayName} needs {bm.CardCapacity(card.hero)}. Merge twins to make room");
+                Toaster.Show($"Army full ({bm.UsedCapacity}/{bm.MaxCapacity}). Merge twins to make room");
             Deny();
         }
 

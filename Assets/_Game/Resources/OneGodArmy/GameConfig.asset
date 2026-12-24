@@ -86,8 +86,9 @@ MonoBehaviour:
     knockbackRecovery: 2
     capacityStart: 6
     capacityMax: 16
-    capacityCost: 0100000001000000020000000300000004000000i
     minionLifetime: 14
+    heroHealth: 0.85
+    summonHealth: 0.42
     hadesMinionBonus: 3
     repeatCooldown: 0.6
     maxRepeatStacks: 6
@@ -95,15 +96,23 @@ MonoBehaviour:
     endlessBaseDamage: 1.9
     endlessHpGrowth: 1.12
     endlessDamageGrowth: 1.08
-    endlessHpGrowthLate: 1.025
-    endlessDamageGrowthLate: 1.014
+    endlessHpGrowthLate: 1.07
+    endlessDamageGrowthLate: 1.07
     taperStart: 5
-    taperEnd: 18
+    taperEnd: 25
     endlessBossShareLate: 0.55
     endlessBaseCount: 7
-    endlessCountPerWave: 0.7
-    endlessMaxCount: 28
-    intermission: 1.6
+    endlessCountPerWave: 0.5
+    endlessMaxCount: 22
+    intermission: 1.2
+    squadGap: 4.2
+    squadGapPerWave: 0.05
+    squadGapMin: 2.4
+    furyAfter: 32
+    furyPerSecond: 0.035
+    endlessCheckpointStep: 10
+    checkpointXpShare: 1
+    checkpointCalm: 8
     modifierIntermission: 3.6
     bloodMoonAttackSpeed: 0.3
     manaCurse: 0.35

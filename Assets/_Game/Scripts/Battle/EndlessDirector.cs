@@ -142,7 +142,7 @@ namespace OneGodArmy
                 BuildSquad(plan, world, formation, size, t, wave, hp, dmg, xp);
                 left -= size;
                 squadIndex++;
-                t += Mathf.Max(3.2f, 5.2f - wave * 0.05f) + size * 0.15f;
+                t += Mathf.Max(b.squadGapMin, b.squadGap - wave * b.squadGapPerWave) + size * 0.15f;
             }
             AssignTraits(plan, wave, b);
 

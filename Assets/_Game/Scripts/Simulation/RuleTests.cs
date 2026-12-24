@@ -55,6 +55,8 @@ namespace OneGodArmy.Simulation
                 foreach (var g in new[] { GodId.Zeus, GodId.Hades, GodId.Poseidon }) Ultimate(g);
                 Blessings();
                 Capacity();
+                Merges();
+                Checkpoints();
                 Saves();
             }
             finally { Fx.Suppressed = false; Random.state = seed; if (Profile.InSandbox) Profile.EndSandbox(); Time.timeScale = 1f; }
@@ -212,12 +214,51 @@ namespace OneGodArmy.Simulation
             }
         }
 
+        static void Merges()
+        {
+            var db = GameDatabase.Instance; var b = db.config.balance;
+            Check("Every hero learns a new ability at 2 and at 3 stars", db.AllHeroes.All(h => MergePowers.Evolved(h).Valid && MergePowers.Divine(h).Valid
+                && MergePowers.Evolved(h).ability != h.ability && MergePowers.Divine(h).ability != h.ability && MergePowers.Divine(h).ability != MergePowers.Evolved(h).ability));
+            var bm = Start(GodId.Zeus, 1, out _);
+            Run(bm, 2f);
+            bm.god.maxHp = bm.god.hp = 1e9f;
+            for (int i = 0; i < 4; i++) { for (int c = 0; c < bm.cardCooldowns.Length; c++) bm.cardCooldowns[c] = 0f; bm.mana = 10f; bm.Summon(0); }
+            foreach (var p in bm.players) p.spawning = false;
+            var units = bm.players.Where(p => p.Alive && !p.isGod && !p.isSummon && p.hero == bm.setup.deck[0]).ToList();
+            var h = bm.setup.deck[0];
+            var one = units[0];
+            Check("Card heroes have less health than before", Mathf.Abs(one.maxHp - h.health * Profile.HeroLevelMultiplier(one.heroLevel) * b.heroHealth) < 1f && b.heroHealth < 1f, $"{one.maxHp:0} of {h.health:0}");
+            Check("A 1-star hero has no second ability yet", one.secondary == HeroAbility.None && one.divine == HeroAbility.None);
+            bool m1 = units.Count >= 4 && bm.Merge(units[0], units[1]) && bm.Merge(units[2], units[3]);
+            Check("A 2-star merge teaches the second ability", m1 && units[0].stars == 2 && units[0].secondary == MergePowers.Evolved(h).ability, units[0].secondary.ToString());
+            bool m2 = m1 && bm.Merge(units[0], units[2]);
+            Check("A 3-star merge adds the Divine power", m2 && units[0].stars == 3 && units[0].divine == MergePowers.Divine(h).ability && units[0].secondary == MergePowers.Evolved(h).ability, units[0].divine.ToString());
+            End(bm);
+            Check("Temporary summons are weaker than before", b.summonHealth < 0.6f, b.summonHealth.ToString("0.00"));
+        }
+
+        static void Checkpoints()
+        {
+            Check("Endless checkpoints open 5 waves after them", BattleSetup.EndlessCheckpoints(0).SequenceEqual(new[] { 1 }) && BattleSetup.EndlessCheckpoints(24).SequenceEqual(new[] { 1, 11 }) && BattleSetup.EndlessCheckpoints(25).SequenceEqual(new[] { 1, 11, 21 }));
+            BattleSimulator.Configure(Profile.BeginSandbox(), GodId.Zeus, 20, "balanced");
+            var bm = BattleManager.Create();
+            bm.manualStep = true;
+            bm.Begin(BattleSetup.Endless(21));
+            float mana = bm.mana;
+            bm.BlessingOffered += o => bm.ChooseBlessing(o[0]); // the skipped waves' blessings are picked first
+            for (int i = 0; i < 40 && bm.wave == 0; i++) Run(bm, 0.25f);
+            Check("A checkpoint start begins at its wave with full mana and Battle XP", bm.wave == 20 && mana >= GameDatabase.Instance.config.maxMana - 0.01f && bm.progress.Level >= 8, $"wave {bm.wave + 1}, level {bm.progress.Level}");
+            Run(bm, 4f);
+            Check("A checkpoint gives calm seconds before its first enemies", !bm.enemies.Any(e => e.Alive), bm.enemies.Count + " enemies");
+            End(bm);
+        }
+
         static void Capacity()
         {
             var cfg = GameDatabase.Instance.config;
             Check("Army Capacity is 6 at god level 1 and 16 at level 50", cfg.ArmyCapacity(1) == 6 && cfg.ArmyCapacity(50) == 16);
-            Check("Capacity costs 1/1/2/3/4", string.Join("/", cfg.balance.capacityCost) == "1/1/2/3/4");
             var bm = Start(GodId.Zeus, 1, out _);
+            Check("Every hero takes one place, whatever its rarity", GameDatabase.Instance.AllHeroes.All(h => bm.CardCapacity(h) == Mathf.Max(1, h.unitsPerSummon)), GameDatabase.Instance.AllHeroes.Count() + " heroes");
             Run(bm, 2f);
             bm.god.maxHp = bm.god.hp = 1e9f;
             int max = 0;

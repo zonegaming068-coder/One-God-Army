@@ -15,6 +15,8 @@ namespace OneGodArmy
         public ChestId? chest;
         public List<HeroDefinition> newHeroes = new List<HeroDefinition>();
         public int wavesCleared, kills;
+        /// <summary>Endless: the record before this run, and the wave the run started from.</summary>
+        public int previousBest, startWave = 1;
         public float time;
         public string title;
     }
@@ -113,7 +115,9 @@ namespace OneGodArmy
             state = State.Intro;
             SetSpeed(Mathf.Clamp(Profile.Data.settings.battleSpeed, 1, 2));
             Banner?.Invoke(s.Title, godDef.accentColor);
-            Schedule(1.6f, () => StartWave(0));
+            int first = s.endless ? Mathf.Max(0, s.startWave - 1) : 0;
+            if (first > 0) StartFromCheckpoint(first);
+            Schedule(1.6f, () => { StartWave(first); if (first > 0) BuildCheckpointArmy(first); });
             Profile.Data.stats.battlesPlayed++;
             Sfx.Music(s.IsWorldBossStage ? "boss" : "battle");
         }
@@ -221,8 +225,14 @@ namespace OneGodArmy
 
         public bool IsLastWave => !setup.endless && wave >= setup.waveCount - 1;
 
+        /// <summary>Endless: a wave that drags on makes the enemies hit harder, so runs stay short and never stall.</summary>
+        public float HordeFury => setup != null && setup.endless && waveTime > FuryStart ? 1f + (waveTime - FuryStart) * Bal.furyPerSecond : 1f;
+        float FuryStart => Bal.furyAfter + (plan != null && plan.hasBoss ? 30f : 0f);
+        bool furyWarned;
+
         void StartWave(int i)
         {
+            furyWarned = false;
             wave = i;
             plan = WaveDirector.Build(setup, i);
             modifiers = plan.modifiers;
@@ -243,7 +253,9 @@ namespace OneGodArmy
         void TickWave(float dt)
         {
             if (state != State.Fighting || plan == null) return;
+            if (checkpointCalm > 0f) { checkpointCalm -= dt; return; }
             waveTime += dt;
+            if (!furyWarned && HordeFury > 1f) { furyWarned = true; Banner?.Invoke("THE HORDE GROWS FURIOUS", new Color(1f, 0.45f, 0.3f)); }
             TickBossWarning();
             while (spawnIndex < plan.spawns.Count && plan.spawns[spawnIndex].delay <= waveTime)
             {

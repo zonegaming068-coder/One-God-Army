@@ -15,6 +15,8 @@ namespace OneGodArmy
         public int waveCount = 5;
         public float power = 1f;
         public bool endless;
+        /// <summary>Endless: wave to start from (1 or a checkpoint unlocked by the record).</summary>
+        public int startWave = 1;
 
         public WorldDefinition World => GameDatabase.Instance.World(world);
         public bool IsWorldBossStage => mode == GameMode.Campaign && stage == World.stageCount - 1;
@@ -40,11 +42,20 @@ namespace OneGodArmy
             return s;
         }
 
-        public static BattleSetup Endless()
+        public static BattleSetup Endless(int startWave = 1)
         {
-            var s = new BattleSetup { mode = GameMode.EndlessSurvival, god = Profile.Data.selectedGod, world = 0, endless = true, waveCount = 9999, power = 1f };
+            var s = new BattleSetup { mode = GameMode.EndlessSurvival, god = Profile.Data.selectedGod, world = 0, endless = true, waveCount = 9999, power = 1f, startWave = Mathf.Max(1, startWave) };
             s.FillDeck();
             return s;
+        }
+
+        /// <summary>Endless checkpoints the record has unlocked: wave 1, then 11, 21, ... once the record is 5 waves past them.</summary>
+        public static List<int> EndlessCheckpoints(int bestWave)
+        {
+            var step = GameDatabase.Instance.config.balance.endlessCheckpointStep;
+            var l = new List<int> { 1 };
+            for (int w = step; w + 5 <= bestWave; w += step) l.Add(w + 1);
+            return l;
         }
 
         public static BattleSetup TitanHunt(int world)

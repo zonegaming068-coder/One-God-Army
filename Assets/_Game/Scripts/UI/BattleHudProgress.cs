@@ -117,15 +117,6 @@ namespace OneGodArmy
 
         static readonly Color PipEmpty = new Color(0.2f, 0.22f, 0.36f), PipUsed = new Color(1f, 0.75f, 0.28f), PipFull = new Color(1f, 0.4f, 0.3f);
 
-        /// <summary>Capacity points a card needs, next to its mana cost.</summary>
-        public static void CapacityBadge(CardView cv, int cost)
-        {
-            var b = UI.Img(cv.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), new Color(1f, 0.7f, 0.2f), "capacityCost");
-            b.rectTransform.Place(new Vector2(0, 1), new Vector2(24, -78), new Vector2(40, 40));
-            var t = UI.Text(b.transform, cost.ToString(), 25, Color.white, true);
-            t.rectTransform.Stretch();
-        }
-
         // ------------------------------------------------------------ modifiers and warnings
 
         void BuildChip()

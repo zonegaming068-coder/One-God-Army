@@ -20,8 +20,8 @@ MonoBehaviour:
   description: Ancient dragon of the high storms.
   manaCost: 8
   summonCooldown: 4.3
-  health: 2000
-  damage: 82
+  health: 2200
+  damage: 90
   attackSpeed: 0.8
   range: 3.6
   moveSpeed: 1.4

@@ -52,8 +52,9 @@ namespace OneGodArmy
         [Header("Army Capacity")]
         public int capacityStart = 6;
         public int capacityMax = 16;
-        [Tooltip("Rare, Super Rare, Epic, Mythic, Legendary")] public int[] capacityCost = { 1, 1, 2, 3, 4 };
         public float minionLifetime = 14f;
+        [Tooltip("Health of every hero summoned from a card (they used to outlast every wave)")] public float heroHealth = 0.85f;
+        [Tooltip("Health of temporary summons (skeletons, minions, Ultimate army) compared with the hero they copy")] public float summonHealth = 0.42f;
         public int hadesMinionBonus = 3;
         [Tooltip("Summoning the same card again and again lengthens its cooldown by this much per repeat")] public float repeatCooldown = 0.6f;
         public int maxRepeatStacks = 6;
@@ -63,14 +64,22 @@ namespace OneGodArmy
         public float endlessBaseDamage = 1.9f;
         [Tooltip("Enemy HP growth per wave at the start")] public float endlessHpGrowth = 1.12f;
         public float endlessDamageGrowth = 1.08f;
-        [Tooltip("Growth per wave once the taper has finished")] public float endlessHpGrowthLate = 1.025f;
-        public float endlessDamageGrowthLate = 1.014f;
-        public int taperStart = 5, taperEnd = 18;
+        [Tooltip("Growth per wave once the taper has finished")] public float endlessHpGrowthLate = 1.07f;
+        public float endlessDamageGrowthLate = 1.07f;
+        public int taperStart = 5, taperEnd = 25;
         [Tooltip("Boss strength relative to the wave: full at wave 10, this share from wave 40 on (bosses were walls, not challenges)")] [Range(0, 1)] public float endlessBossShareLate = 0.55f;
         public int endlessBaseCount = 7;
-        public float endlessCountPerWave = 0.7f;
-        public int endlessMaxCount = 28;
-        public float intermission = 1.6f;
+        public float endlessCountPerWave = 0.5f;
+        public int endlessMaxCount = 22;
+        public float intermission = 1.2f;
+        [Tooltip("Seconds between enemy squads at wave 1; it shrinks by squadGapPerWave per wave down to squadGapMin")] public float squadGap = 4.2f;
+        public float squadGapPerWave = 0.05f, squadGapMin = 2.4f;
+        [Tooltip("Endless: seconds into a wave before the enemies grow furious")] public float furyAfter = 32f;
+        [Tooltip("Enemy damage added per second of fury (0.02 = +2% a second)")] public float furyPerSecond = 0.035f;
+        [Header("Endless checkpoints")]
+        [Tooltip("Start points every this many waves (11, 21, ...), unlocked when the record is 5 waves past them")] public int endlessCheckpointStep = 10;
+        [Tooltip("Share of the skipped waves' Battle XP given at a checkpoint start")] [Range(0, 1)] public float checkpointXpShare = 1f;
+        [Tooltip("Extra seconds before the first enemies of a checkpoint start, to summon an army")] public float checkpointCalm = 8f;
         [Tooltip("Longer break before a wave with a modifier, so the announcement can be read")] public float modifierIntermission = 3.6f;
 
         [Header("Wave modifiers")]
@@ -103,7 +112,6 @@ namespace OneGodArmy
         /// <summary>Highest Battle Level that still grants a blessing.</summary>
         public int MaxBattleLevel => battleXp.Length + 1;
 
-        public int CapacityOf(Rarity r) => capacityCost[Mathf.Clamp((int)r, 0, capacityCost.Length - 1)];
 
         public float EndlessHp(int waveIndex) => endlessBaseHp * Grow(waveIndex, endlessHpGrowth, endlessHpGrowthLate);
         public float EndlessDamage(int waveIndex) => endlessBaseDamage * Grow(waveIndex, endlessDamageGrowth, endlessDamageGrowthLate);

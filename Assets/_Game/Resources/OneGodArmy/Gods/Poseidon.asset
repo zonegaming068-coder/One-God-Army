@@ -34,8 +34,8 @@ MonoBehaviour:
   passive:
     type: 2
     name: Tidal Blessing
-    description: Heroes regenerate 0.7% health per second. Poseidon's attacks slow by 20%.
-    value1: 0.007
+    description: Heroes regenerate 0.9% health per second. Poseidon's attacks slow by 20%.
+    value1: 0.009
     value2: 0.2
   active:
     type: 4

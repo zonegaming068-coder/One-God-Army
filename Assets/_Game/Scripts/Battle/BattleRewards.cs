@@ -69,11 +69,16 @@ namespace OneGodArmy
                 {
                     int waves = bm.wave;
                     r.wavesCleared = waves;
-                    r.gold = Mathf.RoundToInt(cfg.endlessGoldPerWave * waves * rewardMul) + bm.goldFromKills;
-                    r.crystals = waves / 10 * cfg.endlessCrystalsPer10Waves;
-                    r.playerXp = 10 + waves * 6;
-                    r.godXp = 20 + waves * cfg.endlessGodXpPerWave;
-                    r.essence = waves / 3;
+                    r.startWave = Mathf.Max(1, s.startWave);
+                    r.previousBest = Profile.Data.endlessBestWave;
+                    // a checkpoint start pays for the waves played, plus a part of the skipped ones
+                    int played = Mathf.Max(0, waves - (r.startWave - 1));
+                    int paid = played + Mathf.RoundToInt((waves - played) * 0.25f);
+                    r.gold = Mathf.RoundToInt(cfg.endlessGoldPerWave * paid * rewardMul) + bm.goldFromKills;
+                    r.crystals = paid / 10 * cfg.endlessCrystalsPer10Waves;
+                    r.playerXp = 10 + paid * 6;
+                    r.godXp = 20 + paid * cfg.endlessGodXpPerWave;
+                    r.essence = paid / 3;
                     if (waves > Profile.Data.endlessBestWave) { Profile.Data.endlessBestWave = waves; r.crystals += 10; }
                     if (waves >= 10) r.chest = ChestId.Battle;
                     r.stars = waves >= 20 ? 3 : waves >= 10 ? 2 : waves >= 5 ? 1 : 0;

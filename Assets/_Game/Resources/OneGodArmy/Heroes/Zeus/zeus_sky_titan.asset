@@ -20,8 +20,8 @@ MonoBehaviour:
   description: A titan who chose to defend Olympus.
   manaCost: 7
   summonCooldown: 3.95
-  health: 2700
-  damage: 92
+  health: 3100
+  damage: 96
   attackSpeed: 0.5
   range: 1.3
   moveSpeed: 0.9

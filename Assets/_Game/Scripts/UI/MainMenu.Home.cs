@@ -93,7 +93,7 @@ namespace OneGodArmy
             modes.HBand(0, 10, 120, 24, 24, 0f);
             var hl = modes.gameObject.AddComponent<HorizontalLayoutGroup>();
             hl.spacing = 14; hl.childControlWidth = true; hl.childForceExpandWidth = true; hl.childControlHeight = true;
-            UI.Button(modes, "ENDLESS", Palette.ButtonPurple, () => App.StartBattle(BattleSetup.Endless()), 0, 110, 36);
+            UI.Button(modes, "ENDLESS", Palette.ButtonPurple, () => Popups.Endless(this), 0, 110, 36);
             UI.Button(modes, "TITAN HUNT", Palette.ButtonRed, () => Popups.TitanHunt(this), 0, 110, 36);
             UI.Button(modes, "TOWER", Palette.ButtonBlue, () => App.StartBattle(BattleSetup.Tower(Profile.Data.towerFloor)), 0, 110, 36);
             UI.Button(modes, "DUNGEON", new Color(0.1f, 0.55f, 0.45f), () => App.StartBattle(BattleSetup.Dungeon()), 0, 110, 36);

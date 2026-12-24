@@ -2,6 +2,26 @@
 
 Branch: `claude/one-god-army-v1` · Unity 6000.6.12f1 (URP 2D)
 
+## 2026-12-24: Equal capacity, merge abilities, short Endless, "one more try"
+
+- **Army Capacity:** every hero takes one place whatever its rarity (`BattleManager.CapacityCost`); the cost badge on
+  cards is gone and the "army full" message says to merge twins.
+- **Merges teach abilities** (`Battle/MergePowers.cs`): 2 stars add a second ability (the hero's own second ability,
+  or a role skill such as Shield Bash, Sweeping Blow, Barbed Shots), 3 stars add a Divine power by role (Divine Aegis,
+  Whirlwind, Explosive Volley, Arc Surge, Blessed Light, Guardian Ward, Death Mark, Call of the Dead). A 1-star hero now
+  has only its main ability. The merge shows "NEW: <name>" over the hero and a toast; the hero card lists both.
+- **Less health for the god's units:** card heroes 85% (`heroHealth`), temporary summons 42% of the copied hero
+  instead of 60% (`summonHealth`).
+- **Shorter Endless:** faster squads and growth, and a wave that lasts over 32 s (62 s with a boss) makes the enemies
+  more furious every second ("THE HORDE GROWS FURIOUS"). The ENDLESS button opens a start list once the record allows:
+  wave 1 or checkpoints 11, 21, 31... (open 5 waves after them). A checkpoint start gets the skipped waves' Battle XP,
+  a ready army, full mana and Ultimate and 8 calm seconds. A run from the furthest checkpoint lasts about 5 to 10 min.
+- **"One more try":** after a defeat the result shows how many waves are left to the record (or the new record), the
+  wave reached in campaign and Tower, and the XP to the next god level; the orange button starts the same battle again.
+- **Balance:** retuned once with everything in. See the 2026-12-24 section of `BALANCE_REPORT.md`.
+- Tests: `RuleTests.RunAll()` 56 of 56 pass. WebGL build checked in a phone-sized browser (no console errors) and the
+  defeat screen and Endless start list checked in the Editor.
+
 ## 2026-12-14: Divine Progression Update, Phase 1 (combat rebalance)
 
 Measured results and remaining problems: `BALANCE_REPORT.md`.
