@@ -120,22 +120,19 @@ namespace OneGodArmy
             lbl.Stretch(6, 80, 6, 10);
             var icon = UI.Rect(b.transform, "icon");
             icon.Stretch(50, 14, 50, 50);
-            switch (label)
+            var art = label switch
             {
-                case "CHESTS": UI.Icon(icon, Currency.Gold, 60).Stretch(); break;
-                case "QUESTS": UI.Img(icon, SpriteFactory.Shaded(SpriteFactory.Shape.Box), new Color(0.95f, 0.9f, 0.75f), "scroll").rectTransform.Stretch(4, 0, 4, 0); break;
-                case "BOSS":
-                {
-                    UI.Img(icon, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), new Color(0.95f, 0.9f, 0.85f), "skull").rectTransform.Stretch(6, 0, 6, 6);
-                    for (int e = -1; e <= 1; e += 2)
-                        UI.Img(icon, SpriteFactory.Shaded(SpriteFactory.Shape.Circle, 0f), new Color(0.25f, 0.05f, 0.08f), "eye").rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(e * 11, 2), new Vector2(18, 20));
-                    break;
-                }
-                case "GEAR": { var gi = UI.Img(icon, BlessingIcons.Gear(GearSlot.Helmet, 0), Color.white, "helm"); gi.rectTransform.Stretch(-6, -6, -6, -2); gi.preserveAspect = true; break; }
-                case "MISSIONS": { var mi = UI.Img(icon, BlessingIcons.For(BlessingEffect.MoveSpeedPct), Color.white, "boot"); mi.rectTransform.Stretch(-6, -6, -6, -2); mi.preserveAspect = true; break; }
-                case "TEMPLE": UI.Img(icon, SpriteFactory.Shaded(SpriteFactory.Shape.Triangle), Color.white, "roof").rectTransform.Stretch(); break;
-                default: UI.Icon(icon, Currency.Crystals, 60).Stretch(); break;
-            }
+                "CHESTS" => BlessingIcons.Ui(BlessingIcons.UiIcon.Chest),
+                "QUESTS" => BlessingIcons.Ui(BlessingIcons.UiIcon.Scroll),
+                "BOSS" => BlessingIcons.Ui(BlessingIcons.UiIcon.Skull),
+                "GEAR" => BlessingIcons.Gear(GearSlot.Helmet, 0),
+                "MISSIONS" => BlessingIcons.Ui(BlessingIcons.UiIcon.Boot),
+                "TEMPLE" => BlessingIcons.Ui(BlessingIcons.UiIcon.Temple),
+                _ => BlessingIcons.Ui(BlessingIcons.UiIcon.Calendar),
+            };
+            var ai = UI.Img(icon, art, Color.white, "art");
+            ai.rectTransform.Stretch(-10, -8, -10, -4);
+            ai.preserveAspect = true;
             if (badge > 0)
             {
                 var dot = UI.Img(b.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), Palette.ButtonRed, "badge");

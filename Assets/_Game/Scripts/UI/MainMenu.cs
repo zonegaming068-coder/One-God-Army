@@ -86,6 +86,8 @@ namespace OneGodArmy
                 p.anchoredPosition = new Vector2((i - pageOffset) * pageWidth, 0);
                 p.gameObject.SetActive(Mathf.Abs(i - pageOffset) < 1.01f);
             }
+            // the floating islands stay soft behind the list pages, so text reads cleanly
+            if (islands) islands.alpha = Mathf.Lerp(0.16f, 0.55f, Mathf.Clamp01(1f - Mathf.Abs(pageOffset - 2f)));
             if (dirty)
             {
                 dirty = false;
@@ -154,6 +156,7 @@ namespace OneGodArmy
         // ------------------------------------------------------------ background
 
         GodId bgGod = (GodId)(-1);
+        CanvasGroup islands;
 
         void BuildBackground()
         {
@@ -171,9 +174,12 @@ namespace OneGodArmy
             UIAnimator.On(glow).pulse = 0.05f;
             // floating islands silhouettes
             var rnd = new System.Random((int)g.id + 3);
+            var isles = UI.Rect(bgRoot, "islands");
+            isles.Stretch();
+            islands = isles.Group();
             for (int i = 0; i < 6; i++)
             {
-                var isl = UI.Rect(bgRoot, "island");
+                var isl = UI.Rect(isles, "island");
                 float x = (float)rnd.NextDouble();
                 float y = 0.3f + (float)rnd.NextDouble() * 0.55f;
                 float s = 120 + (float)rnd.NextDouble() * 180;
@@ -193,7 +199,6 @@ namespace OneGodArmy
                 var a = UIAnimator.On(isl);
                 a.bob = 10 + (float)rnd.NextDouble() * 12;
                 a.bobSpeed = 0.5f + (float)rnd.NextDouble() * 0.6f;
-                isl.Group().alpha = 0.55f;
             }
             // floating motes
             for (int i = 0; i < 26; i++)
@@ -243,10 +248,9 @@ namespace OneGodArmy
 
             var settings = UI.Button(bar, "", Palette.ButtonGray, () => Popups.Settings(this), 110, 110);
             settings.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-12, 0), new Vector2(110, 110), new Vector2(1, 0.5f));
-            var gear = UI.Img(settings.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Star, 0.05f), Color.white, "gear");
-            gear.rectTransform.Stretch(22, 22, 22, 22);
-            var hole = UI.Img(gear.transform, SpriteFactory.Circle, Palette.ButtonGray, "hole");
-            hole.rectTransform.Stretch(22, 22, 22, 22);
+            var gear = UI.Img(settings.transform, BlessingIcons.Ui(BlessingIcons.UiIcon.Cog), Color.white, "gear");
+            gear.rectTransform.Stretch(12, 10, 12, 14);
+            gear.preserveAspect = true;
             RefreshTop();
         }
 
@@ -288,48 +292,11 @@ namespace OneGodArmy
 
         void NavIcon(RectTransform icon, int i)
         {
-            switch (i)
-            {
-                case 0: // shop: chest
-                {
-                    var body = UI.Img(icon, SpriteFactory.Shaded(SpriteFactory.Shape.Box), new Color(0.7f, 0.42f, 0.2f), "chest");
-                    body.rectTransform.Stretch(0, 20, 0, 0);
-                    var band = UI.Img(icon, SpriteFactory.Flat(SpriteFactory.Shape.Box), Palette.Gold, "band");
-                    band.rectTransform.Stretch(0, 30, 0, 22);
-                    break;
-                }
-                case 1: // army: sword
-                {
-                    var s = UI.Img(icon, SpriteFactory.Shaded(SpriteFactory.Shape.Diamond, 0.04f), new Color(0.85f, 0.9f, 1f), "sword");
-                    s.rectTransform.Stretch(18, -6, 18, 0);
-                    s.rectTransform.localRotation = Quaternion.Euler(0, 0, 35);
-                    break;
-                }
-                case 2: // battle: lightning bolt
-                {
-                    var s = UI.Img(icon, SpriteFactory.Shaded(SpriteFactory.Shape.Star), Palette.Gold, "star");
-                    s.rectTransform.Stretch(-6, -8, -6, -2);
-                    UIAnimator.On(s).pulse = 0.08f;
-                    break;
-                }
-                case 3: // gods: crown
-                {
-                    var b = UI.Img(icon, SpriteFactory.Shaded(SpriteFactory.Shape.Box, 0.05f), Palette.Gold, "crown");
-                    b.rectTransform.Stretch(0, 26, 0, 0);
-                    for (int k = -1; k <= 1; k++)
-                    {
-                        var t = UI.Img(icon, SpriteFactory.Shaded(SpriteFactory.Shape.Triangle, 0.05f), Palette.Gold, "tip");
-                        t.rectTransform.Place(new Vector2(0.5f + k * 0.33f, 0.62f), Vector2.zero, new Vector2(26, 30));
-                    }
-                    break;
-                }
-                default: // rank: trophy
-                {
-                    var c = UI.Icon(icon, Currency.Trophies, 60);
-                    c.Stretch();
-                    break;
-                }
-            }
+            var id = i switch { 0 => BlessingIcons.UiIcon.Chest, 1 => BlessingIcons.UiIcon.Swords, 2 => BlessingIcons.UiIcon.Battle, 3 => BlessingIcons.UiIcon.Crown, _ => BlessingIcons.UiIcon.Trophy };
+            var img = UI.Img(icon, BlessingIcons.Ui(id), Color.white, "art");
+            img.preserveAspect = true;
+            img.rectTransform.Stretch(-14, -16, -14, -6);
+            if (i == 2) UIAnimator.On(img).pulse = 0.08f;
         }
     }
 

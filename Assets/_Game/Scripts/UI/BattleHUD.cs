@@ -487,6 +487,17 @@ namespace OneGodArmy
         }
 
         /// <summary>Result screen extras: the chest meter filling up, then a Share button with a picture of the screen.</summary>
+        /// <summary>A reward tile: dark glass with a thin gold rim and a light top edge.</summary>
+        static Image RewardCell(RectTransform grid)
+        {
+            var cell = UI.Img(grid, SpriteFactory.UIRound(20, 0), new Color(0.1f, 0.12f, 0.28f, 0.85f), "cell");
+            var shine = UI.Img(cell.transform, SpriteFactory.UIRound(16, 0), new Color(1f, 1f, 1f, 0.05f), "shine");
+            shine.rectTransform.Stretch(6, 5, 6, 74);
+            var rim = UI.Img(cell.transform, SpriteFactory.UIRound(20, 3), Palette.Gold.WithAlpha(0.35f), "rim");
+            rim.rectTransform.Stretch();
+            return cell;
+        }
+
         System.Collections.IEnumerator ShareAndMeter(Transform o, BattleResult r)
         {
             Transform panel = null;
@@ -495,10 +506,9 @@ namespace OneGodArmy
             {
                 var bar = UI.Bar(panel, new Color(1f, 0.72f, 0.2f), 640, 46, "chestMeter");
                 bar.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0f), new Vector2(40, 56), new Vector2(640, 46));
-                var chest = UI.Img(panel, SpriteFactory.Shaded(SpriteFactory.Shape.Box, 0.1f), new Color(0.85f, 0.55f, 0.2f), "chestIcon");
-                chest.rectTransform.Place(new Vector2(0.5f, 0f), new Vector2(-330, 56), new Vector2(70, 60));
-                var lid = UI.Img(chest.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Box, 0.1f), new Color(1f, 0.82f, 0.3f), "lid");
-                lid.rectTransform.Place(new Vector2(0.5f, 1f), new Vector2(0, -8), new Vector2(76, 22));
+                var chest = UI.Img(panel, BlessingIcons.Ui(BlessingIcons.UiIcon.Chest), Color.white, "chestIcon");
+                chest.rectTransform.Place(new Vector2(0.5f, 0f), new Vector2(-325, 58), new Vector2(96, 96));
+                UIAnimator.On(chest).bob = 4f;
                 float full = BattleRewards.ChestMeterFull;
                 float from = r.meterBefore / full, to = (r.meterChest ? full : r.meterAfter) / full;
                 bar.Set(from, $"FREE CHEST  {r.meterBefore}/{BattleRewards.ChestMeterFull}");
@@ -572,7 +582,7 @@ namespace OneGodArmy
                 for (int i = 0; i < 3; i++)
                 {
                     bool got = i < r.stars;
-                    var s = UI.Img(o, SpriteFactory.Shaded(SpriteFactory.Shape.Star), got ? Palette.Gold : new Color(0.25f, 0.25f, 0.35f), "star" + i);
+                    var s = UI.Img(o, BlessingIcons.Ui(BlessingIcons.UiIcon.Star), got ? Color.white : new Color(0.3f, 0.3f, 0.42f), "star" + i);
                     float x = (i - 1) * 170;
                     s.rectTransform.Place(new Vector2(0.5f, 0.71f), new Vector2(x, i == 1 ? 30 : 0), new Vector2(i == 1 ? 170 : 140, i == 1 ? 170 : 140));
                     s.transform.localScale = Vector3.zero;
@@ -596,19 +606,25 @@ namespace OneGodArmy
             void Reward(Currency c, int amount)
             {
                 if (amount == 0) return;
-                var cell = UI.Img(grid, SpriteFactory.UIRound(20, 0), new Color(0, 0, 0, 0.35f), "cell");
+                var cell = RewardCell(grid);
                 var lbl = UI.CurrencyLabel(cell.transform, c, amount, 70, out var txt);
                 lbl.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(230, 70));
                 txt.text = (amount > 0 ? "+" : "") + UI.Format(amount);
                 cell.transform.localScale = Vector3.zero;
                 UI.TweenScale(cell.transform, Vector3.zero, Vector3.one, 0.3f, Ease.OutBack, 0.8f + idx++ * 0.12f);
             }
-            void TextReward(string s, Color c)
+            void TextReward(string s, Color c, Sprite icon = null)
             {
-                var cell = UI.Img(grid, SpriteFactory.UIRound(20, 0), new Color(0, 0, 0, 0.35f), "cell");
+                var cell = RewardCell(grid);
                 var t = UI.Text(cell.transform, s, 36, c, true);
-                t.rectTransform.Stretch(8, 8, 8, 8);
-                t.enableAutoSizing = true; t.fontSizeMin = 16; t.fontSizeMax = 36;
+                t.rectTransform.Stretch(icon != null ? 92 : 8, 8, 8, 8);
+                if (icon != null)
+                {
+                    var ic = UI.Img(cell.transform, icon, Color.white, "icon");
+                    ic.preserveAspect = true;
+                    ic.rectTransform.Place(new Vector2(0, 0.5f), new Vector2(52, 0), new Vector2(84, 84));
+                }
+                t.enableAutoSizing = true; t.fontSizeMin = 16; t.fontSizeMax = icon != null ? 42 : 36;
                 cell.transform.localScale = Vector3.zero;
                 UI.TweenScale(cell.transform, Vector3.zero, Vector3.one, 0.3f, Ease.OutBack, 0.8f + idx++ * 0.12f);
             }
@@ -617,13 +633,18 @@ namespace OneGodArmy
             Reward(Currency.DivineShards, r.shards);
             Reward(Currency.Essence, r.essence);
             Reward(Currency.Trophies, r.trophies);
-            TextReward($"+{r.playerXp} XP", new Color(0.6f, 0.9f, 1f));
-            TextReward($"+{r.godXp} GOD XP", bm.godDef.accentColor);
-            if (r.chest.HasValue) TextReward(GameDatabase.Instance.Chest(r.chest.Value).displayName.ToUpper() + "!", Palette.Gold);
-            if (bm.setup.mode == GameMode.EndlessSurvival) TextReward($"WAVES {r.wavesCleared}", Color.white);
-            TextReward($"BATTLE LV {bm.progress.Level}", new Color(1f, 0.85f, 0.4f));
+            TextReward($"+{r.playerXp}\n<size=70%>XP</size>", new Color(0.6f, 0.9f, 1f), BlessingIcons.Ui(BlessingIcons.UiIcon.Xp));
+            TextReward($"+{r.godXp}\n<size=70%>GOD XP</size>", new Color(0.55f, 1f, 0.6f), BlessingIcons.Ui(BlessingIcons.UiIcon.GodXp));
+            if (r.chest.HasValue) TextReward(GameDatabase.Instance.Chest(r.chest.Value).displayName.ToUpper() + "!", Palette.Gold, BlessingIcons.Ui(BlessingIcons.UiIcon.Chest));
+            if (bm.setup.mode == GameMode.EndlessSurvival) TextReward($"WAVES {r.wavesCleared}", Color.white, BlessingIcons.Ui(BlessingIcons.UiIcon.Swords));
+            TextReward($"BATTLE\nLV {bm.progress.Level}", new Color(1f, 0.85f, 0.4f), BlessingIcons.Ui(BlessingIcons.UiIcon.LevelUp));
             foreach (var h in r.newHeroes) TextReward("NEW HERO\n" + h.displayName.ToUpper(), Palette.Of(h.rarity));
-            foreach (var g in r.gear) TextReward("NEW GEAR\n" + Gear.Name(g).ToUpper(), Palette.Of(g.rarity));
+            foreach (var g in r.gear) TextReward("NEW GEAR\n" + Gear.Name(g).ToUpper(), Palette.Of(g.rarity), BlessingIcons.Gear(g.slot, g.design));
+
+            // many rewards: shorter tiles so the last row stays clear of the free chest meter
+            int rows = (grid.childCount + 2) / 3;
+            float room = (panel.transform as RectTransform).rect.height - 210f;
+            if (rows > 0 && room > 0) gl.cellSize = new Vector2(260, Mathf.Min(120f, (room - 16f * (rows - 1)) / rows));
 
             if (!r.victory) OneMoreTry(o, r);
 

@@ -372,7 +372,7 @@ namespace OneGodArmy
                 {
                     for (int sIdx = 0; sIdx < 3; sIdx++)
                     {
-                        var st = UI.Img(node.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Star), sIdx < wp.stars[i] ? Palette.Gold : new Color(0.2f, 0.2f, 0.28f), "star");
+                        var st = UI.Img(node.transform, BlessingIcons.Ui(BlessingIcons.UiIcon.Star), sIdx < wp.stars[i] ? Color.white : new Color(0.25f, 0.25f, 0.35f), "star");
                         st.rectTransform.Place(new Vector2(0.5f, 0), new Vector2((sIdx - 1) * 40, -14 + (sIdx == 1 ? -6 : 0)), new Vector2(44, 44));
                     }
                 }

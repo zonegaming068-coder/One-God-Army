@@ -32,7 +32,7 @@ namespace OneGodArmy
                     var rays = UI.Img(frame.transform, SpriteFactory.Glow, new Color(1f, 0.85f, 0.3f, 0.45f), "uniqueGlow");
                     rays.rectTransform.Stretch(-size * 0.1f, -size * 0.1f, -size * 0.1f, -size * 0.1f);
                     rays.transform.SetSiblingIndex(1);
-                    var star = UI.Img(frame.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Star), Palette.Gold, "unique");
+                    var star = UI.Img(frame.transform, BlessingIcons.Ui(BlessingIcons.UiIcon.Star), Color.white, "unique");
                     star.rectTransform.Place(new Vector2(1, 1), new Vector2(-size * 0.14f, -size * 0.14f), Vector2.one * size * 0.26f);
                     UIAnimator.On(star).spin = 30f;
                 }
