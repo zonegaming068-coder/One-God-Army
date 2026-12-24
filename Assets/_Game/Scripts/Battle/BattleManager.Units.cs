@@ -50,7 +50,7 @@ namespace OneGodArmy
             u.radius = 0.7f;
             u.homePosition = u.Pos;
             if (evolution >= EvolutionStage.Awakened) Fx.CreateAura(u.transform, godDef.visual.glow, 1.6f);
-            if (evolution >= EvolutionStage.Supreme) Fx.CreateAura(u.transform, new Color(1f, 0.85f, 0.3f), 2.2f);
+            GodAura.Create(u.view, evolution, godDef.visual.glow);
             u.AttachBar(HealthBar.Create(unitRoot));
             players.Add(u);
             god = u;
@@ -936,6 +936,7 @@ namespace OneGodArmy
             if (u.team == Team.Enemy)
             {
                 kills++;
+                ComboKill();
                 GrantXp(u);
                 Profile.Data.stats.enemiesKilled++;
                 Profile.Track(QuestType.KillEnemies, 1);

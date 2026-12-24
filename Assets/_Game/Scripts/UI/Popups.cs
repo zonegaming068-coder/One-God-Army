@@ -407,6 +407,38 @@ namespace OneGodArmy
             }
         }
 
+        public static void DailyBoss(MainMenu m)
+        {
+            var s = BattleSetup.DailyBoss();
+            var w = s.World;
+            bool done = Profile.Data.dailyBossWon == BattleSetup.DailyKey;
+            var p = Popup.Open(Root(m), "DAILY BOSS", 940, 1320, new Color(0.3f, 0.06f, 0.08f));
+            var b = p.body;
+            var glow = UI.Img(b, SpriteFactory.Glow, WaveInfo.Tint(s.dailyRule).WithAlpha(0.45f), "glow");
+            glow.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -300), new Vector2(560, 560));
+            UIAnimator.On(glow).pulse = 0.06f;
+            var pv = PortraitView.Create(b, w.boss.visual, w.accent, false, 380, true);
+            pv.GetComponent<RectTransform>().Place(new Vector2(0.5f, 1), new Vector2(0, -300), new Vector2(380, 380));
+            UI.Text(b, $"{w.boss.displayName.ToUpperInvariant()}\n<size=55%>{w.displayName}</size>", 54, Color.white, true).rectTransform.HBand(1, -560, 130, 20, 20, 1f);
+            var rule = UI.Img(b, SpriteFactory.UIRound(24, 1), WaveInfo.Tint(s.dailyRule).Mul(0.45f), "rule");
+            rule.rectTransform.HBand(1, -700, 150, 60, 60, 1f);
+            UI.Text(rule.transform, $"TODAY: {WaveInfo.Name(s.dailyRule)}\n<size=70%>{WaveInfo.Describe(s.dailyRule, 1f)}</size>", 40, Color.white, true).rectTransform.Stretch(20, 10, 20, 10);
+            int streak = Profile.Data.dailyBossLast == System.DateTime.UtcNow.AddDays(-1).ToString("yyyyMMdd") || done ? Profile.Data.dailyBossStreak : 0;
+            string reward = done
+                ? $"Beaten today! New boss in {HoursToMidnight()}.\nYou can still fight it for fun."
+                : $"First win today: <color=#FFD54A>Royal Chest</color> + <color=#7FE7FF>{20 + Mathf.Min(6, streak + 1) * 5} Crystals</color>\nWin streak: {streak} day{(streak == 1 ? "" : "s")} (more Crystals every day in a row)";
+            UI.Text(b, reward, 32, Palette.TextLight, false).rectTransform.HBand(1, -880, 150, 50, 50, 1f);
+            var fight = UI.Button(b, done ? "FIGHT AGAIN" : "FIGHT", done ? Palette.ButtonGray : Palette.ButtonRed, () => { p.Close(); App.StartBattle(BattleSetup.DailyBoss()); }, 480, 140, 56);
+            fight.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 120), new Vector2(480, 140));
+            if (!done) UIAnimator.On(fight.transform).pulse = 0.05f;
+        }
+
+        static string HoursToMidnight()
+        {
+            var left = System.DateTime.UtcNow.Date.AddDays(1) - System.DateTime.UtcNow;
+            return left.TotalHours >= 1 ? $"{(int)left.TotalHours}h {left.Minutes}m" : $"{left.Minutes}m";
+        }
+
         public static void TitanHunt(MainMenu m)
         {
             var db = GameDatabase.Instance;

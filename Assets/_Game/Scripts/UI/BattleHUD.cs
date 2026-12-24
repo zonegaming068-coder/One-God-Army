@@ -64,6 +64,7 @@ namespace OneGodArmy
             Toaster.Init(root);
             bm.WaveStarted += _ => { };
             bm.Banner += ShowBanner;
+            ComboCounter.Create(safe, bm);
             bm.MergeUnlocked += OnMergeUnlocked;
             bm.BlessingOffered += ShowBlessings;
             bm.BossSpawned += ShowBoss;

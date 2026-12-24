@@ -195,6 +195,7 @@ namespace OneGodArmy
             TickUltimate(dt);
             TickPhalanx(dt);
             TickBlessings(dt);
+            TickCombo(dt);
             if (activeCooldown > 0) activeCooldown -= dt;
 
             for (int i = players.Count - 1; i >= 0; i--) if (i < players.Count) TickUnit(players[i], dt);
@@ -248,7 +249,7 @@ namespace OneGodArmy
             if (i > 0) mana = Mathf.Min(Cfg.maxMana, mana + blessings.Sum(BlessingEffect.StartMana));
             WaveStarted?.Invoke(i);
             string label = setup.endless ? $"WAVE {i + 1}" : (IsLastWave ? "FINAL WAVE" : $"WAVE {i + 1}/{setup.waveCount}");
-            if (setup.mode == GameMode.TitanHunt) label = "TITAN HUNT";
+            if (setup.mode == GameMode.TitanHunt) label = setup.daily ? "DAILY BOSS" : "TITAN HUNT";
             Banner?.Invoke(label, IsLastWave ? new Color(1f, 0.4f, 0.3f) : Color.white);
             Sfx.Play("wave");
         }

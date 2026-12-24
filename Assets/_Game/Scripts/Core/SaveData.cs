@@ -105,6 +105,9 @@ namespace OneGodArmy
         /// <summary>EnemyTrait bits the player has already been told about.</summary>
         public int seenThreats;
         public int titanHuntBest;
+        /// <summary>Daily Boss: UTC date key of the last first-win, the day before's key and the win streak in days.</summary>
+        public string dailyBossWon = "", dailyBossLast = "";
+        public int dailyBossStreak;
         public int towerFloor;
         public int dungeonBest;
         public SettingsData settings = new SettingsData();

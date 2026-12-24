@@ -17,6 +17,9 @@ namespace OneGodArmy
         public bool endless;
         /// <summary>Endless: wave to start from (1 or a checkpoint unlocked by the record).</summary>
         public int startWave = 1;
+        /// <summary>Daily Boss: today's boss fight (Titan Hunt rules plus a daily rule and guards).</summary>
+        public bool daily;
+        public WaveModifier dailyRule;
 
         public WorldDefinition World => GameDatabase.Instance.World(world);
         public bool IsWorldBossStage => mode == GameMode.Campaign && stage == World.stageCount - 1;
@@ -25,7 +28,7 @@ namespace OneGodArmy
         {
             GameMode.Campaign => $"{World.displayName} {world + 1}-{stage + 1}",
             GameMode.EndlessSurvival => "Endless Survival",
-            GameMode.TitanHunt => $"Titan Hunt: {World.boss.displayName}",
+            GameMode.TitanHunt => daily ? $"Daily Boss: {World.boss.displayName}" : $"Titan Hunt: {World.boss.displayName}",
             GameMode.TowerOfGods => $"Tower of Gods - Floor {floor + 1}",
             GameMode.DivineDungeon => "Divine Dungeon",
             _ => "Battle",
@@ -62,6 +65,26 @@ namespace OneGodArmy
         {
             var s = new BattleSetup { mode = GameMode.TitanHunt, god = Profile.Data.selectedGod, world = world, waveCount = 1 };
             s.power = GameDatabase.Instance.World(world).difficulty * 1.2f;
+            s.FillDeck();
+            return s;
+        }
+
+        static readonly WaveModifier[] DailyRules = { WaveModifier.BloodMoon, WaveModifier.ManaCurse, WaveModifier.DivineSilence, WaveModifier.UndeadLegion };
+
+        /// <summary>Today's key (UTC date), the same for every player.</summary>
+        public static string DailyKey => System.DateTime.UtcNow.ToString("yyyyMMdd");
+
+        /// <summary>Today's boss: a world the player has reached, picked by the date, with one rule of the day.</summary>
+        public static BattleSetup DailyBoss()
+        {
+            var db = GameDatabase.Instance;
+            int seed = int.Parse(DailyKey);
+            int open = 0;
+            for (int i = 0; i < db.worlds.Count; i++) if (Profile.WorldUnlocked(i)) open = i + 1;
+            var s = new BattleSetup { mode = GameMode.TitanHunt, daily = true, god = Profile.Data.selectedGod, waveCount = 1 };
+            s.world = (seed * 7 + 3) % Mathf.Max(1, open);
+            s.dailyRule = DailyRules[(seed * 13 + 5) % DailyRules.Length];
+            s.power = db.World(s.world).difficulty * 1.25f;
             s.FillDeck();
             return s;
         }
@@ -141,7 +164,7 @@ namespace OneGodArmy
             switch (s.mode)
             {
                 case GameMode.TitanHunt:
-                    count = 0;
+                    count = s.daily ? 8 : 0; // the daily boss brings a guard
                     break;
                 default:
                     count = 7 + waveIndex * 3 + Mathf.Min(6, s.stage * 2 / 3);
@@ -162,6 +185,7 @@ namespace OneGodArmy
             plan.hpPower = power;
             plan.damagePower = Mathf.Pow(power, 0.85f);
             AssignCampaignTraits(s, plan, waveIndex);
+            if (s.daily) plan.modifiers = s.dailyRule;
             if (last || s.mode == GameMode.TitanHunt)
             {
                 plan.hasBoss = true;
@@ -169,7 +193,7 @@ namespace OneGodArmy
                 if (realBoss)
                 {
                     float bossPower = s.mode == GameMode.Campaign ? w.difficulty : power;
-                    if (s.mode == GameMode.TitanHunt) bossPower = s.power * (1f + Profile.Data.titanHuntBest * 0.15f);
+                    if (s.mode == GameMode.TitanHunt) bossPower = s.daily ? s.power : s.power * (1f + Profile.Data.titanHuntBest * 0.15f);
                     plan.spawns.Add(new SpawnEntry { boss = w.boss, delay = t + 1.5f, power = bossPower });
                 }
                 else

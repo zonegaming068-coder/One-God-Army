@@ -86,6 +86,25 @@ namespace OneGodArmy
                     r.stars = waves >= 20 ? 3 : waves >= 10 ? 2 : waves >= 5 ? 1 : 0;
                     break;
                 }
+                case GameMode.TitanHunt when s.daily:
+                {
+                    // first win of the day pays a Royal Chest; later tries are for fun and a little gold
+                    bool first = victory && Profile.Data.dailyBossWon != BattleSetup.DailyKey;
+                    r.gold = Mathf.RoundToInt((first ? 600 : 150) * frac * rewardMul) + bm.goldFromKills;
+                    r.playerXp = Mathf.RoundToInt(60 * frac);
+                    r.godXp = Mathf.RoundToInt(90 * frac);
+                    r.essence = victory ? 20 : 4;
+                    if (victory) r.stars = 3;
+                    if (first)
+                    {
+                        Profile.Data.dailyBossWon = BattleSetup.DailyKey;
+                        Profile.Data.dailyBossStreak = Profile.Data.dailyBossLast == System.DateTime.UtcNow.AddDays(-1).ToString("yyyyMMdd") ? Profile.Data.dailyBossStreak + 1 : 1;
+                        Profile.Data.dailyBossLast = BattleSetup.DailyKey;
+                        r.crystals = 20 + Mathf.Min(6, Profile.Data.dailyBossStreak) * 5;
+                        r.chest = ChestId.Royal;
+                    }
+                    break;
+                }
                 case GameMode.TitanHunt:
                 {
                     r.gold = Mathf.RoundToInt(400 * frac * rewardMul * (1 + Profile.Data.titanHuntBest * 0.2f));

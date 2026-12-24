@@ -28,6 +28,7 @@ namespace OneGodArmy
             pedRim.rectTransform.Place(new Vector2(0.5f, 0.12f), Vector2.zero, new Vector2(540, 160));
             var v = g.visual.Clone();
             if (Profile.Stage(gp) >= EvolutionStage.Ascended) v.wings = true;
+            GodAura.AddToUI(stage, new Vector2(0.5f, 0.12f), 540, Profile.Stage(gp), g.visual.glow);
             var portrait = PortraitView.Create(stage, v, g.visual.glow, true, 540);
             portrait.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.12f), new Vector2(0, 10), new Vector2(540, 540), new Vector2(0.5f, 0f));
             UIAnimator.On(portrait).bob = 12f;
@@ -103,6 +104,7 @@ namespace OneGodArmy
             SideButton(p, new Vector2(0, 0.62f), "CHESTS", Palette.ButtonOrange, Profile.Data.chestInventory.Count, () => Popups.ChestInventory(this));
             SideButton(p, new Vector2(0, 0.5f), "QUESTS", Palette.ButtonBlue, Profile.ActiveQuests().Count(q => !q.prog.claimed && q.prog.progress >= q.spec.target), () => Popups.Quests(this));
             SideButton(p, new Vector2(1, 0.62f), "TEMPLE", Palette.ButtonPurple, Profile.TemplePending() > 0 ? 1 : 0, () => Popups.Temple(this));
+            SideButton(p, new Vector2(0, 0.38f), "BOSS", Palette.ButtonRed, Profile.Data.dailyBossWon == BattleSetup.DailyKey ? 0 : 1, () => Popups.DailyBoss(this));
             SideButton(p, new Vector2(1, 0.5f), "DAILY", Palette.ButtonGreen, Profile.Data.loginClaimedToday ? 0 : 1, () => Popups.DailyLogin(this));
             refreshables[2] = () => { };
         }
@@ -120,6 +122,13 @@ namespace OneGodArmy
             {
                 case "CHESTS": UI.Icon(icon, Currency.Gold, 60).Stretch(); break;
                 case "QUESTS": UI.Img(icon, SpriteFactory.Shaded(SpriteFactory.Shape.Box), new Color(0.95f, 0.9f, 0.75f), "scroll").rectTransform.Stretch(4, 0, 4, 0); break;
+                case "BOSS":
+                {
+                    UI.Img(icon, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), new Color(0.95f, 0.9f, 0.85f), "skull").rectTransform.Stretch(6, 0, 6, 6);
+                    for (int e = -1; e <= 1; e += 2)
+                        UI.Img(icon, SpriteFactory.Shaded(SpriteFactory.Shape.Circle, 0f), new Color(0.25f, 0.05f, 0.08f), "eye").rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(e * 11, 2), new Vector2(18, 20));
+                    break;
+                }
                 case "TEMPLE": UI.Img(icon, SpriteFactory.Shaded(SpriteFactory.Shape.Triangle), Color.white, "roof").rectTransform.Stretch(); break;
                 default: UI.Icon(icon, Currency.Crystals, 60).Stretch(); break;
             }
