@@ -138,6 +138,7 @@ namespace OneGodArmy
         public int gearNextUid;
         /// <summary>Items received since the inventory was last opened (badge).</summary>
         public int gearNew;
+        public List<ExpeditionData> expeditions = new List<ExpeditionData>();
 
         // Temple (passive income)
         public int templeLevel = 1;

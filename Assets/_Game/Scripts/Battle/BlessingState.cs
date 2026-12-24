@@ -21,6 +21,9 @@ namespace OneGodArmy
 
         public bool Has(BlessingEffect e) => sums[(int)e] > 0f;
 
+        /// <summary>A permanent effect from outside the blessing picks (unique equipment): counts in Sum, not in Count or ranks.</summary>
+        public void AddInnate(BlessingEffect e, float v) => sums[(int)e] += v;
+
         /// <summary>Adds one rank. Returns false (and changes nothing) at the maximum rank.</summary>
         public bool Add(BlessingDefinition b)
         {

@@ -20,6 +20,8 @@ namespace OneGodArmy
         public int design;
         public Rarity rarity;
         public int level = 1;
+        /// <summary>Boss unique: index + 1 into <see cref="Gear.Uniques"/> (0 = a normal item).</summary>
+        public int unique;
     }
 
     /// <summary>
@@ -45,6 +47,86 @@ namespace OneGodArmy
 
         static Design D(string n, GearStat s) => new Design { name = n, main = s };
 
+        // ------------------------------------------------------------ sets
+
+        /// <summary>Items of the same design number form a set; 2, 4 and 6 pieces worn give a bonus.</summary>
+        public static readonly string[] SetNames = { "Hoplite", "Olympian", "Celestial" };
+        static readonly (GearStat stat, float pct)[][] SetBonuses =
+        {
+            new[] { (GearStat.ArmyHealth, 8f), (GearStat.ArmyDamage, 10f), (GearStat.GodHealth, 15f) },
+            new[] { (GearStat.GodDamage, 8f), (GearStat.GodAttackSpeed, 6f), (GearStat.GodDamage, 15f) },
+            new[] { (GearStat.ManaRegen, 10f), (GearStat.Gold, 10f), (GearStat.ManaRegen, 20f) },
+        };
+        public static readonly int[] SetSteps = { 2, 4, 6 };
+
+        public static string SetName(GearItem g) => g.unique > 0 ? null : SetNames[Mathf.Clamp(g.design, 0, 2)];
+
+        /// <summary>How many pieces of a set are worn.</summary>
+        public static int SetWorn(int set)
+        {
+            int n = 0;
+            for (int i = 0; i < SlotCount; i++) { var g = Equipped((GearSlot)i); if (g != null && g.unique == 0 && g.design == set) n++; }
+            return n;
+        }
+
+        public static string SetText(int set, int step) => Line(SetBonuses[set][step].stat, SetBonuses[set][step].pct);
+
+        static float SetBonus(GearStat stat)
+        {
+            float sum = 0f;
+            for (int s = 0; s < SetNames.Length; s++)
+            {
+                int worn = SetWorn(s);
+                for (int k = 0; k < SetSteps.Length; k++)
+                    if (worn >= SetSteps[k] && SetBonuses[s][k].stat == stat) sum += SetBonuses[s][k].pct;
+            }
+            return sum;
+        }
+
+        // ------------------------------------------------------------ boss uniques
+
+        public struct Unique { public string name, boss, power; public GearSlot slot; public int look; public BlessingEffect effect; public float value; }
+
+        /// <summary>One unique item per world boss (world index order): Legendary, with a permanent battle power.</summary>
+        public static readonly Unique[] Uniques =
+        {
+            U("Minotaur Horn", "Minotaur King", GearSlot.Relic, 0, BlessingEffect.Thorns, 12f, "Heroes reflect 12% of melee damage"),
+            U("Collar of Cerberus", "Cerberus", GearSlot.Amulet, 2, BlessingEffect.Lifesteal, 4f, "Heroes heal for 4% of the damage they deal"),
+            U("Kraken Pearl Ring", "Kraken", GearSlot.Ring, 0, BlessingEffect.PeriodicShield, 5f, "Every 10 s heroes gain a shield of 5% max health"),
+            U("Titan's Maul", "Fallen Titan", GearSlot.Weapon, 1, BlessingEffect.CritDamage, 30f, "+30% critical damage"),
+            U("Sphinx Crown", "Sphinx Pharaoh", GearSlot.Helmet, 2, BlessingEffect.ExecuteThreshold, 5f, "Normal enemies below 5% health are executed"),
+            U("Jotun Frostplate", "Frost Jotun", GearSlot.Armor, 2, BlessingEffect.FrozenTime, 0.8f, "Every 20 s all enemies freeze for 0.8 s"),
+            U("Hourglass of Kronos", "Kronos", GearSlot.Relic, 2, BlessingEffect.UltChargePct, 20f, "Ultimate charges 20% faster"),
+            U("Heart of Chaos", "Chaos Primordial", GearSlot.Amulet, 1, BlessingEffect.GodRevive, 30f, "Your god revives once per battle with 30% health"),
+        };
+
+        static Unique U(string n, string boss, GearSlot s, int look, BlessingEffect e, float v, string power) => new Unique { name = n, boss = boss, slot = s, look = look, effect = e, value = v, power = power };
+
+        public static bool IsUnique(GearItem g) => g != null && g.unique > 0 && g.unique <= Uniques.Length;
+        public static Unique UniqueOf(GearItem g) => Uniques[g.unique - 1];
+        public static bool OwnsUnique(int world) => Data.gear != null && Data.gear.Any(g => g.unique == world + 1);
+
+        /// <summary>The unique of a world's boss, if the player does not have it yet.</summary>
+        public static GearItem GrantUnique(int world)
+        {
+            if (world < 0 || world >= Uniques.Length || OwnsUnique(world)) return null;
+            var u = Uniques[world];
+            var g = Add(u.slot, u.look, Rarity.Legendary);
+            g.unique = world + 1;
+            return g;
+        }
+
+        /// <summary>Unique powers of the equipped items, added to a battle as permanent effects.</summary>
+        public static void ApplyUniques(BlessingState b)
+        {
+            if (Data == null) return;
+            for (int i = 0; i < SlotCount; i++)
+            {
+                var g = Equipped((GearSlot)i);
+                if (IsUnique(g)) b.AddInnate(UniqueOf(g).effect, UniqueOf(g).value);
+            }
+        }
+
         static readonly float[] RarityMult = { 1f, 1.6f, 2.4f, 3.5f, 5f };
 
         static float Base(GearStat s) => s switch
@@ -62,7 +144,7 @@ namespace OneGodArmy
 
         public static string SlotName(GearSlot s) => s.ToString().ToUpperInvariant();
         public static Design DesignOf(GearItem g) => Designs[(int)g.slot][Mathf.Clamp(g.design, 0, 2)];
-        public static string Name(GearItem g) => DesignOf(g).name;
+        public static string Name(GearItem g) => IsUnique(g) ? UniqueOf(g).name : DesignOf(g).name;
         public static int MaxLevel(Rarity r) => 5 + 5 * (int)r;
         public static int UpgradeCost(GearItem g) => Mathf.RoundToInt(60 * (1 + (int)g.rarity) * g.level * (1f + g.level * 0.15f));
 
@@ -116,7 +198,7 @@ namespace OneGodArmy
                 if (DesignOf(g).main == stat) sum += MainValue(g);
                 if (HasSub(g) && SubStat(g) == stat) sum += SubValue(g);
             }
-            return sum / 100f;
+            return (sum + SetBonus(stat)) / 100f;
         }
 
         public static void EnsureSave()
@@ -165,11 +247,11 @@ namespace OneGodArmy
         public static List<GearItem> MergePartners(GearItem g)
         {
             EnsureSave();
-            return Data.gear.Where(x => x != g && x.slot == g.slot && x.rarity == g.rarity && !IsEquipped(x))
+            return Data.gear.Where(x => x != g && x.slot == g.slot && x.rarity == g.rarity && !IsEquipped(x) && x.unique == 0)
                 .OrderBy(x => x.level).Take(2).ToList();
         }
 
-        public static bool CanMerge(GearItem g) => g.rarity < Rarity.Legendary && MergePartners(g).Count >= 2;
+        public static bool CanMerge(GearItem g) => g.unique == 0 && g.rarity < Rarity.Legendary && MergePartners(g).Count >= 2;
 
         /// <summary>Three of a slot and rarity become one of the next rarity; it keeps this item's design and the best level.</summary>
         public static GearItem Merge(GearItem g)
@@ -188,6 +270,6 @@ namespace OneGodArmy
         }
 
         /// <summary>Score used to sort the bag and to suggest the best item.</summary>
-        public static float Score(GearItem g) => MainValue(g) + SubValue(g);
+        public static float Score(GearItem g) => MainValue(g) + SubValue(g) + (IsUnique(g) ? 100f : 0f);
     }
 }

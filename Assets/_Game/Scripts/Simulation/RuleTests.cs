@@ -266,7 +266,27 @@ namespace OneGodArmy.Simulation
             var m = Gear.Merge(w);
             Check("Three items of a slot and rarity merge into one of the next rarity, still equipped",
                 m != null && m.rarity == Rarity.SuperRare && Gear.IsEquipped(m) && Profile.Data.gear.Count == 1, Profile.Data.gear.Count + " items");
+            float armyHp = Gear.Bonus(GearStat.ArmyHealth);
+            Gear.Add(GearSlot.Helmet, 0, Rarity.Rare); Gear.Add(GearSlot.Armor, 1, Rarity.Rare);
+            Gear.Equip(Gear.Add(GearSlot.Armor, 0, Rarity.Rare));
+            Check("Two pieces of a set add the set bonus", Gear.SetWorn(0) >= 2 && Gear.Bonus(GearStat.ArmyHealth) >= armyHp + 0.08f + 0.039f, $"worn {Gear.SetWorn(0)}");
+            var u = Gear.GrantUnique(7);
+            var bs = new BlessingState();
+            Gear.ApplyUniques(bs);
+            Check("A boss unique is given once and its power works in battle", u != null && Gear.GrantUnique(7) == null && bs.Has(BlessingEffect.GodRevive) && bs.Count == 0);
+            Check("An expedition sends the best free heroes and pays when back", ExpeditionCheck());
             Profile.EndSandbox();
+        }
+
+        static bool ExpeditionCheck()
+        {
+            if (!Expeditions.Send(2) || Expeditions.Send(2)) return false;
+            var run = Expeditions.Running(2);
+            if (run.heroes.Count == 0 || Expeditions.Claim(2).gold != 0) return false; // not back yet
+            run.endTicks = System.DateTime.UtcNow.AddSeconds(-1).Ticks;
+            int gold = Profile.Data.gold;
+            var loot = Expeditions.Claim(2);
+            return loot.gold > 0 && Profile.Data.gold == gold + loot.gold && Expeditions.Running(2) == null && loot.gear != null;
         }
 
         static void Capacity()

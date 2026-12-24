@@ -108,6 +108,7 @@ namespace OneGodArmy
             gearMana = Gear.Bonus(GearStat.ManaRegen);
             gearArmyDamage = Gear.Bonus(GearStat.ArmyDamage);
             gearArmyHealth = Gear.Bonus(GearStat.ArmyHealth);
+            Gear.ApplyUniques(blessings);
             field = BattlefieldView.Create(transform, s.World, godDef);
             unitRoot = new GameObject("Units").transform;
             unitRoot.SetParent(transform, false);

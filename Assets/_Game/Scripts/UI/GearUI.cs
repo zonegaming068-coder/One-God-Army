@@ -27,6 +27,15 @@ namespace OneGodArmy
                 icon.preserveAspect = true;
                 var lv = UI.Text(frame.transform, "LV" + g.level, size * 0.2f, Color.white, true, TextAlignmentOptions.BottomRight);
                 lv.rectTransform.Stretch(4, 4, size * 0.08f, size * 0.04f);
+                if (Gear.IsUnique(g))
+                {
+                    var rays = UI.Img(frame.transform, SpriteFactory.Glow, new Color(1f, 0.85f, 0.3f, 0.45f), "uniqueGlow");
+                    rays.rectTransform.Stretch(-size * 0.1f, -size * 0.1f, -size * 0.1f, -size * 0.1f);
+                    rays.transform.SetSiblingIndex(1);
+                    var star = UI.Img(frame.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Star), Palette.Gold, "unique");
+                    star.rectTransform.Place(new Vector2(1, 1), new Vector2(-size * 0.14f, -size * 0.14f), Vector2.one * size * 0.26f);
+                    UIAnimator.On(star).spin = 30f;
+                }
                 if (Gear.IsEquipped(g))
                 {
                     var e = UI.Img(frame.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), Palette.Positive, "equipped");
@@ -134,7 +143,7 @@ namespace OneGodArmy
         public static void Item(MainMenu m, GearItem g)
         {
             var rc = Palette.Of(g.rarity);
-            var p = Popup.Open(m.canvas.transform, Gear.SlotName(g.slot), 900, 1400, Color.Lerp(new Color(0.13f, 0.12f, 0.26f), rc, 0.15f));
+            var p = Popup.Open(m.canvas.transform, Gear.SlotName(g.slot), 900, 1500, Color.Lerp(new Color(0.13f, 0.12f, 0.26f), rc, 0.15f));
             bool reopen = true;
             p.onClose += () => { if (reopen) Inventory(m); };
             var b = p.body;
@@ -150,9 +159,24 @@ namespace OneGodArmy
             UI.Text(b, $"{Palette.Name(g.rarity)}   •   LEVEL {g.level}/{Gear.MaxLevel(g.rarity)}", 34, rc, true).rectTransform.HBand(1, -600, 50, 30, 30, 1f);
             string stats = Gear.Line(Gear.DesignOf(g).main, Gear.MainValue(g));
             if (Gear.HasSub(g)) stats += "\n" + Gear.Line(Gear.SubStat(g), Gear.SubValue(g));
-            else stats += "\n<size=75%><color=#A9B4D6>Epic and higher items get a second stat</color></size>";
+            else stats += "\n<size=70%><color=#A9B4D6>Epic and higher items get a second stat</color></size>";
             var st = UI.Text(b, stats, 44, Palette.Positive, true);
-            st.rectTransform.HBand(1, -680, 140, 40, 40, 1f);
+            st.rectTransform.HBand(1, -660, 120, 40, 40, 1f);
+            string extra;
+            if (Gear.IsUnique(g))
+            {
+                var u = Gear.UniqueOf(g);
+                extra = $"<color=#FFD54A>BOSS POWER: {u.power}</color>\n<size=80%><color=#A9B4D6>Dropped by {u.boss}</color></size>";
+            }
+            else
+            {
+                int set = Mathf.Clamp(g.design, 0, 2), worn = Gear.SetWorn(set);
+                extra = $"<color=#FFD54A>{Gear.SetNames[set].ToUpper()} SET</color>  ({worn}/6 worn)";
+                for (int k = 0; k < Gear.SetSteps.Length; k++)
+                    extra += $"\n<color={(worn >= Gear.SetSteps[k] ? "#4ADE80" : "#7C86A8")}>{Gear.SetSteps[k]} pieces: {Gear.SetText(set, k)}</color>";
+            }
+            var ex = UI.Text(b, extra, 32, Palette.TextLight, false);
+            ex.rectTransform.HBand(1, -790, 190, 40, 40, 1f);
 
             bool equipped = Gear.IsEquipped(g);
             var eq = UI.Button(b, equipped ? "UNEQUIP" : "EQUIP", equipped ? Palette.ButtonGray : Palette.ButtonGreen, () =>
@@ -172,7 +196,7 @@ namespace OneGodArmy
 
             bool canMerge = Gear.CanMerge(g);
             int have = Gear.MergePartners(g).Count + 1;
-            string mergeText = g.rarity >= Rarity.Legendary ? "Legendary is the highest rarity"
+            string mergeText = Gear.IsUnique(g) ? "Boss items cannot be merged" : g.rarity >= Rarity.Legendary ? "Legendary is the highest rarity"
                 : $"Merge 3 {Palette.Name(g.rarity)} {g.slot.ToString().ToLower()}s ({Mathf.Min(have, 3)}/3) into 1 {Palette.Name(g.rarity + 1)}";
             UI.Text(b, mergeText, 30, Palette.TextDim, false).rectTransform.HBand(0, 215, 70, 40, 40, 0f);
             var mg = UI.Button(b, "MERGE", canMerge ? Palette.ButtonOrange : Palette.ButtonGray, () =>

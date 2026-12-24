@@ -29,6 +29,7 @@ namespace OneGodArmy
                         float hp = bm.god.HpFraction;
                         r.stars = hp > 0.7f ? 3 : hp > 0.35f ? 2 : 1;
                         r.firstClear = Profile.RecordStageWin(s.world, s.stage, r.stars);
+                        if (s.IsWorldBossStage && Gear.GrantUnique(s.world) is GearItem bu) r.gear.Add(bu); // the boss's own item, once
                         if (r.firstClear)
                         {
                             r.crystals += cfg.crystalsFirstClear + (s.IsWorldBossStage ? cfg.bossStageCrystals : 0);
@@ -105,6 +106,7 @@ namespace OneGodArmy
                         r.crystals = 20 + Mathf.Min(6, Profile.Data.dailyBossStreak) * 5;
                         r.chest = ChestId.Royal;
                         r.gear.Add(Gear.Drop(Gear.GreatDrop));
+                        if (Random.value < 0.3f && Gear.GrantUnique(s.world) is GearItem du) r.gear.Add(du);
                     }
                     break;
                 }
@@ -122,6 +124,7 @@ namespace OneGodArmy
                         r.stars = 3;
                         r.chest = ChestId.Battle;
                         r.gear.Add(Gear.Drop(Profile.Data.titanHuntBest >= 8 ? Gear.GreatDrop : Gear.GoodDrop));
+                        if (Random.value < 0.25f && Gear.GrantUnique(s.world) is GearItem tu) r.gear.Add(tu);
                     }
                     break;
                 }
