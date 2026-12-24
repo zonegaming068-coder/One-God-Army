@@ -284,8 +284,8 @@ namespace OneGodArmy
                 var chip = UI.Img(blessingRow, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), Palette.Of(b.rarity), "chip");
                 float cs = bm.blessings.All.Count() > 14 ? 46 : 60;
                 chip.rectTransform.sizeDelta = new Vector2(cs, cs);
-                var g = UI.Img(chip.transform, SpriteFactory.Shaded(UI.GlyphShape(b.glyph), 0.12f), Color.white, "glyph");
-                g.rectTransform.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(cs * 0.53f, cs * 0.53f));
+                var g = UI.Img(chip.transform, BlessingIcons.For(b), Color.white, "glyph");
+                g.rectTransform.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(cs * 0.8f, cs * 0.8f));
                 bool full = kv.Value >= b.maxStacks;
                 var badge = UI.Img(chip.transform, SpriteFactory.UIRound(16, 0), Palette.PanelDark, "rank");
                 badge.rectTransform.Place(new Vector2(0.78f, 0.12f), Vector2.zero, new Vector2(full ? 48 : 30, 28));
@@ -359,40 +359,45 @@ namespace OneGodArmy
             var sub = UI.Text(o, $"Battle Level {bm.progress.Level - bm.progress.Pending} reached" + (bm.progress.Pending > 0 ? $"  ({bm.progress.Pending} more)" : ""), 44, Color.white, false);
             sub.rectTransform.HBand(0.82f, -90, 60);
 
-            float w = 320, h = 560, gap = 24;
+            float w = 320, h = 600, gap = 22;
             float total = offers.Count * w + (offers.Count - 1) * gap;
             for (int i = 0; i < offers.Count; i++)
             {
                 var b = offers[i];
                 var rc = Palette.Of(b.rarity);
-                var card = UI.Img(o, SpriteFactory.UIRound(32, 1), rc, "blessing", true);
-                card.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(-total / 2 + w / 2 + i * (w + gap), 0), new Vector2(w, h));
-                var inner = UI.Img(card.transform, SpriteFactory.UIRound(26, 2), Color.Lerp(Palette.PanelDark, rc, 0.3f), "inner");
-                inner.rectTransform.Stretch(12, 12, 12, 12);
-                var glow = UI.Img(inner.transform, SpriteFactory.Glow, rc.WithAlpha(0.7f), "glow");
-                glow.rectTransform.Place(new Vector2(0.5f, 0.72f), Vector2.zero, new Vector2(300, 300));
-                UIAnimator.On(glow).pulse = 0.08f;
-                var orb = UI.Img(inner.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), rc.Lerp(Color.white, 0.2f), "orb");
-                orb.rectTransform.Place(new Vector2(0.5f, 0.72f), Vector2.zero, new Vector2(150, 150));
-                var glyph = UI.Img(orb.transform, SpriteFactory.Shaded(UI.GlyphShape(b.glyph), 0.1f), Color.white, "glyph");
-                glyph.rectTransform.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(84, 84));
-                UIAnimator.On(glyph).spin = UI.GlyphShape(b.glyph) == SpriteFactory.Shape.Star ? 25 : 0;
-                var name = UI.Text(inner.transform, b.displayName.ToUpperInvariant(), 44, Color.white, true);
-                name.rectTransform.HBand(0.47f, 0, 100, 14, 14);
-                name.enableAutoSizing = true; name.fontSizeMin = 24; name.fontSizeMax = 44;
-                var desc = UI.Text(inner.transform, b.DescriptionAt(bm.blessings.Stacks(b) + 1), 32, Palette.TextLight, false);
-                desc.rectTransform.HBand(0.24f, 0, 140, 20, 20);
-                desc.enableAutoSizing = true; desc.fontSizeMin = 18; desc.fontSizeMax = 32;
-                var tag = UI.Text(inner.transform, Palette.Name(b.rarity) + (b.hasGodRestriction ? "  •  " + b.exclusiveGod.ToString().ToUpper() : ""), 26, rc.Lerp(Color.white, 0.3f), false);
-                tag.rectTransform.HBand(0, 30, 40);
+                // pennant card: rarity border, light body, rarity cap on top, painted icon of what the blessing gives
+                var card = UI.Img(o, BlessingIcons.Pennant, rc.Lerp(Color.black, 0.15f), "blessing", true);
+                card.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(-total / 2 + w / 2 + i * (w + gap), -10), new Vector2(w, h));
+                var inner = UI.Img(card.transform, BlessingIcons.Pennant, Color.Lerp(new Color(0.97f, 0.97f, 1f), rc, 0.16f), "inner");
+                inner.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(0, 3), new Vector2(w - 22, h - 26));
+                var cap = UI.Img(card.transform, SpriteFactory.UIRound(16, 1), rc, "cap");
+                cap.rectTransform.Place(new Vector2(0.5f, 1f), new Vector2(0, -4), new Vector2(w + 14, 58));
                 int stacks = bm.blessings.Stacks(b);
-                var st = UI.Text(inner.transform, stacks + 1 >= b.maxStacks ? "RANK MAX" : $"RANK {stacks + 1} / {b.maxStacks}", 28, Palette.Gold, true);
-                st.rectTransform.HBand(1, -30, 40);
+                var st = UI.Text(cap.transform, stacks + 1 >= b.maxStacks ? "RANK MAX" : $"RANK {stacks + 1}/{b.maxStacks}", 28, Color.white, true);
+                st.rectTransform.Stretch(8, 4, 8, 4);
+
+                var tile = UI.Img(inner.transform, SpriteFactory.UIRound(26, 2), Color.Lerp(new Color(0.86f, 0.9f, 0.96f), rc, 0.28f), "tile");
+                tile.rectTransform.Place(new Vector2(0.5f, 1f), new Vector2(0, -150), new Vector2(230, 200));
+                var glow = UI.Img(tile.transform, SpriteFactory.Glow, Color.white.WithAlpha(0.55f), "glow");
+                glow.rectTransform.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(240, 240));
+                var icon = UI.Img(tile.transform, BlessingIcons.For(b), Color.white, "icon");
+                icon.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(0, 2), new Vector2(178, 178));
+                UIAnimator.On(icon).pulse = 0.04f;
+
+                var name = UI.Text(inner.transform, b.displayName, 40, new Color(1f, 0.62f, 0.12f), true);
+                name.rectTransform.HBand(1f, -298, 64, 12, 12);
+                name.enableAutoSizing = true; name.fontSizeMin = 22; name.fontSizeMax = 40;
+                name.Gradient(new Color(1f, 0.82f, 0.25f), new Color(1f, 0.5f, 0.08f));
+                var desc = UI.Text(inner.transform, b.RichDescriptionAt(stacks + 1, "16A34A"), 30, new Color(0.2f, 0.17f, 0.32f), false);
+                desc.rectTransform.HBand(1f, -400, 130, 18, 18);
+                desc.enableAutoSizing = true; desc.fontSizeMin = 17; desc.fontSizeMax = 30;
                 if (stacks > 0)
                 {
-                    var now = UI.Text(inner.transform, $"NOW {b.value * stacks:0.##}   NEXT {b.value * (stacks + 1):0.##}", 24, new Color(0.6f, 1f, 0.65f), false);
-                    now.rectTransform.HBand(1, -62, 32);
+                    var now = UI.Text(inner.transform, $"NOW {b.value * stacks:0.##}   NEXT {b.value * (stacks + 1):0.##}", 24, new Color(0.09f, 0.55f, 0.25f), false);
+                    now.rectTransform.HBand(1f, -482, 32);
                 }
+                var tag = UI.Text(inner.transform, Palette.Name(b.rarity) + (b.hasGodRestriction ? "  \u2022  " + b.exclusiveGod.ToString().ToUpper() : ""), 24, rc.Lerp(Color.black, 0.35f), true);
+                tag.rectTransform.HBand(0f, 92, 34);
                 var btn = card.gameObject.AddComponent<Button>();
                 btn.transition = Selectable.Transition.None;
                 card.gameObject.AddComponent<ButtonFx>();
