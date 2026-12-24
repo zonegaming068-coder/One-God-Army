@@ -43,7 +43,8 @@ namespace OneGodArmy
             u.damage = godDef.damage * Profile.GodStatMultiplier(godProg, false);
             u.attackSpeed = godDef.attackSpeed;
             u.range = godDef.range;
-            u.critChance = godDef.critChance;
+            u.critChance = godDef.critChance + Gear.Bonus(GearStat.GodCrit);
+            u.attackSpeed *= 1f + Gear.Bonus(GearStat.GodAttackSpeed);
             u.attackStyle = godDef.id == GodId.Zeus ? AttackStyle.Beam : AttackStyle.Projectile;
             u.projectile = godDef.projectile;
             u.element = godDef.element;
@@ -161,8 +162,8 @@ namespace OneGodArmy
             float lvl = Profile.HeroLevelMultiplier(u.heroLevel);
             float summonMul = u.isSummon ? 0.6f * u.summonPower : 1f;
             float healthMul = u.isSummon ? Bal.summonHealth * u.summonPower : Bal.heroHealth;
-            u.maxHp = h.health * lvl * Cfg.starHealthMult[s] * (1f + HealthBonusPct(h) / 100f) * healthMul;
-            u.damage = h.damage * lvl * Cfg.starDamageMult[s] * (1f + DamageBonusPct(u) / 100f) * summonMul;
+            u.maxHp = h.health * lvl * Cfg.starHealthMult[s] * (1f + HealthBonusPct(h) / 100f) * healthMul * (1f + gearArmyHealth);
+            u.damage = h.damage * lvl * Cfg.starDamageMult[s] * (1f + DamageBonusPct(u) / 100f) * summonMul * (1f + gearArmyDamage);
             u.attackSpeed = h.attackSpeed * Cfg.starAttackSpeedMult[s] * (1f + (blessings.Sum(BlessingEffect.AttackSpeedPct) + (h.visual.flying ? blessings.Sum(BlessingEffect.FlyingPct) : 0f)) / 100f);
             u.moveSpeed = h.moveSpeed * (1f + blessings.Sum(BlessingEffect.MoveSpeedPct) / 100f);
             u.range = h.range;

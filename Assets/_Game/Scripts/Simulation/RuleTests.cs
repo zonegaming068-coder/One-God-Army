@@ -57,6 +57,7 @@ namespace OneGodArmy.Simulation
                 Capacity();
                 Merges();
                 Checkpoints();
+                Equipment();
                 Saves();
             }
             finally { Fx.Suppressed = false; Random.state = seed; if (Profile.InSandbox) Profile.EndSandbox(); Time.timeScale = 1f; }
@@ -251,6 +252,21 @@ namespace OneGodArmy.Simulation
             Run(bm, 4f);
             Check("A checkpoint gives calm seconds before its first enemies", !bm.enemies.Any(e => e.Alive), bm.enemies.Count + " enemies");
             End(bm);
+        }
+
+        static void Equipment()
+        {
+            BattleSimulator.Configure(Profile.BeginSandbox(), GodId.Zeus, 10, "balanced");
+            var gp = Profile.God(GodId.Zeus);
+            float before = Profile.GodStatMultiplier(gp, false);
+            var w = Gear.Add(GearSlot.Weapon, 0, Rarity.Rare);
+            Check("A new item fills an empty slot", Gear.IsEquipped(w));
+            Check("An equipped weapon raises god damage", Profile.GodStatMultiplier(gp, false) > before * 1.03f, $"{before:0.00} -> {Profile.GodStatMultiplier(gp, false):0.00}");
+            Gear.Add(GearSlot.Weapon, 1, Rarity.Rare); Gear.Add(GearSlot.Weapon, 2, Rarity.Rare);
+            var m = Gear.Merge(w);
+            Check("Three items of a slot and rarity merge into one of the next rarity, still equipped",
+                m != null && m.rarity == Rarity.SuperRare && Gear.IsEquipped(m) && Profile.Data.gear.Count == 1, Profile.Data.gear.Count + " items");
+            Profile.EndSandbox();
         }
 
         static void Capacity()

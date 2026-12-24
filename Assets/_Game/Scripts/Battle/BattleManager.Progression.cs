@@ -406,7 +406,7 @@ namespace OneGodArmy
         {
             get
             {
-                float r = Cfg.manaRegenPerSecond * (1f + (blessings.Sum(BlessingEffect.ManaRegenPct) + ProgressionBonuses.Get(setup.god, MetaStat.ManaRegenPct)) / 100f) * (1f - ManaDrain);
+                float r = Cfg.manaRegenPerSecond * (1f + (blessings.Sum(BlessingEffect.ManaRegenPct) + ProgressionBonuses.Get(setup.god, MetaStat.ManaRegenPct)) / 100f) * (1f - ManaDrain) * (1f + gearMana);
                 if (HasModifier(WaveModifier.ManaCurse)) r *= 1f - Bal.manaCurse * modifierStrength;
                 return r;
             }

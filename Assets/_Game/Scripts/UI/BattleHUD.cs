@@ -623,6 +623,7 @@ namespace OneGodArmy
             if (bm.setup.mode == GameMode.EndlessSurvival) TextReward($"WAVES {r.wavesCleared}", Color.white);
             TextReward($"BATTLE LV {bm.progress.Level}", new Color(1f, 0.85f, 0.4f));
             foreach (var h in r.newHeroes) TextReward("NEW HERO\n" + h.displayName.ToUpper(), Palette.Of(h.rarity));
+            foreach (var g in r.gear) TextReward("NEW GEAR\n" + Gear.Name(g).ToUpper(), Palette.Of(g.rarity));
 
             if (!r.victory) OneMoreTry(o, r);
 

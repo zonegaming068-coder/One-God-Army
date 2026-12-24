@@ -296,6 +296,11 @@ namespace OneGodArmy
             AddCur(Currency.Gold, reward.gold);
             AddCur(Currency.Crystals, reward.crystals);
             AddCur(Currency.DivineShards, reward.shards);
+            foreach (var g in reward.gear)
+            {
+                var tile = GearUI.Tile(cur, g, 90, null);
+                tile.sizeDelta = new Vector2(90, 90);
+            }
 
             var grid = UI.Rect(panel.transform, "grid");
             grid.Stretch(40, 270, 40, 200);

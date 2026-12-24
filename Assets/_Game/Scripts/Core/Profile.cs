@@ -319,7 +319,8 @@ namespace OneGodArmy
             float lvl = 1f + (gp.level - 1) * (health ? def.healthPerLevel : def.damagePerLevel);
             float evo = Stage(gp) >= EvolutionStage.Awakened ? 1.15f : 1f;
             float mastery = 1f + gp.mastery * Cfg.masteryStatBonusPerLevel;
-            return lvl * evo * mastery;
+            float gear = 1f + Gear.Bonus(health ? GearStat.GodHealth : GearStat.GodDamage);
+            return lvl * evo * mastery * gear;
         }
 
         // ------------------------------------------------------------ decks

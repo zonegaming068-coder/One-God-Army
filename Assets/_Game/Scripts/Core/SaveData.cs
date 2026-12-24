@@ -131,6 +131,14 @@ namespace OneGodArmy
         /// <summary>Points toward the next free chest (every battle adds some; 100 = a chest).</summary>
         public int chestMeter;
 
+        // God equipment
+        public List<GearItem> gear = new List<GearItem>();
+        /// <summary>Equipped item uid per slot (0 = empty).</summary>
+        public int[] gearEquipped = new int[6];
+        public int gearNextUid;
+        /// <summary>Items received since the inventory was last opened (badge).</summary>
+        public int gearNew;
+
         // Temple (passive income)
         public int templeLevel = 1;
         public long templeLastCollectTicks;

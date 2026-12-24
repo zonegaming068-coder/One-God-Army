@@ -105,6 +105,7 @@ namespace OneGodArmy
             SideButton(p, new Vector2(0, 0.5f), "QUESTS", Palette.ButtonBlue, Profile.ActiveQuests().Count(q => !q.prog.claimed && q.prog.progress >= q.spec.target), () => Popups.Quests(this));
             SideButton(p, new Vector2(1, 0.62f), "TEMPLE", Palette.ButtonPurple, Profile.TemplePending() > 0 ? 1 : 0, () => Popups.Temple(this));
             SideButton(p, new Vector2(0, 0.38f), "BOSS", Palette.ButtonRed, Profile.Data.dailyBossWon == BattleSetup.DailyKey ? 0 : 1, () => Popups.DailyBoss(this));
+            SideButton(p, new Vector2(1, 0.38f), "GEAR", Palette.ButtonBlue, Profile.Data.gearNew, () => GearUI.Inventory(this));
             SideButton(p, new Vector2(1, 0.5f), "DAILY", Palette.ButtonGreen, Profile.Data.loginClaimedToday ? 0 : 1, () => Popups.DailyLogin(this));
             refreshables[2] = () => { };
         }
@@ -129,6 +130,7 @@ namespace OneGodArmy
                         UI.Img(icon, SpriteFactory.Shaded(SpriteFactory.Shape.Circle, 0f), new Color(0.25f, 0.05f, 0.08f), "eye").rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(e * 11, 2), new Vector2(18, 20));
                     break;
                 }
+                case "GEAR": { var gi = UI.Img(icon, BlessingIcons.Gear(GearSlot.Helmet, 0), Color.white, "helm"); gi.rectTransform.Stretch(-6, -6, -6, -2); gi.preserveAspect = true; break; }
                 case "TEMPLE": UI.Img(icon, SpriteFactory.Shaded(SpriteFactory.Shape.Triangle), Color.white, "roof").rectTransform.Stretch(); break;
                 default: UI.Icon(icon, Currency.Crystals, 60).Stretch(); break;
             }

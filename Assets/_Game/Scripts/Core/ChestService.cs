@@ -16,6 +16,7 @@ namespace OneGodArmy
         public ChestDefinition chest;
         public int gold, crystals, shards;
         public List<CardReward> cards = new List<CardReward>();
+        public List<GearItem> gear = new List<GearItem>();
         public Rarity BestRarity => cards.Count == 0 ? Rarity.Rare : cards.Max(c => c.hero.rarity);
     }
 
@@ -97,8 +98,23 @@ namespace OneGodArmy
                 }
             }
             reward.cards = map.Values.OrderBy(c => c.hero.rarity).ToList();
+            RollGear(chest.id, reward);
             Apply(reward);
             return reward;
+        }
+
+        /// <summary>Equipment inside a chest: better chests give more and rarer items.</summary>
+        static void RollGear(ChestId id, ChestReward r)
+        {
+            switch (id)
+            {
+                case ChestId.Basic: if (Random.value < 0.4f) r.gear.Add(Gear.Drop(Gear.CommonDrop)); break;
+                case ChestId.Battle: if (Random.value < 0.6f) r.gear.Add(Gear.Drop(Gear.CommonDrop)); break;
+                case ChestId.Royal: case ChestId.Achievement: r.gear.Add(Gear.Drop(Gear.GoodDrop)); break;
+                case ChestId.Epic: r.gear.Add(Gear.Drop(Gear.GreatDrop)); break;
+                case ChestId.Mythic: r.gear.Add(Gear.Drop(Gear.GreatDrop)); r.gear.Add(Gear.Drop(Gear.GoodDrop)); break;
+                default: r.gear.Add(Gear.Drop(Gear.SuperbDrop)); r.gear.Add(Gear.Drop(Gear.GreatDrop)); break;
+            }
         }
 
         static Rarity RollRarity(float[] w)

@@ -9,7 +9,7 @@ namespace OneGodArmy
     /// drop, shield, clock, flame...) with a thick dark outline, top light, a rim highlight and a soft shadow, plus a small
     /// badge (green plus, up arrow, skull...) where it helps. One texture per effect, made the first time it is shown.
     /// </summary>
-    public static class BlessingIcons
+    public static partial class BlessingIcons
     {
         delegate float Sdf(Vector2 p);
 

@@ -13,6 +13,8 @@ namespace OneGodArmy
         public int gold, crystals, playerXp, godXp, shards, essence, trophies;
         public bool firstClear;
         public ChestId? chest;
+        /// <summary>Equipment won in this battle.</summary>
+        public List<GearItem> gear = new List<GearItem>();
         public List<HeroDefinition> newHeroes = new List<HeroDefinition>();
         public int wavesCleared, kills;
         /// <summary>Endless: the record before this run, and the wave the run started from.</summary>
@@ -55,6 +57,8 @@ namespace OneGodArmy
         int spawnIndex;
         public float activeCooldown, activeCooldownMax, ultCharge;
         public int kills, goldFromKills;
+        /// <summary>Equipment bonuses for this battle (fractions), read once at the start.</summary>
+        public float gearMana, gearArmyDamage, gearArmyHealth;
         public float elapsed;
         bool godRevived;
         float shieldTimer, rainTimer, frozenTimer, stormTimer, tidalTimer, auraTimer;
@@ -101,6 +105,9 @@ namespace OneGodArmy
             godDef = GameDatabase.Instance.God(s.god);
             godProg = Profile.God(s.god);
             evolution = Profile.Stage(godProg);
+            gearMana = Gear.Bonus(GearStat.ManaRegen);
+            gearArmyDamage = Gear.Bonus(GearStat.ArmyDamage);
+            gearArmyHealth = Gear.Bonus(GearStat.ArmyHealth);
             field = BattlefieldView.Create(transform, s.World, godDef);
             unitRoot = new GameObject("Units").transform;
             unitRoot.SetParent(transform, false);

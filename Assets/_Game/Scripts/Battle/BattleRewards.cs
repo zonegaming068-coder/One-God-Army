@@ -13,7 +13,7 @@ namespace OneGodArmy
             var cfg = GameDatabase.Instance.config;
             var s = bm.setup;
             var r = new BattleResult { victory = victory, kills = bm.kills, time = bm.elapsed, wavesCleared = victory ? s.waveCount : bm.wave, title = s.Title };
-            float rewardMul = 1f + bm.blessings.Sum(BlessingEffect.RewardPct) / 100f;
+            float rewardMul = 1f + bm.blessings.Sum(BlessingEffect.RewardPct) / 100f + Gear.Bonus(GearStat.Gold);
             float frac = victory ? 1f : cfg.defeatRewardFraction;
 
             switch (s.mode)
@@ -56,6 +56,7 @@ namespace OneGodArmy
                                     r.crystals += w.completionCrystals;
                                     r.shards += w.completionShards;
                                     r.chest = ChestId.Royal;
+                                    r.gear.Add(Gear.Drop(Gear.GoodDrop));
                                 }
                             }
                         }
@@ -83,6 +84,7 @@ namespace OneGodArmy
                     r.essence = paid / 3;
                     if (waves > Profile.Data.endlessBestWave) { Profile.Data.endlessBestWave = waves; r.crystals += 10; }
                     if (waves >= 10) r.chest = ChestId.Battle;
+                    if (played >= 10) r.gear.Add(Gear.Drop(played >= 30 ? Gear.GreatDrop : played >= 20 ? Gear.GoodDrop : Gear.CommonDrop));
                     r.stars = waves >= 20 ? 3 : waves >= 10 ? 2 : waves >= 5 ? 1 : 0;
                     break;
                 }
@@ -102,6 +104,7 @@ namespace OneGodArmy
                         Profile.Data.dailyBossLast = BattleSetup.DailyKey;
                         r.crystals = 20 + Mathf.Min(6, Profile.Data.dailyBossStreak) * 5;
                         r.chest = ChestId.Royal;
+                        r.gear.Add(Gear.Drop(Gear.GreatDrop));
                     }
                     break;
                 }
@@ -118,6 +121,7 @@ namespace OneGodArmy
                         r.crystals = 10;
                         r.stars = 3;
                         r.chest = ChestId.Battle;
+                        r.gear.Add(Gear.Drop(Profile.Data.titanHuntBest >= 8 ? Gear.GreatDrop : Gear.GoodDrop));
                     }
                     break;
                 }
