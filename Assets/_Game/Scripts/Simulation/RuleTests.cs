@@ -275,7 +275,27 @@ namespace OneGodArmy.Simulation
             Gear.ApplyUniques(bs);
             Check("A boss unique is given once and its power works in battle", u != null && Gear.GrantUnique(7) == null && bs.Has(BlessingEffect.GodRevive) && bs.Count == 0);
             Check("An expedition sends the best free heroes and pays when back", ExpeditionCheck());
+            Check("Talents: a god level gives a point, learning adds the bonus, deep talents wait for the branch, reset refunds", TalentCheck());
             Profile.EndSandbox();
+        }
+
+        static bool TalentCheck()
+        {
+            var t = Talents.Instance;
+            var g = Profile.God(GodId.Zeus);
+            g.level = 10;
+            t.Reset(GodId.Zeus);
+            if (t.PointsAvailable(GodId.Zeus) != 9) return false;
+            if (t.Learn(GodId.Zeus, "god_hp")) return false; // tier 1 still closed
+            for (int i = 0; i < 4; i++) t.Learn(GodId.Zeus, "god_dmg");
+            if (!Mathf.Approximately(ProgressionBonuses.Get(GodId.Zeus, MetaStat.GodDamagePct), 12f)) return false;
+            if (!t.Learn(GodId.Zeus, "god_hp")) return false;
+            bool closedOk = !t.Learn(GodId.Zeus, "start_mana"); // ARMY has no points yet: its third talent is closed
+            var bs = new BlessingState();
+            t.ApplyEffects(GodId.Zeus, bs);
+            closedOk &= !bs.Has(BlessingEffect.StartMana);
+            t.Reset(GodId.Zeus);
+            return closedOk && t.PointsAvailable(GodId.Zeus) == 9 && ProgressionBonuses.Get(GodId.Zeus, MetaStat.GodDamagePct) == 0f;
         }
 
         static bool ExpeditionCheck()

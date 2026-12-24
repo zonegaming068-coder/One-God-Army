@@ -801,7 +801,12 @@ namespace OneGodArmy
                 if (el == Element.Curse && t.team == Team.Enemy) col = new Color(0.6f, 1f, 0.5f);
                 if (el == Element.Fire && t.team == Team.Enemy) col = new Color(1f, 0.6f, 0.3f);
                 if (t.team == Team.Enemy || t.isGod || Random.value < 0.4f)
-                    Fx.Number(t.view.HeadWorld + Vector3.up * 0.2f, crit ? Mathf.RoundToInt(dealt) + "!" : Mathf.RoundToInt(dealt).ToString(), col, crit ? 1.25f : (silentNumbers ? 0.6f : 0.85f));
+                {
+                    bool heavy = t.team == Team.Enemy && dealt >= t.maxHp * 0.12f;
+                    Fx.Number(t.view.HeadWorld + Vector3.up * 0.2f, crit ? Mathf.RoundToInt(dealt) + "!" : Mathf.RoundToInt(dealt).ToString(), col, crit ? 1.5f : heavy ? 1.1f : (silentNumbers ? 0.6f : 0.85f), crit ? 0.95f : 0.8f);
+                    if (crit && t.team == Team.Enemy) Fx.Sprite(SpriteFactory.Spark, t.view.HeadWorld + Vector3.up * 0.35f, new Color(1f, 0.8f, 0.3f, 0.9f), 0.22f, 0.6f, 1.6f, default, true, 0, 20500);
+                    if (t.team == Team.Enemy && (t.isBoss ? crit && dealt >= t.maxHp * 0.03f : heavy && (crit || src == null || src.isGod))) HitStop(t.isBoss ? 0.07f : 0.045f);
+                }
             }
             if (crit)
             {
@@ -933,6 +938,14 @@ namespace OneGodArmy
             u.RefreshBar();
             Fx.Burst(u.view.CenterWorld, u.team == Team.Enemy ? new Color(1f, 0.85f, 0.5f) : new Color(0.7f, 0.85f, 1f), u.isBoss ? 40 : 8, u.isBoss ? 6f : 3f, 0.22f, 0.6f, 3f);
             Fx.Smoke(u.Pos, new Color(0.9f, 0.9f, 0.95f, 0.5f), u.isBoss ? 10 : 3, u.isBoss ? 1.5f : 0.5f);
+            if (u.team == Team.Enemy)
+            {
+                // a little pop on every kill: white flash, a gold ring and a soul spark that floats up
+                Fx.Flash(u.view.CenterWorld, new Color(1f, 1f, 0.9f), u.isBoss ? 4f : 1.3f, 0.18f);
+                Fx.Ring(u.view.CenterWorld, new Color(1f, 0.85f, 0.4f, 0.8f), u.isBoss ? 3f : 0.9f, 0.32f);
+                Fx.Sprite(SpriteFactory.Spark, u.view.CenterWorld, new Color(1f, 0.95f, 0.7f, 0.9f), 0.7f, 0.45f, 0.15f, new Vector3(0, 2.4f, 0), true, 0, 0, 20400);
+                if (u.isBoss) HitStop(0.22f);
+            }
 
             if (u.team == Team.Enemy)
             {

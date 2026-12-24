@@ -105,6 +105,7 @@ namespace OneGodArmy
             SideButton(p, new Vector2(0, 0.5f), "QUESTS", Palette.ButtonBlue, Profile.ActiveQuests().Count(q => !q.prog.claimed && q.prog.progress >= q.spec.target), () => Popups.Quests(this));
             SideButton(p, new Vector2(1, 0.62f), "TEMPLE", Palette.ButtonPurple, Profile.TemplePending() > 0 ? 1 : 0, () => Popups.Temple(this));
             SideButton(p, new Vector2(0, 0.38f), "BOSS", Palette.ButtonRed, Profile.Data.dailyBossWon == BattleSetup.DailyKey ? 0 : 1, () => Popups.DailyBoss(this));
+            SideButton(p, new Vector2(0, 0.74f), "TALENTS", new Color(0.75f, 0.3f, 0.25f), Talents.Instance.PointsAvailable(Profile.Data.selectedGod), () => TalentUI.Open(this));
             SideButton(p, new Vector2(1, 0.74f), "MISSIONS", new Color(0.1f, 0.55f, 0.45f), Expeditions.ReadyCount + Expeditions.IdleCount, () => ExpeditionUI.Open(this));
             SideButton(p, new Vector2(1, 0.38f), "GEAR", Palette.ButtonBlue, Profile.Data.gearNew, () => GearUI.Inventory(this));
             SideButton(p, new Vector2(1, 0.5f), "DAILY", Palette.ButtonGreen, Profile.Data.loginClaimedToday ? 0 : 1, () => Popups.DailyLogin(this));
@@ -128,6 +129,7 @@ namespace OneGodArmy
                 "GEAR" => BlessingIcons.Gear(GearSlot.Helmet, 0),
                 "MISSIONS" => BlessingIcons.Ui(BlessingIcons.UiIcon.Boot),
                 "TEMPLE" => BlessingIcons.Ui(BlessingIcons.UiIcon.Temple),
+                "TALENTS" => BlessingIcons.Ui(BlessingIcons.UiIcon.LevelUp),
                 _ => BlessingIcons.Ui(BlessingIcons.UiIcon.Calendar),
             };
             var ai = UI.Img(icon, art, Color.white, "art");

@@ -13,7 +13,7 @@ namespace OneGodArmy
             var cfg = GameDatabase.Instance.config;
             var s = bm.setup;
             var r = new BattleResult { victory = victory, kills = bm.kills, time = bm.elapsed, wavesCleared = victory ? s.waveCount : bm.wave, title = s.Title };
-            float rewardMul = 1f + bm.blessings.Sum(BlessingEffect.RewardPct) / 100f + Gear.Bonus(GearStat.Gold);
+            float rewardMul = 1f + bm.blessings.Sum(BlessingEffect.RewardPct) / 100f + Gear.Bonus(GearStat.Gold) + ProgressionBonuses.Get(s.god, MetaStat.GoldPct) / 100f;
             float frac = victory ? 1f : cfg.defeatRewardFraction;
 
             switch (s.mode)

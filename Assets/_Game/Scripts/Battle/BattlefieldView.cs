@@ -86,7 +86,7 @@ namespace OneGodArmy
             // Arena floor
             float floorTop = VY(0.97f);
             float floorBottom = bottomY - 0.5f;
-            var floor = Sprite("floor", SpriteFactory.ArenaFloor(w.groundA, w.groundB, w.accent, w.index), Color.white, -900);
+            var floor = Sprite("floor", ArenaArt.Floor(w), Color.white, -900);
             floor.transform.position = new Vector3(0, (floorTop + floorBottom) * 0.5f, 0);
             floor.transform.localScale = new Vector3(halfWidth * 2.25f / 10f, (floorTop - floorBottom) / 20f, 1);
             // floor fades into the sky at the top

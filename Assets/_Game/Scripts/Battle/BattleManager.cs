@@ -109,6 +109,7 @@ namespace OneGodArmy
             gearArmyDamage = Gear.Bonus(GearStat.ArmyDamage);
             gearArmyHealth = Gear.Bonus(GearStat.ArmyHealth);
             Gear.ApplyUniques(blessings);
+            Talents.Instance.ApplyEffects(setup.god, blessings);
             field = BattlefieldView.Create(transform, s.World, godDef);
             unitRoot = new GameObject("Units").transform;
             unitRoot.SetParent(transform, false);
@@ -162,6 +163,8 @@ namespace OneGodArmy
             if (setup == null || cardCooldowns == null || manualStep) return; // not started yet, or driven by the simulator
             if (state == State.Victory || state == State.Defeat) { TickVisualsOnly(Time.deltaTime); return; }
             if (paused) return;
+            hitStopCooldown -= Time.unscaledDeltaTime;
+            if (hitStop > 0f && state == State.Fighting) { hitStop -= Time.unscaledDeltaTime; return; } // a heavy hit holds the frame
             if (state == State.Blessing) { TickVisualsOnly(Mathf.Min(Time.unscaledDeltaTime, 0.05f), true); return; }
             // Time.deltaTime already contains the battle speed. Slow frames are split into small steps instead of
             // being cut off, so 2x really is 2x on a slow phone.
@@ -172,6 +175,16 @@ namespace OneGodArmy
                 left -= dt;
                 Step(dt);
             }
+        }
+
+        float hitStop, hitStopCooldown;
+
+        /// <summary>Freezes the fight for a few frames so a heavy hit lands with weight (visual only: the simulator never calls Update).</summary>
+        public void HitStop(float seconds)
+        {
+            if (manualStep || hitStopCooldown > 0f) return;
+            hitStop = Mathf.Max(hitStop, seconds);
+            hitStopCooldown = seconds + 0.35f;
         }
 
         /// <summary>The battle simulator advances the battle itself through <see cref="Step"/>.</summary>
