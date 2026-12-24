@@ -15,7 +15,7 @@ namespace OneGodArmy
         public static RectTransform Tile(Transform parent, GearItem g, float size, System.Action onClick, GearSlot? emptySlot = null)
         {
             var rc = g != null ? Palette.Of(g.rarity) : new Color(0.3f, 0.33f, 0.45f);
-            var frame = UI.Img(parent, SpriteFactory.UIRound(Mathf.RoundToInt(size * 0.16f), 1), rc, "gear");
+            var frame = UI.Img(parent, SpriteFactory.UIRound(Mathf.RoundToInt(size * 0.16f), 1), rc, "gear", onClick != null);
             var rt = frame.rectTransform;
             rt.sizeDelta = new Vector2(size, size);
             var inner = UI.Img(frame.transform, SpriteFactory.UIRound(Mathf.RoundToInt(size * 0.13f), 2), g != null ? Color.Lerp(new Color(0.12f, 0.13f, 0.24f), rc, 0.35f) : new Color(0.08f, 0.09f, 0.16f), "inner");

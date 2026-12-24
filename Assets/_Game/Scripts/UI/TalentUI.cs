@@ -53,7 +53,7 @@ namespace OneGodArmy
             int rank = t.Rank(god, n.id);
             bool open = t.IsOpen(god, n), can = t.CanLearn(god, n), max = rank >= n.maxRank;
             var col = Talents.BranchColors[n.branch];
-            var tile = UI.Img(c, SpriteFactory.UIRound(26, 2), open ? Color.Lerp(Palette.PanelDark, col, 0.35f) : new Color(0.16f, 0.17f, 0.24f), "talent_" + n.id);
+            var tile = UI.Img(c, SpriteFactory.UIRound(26, 2), open ? Color.Lerp(Palette.PanelDark, col, 0.35f) : new Color(0.16f, 0.17f, 0.24f), "talent_" + n.id, true);
             tile.rectTransform.Place(new Vector2(0.5f, 1), pos, new Vector2(280, 270));
             var rim = UI.Img(tile.transform, SpriteFactory.UIRound(26, 3), max ? Palette.Gold : open ? col.Lerp(Color.white, 0.3f) : new Color(0.3f, 0.3f, 0.4f), "rim");
             rim.rectTransform.Stretch();
