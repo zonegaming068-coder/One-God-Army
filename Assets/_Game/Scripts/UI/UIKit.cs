@@ -177,11 +177,11 @@ namespace OneGodArmy
             b.targetGraphic = img;
             img.gameObject.AddComponent<ButtonFx>();
             // top gloss
-            var gloss = Img(img.transform, SpriteFactory.UIRound(28, 0), new Color(1, 1, 1, 0.16f), "gloss");
-            gloss.rectTransform.anchorMin = new Vector2(0, 0.52f);
+            var gloss = Img(img.transform, SpriteFactory.UIRound(24, 0), new Color(1, 1, 1, 0.1f), "gloss");
+            gloss.rectTransform.anchorMin = new Vector2(0, 0.58f);
             gloss.rectTransform.anchorMax = new Vector2(1, 1);
-            gloss.rectTransform.offsetMin = new Vector2(10, 0);
-            gloss.rectTransform.offsetMax = new Vector2(-10, -8);
+            gloss.rectTransform.offsetMin = new Vector2(14, 0);
+            gloss.rectTransform.offsetMax = new Vector2(-14, -7);
             if (!string.IsNullOrEmpty(label))
             {
                 var t = Text(img.transform, label, fontSize, Color.white, true, TextAlignmentOptions.Center, "label");

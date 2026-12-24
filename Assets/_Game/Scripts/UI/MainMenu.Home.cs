@@ -85,6 +85,7 @@ namespace OneGodArmy
             var bglow = UI.Img(battle.transform, SpriteFactory.Glow, new Color(1f, 0.7f, 0.2f, 0.6f), "glow");
             bglow.rectTransform.Stretch(-80, -80, -80, -80);
             bglow.transform.SetAsFirstSibling();
+            Polish.Shine(battle, 3f, 14f);
             UIAnimator.On(battle).pulse = 0.035f;
             var label = battle.transform.Find("label").GetComponent<TextMeshProUGUI>();
             label.Gradient(Color.white, new Color(1f, 0.92f, 0.6f));

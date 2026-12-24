@@ -104,14 +104,21 @@ namespace OneGodArmy
                     Color c = Color.white;
                     switch (style)
                     {
-                        case 1: // glossy button: lighter top half, darker bottom lip, thin dark rim
+                        case 1: // glossy 3D button: dark rim, deep bottom lip, bright top bevel and a soft gloss band
                         {
-                            float rim = Mathf.Clamp01(1f - Mathf.Abs(d + 2.5f) / 2.5f);
-                            float shade = Mathf.Lerp(0.78f, 1f, Smooth(0.15f, 0.75f, t));
-                            if (y < 10 + 0) shade *= 0.78f; // bottom lip
-                            float gloss = t > 0.55f && d < -5f ? 0.12f * Smooth(0.55f, 0.75f, t) : 0f;
+                            float rim = Mathf.Clamp01(1f - Mathf.Abs(d + 2f) / 2.2f);
+                            float shade = Mathf.Lerp(0.8f, 1.02f, Smooth(0.1f, 0.8f, t));
+                            // bottom lip: the button's side, seen from above
+                            float lip = 1f - Smooth(11f, 15f, y);
+                            shade = Mathf.Lerp(shade, 0.5f, lip);
+                            // light line just above the lip
+                            shade += Mathf.Clamp01(1f - Mathf.Abs(y - 16f) / 1.5f) * 0.08f * (d < -3f ? 1f : 0f);
+                            // top inner bevel
+                            float bevel = Mathf.Clamp01(1f - Mathf.Abs(d + 4.5f) / 2f) * Smooth(0.5f, 0.9f, t);
+                            shade += bevel * 0.22f;
+                            float gloss = d < -6f ? 0.14f * Smooth(0.58f, 0.7f, t) : 0f;
                             float v = Mathf.Clamp01(shade + gloss);
-                            v = Mathf.Lerp(v, 0.35f, rim * 0.8f);
+                            v = Mathf.Lerp(v, 0.22f, rim * 0.85f);
                             c = new Color(v, v, v, a);
                             break;
                         }

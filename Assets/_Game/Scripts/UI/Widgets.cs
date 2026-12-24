@@ -37,6 +37,11 @@ namespace OneGodArmy
                 UIAnimator.On(rays).spin = 20f;
             }
 
+            // inner rim in a lighter rarity tone, and a soft floor shadow the hero stands on
+            var innerRim = UI.Img(cv.back.transform, SpriteFactory.UIRound(20, 3), rc.Lerp(Color.white, 0.45f).WithAlpha(0.7f), "innerRim");
+            innerRim.rectTransform.Stretch();
+            var floor = UI.Img(cv.back.transform, SpriteFactory.Shadow, new Color(1f, 1f, 1f, 0.8f), "floor");
+            floor.rectTransform.Place(new Vector2(0.5f, 0.27f), new Vector2(0, h2 * 0.02f), new Vector2(w * 0.62f, h2 * 0.08f));
             cv.portrait = PortraitView.Create(cv.back.transform, h.visual, rc.WithAlpha(0f), false, h2 * 0.55f);
             cv.portrait.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.27f), Vector2.zero, new Vector2(w * 0.9f, h2 * 0.55f), new Vector2(0.5f, 0f));
 
@@ -62,6 +67,8 @@ namespace OneGodArmy
 
             var rarityTag = UI.Text(cv.back.transform, Palette.Name(h.rarity), h2 * 0.05f, rc.Lerp(Color.white, 0.35f), false);
             rarityTag.rectTransform.HBand(0, h2 * 0.21f, h2 * 0.07f, 0, 0, 0f);
+            // the rarest cards catch the light now and then
+            if (h.rarity >= Rarity.Mythic) Polish.Shine(cv.back, h.rarity == Rarity.Legendary ? 2.6f : 3.6f, 2f);
 
             if (showProgress)
             {
@@ -174,10 +181,12 @@ namespace OneGodArmy
             var panel = UI.Panel(root, color ?? Palette.PanelMid, "panel");
             panel.rectTransform.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(w, h));
             p.body = panel.rectTransform;
-            var titleBack = UI.Img(panel.transform, SpriteFactory.UIRound(30, 1), Palette.PanelLight, "titleBack");
-            titleBack.rectTransform.Place(new Vector2(0.5f, 1f), new Vector2(0, 0), new Vector2(Mathf.Min(w - 120, 760), 110));
+            Polish.Corners(panel.rectTransform);
+            var titleBack = UI.Img(panel.transform, Polish.Ribbon, new Color(0.82f, 0.2f, 0.24f), "titleBack");
+            titleBack.type = Image.Type.Sliced;
+            titleBack.rectTransform.Place(new Vector2(0.5f, 1f), new Vector2(0, 14), new Vector2(Mathf.Min(w + 40, 920), 140));
             var t = UI.Text(titleBack.transform, title, 62, Palette.Gold, true);
-            t.rectTransform.Stretch(10, 0, 10, 8);
+            t.rectTransform.Stretch(120, 18, 120, 14);
             t.Gradient(new Color(1f, 0.96f, 0.75f), Palette.Gold);
             t.enableAutoSizing = true; t.fontSizeMax = 62; t.fontSizeMin = 24;
             var close = UI.Button(panel.transform, "X", Palette.ButtonRed, p.Close, 90, 90, 50);
