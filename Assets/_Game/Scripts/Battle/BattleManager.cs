@@ -17,6 +17,9 @@ namespace OneGodArmy
         public int wavesCleared, kills;
         /// <summary>Endless: the record before this run, and the wave the run started from.</summary>
         public int previousBest, startWave = 1;
+        /// <summary>Chest meter before and after this battle (0..100), and whether it paid a chest.</summary>
+        public int meterBefore, meterAfter;
+        public bool meterChest;
         public float time;
         public string title;
     }

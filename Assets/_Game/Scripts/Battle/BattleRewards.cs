@@ -6,6 +6,8 @@ namespace OneGodArmy
     /// <summary>Computes and grants battle rewards for every mode. All numbers come from GameConfig.</summary>
     public static class BattleRewards
     {
+        public const int ChestMeterFull = 100;
+
         public static BattleResult Grant(BattleManager bm, bool victory)
         {
             var cfg = GameDatabase.Instance.config;
@@ -149,6 +151,17 @@ namespace OneGodArmy
             Profile.AddPlayerXp(r.playerXp);
             Profile.AddGodXp(s.god, r.godXp);
             if (r.chest.HasValue) Profile.Data.chestInventory.Add(r.chest.Value);
+            // every battle fills the chest meter a little, a win more; a full meter is a free chest
+            r.meterBefore = Profile.Data.chestMeter;
+            int points = victory ? 34 : 12 + Mathf.Min(22, bm.wave * 2);
+            Profile.Data.chestMeter += points;
+            if (Profile.Data.chestMeter >= ChestMeterFull)
+            {
+                Profile.Data.chestMeter -= ChestMeterFull;
+                Profile.Data.chestInventory.Add(ChestId.Battle);
+                r.meterChest = true;
+            }
+            r.meterAfter = Profile.Data.chestMeter;
             if (!Profile.Data.tutorialDone && victory) Profile.Data.tutorialDone = true;
             Profile.Save();
             return r;

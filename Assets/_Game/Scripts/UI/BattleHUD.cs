@@ -464,6 +464,7 @@ namespace OneGodArmy
             {
                 int gap = r.previousBest - r.wavesCleared;
                 if (r.wavesCleared > r.previousBest) lines.Add($"<color=#FFD54A>NEW RECORD: WAVE {r.wavesCleared}!</color>");
+                else if (r.previousBest == 0) lines.Add("Clear a wave to set your first <color=#FFD54A>record</color>");
                 else if (gap == 0) lines.Add($"You matched your record of <color=#FFD54A>{r.previousBest}</color> waves");
                 else lines.Add($"Only <color=#FFD54A>{gap} wave{(gap == 1 ? "" : "s")}</color> to your record ({r.previousBest})");
             }
@@ -484,6 +485,57 @@ namespace OneGodArmy
             UI.TweenScale(strip.transform, Vector3.zero, Vector3.one, 0.35f, Ease.OutBack, 1.4f);
         }
 
+        /// <summary>Result screen extras: the chest meter filling up, then a Share button with a picture of the screen.</summary>
+        System.Collections.IEnumerator ShareAndMeter(Transform o, BattleResult r)
+        {
+            Transform panel = null;
+            for (float t = 0; t < 6f && o != null && (panel = o.Find("rewards")) == null; t += Time.unscaledDeltaTime) yield return null;
+            if (panel != null)
+            {
+                var bar = UI.Bar(panel, new Color(1f, 0.72f, 0.2f), 640, 46, "chestMeter");
+                bar.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0f), new Vector2(40, 56), new Vector2(640, 46));
+                var chest = UI.Img(panel, SpriteFactory.Shaded(SpriteFactory.Shape.Box, 0.1f), new Color(0.85f, 0.55f, 0.2f), "chestIcon");
+                chest.rectTransform.Place(new Vector2(0.5f, 0f), new Vector2(-330, 56), new Vector2(70, 60));
+                var lid = UI.Img(chest.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Box, 0.1f), new Color(1f, 0.82f, 0.3f), "lid");
+                lid.rectTransform.Place(new Vector2(0.5f, 1f), new Vector2(0, -8), new Vector2(76, 22));
+                float full = BattleRewards.ChestMeterFull;
+                float from = r.meterBefore / full, to = (r.meterChest ? full : r.meterAfter) / full;
+                bar.Set(from, $"FREE CHEST  {r.meterBefore}/{BattleRewards.ChestMeterFull}");
+                yield return new WaitForSecondsRealtime(1.1f);
+                for (float t = 0; t < 1f; t += Time.unscaledDeltaTime / 0.9f)
+                {
+                    float v = Mathf.Lerp(from, to, 1f - (1f - t) * (1f - t));
+                    bar.Set(v, $"FREE CHEST  {Mathf.RoundToInt(v * full)}/{BattleRewards.ChestMeterFull}");
+                    yield return null;
+                }
+                if (r.meterChest)
+                {
+                    bar.Set(1f, "FREE CHEST EARNED!");
+                    UI.TweenScale(chest.transform, Vector3.one * 1.6f, Vector3.one, 0.5f, Ease.OutBack);
+                    UIAnimator.On(chest).pulse = 0.08f;
+                    Fx.Shake(0.05f);
+                    yield return new WaitForSecondsRealtime(1.1f);
+                    bar.Set(r.meterAfter / full, $"FREE CHEST EARNED!  next {r.meterAfter}/{BattleRewards.ChestMeterFull}");
+                }
+                else bar.Set(to, $"Only {BattleRewards.ChestMeterFull - r.meterAfter} more to a FREE CHEST!");
+            }
+
+            yield return new WaitForSecondsRealtime(0.8f);
+            byte[] jpg = null;
+            yield return ShareCard.Capture(b => jpg = b);
+            if (jpg == null || o == null) yield break;
+            var share = UI.Button(o, "SHARE", Palette.ButtonBlue, null, 250, 110, 46);
+            share.GetComponent<RectTransform>().Place(new Vector2(1f, 0.64f), new Vector2(-150, 0), new Vector2(250, 110));
+            var card = share.gameObject.AddComponent<ShareCard>();
+            card.jpg = jpg;
+            string god = bm.godDef.displayName;
+            card.text = bm.setup.mode == GameMode.EndlessSurvival
+                ? $"I reached wave {r.wavesCleared} with {god} in One God Army! Can you beat it?"
+                : r.victory ? $"{god} won {bm.setup.Title} in One God Army!" : $"{god} fell in {bm.setup.Title}. One more try in One God Army!";
+            UI.PopIn(share.transform);
+            UIAnimator.On(share.transform).pulse = 0.04f;
+        }
+
         void ShowResult(BattleResult r)
         {
             StartCoroutine(ResultRoutine(r));
@@ -493,6 +545,7 @@ namespace OneGodArmy
         {
             yield return new WaitForSecondsRealtime(r.victory ? 1.2f : 1.4f);
             var o = Overlay("result", 0.82f);
+            StartCoroutine(ShareAndMeter(o, r));
             var color = r.victory ? Palette.Gold : new Color(0.75f, 0.75f, 0.85f);
 
             var rays = UI.Sunburst(o, (r.victory ? Palette.Gold : Palette.ButtonGray).WithAlpha(r.victory ? 0.1f : 0.05f), 1500, 14);
@@ -531,7 +584,7 @@ namespace OneGodArmy
             var head = UI.Text(panel.transform, r.victory ? "REWARDS" : "CONSOLATION REWARDS", 50, Palette.Gold, true);
             head.rectTransform.HBand(1, -55, 70);
             var grid = UI.Rect(panel.transform, "grid");
-            grid.Stretch(30, 110, 30, 30);
+            grid.Stretch(30, 110, 30, 100);
             var gl = grid.gameObject.AddComponent<GridLayoutGroup>();
             gl.cellSize = new Vector2(260, 120);
             gl.spacing = new Vector2(16, 16);

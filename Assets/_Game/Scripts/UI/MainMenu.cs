@@ -67,9 +67,15 @@ namespace OneGodArmy
             Toaster.Init(root);
             ShowPage(2, true);
             if (!Profile.Data.loginClaimedToday) Invoke(nameof(OpenLogin), 0.6f);
+            else if (!welcomeShown && Profile.TempleHours >= 0.5) { welcomeShown = true; Invoke(nameof(OpenWelcome), 0.6f); }
         }
 
         void OpenLogin() => Popups.DailyLogin(this);
+        void OpenWelcome() => Popups.WelcomeBack(this);
+        /// <summary>The welcome-back popup shows once per session.</summary>
+        public static bool welcomeShown;
+        /// <summary>After the daily login popup: the temple's offerings, if there are any worth showing.</summary>
+        public void WelcomeAfterLogin() { if (!welcomeShown && Profile.TempleHours >= 0.5) { welcomeShown = true; Invoke(nameof(OpenWelcome), 0.4f); } }
 
         void LateUpdate()
         {

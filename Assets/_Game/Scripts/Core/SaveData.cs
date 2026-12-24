@@ -125,6 +125,8 @@ namespace OneGodArmy
         // Chests
         public List<ChestId> chestInventory = new List<ChestId>();
         public int chestsSinceLegendary;
+        /// <summary>Points toward the next free chest (every battle adds some; 100 = a chest).</summary>
+        public int chestMeter;
 
         // Temple (passive income)
         public int templeLevel = 1;

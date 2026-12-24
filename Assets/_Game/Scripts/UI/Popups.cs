@@ -208,7 +208,7 @@ namespace OneGodArmy
             }
             var btn = UI.Button(p.body, claimed ? "COME BACK TOMORROW" : "CLAIM", claimed ? Palette.ButtonGray : Palette.ButtonGreen, () =>
             {
-                if (Profile.ClaimLogin()) { Fx.Shake(0.06f); p.Close(); m.Rebuild(); Toaster.Show("Daily blessing received!"); }
+                if (Profile.ClaimLogin()) { Fx.Shake(0.06f); p.Close(); m.Rebuild(); m.WelcomeAfterLogin(); Toaster.Show("Daily blessing received!"); }
                 else p.Close();
             }, 600, 130, 50);
             btn.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 110), new Vector2(600, 130));
@@ -467,6 +467,53 @@ namespace OneGodArmy
 
         // ------------------------------------------------------------ temple
 
+        /// <summary>Shown when the game opens after time away: what the temple gathered, collected with one tap.</summary>
+        public static void WelcomeBack(MainMenu m)
+        {
+            int gold = Profile.TemplePending(), essence = Profile.TempleEssencePending(), crystals = Profile.TempleCrystalsPending();
+            double hours = Profile.TempleHours;
+            var p = Popup.Open(Root(m), "WELCOME BACK!", 900, 1080, new Color(0.2f, 0.12f, 0.3f));
+            var b = p.body;
+            var glow = UI.Img(b, SpriteFactory.Glow, Palette.Gold.WithAlpha(0.55f), "glow");
+            glow.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -300), new Vector2(520, 520));
+            UIAnimator.On(glow).pulse = 0.08f;
+            var rays = UI.Sunburst(b, Palette.Gold.WithAlpha(0.05f), 700, 12);
+            rays.Place(new Vector2(0.5f, 1), new Vector2(0, -300), new Vector2(700, 700));
+            UIAnimator.On(rays).spin = 12f;
+            string away = hours >= 1 ? $"{(int)hours} hour{((int)hours == 1 ? "" : "s")}" : $"{(int)(hours * 60)} minutes";
+            UI.Text(b, $"Your temple gathered offerings for {away}" + (Profile.TempleFull ? $"\n<color=#FFD54A>It is full: collect every {GameDatabase.Instance.config.templeMaxHours} hours so nothing is lost!</color>" : ""), 34, Palette.TextLight, false)
+                .rectTransform.HBand(1, -150, 110, 50, 50, 1f);
+            var row = UI.Rect(b, "loot");
+            row.Place(new Vector2(0.5f, 1), new Vector2(0, -420), new Vector2(820, 200));
+            var hl = row.gameObject.AddComponent<HorizontalLayoutGroup>();
+            hl.spacing = 20; hl.childAlignment = TextAnchor.MiddleCenter; hl.childControlWidth = false; hl.childControlHeight = false;
+            int idx = 0;
+            void Loot(Currency c, int n)
+            {
+                if (n <= 0) return;
+                var cell = UI.Img(row, SpriteFactory.UIRound(24, 2), new Color(0, 0, 0, 0.35f), "cell");
+                cell.rectTransform.sizeDelta = new Vector2(250, 170);
+                var lbl = UI.CurrencyLabel(cell.transform, c, n, 80, out var txt);
+                lbl.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(230, 80));
+                txt.text = "+" + UI.Format(n);
+                cell.transform.localScale = Vector3.zero;
+                UI.TweenScale(cell.transform, Vector3.zero, Vector3.one, 0.35f, Ease.OutBack, 0.25f + idx++ * 0.15f);
+            }
+            Loot(Currency.Gold, gold);
+            Loot(Currency.Essence, essence);
+            Loot(Currency.Crystals, crystals);
+            UI.Text(b, $"Temple level {Profile.Data.templeLevel}: {Profile.TempleRatePerHour} Gold an hour. Upgrade it for more.", 28, Palette.TextDim, false)
+                .rectTransform.HBand(1, -600, 80, 60, 60, 1f);
+            var collect = UI.Button(b, "COLLECT", Palette.ButtonGreen, () =>
+            {
+                int got = Profile.CollectTemple();
+                if (got > 0) { Fx.Shake(0.05f); Toaster.Show($"+{UI.Format(got)} Gold"); }
+                p.Close(); m.Rebuild();
+            }, 480, 140, 56);
+            collect.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 120), new Vector2(480, 140));
+            UIAnimator.On(collect.transform).pulse = 0.05f;
+        }
+
         public static void Temple(MainMenu m)
         {
             var p = Popup.Open(Root(m), "TEMPLE OF OFFERINGS", 940, 1150, new Color(0.2f, 0.12f, 0.3f));
@@ -489,8 +536,8 @@ namespace OneGodArmy
 
             int pending = Profile.TemplePending();
             UI.Text(b, $"LEVEL {Profile.Data.templeLevel}", 50, Palette.Gold, true).rectTransform.HBand(1, -560, 70, 0, 0, 1f);
-            UI.Text(b, $"Produces {Profile.TempleRatePerHour} Gold per hour while you're away (up to 12 hours).", 32, Palette.TextLight, false).rectTransform.HBand(1, -640, 90, 60, 60, 1f);
-            UI.Text(b, $"Ready: {pending} Gold", 44, Palette.Gold, true).rectTransform.HBand(1, -760, 70, 0, 0, 1f);
+            UI.Text(b, $"Gathers {Profile.TempleRatePerHour} Gold an hour, Hero Essence and a Crystal every 4 hours while you're away (up to {GameDatabase.Instance.config.templeMaxHours} hours).", 30, Palette.TextLight, false).rectTransform.HBand(1, -640, 100, 60, 60, 1f);
+            UI.Text(b, $"Ready: {UI.Format(pending)} Gold, {Profile.TempleEssencePending()} Essence" + (Profile.TempleCrystalsPending() > 0 ? $", {Profile.TempleCrystalsPending()} Crystals" : ""), 40, Palette.Gold, true).rectTransform.HBand(1, -770, 70, 20, 20, 1f);
 
             var collect = UI.Button(b, "COLLECT", pending > 0 ? Palette.ButtonGreen : Palette.ButtonGray, () =>
             {

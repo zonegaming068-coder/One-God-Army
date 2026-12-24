@@ -523,18 +523,23 @@ namespace OneGodArmy
         public static int TempleRatePerHour => Cfg.templeGoldPerHourBase * Data.templeLevel;
         public static int TempleUpgradeCost => Cfg.templeUpgradeCostBase * Data.templeLevel * Data.templeLevel;
 
-        public static int TemplePending()
-        {
-            var hours = (DateTime.UtcNow - new DateTime(Data.templeLastCollectTicks, DateTimeKind.Utc)).TotalHours;
-            hours = Math.Min(hours, Cfg.templeMaxHours);
-            return Mathf.Max(0, (int)(hours * TempleRatePerHour));
-        }
+        /// <summary>Hours the temple has been gathering, up to its limit.</summary>
+        public static double TempleHours => Math.Max(0, Math.Min((DateTime.UtcNow - new DateTime(Data.templeLastCollectTicks, DateTimeKind.Utc)).TotalHours, Cfg.templeMaxHours));
+        public static bool TempleFull => TempleHours >= Cfg.templeMaxHours - 0.01;
+
+        public static int TemplePending() => Mathf.Max(0, (int)(TempleHours * TempleRatePerHour));
+        /// <summary>Hero essence gathered with the gold.</summary>
+        public static int TempleEssencePending() => (int)(TempleHours * (2 + Data.templeLevel));
+        /// <summary>One crystal for every 4 full hours away.</summary>
+        public static int TempleCrystalsPending() => (int)(TempleHours / 4.0);
 
         public static int CollectTemple()
         {
             int g = TemplePending();
             if (g <= 0) return 0;
             Add(Currency.Gold, g);
+            Add(Currency.Essence, TempleEssencePending());
+            Add(Currency.Crystals, TempleCrystalsPending());
             Data.templeLastCollectTicks = DateTime.UtcNow.Ticks;
             Save();
             return g;
