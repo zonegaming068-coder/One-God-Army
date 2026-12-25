@@ -288,7 +288,8 @@ namespace OneGodArmy
             hades.heroes = HadesHeroes();
             list.Add(hades);
 
-            var pos = God(GodId.Poseidon, "POSEIDON", "Lord of the Seas", Element.Water, 750, true, C("06B6D4"), C("FDE68A"), C("0E7490"), C("031B2E"));
+            // Poseidon is fully built but held back for a later update: locked, shown as COMING SOON
+            var pos = God(GodId.Poseidon, "POSEIDON", "Lord of the Seas", Element.Water, 750, false, C("06B6D4"), C("FDE68A"), C("0E7490"), C("031B2E"));
             pos.lore = "The ocean rises when he is angry. He is often angry.";
             pos.health = 3100; pos.damage = 54; pos.attackSpeed = 1.05f; pos.range = 6.5f; pos.projectile = ProjectileStyle.Water;
             pos.passive = new GodPassiveSpec { type = GodPassiveType.TidalBlessing, name = "Tidal Blessing", value1 = 0.009f, value2 = 0.2f, description = "Heroes regenerate 0.9% health per second. Poseidon's attacks slow by 20%." };

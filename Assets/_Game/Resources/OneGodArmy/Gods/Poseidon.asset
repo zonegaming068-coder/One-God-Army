@@ -18,7 +18,7 @@ MonoBehaviour:
   lore: The ocean rises when he is angry. He is often angry.
   element: 3
   unlockCostCrystals: 750
-  playable: 1
+  playable: 0
   themeColor: {r: 0.023529412, g: 0.7137255, b: 0.83137256, a: 1}
   accentColor: {r: 0.99215686, g: 0.9019608, b: 0.5411765, a: 1}
   backgroundTop: {r: 0.05490196, g: 0.45490196, b: 0.5647059, a: 1}

@@ -1,0 +1,28 @@
+// Bridge to the CrazyGames HTML5 SDK (v3), loaded by the CrazyGames copy of the page (Editor/WebPageBuilder.cs).
+// Everything is a no-op on other sites, where the SDK script is not there.
+mergeInto(LibraryManager.library, {
+  OGA_CG_Active: function () {
+    try {
+      var s = window.CrazyGames && window.CrazyGames.SDK;
+      return (window.OGA_CG_READY && s && (s.environment === 'crazygames' || s.environment === 'local')) ? 1 : 0;
+    } catch (e) { return 0; }
+  },
+  OGA_CG_Gameplay: function (on) {
+    try {
+      var g = window.CrazyGames.SDK.game;
+      if (on) g.gameplayStart(); else g.gameplayStop();
+    } catch (e) { console.warn('CrazyGames gameplay event failed', e); }
+  },
+  OGA_CG_SetItem: function (keyPtr, valuePtr) {
+    try { window.CrazyGames.SDK.data.setItem(UTF8ToString(keyPtr), UTF8ToString(valuePtr)); return 1; }
+    catch (e) { console.warn('CrazyGames save failed', e); return 0; }
+  },
+  OGA_CG_GetItem: function (keyPtr) {
+    var v = null;
+    try { v = window.CrazyGames.SDK.data.getItem(UTF8ToString(keyPtr)); } catch (e) { console.warn('CrazyGames load failed', e); }
+    if (v === null || v === undefined) return 0;
+    var n = lengthBytesUTF8(v) + 1, p = _malloc(n);
+    stringToUTF8(v, p, n);
+    return p;
+  }
+});

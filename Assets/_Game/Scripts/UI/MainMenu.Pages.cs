@@ -184,6 +184,17 @@ namespace OneGodArmy
             }
             if (!g.playable || !gp.unlocked) portrait.gameObject.AddComponent<CanvasGroup>().alpha = g.playable ? 0.85f : 0.45f;
             UI.PopIn(portrait.transform);
+            if (!g.playable)
+            {
+                // held-back god: a big padlock and a COMING SOON ribbon over the portrait
+                var lk = UI.Img(preview, BlessingIcons.Ui(BlessingIcons.UiIcon.Lock), Color.white, "lock");
+                lk.preserveAspect = true;
+                lk.rectTransform.Place(new Vector2(0.5f, 0), new Vector2(0, 300), new Vector2(220, 220));
+                UIAnimator.On(lk).bob = 6f;
+                var rb = UI.Img(preview, Polish.Ribbon, new Color(0.82f, 0.2f, 0.24f), "soonRibbon");
+                rb.rectTransform.Place(new Vector2(0.5f, 0), new Vector2(0, 150), new Vector2(620, 120));
+                UI.Text(rb.transform, "COMING SOON", 54, Color.white, true).rectTransform.Stretch(90, 14, 90, 12);
+            }
 
             var left = UI.Button(preview, "<", Palette.PanelLight, () => { godIndex = (godIndex - 1 + gods.Count) % gods.Count; BuildPage(3); }, 110, 150, 70);
             left.GetComponent<RectTransform>().Place(new Vector2(0, 0.5f), new Vector2(70, 0), new Vector2(110, 150));
@@ -201,7 +212,7 @@ namespace OneGodArmy
             actions.HBand(1, -900, 120, 60, 60, 1f);
             if (!g.playable)
             {
-                var b = UI.Button(actions, $"COMING SOON  •  {g.unlockCostCrystals}", Palette.ButtonGray, () => Toaster.Show($"{g.displayName} arrives in a future update"), 760, 120, 46);
+                var b = UI.Button(actions, "COMING SOON", Palette.ButtonGray, () => Toaster.Show($"{g.displayName} arrives in a future update"), 760, 120, 46);
                 b.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(760, 120));
             }
             else if (!gp.unlocked)

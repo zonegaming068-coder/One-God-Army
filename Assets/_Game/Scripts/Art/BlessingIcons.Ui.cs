@@ -6,7 +6,7 @@ namespace OneGodArmy
     /// <summary>Menu and reward icons (nav bar, home side buttons, result rewards), painted in the blessing icon style.</summary>
     public static partial class BlessingIcons
     {
-        public enum UiIcon { Chest, Swords, Battle, Crown, Trophy, Xp, GodXp, LevelUp, Scroll, Temple, Calendar, Skull, Boot, Gift, Star, Cog }
+        public enum UiIcon { Chest, Swords, Battle, Crown, Trophy, Xp, GodXp, LevelUp, Scroll, Temple, Calendar, Skull, Boot, Gift, Star, Cog, Lock }
 
         public static Sprite Ui(UiIcon id)
         {
@@ -45,10 +45,17 @@ namespace OneGodArmy
         static Sdf GiftLid => p => Box(p, V(0, 0.28f), V(0.82f, 0.15f), 0.05f);
         static Sdf GiftRibbon => Union(p => Box(p, V(0, -0.15f), V(0.12f, 0.68f)), p => Mathf.Abs(Circle(p, V(-0.25f, 0.6f), 0.2f)) - 0.07f, p => Mathf.Abs(Circle(p, V(0.25f, 0.6f), 0.2f)) - 0.07f);
 
+        static Sdf LockBody => p => Box(p, V(0, -0.3f), V(0.66f, 0.52f), 0.14f);
+        static Sdf LockShackle => p => Mathf.Max(Mathf.Abs(Circle(p, V(0, 0.28f), 0.42f)) - 0.11f, -(p.y - 0.12f));
+        static Sdf LockShackleLegs => Union(p => Box(p, V(-0.42f, 0.18f), V(0.11f, 0.14f)), p => Box(p, V(0.42f, 0.18f), V(0.11f, 0.14f)));
+        static Sdf LockHole => Union(p => Circle(p, V(0, -0.2f), 0.13f), p => Box(p, V(0, -0.38f), V(0.05f, 0.16f), 0.03f));
+
         static List<Layer> UiDesign(UiIcon id)
         {
             switch (id)
             {
+                case UiIcon.Lock:
+                    return Icon(L(Union(LockShackle, LockShackleLegs), Steel, SteelDark), L(LockBody, Gold, GoldDark), L(LockHole, H("5A3410"), H("2A1606")));
                 case UiIcon.Chest:
                     return Icon(L(ChestBody, Wood, WoodDark), L(ChestLid, H("E0A465"), Wood), L(ChestBands, Gold, GoldDark), L(ChestLock, Gold, GoldDark));
                 case UiIcon.Swords:

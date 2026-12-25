@@ -14,6 +14,18 @@ namespace OneGodArmy
 
         public static SaveData Load()
         {
+            // On CrazyGames the save lives in their data module (synced to the player's account); a local file is
+            // only used the first time, to carry over progress made before.
+            var cloud = CrazyGames.GetItem(CrazyGames.SaveKey);
+            if (!string.IsNullOrEmpty(cloud))
+            {
+                try
+                {
+                    var data = JsonUtility.FromJson<SaveData>(cloud);
+                    if (data != null) { Migrate(data); return data; }
+                }
+                catch (Exception e) { Debug.LogWarning($"[Save] Could not read the CrazyGames save: {e.Message}"); }
+            }
             foreach (var p in new[] { PathMain, PathBackup })
             {
                 try
@@ -55,6 +67,7 @@ namespace OneGodArmy
             {
                 data.lastSaveTicks = DateTime.UtcNow.Ticks;
                 var json = JsonUtility.ToJson(data, false);
+                CrazyGames.SetItem(CrazyGames.SaveKey, json);
                 File.WriteAllText(PathTemp, json);
                 if (File.Exists(PathMain))
                 {

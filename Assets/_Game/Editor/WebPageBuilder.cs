@@ -21,12 +21,34 @@ namespace OneGodArmy.EditorTools
         {
             if (report.summary.platform != BuildTarget.WebGL) return;
             Write(report.summary.outputPath);
+            WriteCrazyGamesCopy(report.summary.outputPath);
+        }
+
+        /// <summary>
+        /// A second copy of the build for CrazyGames: same game files, but the page first loads and initialises the
+        /// CrazyGames SDK (gameplay events and cloud progress saves go through it; see CrazyGames.cs).
+        /// </summary>
+        [MenuItem("One God Army/Web/Make CrazyGames Copy Of Last Build")]
+        static void CrazyLast() => WriteCrazyGamesCopy("Builds/WebGL_Divine");
+
+        public static void WriteCrazyGamesCopy(string srcDir)
+        {
+            var dst = Path.Combine(Path.GetDirectoryName(Path.GetFullPath(srcDir)), "WebGL_CrazyGames");
+            if (Directory.Exists(dst)) Directory.Delete(dst, true);
+            foreach (var d in Directory.GetDirectories(srcDir, "*", SearchOption.AllDirectories))
+                Directory.CreateDirectory(d.Replace(srcDir, dst));
+            Directory.CreateDirectory(dst);
+            foreach (var f in Directory.GetFiles(srcDir, "*", SearchOption.AllDirectories))
+                File.Copy(f, f.Replace(srcDir, dst), true);
+            Write(dst, true);
         }
 
         [MenuItem("One God Army/Web/Rewrite Web Page In Last Build")]
         static void RewriteLast() => Write("Builds/WebGL_Divine");
 
-        public static void Write(string outDir)
+        public static void Write(string outDir) => Write(outDir, false);
+
+        public static void Write(string outDir, bool crazyGames)
         {
             var build = Path.Combine(outDir, "Build");
             if (!Directory.Exists(build)) { Debug.LogWarning("WebPageBuilder: no Build folder in " + outDir); return; }
@@ -41,9 +63,24 @@ namespace OneGodArmy.EditorTools
             File.WriteAllText(Path.Combine(outDir, "manifest.webmanifest"), Manifest);
             File.WriteAllText(Path.Combine(outDir, "index.html"), Page
                 .Replace("%LOADER%", loader).Replace("%DATA%", data).Replace("%FRAMEWORK%", framework).Replace("%CODE%", code)
-                .Replace("%VERSION%", PlayerSettings.bundleVersion));
+                .Replace("%VERSION%", PlayerSettings.bundleVersion)
+                .Replace("%BOOT%", crazyGames ? CrazyBoot : "document.body.appendChild(script);"));
             Debug.Log("WebPageBuilder: wrote the One God Army page into " + outDir);
         }
+
+        // CrazyGames: load the official SDK, wait for init (it preloads the player's cloud save), then start the game
+        const string CrazyBoot = @"var sdk = document.createElement('script');
+  sdk.src = 'https://sdk.crazygames.com/crazygames-sdk-v3.js';
+  var started = false;
+  function startGame() { if (started) return; started = true; document.body.appendChild(script); }
+  sdk.onload = function () {
+    window.CrazyGames.SDK.init()
+      .then(function () { window.OGA_CG_READY = true; })
+      .catch(function (e) { console.warn('CrazyGames SDK init failed', e); })
+      .then(startGame);
+  };
+  sdk.onerror = startGame;
+  document.head.appendChild(sdk);";
 
         const string ArtPath = "Assets/_Game/Art/UI/Gods/Zeus_Selection.png";
 
@@ -203,7 +240,7 @@ namespace OneGodArmy.EditorTools
       setTimeout(function () { document.querySelector('#loading').classList.add('done'); }, 350);
     }).catch(function (m) { config.showBanner(String(m), 'error'); });
   };
-  document.body.appendChild(script);
+  %BOOT%
 </script>
 </body>
 </html>

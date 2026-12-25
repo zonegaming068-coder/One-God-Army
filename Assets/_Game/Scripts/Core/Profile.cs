@@ -92,7 +92,7 @@ namespace OneGodArmy
                 if (Data.achievements.All(x => x.id != a.id)) Data.achievements.Add(new QuestProgress { id = a.id });
             foreach (var g in DB.gods)
                 if (g.playable) EnsureDeck(g.id);
-            if (!God(Data.selectedGod).unlocked) Data.selectedGod = GodId.Zeus;
+            if (!God(Data.selectedGod).unlocked || !DB.God(Data.selectedGod).playable) Data.selectedGod = GodId.Zeus;
         }
 
         public static void MarkDirty() { dirty = true; Changed?.Invoke(); }
