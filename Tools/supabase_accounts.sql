@@ -70,6 +70,14 @@ begin
   return found;
 end $$;
 
+-- Deletes the account for good (the player's own choice, from the game's profile). Stores require this.
+create or replace function public.oga_delete(p_token uuid) returns boolean
+language plpgsql security definer set search_path = public as $$
+begin
+  delete from public.oga_accounts where token = p_token;
+  return found;
+end $$;
+
 revoke execute on function public.oga_name_ok(text) from public;
 grant execute on function public.oga_name_free(text), public.oga_register(text, text), public.oga_login(text, text),
-  public.oga_load(uuid), public.oga_store(uuid, text) to anon, authenticated;
+  public.oga_load(uuid), public.oga_store(uuid, text), public.oga_delete(uuid) to anon, authenticated;

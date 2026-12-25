@@ -150,6 +150,22 @@ namespace OneGodArmy
             }));
         }
 
+        /// <summary>Deletes the account on the server for good, forgets it here and clears the local progress.
+        /// done gets null when it worked, or an error code.</summary>
+        public static void Delete(Action<string> done)
+        {
+            if (!LoggedIn) { done?.Invoke("wrong_login"); return; }
+            Runner.StartCoroutine(Rpc("oga_delete", "{\"p_token\":" + Q(Token) + "}", (ok, body) =>
+            {
+                if (!ok) { done?.Invoke(body); return; }
+                PlayerPrefs.DeleteKey(TokenKey);
+                PlayerPrefs.DeleteKey(NameKey);
+                PlayerPrefs.Save();
+                Profile.ResetAll();
+                done?.Invoke(null);
+            }));
+        }
+
         /// <summary>At start with a remembered session: checks it and takes the account's save if it is newer than the device's.</summary>
         public static void Resume(Action<bool> changed)
         {

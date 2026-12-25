@@ -74,6 +74,16 @@ namespace OneGodArmy
             Account.Logout(() => { var a = Instance; a.Cleanup(); a.ShowLogin(); });
         }
 
+        /// <summary>Deletes the account for good and goes back to the login screen. done gets the error code when it failed.</summary>
+        public static void DeleteAccount(System.Action<string> failed)
+        {
+            Account.Delete(err =>
+            {
+                if (err != null) { failed?.Invoke(err); return; }
+                var a = Instance; a.Cleanup(); a.ShowLogin();
+            });
+        }
+
         public static void ApplySettings()
         {
             var s = Profile.Data.settings;

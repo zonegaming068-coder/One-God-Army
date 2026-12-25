@@ -251,6 +251,31 @@ namespace OneGodArmy
                     no.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(180, 100), new Vector2(320, 120));
                 }, 420, 110, 42);
                 b.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(420, 110));
+                var delRow = UI.Row(content, 120);
+                var del = UI.Button(delRow, "DELETE ACCOUNT", Palette.ButtonRed, () =>
+                {
+                    var c = Popup.Open(Root(m), "DELETE ACCOUNT?", 860, 660);
+                    var msg = UI.Text(c.body, $"This deletes the account {Account.Name} and all its progress for good. It cannot be undone.", 34, Color.white, false);
+                    msg.rectTransform.Stretch(50, 140, 50, 200);
+                    Button yes = null;
+                    yes = UI.Button(c.body, "DELETE", Palette.ButtonRed, () =>
+                    {
+                        yes.interactable = false;
+                        msg.text = "Deleting…";
+                        App.DeleteAccount(err =>
+                        {
+                            if (msg == null) return;
+                            msg.text = Account.Explain(err);
+                            if (yes != null) yes.interactable = true;
+                        });
+                        // on success the game goes back to the login screen and these popups go with it
+                    }, 320, 120, 46);
+                    yes.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(-180, 100), new Vector2(320, 120));
+                    var no = UI.Button(c.body, "KEEP IT", Palette.ButtonGreen, c.Close, 320, 120, 46);
+                    no.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(180, 100), new Vector2(320, 120));
+                }, 420, 100, 34);
+                del.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(420, 100));
+            }
             }
             else if (CrazyGames.IsGuest)
             {
