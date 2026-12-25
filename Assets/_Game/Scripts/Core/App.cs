@@ -40,7 +40,7 @@ namespace OneGodArmy
                 if (cam != Camera.main) Destroy(cam.gameObject);
             CrazyGames.ApplyUserName();
             if (Account.NeedsLogin) { ShowLogin(); return; }
-            ShowMenu();
+            FirstScreen();
             Account.Resume(OnAccountChanged);
         }
 
@@ -49,7 +49,15 @@ namespace OneGodArmy
         {
             Time.timeScale = 1f;
             BattlefieldView.SetupCamera(5.2f);
-            LoginScreen.Show(ShowMenu);
+            LoginScreen.Show(FirstScreen);
+        }
+
+        /// <summary>A brand-new player lands straight in the first battle (with its hints); everyone else sees the menu.</summary>
+        void FirstScreen()
+        {
+            var d = Profile.Data;
+            if (!d.tutorialDone && d.stats.battlesPlayed == 0) { StartBattle(BattleSetup.Campaign(0, 0)); return; }
+            ShowMenu();
         }
 
         /// <summary>After the account answered at start: a newer save came down (rebuild the menu) or the session is gone (ask again).</summary>
@@ -93,7 +101,9 @@ namespace OneGodArmy
             var bm = BattleManager.Create();
             a.battleRoot = bm.gameObject;
             bm.Begin(setup);
-            a.hudRoot = BattleHUD.Create(bm).gameObject;
+            var hud = BattleHUD.Create(bm);
+            a.hudRoot = hud.gameObject;
+            if (BattleTutorial.ShouldRun(setup)) BattleTutorial.Attach(hud, bm);
             Profile.Save();
         }
 

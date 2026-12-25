@@ -60,6 +60,8 @@ namespace OneGodArmy.EditorTools
             WriteIcon(Path.Combine(outDir, "apple-touch-icon.png"), 180);
             WriteIcon(Path.Combine(outDir, "favicon.png"), 64);
             WriteBackdrop(Path.Combine(outDir, "backdrop.jpg"));
+            // wide screens (CrazyGames shows games 16:9 on desktop): the portrait game sits on blurred god art instead of black bars
+            if (File.Exists(SidesPath)) File.Copy(SidesPath, Path.Combine(outDir, "sides.jpg"), true);
             File.WriteAllText(Path.Combine(outDir, "manifest.webmanifest"), Manifest);
             File.WriteAllText(Path.Combine(outDir, "index.html"), Page
                 .Replace("%LOADER%", loader).Replace("%DATA%", data).Replace("%FRAMEWORK%", framework).Replace("%CODE%", code)
@@ -90,6 +92,7 @@ namespace OneGodArmy.EditorTools
   sdk.onerror = startGame;
   document.head.appendChild(sdk);";
 
+        const string SidesPath = "Assets/_Game/Editor/WebSides.jpg";
         const string ArtPath = "Assets/_Game/Art/UI/Gods/Zeus_Selection.png";
 
         static Texture2D LoadArt()
@@ -176,6 +179,7 @@ namespace OneGodArmy.EditorTools
 <style>
   html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #0b0720; touch-action: none;
     -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+  #sides { position: fixed; inset: -60px; background: url(sides.jpg) center/cover, #0b0720; filter: blur(16px) brightness(.5) saturate(1.15); }
   #stage { position: fixed; left: 50%; top: 0; transform: translateX(-50%); height: 100%; width: min(100vw, calc(100vh * 9 / 16));
     background: #140c2e; box-shadow: 0 0 80px rgba(120, 70, 255, 0.35); overflow: hidden; }
   #unity-canvas { width: 100%; height: 100%; display: block; background: #140c2e; }
@@ -205,6 +209,7 @@ namespace OneGodArmy.EditorTools
 </style>
 </head>
 <body>
+<div id=""sides""></div>
 <div id=""stage"">
   <canvas id=""unity-canvas"" tabindex=""-1""></canvas>
   <div id=""loading"">

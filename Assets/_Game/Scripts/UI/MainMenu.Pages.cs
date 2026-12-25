@@ -130,7 +130,9 @@ namespace OneGodArmy
 
         void BuildGods(RectTransform p)
         {
-            var gods = GameDatabase.Instance.gods;
+            // playable gods plus one locked "coming soon" teaser; a long row of locked gods reads as an unfinished game
+            var all = GameDatabase.Instance.gods;
+            var gods = all.Where(x => x.playable).Concat(all.Where(x => !x.playable).Take(1)).ToList();
             if (godIndex < 0) godIndex = gods.FindIndex(x => x.id == Profile.Data.selectedGod);
             godIndex = Mathf.Clamp(godIndex, 0, gods.Count - 1);
             var g = gods[godIndex];
