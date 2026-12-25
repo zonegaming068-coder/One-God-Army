@@ -871,9 +871,36 @@ namespace OneGodArmy
             u.RefreshBar();
         }
 
+        /// <summary>Set by the HUD where ads exist: asks the player to watch an ad to bring the god back. ok(true) revives.</summary>
+        public System.Action<System.Action<bool>> ReviveOffer;
+        bool adReviveUsed, adReviveAsking;
+
         void Die(Unit u, Unit killer)
         {
-            if (u.dead) return;
+            if (u.dead || adReviveAsking) return;
+            // the god falls: once per battle the player may watch an ad to rise again
+            if (u.isGod && ReviveOffer != null && !adReviveUsed && state == State.Fighting)
+            {
+                adReviveUsed = true;
+                adReviveAsking = true;
+                u.hp = 1f;
+                paused = true;
+                ReviveOffer(ok =>
+                {
+                    adReviveAsking = false;
+                    paused = false;
+                    if (this == null || u == null) return;
+                    if (!ok) { Die(u, killer); return; }
+                    u.hp = u.maxHp;
+                    u.statuses.Clear();
+                    Banner?.Invoke("REVIVED!", new Color(1f, 0.9f, 0.4f));
+                    Fx.Flash(u.view.CenterWorld, new Color(1f, 0.9f, 0.5f), 6f, 0.8f);
+                    Fx.Burst(u.view.CenterWorld, new Color(1f, 0.9f, 0.5f), 30, 5f, 0.3f, 1f, 1f);
+                    foreach (var e in InRadius(enemies, u.Pos, 3f)) DealDamage(u, e, e.maxHp * 0.25f, Element.Lightning, false, true);
+                    u.RefreshBar();
+                });
+                return;
+            }
             // Revive mechanics
             if (u.isGod && !godRevived && blessings.Has(BlessingEffect.GodRevive))
             {

@@ -401,6 +401,7 @@ namespace OneGodArmy
             }, 320, 120, 48);
             fb.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-190, 0), new Vector2(320, 120));
             if (Profile.FreeRewardAvailable) UIAnimator.On(fb).pulse = 0.04f;
+            CrystalChainRow(content);
 
             // Chests
             Section(content, "DIVINE CHESTS");
@@ -504,6 +505,43 @@ namespace OneGodArmy
             var line = UI.Img(r, SpriteFactory.Flat(SpriteFactory.Shape.Box), Palette.Gold.WithAlpha(0.4f), "line");
             line.rectTransform.HBand(0, 4, 4, 10, 10, 0f);
         }
+
+        /// <summary>Daily crystals: 10 free, then 20, 30, 40, 50, each for an ad (ads only where the site has them).</summary>
+        void CrystalChainRow(RectTransform content)
+        {
+            int step = Profile.CrystalChainStep;
+            var chain = Profile.CrystalChain;
+            int shown = Ads.Available ? chain.Length : 1;
+            var row = UI.Row(content, 300);
+            var panel = UI.Panel(row, new Color(0.1f, 0.14f, 0.36f, 0.95f), "crystalChain");
+            panel.rectTransform.Stretch();
+            var head = UI.Text(panel.transform, "DAILY CRYSTALS", 44, Color.white, true, TextAlignmentOptions.Left);
+            head.rectTransform.HBand(1, -16, 60, 30, 30, 1f);
+            var sub = UI.Text(panel.transform, Ads.Available ? "First one free, then watch an ad for each next one" : "Free crystals every day", 26, Palette.TextLight, false, TextAlignmentOptions.Left);
+            sub.rectTransform.HBand(1, -74, 36, 30, 30, 1f);
+            float w = 180f, gap = 16f, total = shown * w + (shown - 1) * gap;
+            for (int i = 0; i < shown; i++)
+            {
+                int idx = i;
+                bool done = i < step, current = i == step;
+                var col = done ? new Color(0.12f, 0.3f, 0.18f) : current ? (i == 0 ? Palette.ButtonGreen : Palette.ButtonOrange) : Palette.ButtonGray;
+                string label = done ? "TAKEN" : i == 0 ? "FREE" : "AD";
+                var b = UI.Button(panel.transform, label, col, () =>
+                {
+                    if (idx != Profile.CrystalChainStep) return;
+                    void Take() { if (Profile.ClaimCrystalChain()) { Toaster.Show($"+{chain[idx]} Crystals!"); BuildPage(0); } }
+                    if (idx == 0) Take();
+                    else Ads.Rewarded(ok => { if (ok) Take(); else Toaster.Show("No ad right now. Try again later."); });
+                }, (int)w, 80, 30);
+                var rt = b.GetComponent<RectTransform>();
+                rt.Place(new Vector2(0.5f, 0), new Vector2(-total / 2 + w / 2 + i * (w + gap), 40), new Vector2(w, 80));
+                b.interactable = current;
+                var amt = UI.CurrencyLabel(panel.transform, Currency.Crystals, chain[i], 46, out _);
+                amt.Place(new Vector2(0.5f, 0), new Vector2(-total / 2 + w / 2 + i * (w + gap), 140), new Vector2(w, 50));
+                if (current) UIAnimator.On(b).pulse = 0.04f;
+            }
+        }
+
 
         void ChestTile(RectTransform row, ChestDefinition c, Vector2 anchor)
         {

@@ -69,6 +69,7 @@ namespace OneGodArmy
             bm.BlessingOffered += ShowBlessings;
             bm.BossSpawned += ShowBoss;
             bm.Ended += ShowResult;
+            if (Ads.Available) bm.ReviveOffer = OfferRevive;
             if (VsScreen.ShouldShow(bm.setup)) VsScreen.Battle(root, bm);
         }
 
@@ -458,6 +459,69 @@ namespace OneGodArmy
             Toaster.Show($"{u.hero.displayName} ({u.stars} stars) learned {p.name}: {p.description}");
         }
 
+        /// <summary>After a victory: watch an ad to get the gold, crystals, shards and essence a second time.</summary>
+        void DoubleRewards(Transform o, BattleResult r)
+        {
+            if (r.gold <= 0 && r.crystals <= 0 && r.shards <= 0 && r.essence <= 0) return;
+            Button b = null;
+            b = UI.Button(o, "WATCH AD: x2 REWARDS", Palette.ButtonOrange, () =>
+            {
+                b.interactable = false;
+                Ads.Rewarded(ok =>
+                {
+                    if (b == null) return;
+                    if (!ok) { b.interactable = true; Toaster.Show("No ad right now. Try again later."); return; }
+                    Profile.Add(Currency.Gold, r.gold);
+                    Profile.Add(Currency.Crystals, r.crystals);
+                    Profile.Add(Currency.DivineShards, r.shards);
+                    Profile.Add(Currency.Essence, r.essence);
+                    Profile.Save();
+                    b.GetComponentInChildren<TMPro.TextMeshProUGUI>().text = "REWARDS DOUBLED!";
+                    Fx.Shake(0.08f);
+                    Toaster.Show("Rewards doubled!");
+                });
+            }, 620, 88, 38);
+            b.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.183f), Vector2.zero, new Vector2(620, 88));
+            UIAnimator.On(b).pulse = 0.04f;
+            b.transform.localScale = Vector3.zero;
+            UI.TweenScale(b.transform, Vector3.zero, Vector3.one, 0.35f, Ease.OutBack, 1.6f);
+        }
+
+        /// <summary>The god fell: offer one revive for an ad, with a few seconds to decide.</summary>
+        void OfferRevive(System.Action<bool> answer)
+        {
+            var o = Overlay("revive", 0.7f);
+            bool done = false;
+            void Answer(bool ok) { if (done) return; done = true; if (o != null) Destroy(o.gameObject); answer(ok); }
+            var title = UI.Text(o, "YOUR GOD HAS FALLEN", 80, Color.white, true);
+            title.rectTransform.HBand(0.66f, 0, 120);
+            var sub = UI.Text(o, "Watch an ad to rise again with full health (once per battle)", 38, Palette.TextLight, false);
+            sub.rectTransform.HBand(0.58f, 0, 110, 80, 80);
+            var yes = UI.Button(o, "WATCH AD: REVIVE", Palette.ButtonGreen, () => Ads.Rewarded(ok =>
+            {
+                if (!ok) Toaster.Show("No ad right now.");
+                Answer(ok);
+            }), 720, 150, 52);
+            yes.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.45f), Vector2.zero, new Vector2(720, 150));
+            UIAnimator.On(yes).pulse = 0.05f;
+            var no = UI.Button(o, "NO THANKS", Palette.ButtonGray, () => Answer(false), 440, 110, 40);
+            no.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.34f), Vector2.zero, new Vector2(440, 110));
+            var timer = UI.Text(o, "", 44, Palette.Gold, true);
+            timer.rectTransform.HBand(0.26f, 0, 70);
+            StartCoroutine(Countdown());
+            System.Collections.IEnumerator Countdown()
+            {
+                for (int s = 8; s > 0; s--)
+                {
+                    if (done || Ads.Busy) { if (done) yield break; while (Ads.Busy) yield return null; continue; }
+                    if (timer != null) timer.text = s.ToString();
+                    yield return new WaitForSecondsRealtime(1f);
+                }
+                while (Ads.Busy) yield return null;
+                Answer(false);
+            }
+        }
+
         /// <summary>After a defeat: how close the next goals are, so one more battle feels worth it.</summary>
         void OneMoreTry(Transform o, BattleResult r)
         {
@@ -670,6 +734,7 @@ namespace OneGodArmy
             if (rows > 0 && room > 0) gl.cellSize = new Vector2(260, Mathf.Min(120f, (room - 16f * (rows - 1)) / rows));
 
             if (!r.victory) OneMoreTry(o, r);
+            if (r.victory && Ads.Available) DoubleRewards(o, r);
 
             var btnRow = UI.Rect(o, "buttons");
             btnRow.HBand(0.08f, 40, 160, 40, 40);

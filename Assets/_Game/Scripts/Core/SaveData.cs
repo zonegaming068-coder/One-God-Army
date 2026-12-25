@@ -118,6 +118,8 @@ namespace OneGodArmy
         public int loginStreak;
         public bool loginClaimedToday;
         public string lastFreeRewardDate = "";
+        public string crystalChainDate = "";
+        public int crystalChainStep;
         public string dailyOfferDate = "";
         public List<string> dailyOffersBought = new List<string>();
         public string dailyQuestDate = "";

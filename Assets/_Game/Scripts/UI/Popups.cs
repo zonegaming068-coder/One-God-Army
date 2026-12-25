@@ -212,6 +212,21 @@ namespace OneGodArmy
                 else p.Close();
             }, 600, 130, 50);
             btn.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 110), new Vector2(600, 130));
+            if (!claimed && Ads.Available)
+            {
+                // two choices: take it, or watch an ad for double
+                btn.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(-215, 110), new Vector2(400, 130));
+                var ad = UI.Button(p.body, "AD: x2", Palette.ButtonOrange, () =>
+                {
+                    Ads.Rewarded(ok =>
+                    {
+                        if (!ok) { Toaster.Show("No ad right now. Try again later."); return; }
+                        if (Profile.ClaimLogin(2)) { Fx.Shake(0.06f); p.Close(); m.Rebuild(); m.WelcomeAfterLogin(); Toaster.Show("Double daily blessing!"); }
+                    });
+                }, 400, 130, 50);
+                ad.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(215, 110), new Vector2(400, 130));
+                UIAnimator.On(ad).pulse = 0.04f;
+            }
         }
 
         // ------------------------------------------------------------ profile

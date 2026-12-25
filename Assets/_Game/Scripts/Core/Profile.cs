@@ -506,14 +506,30 @@ namespace OneGodArmy
 
         public static int LoginDayIndex => (Mathf.Max(1, Data.loginStreak) - 1) % 7;
 
-        public static bool ClaimLogin()
+        public static bool ClaimLogin(int mult = 1)
         {
             if (Data.loginClaimedToday) return false;
             int i = LoginDayIndex;
-            Add(Currency.Gold, Cfg.loginRewardsGold[i]);
-            Add(Currency.Crystals, Cfg.loginRewardsCrystals[i]);
+            Add(Currency.Gold, Cfg.loginRewardsGold[i] * mult);
+            Add(Currency.Crystals, Cfg.loginRewardsCrystals[i] * mult);
             if (i == 6) Data.chestInventory.Add(ChestId.Royal);
             Data.loginClaimedToday = true;
+            Save();
+            return true;
+        }
+
+
+        /// <summary>Daily crystals, one step after another: the first is free, the rest each need an ad. Starts over every day.</summary>
+        public static readonly int[] CrystalChain = { 10, 20, 30, 40, 50 };
+        public static int CrystalChainStep => Data.crystalChainDate == Today ? Data.crystalChainStep : 0;
+
+        public static bool ClaimCrystalChain()
+        {
+            int step = CrystalChainStep;
+            if (step >= CrystalChain.Length) return false;
+            Add(Currency.Crystals, CrystalChain[step]);
+            Data.crystalChainDate = Today;
+            Data.crystalChainStep = step + 1;
             Save();
             return true;
         }

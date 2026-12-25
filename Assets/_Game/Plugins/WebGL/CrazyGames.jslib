@@ -30,6 +30,18 @@ mergeInto(LibraryManager.library, {
       window.CrazyGames.SDK.user.showAuthPrompt().catch(function (e) { console.warn('CrazyGames login prompt', e); });
     } catch (e) { console.warn('CrazyGames login prompt failed', e); }
   },
+  // a video ad: done(1) when it finished, done(0) when it failed or was not filled (no reward then)
+  OGA_CG_RequestAd: function (typePtr, done) {
+    var type = UTF8ToString(typePtr), called = false;
+    var finish = function (ok) { if (called) return; called = true; {{{ makeDynCall('vi', 'done') }}}(ok); };
+    try {
+      window.CrazyGames.SDK.ad.requestAd(type, {
+        adStarted: function () {},
+        adFinished: function () { finish(1); },
+        adError: function (e) { console.warn('CrazyGames ad', type, e); finish(0); }
+      });
+    } catch (e) { console.warn('CrazyGames ad failed', e); finish(0); }
+  },
   OGA_CG_GetItem: function (keyPtr) {
     var v = null;
     try { v = window.CrazyGames.SDK.data.getItem(UTF8ToString(keyPtr)); } catch (e) { console.warn('CrazyGames load failed', e); }

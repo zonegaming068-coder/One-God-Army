@@ -102,7 +102,9 @@ namespace OneGodArmy
             Sfx.Music("menu");
         }
 
-        public static void StartBattle(BattleSetup setup)
+        public static void StartBattle(BattleSetup setup) => Ads.BeforeBattle(() => StartBattleNow(setup));
+
+        static void StartBattleNow(BattleSetup setup)
         {
             var a = Instance;
             a.Cleanup();
