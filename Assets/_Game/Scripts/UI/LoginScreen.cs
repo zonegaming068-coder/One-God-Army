@@ -130,6 +130,10 @@ namespace OneGodArmy
                 f.readOnly = true;
                 f.onSelect.AddListener(_ => BeginPhoneInput(f, password, placeholder));
             }
+            // the field was added before its text parts were set, so it never built its caret and could not be clicked:
+            // switch it off and on so it sets itself up with them
+            box.gameObject.SetActive(false);
+            box.gameObject.SetActive(true);
             return f;
         }
 
