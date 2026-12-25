@@ -1,4 +1,5 @@
 using System;
+using System.Runtime.InteropServices;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -23,10 +24,6 @@ namespace OneGodArmy
         public static LoginScreen Show(Action whenDone)
         {
             UI.EnsureEventSystem();
-#if UNITY_WEBGL && !UNITY_EDITOR
-            // phones in the browser: open the on-screen keyboard when a text field is tapped
-            WebGLInput.mobileKeyboardSupport = true;
-#endif
             var c = UI.CreateCanvas("Login", 50);
             var s = c.gameObject.AddComponent<LoginScreen>();
             s.done = whenDone;
@@ -120,7 +117,58 @@ namespace OneGodArmy
             if (password) { f.contentType = TMP_InputField.ContentType.Password; f.asteriskChar = '•'; f.inputType = TMP_InputField.InputType.Password; }
             else f.contentType = TMP_InputField.ContentType.Alphanumeric;
             f.onSubmit.AddListener(_ => { if (f == passField) Submit(); else passField.Select(); });
+            if (PhoneWeb)
+            {
+                // phones in the browser: type into a real HTML box (opens the keyboard); this field only shows the text
+                f.readOnly = true;
+                f.onSelect.AddListener(_ => BeginPhoneInput(f, password, placeholder));
+            }
             return f;
+        }
+
+#if UNITY_WEBGL && !UNITY_EDITOR
+        [DllImport("__Internal")] static extern int OGA_Input_IsMobile();
+        [DllImport("__Internal")] static extern void OGA_Input_Begin(string value, int password, int maxLen, string hint);
+        [DllImport("__Internal")] static extern string OGA_Input_Value();
+        [DllImport("__Internal")] static extern int OGA_Input_State();
+        static bool PhoneWeb { get { try { return OGA_Input_IsMobile() == 1; } catch { return false; } } }
+#else
+        static bool PhoneWeb => false;
+        static void OGA_Input_Begin(string value, int password, int maxLen, string hint) { }
+        static string OGA_Input_Value() => "";
+        static int OGA_Input_State() => 1;
+#endif
+        TMP_InputField phoneField;
+
+        void BeginPhoneInput(TMP_InputField f, bool password, string hint)
+        {
+            phoneField = f;
+#if UNITY_WEBGL && !UNITY_EDITOR
+            WebGLInput.captureAllKeyboardInput = false;   // let the HTML box receive the keys
+#endif
+            OGA_Input_Begin(f.text, password ? 1 : 0, f.characterLimit > 0 ? f.characterLimit : 64, hint);
+        }
+
+        void PhoneInputUpdate()
+        {
+            if (phoneField == null) return;
+            var v = OGA_Input_Value() ?? "";
+            if (phoneField == nameField)
+            {
+                var sb = new System.Text.StringBuilder();
+                foreach (var c in v) if (Account.IsNameChar(c) && sb.Length < Account.MaxName) sb.Append(c);
+                v = sb.ToString();
+            }
+            if (phoneField.text != v) phoneField.text = v;
+            int st = OGA_Input_State();
+            if (st == 0) return;
+            var was = phoneField;
+            phoneField = null;
+#if UNITY_WEBGL && !UNITY_EDITOR
+            WebGLInput.captureAllKeyboardInput = true;
+#endif
+            UnityEngine.EventSystems.EventSystem.current?.SetSelectedGameObject(null);
+            if (st == 2 && was == passField) Submit();
         }
 
         void SetMode(bool create)
@@ -140,6 +188,7 @@ namespace OneGodArmy
 
         void Update()
         {
+            PhoneInputUpdate();
             if (!creating || checkAt < 0f || Time.unscaledTime < checkAt) return;
             checkAt = -1f;
             var n = nameField.text;
