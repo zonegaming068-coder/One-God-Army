@@ -151,7 +151,14 @@ namespace OneGodArmy
             Component portrait;
             var selArt = GodSelectionArt.Load(g.visual.animSet);
             var epic = selArt != null ? null : SpriteAnimSet.Load(g.visual.animSet);
-            if (selArt != null && selArt.portrait != null)
+            if (!g.playable)
+            {
+                // held-back god: no look yet, only the padlock and the COMING SOON ribbon (added below)
+                var ph = UI.Rect(preview, "lockedGod");
+                ph.Place(new Vector2(0.5f, 0), new Vector2(0, 20), new Vector2(470, 470), new Vector2(0.5f, 0f));
+                portrait = ph;
+            }
+            else if (selArt != null && selArt.portrait != null)
             {
                 // Hades: realistic Epic Fantasy portrait; the approved loop moves only the souls (static fallback).
                 var frame = UI.Panel(preview, Color.Lerp(Palette.Gold, g.themeColor, 0.25f), "epicFrame", true, 26);
@@ -189,7 +196,7 @@ namespace OneGodArmy
                 // held-back god: a big padlock and a COMING SOON ribbon over the portrait
                 var lk = UI.Img(preview, BlessingIcons.Ui(BlessingIcons.UiIcon.Lock), Color.white, "lock");
                 lk.preserveAspect = true;
-                lk.rectTransform.Place(new Vector2(0.5f, 0), new Vector2(0, 300), new Vector2(220, 220));
+                lk.rectTransform.Place(new Vector2(0.5f, 0), new Vector2(0, 330), new Vector2(300, 300));
                 UIAnimator.On(lk).bob = 6f;
                 var rb = UI.Img(preview, Polish.Ribbon, new Color(0.82f, 0.2f, 0.24f), "soonRibbon");
                 rb.rectTransform.Place(new Vector2(0.5f, 0), new Vector2(0, 150), new Vector2(620, 120));
@@ -249,7 +256,7 @@ namespace OneGodArmy
             var content = UI.ScrollList(holder, out var scroll, 18, new RectOffset(30, 30, 10, 60));
             scroll.GetComponent<RectTransform>().Stretch();
 
-            if (gp.unlocked)
+            if (gp.unlocked && g.playable)
             {
                 var row = UI.Row(content, 110);
                 int need = cfg.GodXpForLevel(gp.level);
@@ -282,10 +289,20 @@ namespace OneGodArmy
                 cell.rectTransform.Place(new Vector2((i + 0.5f) / 4f, 0.5f), Vector2.zero, new Vector2(232, 290));
                 var ev = g.visual.Clone();
                 ev.wings = i >= 2;
+                if (!g.playable)
+                {
+                    // no look for held-back gods: a small padlock stands in for each form
+                    var lki = UI.Img(cell.transform, BlessingIcons.Ui(BlessingIcons.UiIcon.Lock), new Color(1f, 1f, 1f, 0.5f), "lock");
+                    lki.preserveAspect = true;
+                    lki.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -95), new Vector2(110, 110));
+                }
+                else
+                {
                 var pv = PortraitView.Create(cell.transform, ev, i >= 3 ? Palette.Gold : g.visual.glow.WithAlpha(i >= 1 ? 1 : 0), true, 150);
                 pv.GetComponent<RectTransform>().Place(new Vector2(0.5f, 1), new Vector2(0, -95), new Vector2(150, 150));
                 pv.animate = reached;
                 if (!reached) pv.gameObject.AddComponent<CanvasGroup>().alpha = 0.35f;
+                }
                 var t = UI.Text(cell.transform, cfg.evolutionNames[i].ToUpperInvariant(), 26, reached ? Color.white : Palette.TextDim, true);
                 t.rectTransform.HBand(0, 70, 60, 8, 8, 0f);
                 var lv = UI.Text(cell.transform, "LV " + cfg.evolutionLevels[i], 26, Palette.Gold, true);
