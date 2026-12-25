@@ -100,7 +100,7 @@ namespace OneGodArmy
                 done(ok ? body.Trim() == "true" : (bool?)null)));
         }
 
-        /// <summary>Creates the account. The progress on this device goes with it.</summary>
+        /// <summary>Creates the account. It starts from zero: the progress on this device is cleared.</summary>
         public static void Register(string name, string password, Action<string> done)
         {
             Runner.StartCoroutine(Rpc("oga_register", "{\"p_name\":" + Q(name) + ",\"p_pass\":" + Q(password) + "}", (ok, body) =>
@@ -109,6 +109,7 @@ namespace OneGodArmy
                 var s = Parse(body);
                 if (s == null) { done("server_error"); return; }
                 Remember(s);
+                Profile.ResetAll();   // a new account always starts from zero, never with what was on this device
                 Profile.Data.playerName = s.name;
                 Profile.Save();
                 UploadNow();
