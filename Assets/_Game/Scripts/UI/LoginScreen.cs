@@ -70,7 +70,14 @@ namespace OneGodArmy
             UI.Text(p, "NAME", 36, Palette.Gold, true, TextAlignmentOptions.Left).rectTransform.HBand(1, -290, 50, 70, 70, 1f);
             nameField = Field(p, -340, "Your god name", false);
             nameField.characterLimit = Account.MaxName;
-            nameField.onValidateInput = (text, index, c) => Account.IsNameChar(c) ? c : '\0';
+            nameField.onValidateInput = (text, index, c) =>
+            {
+                if (Account.IsNameChar(c)) return c;
+                var t = Translit(c);
+                if (t != '\0') { badCharAt = Time.unscaledTime; return t; }   // Cyrillic keyboard: write the Latin letter
+                if (!char.IsControl(c)) badCharAt = Time.unscaledTime;
+                return '\0';
+            };
             nameField.onValueChanged.AddListener(_ => { lastChecked = null; checkAt = Time.unscaledTime + 0.6f; SetHint("", Palette.TextDim); });
             nameHint = UI.Text(p, "", 30, Palette.TextDim, false, TextAlignmentOptions.Left);
             nameHint.rectTransform.HBand(1, -470, 44, 74, 70, 1f);
@@ -184,11 +191,27 @@ namespace OneGodArmy
             if (create && nameField.text.Length > 0) checkAt = Time.unscaledTime;
         }
 
+        float badCharAt = -10f;
+
+        /// <summary>Bulgarian / Russian letters to the Latin letter that sounds alike, so a Cyrillic keyboard still types a name.</summary>
+        static char Translit(char c)
+        {
+            const string cyr = "абвгдежзийклмнопрстуфхцчшщъьюяыэё";
+            const string lat = "abvgdejziyklmnoprstufhccssayuqyee";
+            bool upper = char.IsUpper(c);
+            int i = cyr.IndexOf(char.ToLowerInvariant(c));
+            if (i < 0) return '\0';
+            char r = lat[i];
+            return upper ? char.ToUpperInvariant(r) : r;
+        }
+
         void SetHint(string s, Color c) { nameHint.text = s; nameHint.color = c; }
 
         void Update()
         {
             PhoneInputUpdate();
+            if (badCharAt > 0f && Time.unscaledTime - badCharAt < 0.1f)
+                SetHint("Names use English letters (A-Z), numbers or _", new Color(1f, 0.75f, 0.4f));
             if (!creating || checkAt < 0f || Time.unscaledTime < checkAt) return;
             checkAt = -1f;
             var n = nameField.text;
