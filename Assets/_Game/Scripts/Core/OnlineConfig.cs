@@ -7,7 +7,7 @@ namespace OneGodArmy
     /// </summary>
     public static class OnlineConfig
     {
-        public static string Url = "";
-        public static string Key = "";
+        public static string Url = "https://zfbmiucvuojiibsiscjd.supabase.co";
+        public static string Key = "sb_publishable_wDHQaWFe4y23Go5Y0tWXdA_PesYedqa";
     }
 }
