@@ -105,6 +105,7 @@ namespace OneGodArmy
             i = Mathf.Clamp(i, 0, 4);
             current = i;
             BuildPage(i);
+            if (!instant) Polish.Entrance(pages[i]);
             float from = pageOffset;
             if (instant) pageOffset = i;
             else Tweener.Add(this, 0.3f, 0, k => pageOffset = Mathf.LerpUnclamped(from, i, k), Ease.OutCubic, null);

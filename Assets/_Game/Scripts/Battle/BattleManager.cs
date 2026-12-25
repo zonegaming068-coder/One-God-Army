@@ -129,7 +129,7 @@ namespace OneGodArmy
             Banner?.Invoke(s.Title, godDef.accentColor);
             int first = s.endless ? Mathf.Max(0, s.startWave - 1) : 0;
             if (first > 0) StartFromCheckpoint(first);
-            Schedule(1.6f, () => { StartWave(first); if (first > 0) BuildCheckpointArmy(first); });
+            Schedule(VsScreen.ShouldShow(s) ? 2.5f : 1.6f, () => { StartWave(first); if (first > 0) BuildCheckpointArmy(first); });
             Profile.Data.stats.battlesPlayed++;
             Sfx.Music(s.IsWorldBossStage ? "boss" : "battle");
         }

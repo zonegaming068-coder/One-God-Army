@@ -69,6 +69,7 @@ namespace OneGodArmy
             bm.BlessingOffered += ShowBlessings;
             bm.BossSpawned += ShowBoss;
             bm.Ended += ShowResult;
+            if (VsScreen.ShouldShow(bm.setup)) VsScreen.Battle(root, bm);
         }
 
         void OnDestroy()
@@ -586,7 +587,25 @@ namespace OneGodArmy
                     float x = (i - 1) * 170;
                     s.rectTransform.Place(new Vector2(0.5f, 0.71f), new Vector2(x, i == 1 ? 30 : 0), new Vector2(i == 1 ? 170 : 140, i == 1 ? 170 : 140));
                     s.transform.localScale = Vector3.zero;
-                    UI.TweenScale(s.transform, Vector3.zero, Vector3.one, 0.4f, Ease.OutBack, 0.4f + i * 0.25f);
+                    float at = 0.4f + i * 0.3f;
+                    if (!got) { UI.TweenScale(s.transform, Vector3.zero, Vector3.one, 0.4f, Ease.OutBack, at); continue; }
+                    // earned stars slam down from big, then a gold burst rings out where they land
+                    var burst = UI.Img(o, SpriteFactory.Glow, new Color(1f, 0.85f, 0.3f, 0f), "starBurst" + i);
+                    burst.rectTransform.Place(s.rectTransform.anchorMin, s.rectTransform.anchoredPosition, s.rectTransform.sizeDelta * 2.4f);
+                    burst.transform.SetSiblingIndex(s.transform.GetSiblingIndex());
+                    var st = s.transform;
+                    Tweener.Add(st, 0.22f, at, k => { if (st) st.localScale = Vector3.one * Mathf.Lerp(3f, 1f, k); }, Ease.InCubic, () =>
+                    {
+                        if (st) UI.TweenScale(st, Vector3.one * 0.85f, Vector3.one, 0.25f, Ease.OutBack);
+                        Fx.Shake(0.12f, 0.18f);
+                        Haptics.Light();
+                        if (burst) Tweener.Add(burst, 0.5f, 0f, k =>
+                        {
+                            if (!burst) return;
+                            burst.color = new Color(1f, 0.85f, 0.3f, 0.9f * (1f - k));
+                            burst.transform.localScale = Vector3.one * Mathf.Lerp(0.4f, 1.3f, k);
+                        }, Ease.OutCubic, () => { if (burst) Object.Destroy(burst.gameObject); });
+                    });
                 }
             }
 
@@ -609,9 +628,13 @@ namespace OneGodArmy
                 var cell = RewardCell(grid);
                 var lbl = UI.CurrencyLabel(cell.transform, c, amount, 70, out var txt);
                 lbl.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(230, 70));
-                txt.text = (amount > 0 ? "+" : "") + UI.Format(amount);
+                string sign = amount > 0 ? "+" : "";
+                txt.text = sign + "0";
                 cell.transform.localScale = Vector3.zero;
-                UI.TweenScale(cell.transform, Vector3.zero, Vector3.one, 0.3f, Ease.OutBack, 0.8f + idx++ * 0.12f);
+                float d = 0.8f + idx++ * 0.12f;
+                UI.TweenScale(cell.transform, Vector3.zero, Vector3.one, 0.3f, Ease.OutBack, d);
+                // the number counts up once the tile lands
+                Tweener.Add(txt, 0.7f, d + 0.2f, k => { if (txt) txt.text = sign + UI.Format(Mathf.RoundToInt(amount * k)); }, Ease.OutCubic, null);
             }
             void TextReward(string s, Color c, Sprite icon = null)
             {

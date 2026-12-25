@@ -6,6 +6,40 @@ namespace OneGodArmy
     /// <summary>Finishing touches shared by screens: shine sweeps on key buttons, ribbon titles and corner ornaments.</summary>
     public static class Polish
     {
+        /// <summary>
+        /// Page entrance: the page's blocks (and the first rows of any scroll list) pop in one after another,
+        /// a slight scale-up with a fade, so a page assembles itself instead of appearing at once.
+        /// </summary>
+        public static void Entrance(RectTransform page, float step = 0.035f, int max = 16)
+        {
+            var targets = new System.Collections.Generic.List<Transform>();
+            foreach (Transform c in page)
+            {
+                if (!c.gameObject.activeSelf) continue;
+                var sr = c.GetComponentInChildren<ScrollRect>();
+                if (sr != null && sr.content != null && sr.content.childCount > 0)
+                    foreach (Transform r in sr.content) { if (r.gameObject.activeSelf) targets.Add(r); if (targets.Count >= max) break; }
+                else targets.Add(c);
+                if (targets.Count >= max) break;
+            }
+            for (int n = 0; n < targets.Count; n++)
+            {
+                var t = targets[n];
+                float delay = n * step;
+                // elements with their own fading group keep it; the rest get a temporary one
+                if (t.GetComponent<CanvasGroup>() == null)
+                {
+                    var cg = t.gameObject.AddComponent<CanvasGroup>();
+                    cg.alpha = 0f;
+                    Tweener.Add(t, 0.22f, delay, k => { if (cg) cg.alpha = k; }, Ease.OutCubic, () => { if (cg) Object.Destroy(cg); });
+                }
+                // pulsing elements own their scale, so they only fade
+                if (t.GetComponent<UIAnimator>() != null) continue;
+                var to = t.localScale;
+                UI.TweenScale(t, to * 0.86f, to, 0.32f, Ease.OutBack, delay);
+            }
+        }
+
         /// <summary>A diagonal band of light that sweeps across a button every few seconds.</summary>
         public static void Shine(Component target, float every = 3.2f, float inset = 10f)
         {
