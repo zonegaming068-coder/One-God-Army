@@ -11,6 +11,6 @@ namespace OneGodArmy
         public static string Key = "sb_publishable_wDHQaWFe4y23Go5Y0tWXdA_PesYedqa";
 
         /// <summary>The privacy policy page (the stores need it, and the game links to it from Settings).</summary>
-        public const string PrivacyUrl = "https://luxury-caramel-7ac222.netlify.app";
+        public const string PrivacyUrl = "https://privacy-policy-psi-ten.vercel.app";
     }
 }
