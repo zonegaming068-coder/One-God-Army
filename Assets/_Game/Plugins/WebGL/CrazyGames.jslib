@@ -17,6 +17,19 @@ mergeInto(LibraryManager.library, {
     try { window.CrazyGames.SDK.data.setItem(UTF8ToString(keyPtr), UTF8ToString(valuePtr)); return 1; }
     catch (e) { console.warn('CrazyGames save failed', e); return 0; }
   },
+  // the CrazyGames username, read by the page at start (null for guests)
+  OGA_CG_UserName: function () {
+    var v = window.OGA_CG_USER;
+    if (!v) return 0;
+    var n = lengthBytesUTF8(v) + 1, p = _malloc(n);
+    stringToUTF8(v, p, n);
+    return p;
+  },
+  OGA_CG_ShowLogin: function () {
+    try {
+      window.CrazyGames.SDK.user.showAuthPrompt().catch(function (e) { console.warn('CrazyGames login prompt', e); });
+    } catch (e) { console.warn('CrazyGames login prompt failed', e); }
+  },
   OGA_CG_GetItem: function (keyPtr) {
     var v = null;
     try { v = window.CrazyGames.SDK.data.getItem(UTF8ToString(keyPtr)); } catch (e) { console.warn('CrazyGames load failed', e); }

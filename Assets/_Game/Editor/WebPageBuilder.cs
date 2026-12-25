@@ -75,7 +75,15 @@ namespace OneGodArmy.EditorTools
   function startGame() { if (started) return; started = true; document.body.appendChild(script); }
   sdk.onload = function () {
     window.CrazyGames.SDK.init()
-      .then(function () { window.OGA_CG_READY = true; })
+      .then(function () {
+        window.OGA_CG_READY = true;
+        var u = window.CrazyGames.SDK.user;
+        if (!u || !u.isUserAccountAvailable) return;
+        // a guest who logs in while playing: reload so the game starts with their account and its save
+        u.addAuthListener(function (user) { if (user && !window.OGA_CG_USER) location.reload(); });
+        return u.getUser().then(function (user) { window.OGA_CG_USER = user ? user.username : null; })
+          .catch(function (e) { console.warn('CrazyGames getUser failed', e); });
+      })
       .catch(function (e) { console.warn('CrazyGames SDK init failed', e); })
       .then(startGame);
   };

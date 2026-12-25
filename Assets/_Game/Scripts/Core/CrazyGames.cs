@@ -17,6 +17,8 @@ namespace OneGodArmy
         [DllImport("__Internal")] static extern void OGA_CG_Gameplay(int on);
         [DllImport("__Internal")] static extern int OGA_CG_SetItem(string key, string value);
         [DllImport("__Internal")] static extern string OGA_CG_GetItem(string key);
+        [DllImport("__Internal")] static extern string OGA_CG_UserName();
+        [DllImport("__Internal")] static extern void OGA_CG_ShowLogin();
 #endif
         public const string SaveKey = "oga_save";
 
@@ -49,6 +51,39 @@ namespace OneGodArmy
 #else
             return false;
 #endif
+        }
+
+        /// <summary>The CrazyGames username (unique on their site), or null for a guest or off CrazyGames.</summary>
+        public static string UserName
+        {
+            get
+            {
+#if UNITY_WEBGL && !UNITY_EDITOR
+                if (!Active) return null;
+                var n = OGA_CG_UserName();
+                return string.IsNullOrEmpty(n) ? null : n;
+#else
+                return null;
+#endif
+            }
+        }
+
+        public static bool IsGuest => Active && UserName == null;
+
+        /// <summary>CrazyGames' own login window (guests only). The page reloads after a login, bringing the account's save.</summary>
+        public static void ShowLogin()
+        {
+#if UNITY_WEBGL && !UNITY_EDITOR
+            if (Active) OGA_CG_ShowLogin();
+#endif
+        }
+
+        /// <summary>On CrazyGames the player's name is their CrazyGames username; guests are "Guest".</summary>
+        public static void ApplyUserName()
+        {
+            if (!Active) return;
+            var n = UserName ?? "Guest";
+            if (Profile.Data.playerName != n) { Profile.Data.playerName = n; Profile.Save(); }
         }
 
         static void Gameplay(bool on)

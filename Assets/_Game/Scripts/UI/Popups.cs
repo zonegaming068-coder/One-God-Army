@@ -231,6 +231,34 @@ namespace OneGodArmy
             Line(content, $"Enemies defeated {UI.Format(d.stats.enemiesKilled)}   •   Bosses {d.stats.bossesDefeated}", 32, Palette.TextLight, 60);
             Line(content, $"Chests opened {d.stats.chestsOpened}   •   Hero upgrades {d.stats.heroUpgrades}", 32, Palette.TextLight, 60);
             Line(content, $"Heroes summoned {d.stats.heroesSummoned}   •   Merges {d.stats.merges}", 32, Palette.TextLight, 60);
+            AccountRow(m, content, p);
+        }
+
+        /// <summary>Account line under the profile: log out (own accounts) or log in with CrazyGames (their guests).</summary>
+        static void AccountRow(MainMenu m, RectTransform content, Popup p)
+        {
+            if (Account.Online && Account.LoggedIn)
+            {
+                Line(content, "Your progress is saved to your account.", 28, Palette.TextDim, 60);
+                var row = UI.Row(content, 140);
+                var b = UI.Button(row, "LOG OUT", Palette.ButtonGray, () =>
+                {
+                    var c = Popup.Open(Root(m), "LOG OUT?", 860, 600);
+                    UI.Text(c.body, $"Your progress stays in the account {Account.Name}. Log in again with the same name and password to continue.", 34, Color.white, false).rectTransform.Stretch(50, 140, 50, 200);
+                    var yes = UI.Button(c.body, "LOG OUT", Palette.ButtonRed, () => { c.Close(); p.Close(); App.LogOut(); }, 320, 120, 46);
+                    yes.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(-180, 100), new Vector2(320, 120));
+                    var no = UI.Button(c.body, "STAY", Palette.ButtonGreen, c.Close, 320, 120, 46);
+                    no.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(180, 100), new Vector2(320, 120));
+                }, 420, 110, 42);
+                b.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(420, 110));
+            }
+            else if (CrazyGames.IsGuest)
+            {
+                Line(content, "Playing as a guest. Log in to keep your progress on every device.", 28, Palette.TextDim, 60);
+                var row = UI.Row(content, 140);
+                var b = UI.Button(row, "LOG IN WITH CRAZYGAMES", Palette.ButtonBlue, CrazyGames.ShowLogin, 620, 110, 40);
+                b.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(620, 110));
+            }
         }
 
         // ------------------------------------------------------------ settings
@@ -246,7 +274,8 @@ namespace OneGodArmy
             Toggle(content, "High quality effects", s.highQualityFx, v => s.highQualityFx = v);
             Toggle(content, "Damage numbers", s.showDamageNumbers, v => s.showDamageNumbers = v);
             Toggle(content, "Quick chest opening", s.skipChestAnimations, v => s.skipChestAnimations = v);
-            Line(content, "Progress is saved on this device automatically.", 28, Palette.TextDim, 60);
+            Line(content, Account.Online && Account.LoggedIn ? $"Logged in as {Account.Name}. Progress is saved to your account."
+                : CrazyGames.Active ? "Progress is saved to your CrazyGames account." : "Progress is saved on this device automatically.", 28, Palette.TextDim, 60);
             var row = UI.Row(content, 140);
             var reset = UI.Button(row, "RESET PROGRESS", Palette.ButtonRed, () =>
             {

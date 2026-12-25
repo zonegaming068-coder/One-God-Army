@@ -68,6 +68,7 @@ namespace OneGodArmy
                 data.lastSaveTicks = DateTime.UtcNow.Ticks;
                 var json = JsonUtility.ToJson(data, false);
                 CrazyGames.SetItem(CrazyGames.SaveKey, json);
+                Account.Queue(json);
                 File.WriteAllText(PathTemp, json);
                 if (File.Exists(PathMain))
                 {

@@ -95,6 +95,17 @@ namespace OneGodArmy
             if (!God(Data.selectedGod).unlocked || !DB.God(Data.selectedGod).playable) Data.selectedGod = GodId.Zeus;
         }
 
+        /// <summary>Takes a save from elsewhere (the player's account) in place of the device's.</summary>
+        public static void Replace(SaveData d)
+        {
+            if (d == null) return;
+            SaveSystem.Migrate(d);
+            Data = d;
+            Migrate();
+            DailyReset();
+            Changed?.Invoke();
+        }
+
         public static void MarkDirty() { dirty = true; Changed?.Invoke(); }
 
         public static void Save()

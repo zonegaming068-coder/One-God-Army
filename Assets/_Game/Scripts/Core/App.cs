@@ -38,7 +38,32 @@ namespace OneGodArmy
             // Remove template objects that would fight our camera/UI.
             foreach (var cam in FindObjectsByType<Camera>())
                 if (cam != Camera.main) Destroy(cam.gameObject);
+            CrazyGames.ApplyUserName();
+            if (Account.NeedsLogin) { ShowLogin(); return; }
             ShowMenu();
+            Account.Resume(OnAccountChanged);
+        }
+
+        /// <summary>Accounts: the name / login screen in front of the menu (the menu is built behind it once it closes).</summary>
+        void ShowLogin()
+        {
+            Time.timeScale = 1f;
+            BattlefieldView.SetupCamera(5.2f);
+            LoginScreen.Show(ShowMenu);
+        }
+
+        /// <summary>After the account answered at start: a newer save came down (rebuild the menu) or the session is gone (ask again).</summary>
+        void OnAccountChanged(bool askAgain)
+        {
+            if (battleRoot != null) return;   // already fighting: the next menu shows the new data
+            Cleanup();
+            if (askAgain) ShowLogin(); else ShowMenu();
+        }
+
+        /// <summary>Logs out: saves to the account, clears this device and shows the login screen.</summary>
+        public static void LogOut()
+        {
+            Account.Logout(() => { var a = Instance; a.Cleanup(); a.ShowLogin(); });
         }
 
         public static void ApplySettings()
