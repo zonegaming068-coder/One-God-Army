@@ -31,7 +31,7 @@ namespace OneGodArmy
             var db = GameDatabase.Instance;
             var mine = Profile.SelectedGodDef;
             GodDefinition rival = null;
-            foreach (var g in db.gods) if (g.id != mine.id && SpriteAnimSet.Load(g.visual.animSet)?.portrait != null) { rival = g; break; }
+            foreach (var g in db.gods) if (g.id != mine.id && (GodSelectionArt.Load(g.visual.animSet)?.portrait != null || SpriteAnimSet.Load(g.visual.animSet)?.portrait != null)) { rival = g; break; }
             if (rival == null) foreach (var g in db.gods) if (g.id != mine.id) { rival = g; break; }
             var rt = UI.Rect(canvas, "vsTeaser");
             rt.Stretch();
@@ -131,6 +131,25 @@ namespace OneGodArmy
 
         static void GodArt(RectTransform box, GodDefinition g, float size, bool rival)
         {
+            var sel = GodSelectionArt.Load(g.visual.animSet);
+            if (sel != null && sel.portrait != null)
+            {
+                // painted selection portrait (Hades): cover the box, keep the face in view
+                var mask = UI.Img(box, SpriteFactory.UIRound(40, 0), Color.white, "mask");
+                mask.rectTransform.Stretch();
+                mask.gameObject.AddComponent<Mask>().showMaskGraphic = false;
+                var r = sel.portrait.rect;
+                float h = size * r.height / r.width;
+                var img = UI.Img(mask.rectTransform, sel.portrait, Color.white, "selectionPortrait");
+                img.rectTransform.anchorMin = img.rectTransform.anchorMax = new Vector2(0.5f, 1f);
+                img.rectTransform.pivot = new Vector2(0.5f, 1f);
+                img.rectTransform.sizeDelta = new Vector2(size, h);
+                img.rectTransform.anchoredPosition = new Vector2(0, Mathf.Max(0f, h * sel.focusFromTop * 0.5f - box.rect.height * 0.5f));
+                if (rival) img.rectTransform.localScale = new Vector3(-1, 1, 1);
+                var rim = UI.Img(box, SpriteFactory.UIRound(40, 3), Palette.Gold, "rim");
+                rim.rectTransform.Stretch();
+                return;
+            }
             var set = SpriteAnimSet.Load(g.visual.animSet);
             if (set != null && set.portrait != null)
             {
