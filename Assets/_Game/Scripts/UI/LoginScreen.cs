@@ -23,6 +23,10 @@ namespace OneGodArmy
         public static LoginScreen Show(Action whenDone)
         {
             UI.EnsureEventSystem();
+#if UNITY_WEBGL && !UNITY_EDITOR
+            // phones in the browser: open the on-screen keyboard when a text field is tapped
+            WebGLInput.mobileKeyboardSupport = true;
+#endif
             var c = UI.CreateCanvas("Login", 50);
             var s = c.gameObject.AddComponent<LoginScreen>();
             s.done = whenDone;
