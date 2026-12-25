@@ -1,0 +1,249 @@
+#en	es	pt	fr	de
+ACHIEVEMENTS	LOGROS	CONQUISTAS	SUCCÈS	ERFOLGE
+ACTIVE	ACTIVA	ATIVA	ACTIVE	AKTIV
+AD	ANUNCIO	ANÚNCIO	PUB	WERBUNG
+AD: NEW CHOICES	ANUNCIO: NUEVAS OPCIONES	ANÚNCIO: NOVAS ESCOLHAS	PUB : NOUVEAUX CHOIX	WERBUNG: NEUE AUSWAHL
+AD: OPEN	ANUNCIO: ABRIR	ANÚNCIO: ABRIR	PUB : OUVRIR	WERBUNG: ÖFFNEN
+AD: x2	ANUNCIO: x2	ANÚNCIO: x2	PUB : x2	WERBUNG: x2
+ADD TO DECK	AL MAZO	ADICIONAR AO DECK	AJOUTER AU DECK	INS DECK
+ALL	TODO	TUDO	TOUT	ALLE
+ARE YOU SURE?	¿SEGURO?	TEM CERTEZA?	TU ES SÛR ?	BIST DU SICHER?
+ARMY	EJÉRCITO	EXÉRCITO	ARMÉE	ARMEE
+Ability	Habilidad	Habilidade	Capacité	Fähigkeit
+Ability at max level	Habilidad al nivel máximo	Habilidade no nível máximo	Capacité au niveau max	Fähigkeit auf Maximalstufe
+Ability will be revealed when this god is released.	La habilidad se revelará cuando salga este dios.	A habilidade será revelada quando este deus for lançado.	La capacité sera révélée à la sortie de ce dieu.	Die Fähigkeit wird enthüllt, wenn dieser Gott erscheint.
+Achievement unlocked: {0}	Logro desbloqueado: {0}	Conquista desbloqueada: {0}	Succès débloqué : {0}	Erfolg freigeschaltet: {0}
+A CHAMPION APPROACHES	SE ACERCA UN CAMPEÓN	UM CAMPEÃO SE APROXIMA	UN CHAMPION APPROCHE	EIN CHAMPION NAHT
+A MYTHIC POWER AWAKENS...	UN PODER MÍTICO DESPIERTA...	UM PODER MÍTICO DESPERTA...	UN POUVOIR MYTHIQUE S'ÉVEILLE...	EINE MYTHISCHE MACHT ERWACHT...
+A fallen champion bound to Hades' will.	Un campeón caído atado a la voluntad de Hades.	Um campeão caído preso à vontade de Hades.	Un champion déchu lié à la volonté d'Hadès.	Ein gefallener Champion, an Hades' Willen gebunden.
+A great wave sweeps up the field, damaging and pushing back every enemy it hits.	Una gran ola barre el campo, dañando y empujando a cada enemigo que toca.	Uma grande onda varre o campo, causando dano e empurrando cada inimigo atingido.	Une grande vague balaie le terrain, blessant et repoussant chaque ennemi touché.	Eine gewaltige Welle fegt übers Feld, verletzt und stößt jeden getroffenen Feind zurück.
+A living wave that refuses to break.	Una ola viva que se niega a romper.	Uma onda viva que se recusa a quebrar.	Une vague vivante qui refuse de se briser.	Eine lebende Welle, die nicht brechen will.
+A storm of lightning strikes random enemies for 3 seconds. Bosses lose at most 20% of their health.	Una tormenta de rayos golpea enemigos al azar durante 3 segundos. Los jefes pierden como máximo el 20% de su vida.	Uma tempestade de raios atinge inimigos aleatórios por 3 segundos. Chefes perdem no máximo 20% da vida.	Une tempête de foudre frappe des ennemis au hasard pendant 3 secondes. Les boss perdent au plus 20 % de leur vie.	Ein Blitzsturm trifft 3 Sekunden lang zufällige Feinde. Bosse verlieren höchstens 20 % ihrer Gesundheit.
+A titan who chose to defend Olympus.	Un titán que eligió defender el Olimpo.	Um titã que escolheu defender o Olimpo.	Un titan qui a choisi de défendre l'Olympe.	Ein Titan, der sich entschied, den Olymp zu verteidigen.
+A vast whirlpool freezes all enemies and crushes them with the weight of the sea.	Un inmenso remolino congela a todos los enemigos y los aplasta con el peso del mar.	Um enorme redemoinho congela todos os inimigos e os esmaga com o peso do mar.	Un immense tourbillon gèle tous les ennemis et les écrase sous le poids de la mer.	Ein gewaltiger Strudel friert alle Feinde ein und zermalmt sie mit dem Gewicht des Meeres.
+A walking storm cloud bound in marble.	Una nube de tormenta andante atada en mármol.	Uma nuvem de tempestade ambulante presa em mármore.	Un nuage d'orage ambulant prisonnier du marbre.	Eine wandelnde Sturmwolke, in Marmor gebunden.
+Ancient dragon of the high storms.	Dragón ancestral de las altas tormentas.	Dragão ancestral das grandes tempestades.	Dragon ancestral des hautes tempêtes.	Uralter Drache der hohen Stürme.
+Archers, mages and summoners deal +{0}% damage	Arqueros, magos e invocadores hacen +{0}% de daño	Arqueiros, magos e invocadores causam +{0}% de dano	Archers, mages et invocateurs infligent +{0} % de dégâts	Bogenschützen, Magier und Beschwörer verursachen +{0} % Schaden
+Army full ({0}/{1}). Merge twins to make room	Ejército lleno ({0}/{1}). Fusiona gemelos para hacer sitio	Exército cheio ({0}/{1}). Funda gêmeos para abrir espaço	Armée pleine ({0}/{1}). Fusionne des jumeaux pour faire de la place	Armee voll ({0}/{1}). Verschmelze Zwillinge für mehr Platz
+Arrows slow enemies by 30% for 2s.	Las flechas ralentizan a los enemigos un 30% durante 2 s.	As flechas deixam os inimigos 30% mais lentos por 2 s.	Les flèches ralentissent les ennemis de 30 % pendant 2 s.	Pfeile verlangsamen Feinde 2 s lang um 30 %.
+Ascended God: empowered active ability and halo of light.	Dios Ascendido: habilidad activa potenciada y halo de luz.	Deus Ascendido: habilidade ativa fortalecida e halo de luz.	Dieu Ascendu : capacité active renforcée et halo de lumière.	Aufgestiegener Gott: verstärkte aktive Fähigkeit und Lichthalo.
+At least 6 characters	Al menos 6 caracteres	Pelo menos 6 caracteres	Au moins 6 caractères	Mindestens 6 Zeichen
+Attack speed	Velocidad de ataque	Velocidade de ataque	Vitesse d'attaque	Angriffstempo
+Avg mana {0}	Maná medio {0}	Mana média {0}	Mana moyen {0}	Ø Mana {0}
+Awakened God: +15% stats, divine aura and 5% faster ultimate recharge.	Dios Despertado: +15% de atributos, aura divina y definitiva un 5% más rápida.	Deus Despertado: +15% de atributos, aura divina e suprema 5% mais rápida.	Dieu Éveillé : +15 % de stats, aura divine et ultime 5 % plus rapide.	Erwachter Gott: +15 % Werte, göttliche Aura und 5 % schnellere Ultimative.
+BACK IN\n{0}	VUELVE EN\n{0}	VOLTA EM\n{0}	RETOUR DANS\n{0}	ZURÜCK IN\n{0}
+BAG  ({0})	BOLSA  ({0})	BOLSA  ({0})	SAC  ({0})	TASCHE  ({0})
+BATTLE	BATALLA	BATALHA	COMBAT	KAMPF
+BATTLE DECK  {0}/{1}	MAZO DE BATALLA  {0}/{1}	DECK DE BATALHA  {0}/{1}	DECK DE COMBAT  {0}/{1}	KAMPFDECK  {0}/{1}
+BATTLE\nLV {0}	BATALLA\nNV {0}	BATALHA\nNV {0}	COMBAT\nNV {0}	KAMPF\nST {0}
+BOSS	JEFE	CHEFE	BOSS	BOSS
+BOSS DEFEATED!	¡JEFE DERROTADO!	CHEFE DERROTADO!	BOSS VAINCU !	BOSS BESIEGT!
+Battle Level {0} reached	Nivel de batalla {0} alcanzado	Nível de batalha {0} alcançado	Niveau de combat {0} atteint	Kampfstufe {0} erreicht
+Battles won	Batallas ganadas	Batalhas vencidas	Combats gagnés	Gewonnene Kämpfe
+Battles {0} won of {1}	Batallas: {0} ganadas de {1}	Batalhas: {0} vencidas de {1}	Combats : {0} gagnés sur {1}	Kämpfe: {0} von {1} gewonnen
+Beaten today! New boss in {0}.\nYou can still fight it for fun.	¡Vencido hoy! Nuevo jefe en {0}.\nAún puedes luchar por diversión.	Vencido hoje! Novo chefe em {0}.\nVocê ainda pode lutar por diversão.	Battu aujourd'hui ! Nouveau boss dans {0}.\nTu peux encore l'affronter pour le plaisir.	Heute besiegt! Neuer Boss in {0}.\nDu kannst ihn trotzdem zum Spaß bekämpfen.
+Before the gods, there was only Chaos.	Antes de los dioses, solo existía el Caos.	Antes dos deuses, havia apenas o Caos.	Avant les dieux, il n'y avait que le Chaos.	Vor den Göttern gab es nur das Chaos.
+Bends the healing waters of the deep.	Domina las aguas curativas del abismo.	Controla as águas curativas das profundezas.	Plie les eaux guérisseuses des profondeurs.	Lenkt die heilenden Wasser der Tiefe.
+Bites set enemies ablaze.	Sus mordiscos incendian a los enemigos.	Suas mordidas incendeiam os inimigos.	Ses morsures embrasent les ennemis.	Bisse setzen Feinde in Brand.
+Bolts jump to 3 more enemies for 70% damage.	Los rayos saltan a 3 enemigos más con un 70% de daño.	Os raios saltam para mais 3 inimigos com 70% de dano.	Les éclairs rebondissent sur 3 ennemis de plus à 70 % des dégâts.	Blitze springen auf 3 weitere Feinde über (70 % Schaden).
+Boss items cannot be merged	Los objetos de jefe no se pueden fusionar	Itens de chefe não podem ser fundidos	Les objets de boss ne peuvent pas être fusionnés	Boss-Gegenstände können nicht verschmolzen werden
+Boss: {0}	Jefe: {0}	Chefe: {0}	Boss : {0}	Boss: {0}
+Bosses defeated	Jefes derrotados	Chefes derrotados	Boss vaincus	Besiegte Bosse
+Break the shield first: burst damage works best	Rompe primero el escudo: el daño explosivo funciona mejor	Quebre o escudo primeiro: dano explosivo funciona melhor	Brise d'abord le bouclier : les gros dégâts d'un coup marchent mieux	Brich zuerst den Schild: Burst-Schaden wirkt am besten
+Built from the bones of a thousand armies.	Hecho con los huesos de mil ejércitos.	Feito dos ossos de mil exércitos.	Bâti avec les os de mille armées.	Erbaut aus den Knochen von tausend Armeen.
+CAMPAIGN	CAMPAÑA	CAMPANHA	CAMPAGNE	KAMPAGNE
+CHARGE!	¡CARGA!	ATACAR!	CHARGEZ !	ANGRIFF!
+CHESTS	COFRES	BAÚS	COFFRES	TRUHEN
+CHOOSE A DIVINE BLESSING	ELIGE UNA BENDICIÓN DIVINA	ESCOLHA UMA BÊNÇÃO DIVINA	CHOISIS UNE BÉNÉDICTION DIVINE	WÄHLE EINEN GÖTTLICHEN SEGEN
+CLAIM	RECLAMAR	RESGATAR	RÉCUPÉRER	ABHOLEN
+CLAIMED	RECLAMADO	RESGATADO	RÉCUPÉRÉ	ABGEHOLT
+COLLECT	RECOGER	COLETAR	RÉCOLTER	EINSAMMELN
+COMBO	COMBO	COMBO	COMBO	COMBO
+COME BACK TOMORROW	VUELVE MAÑANA	VOLTE AMANHÃ	REVIENS DEMAIN	KOMM MORGEN WIEDER
+COMING SOON	PRÓXIMAMENTE	EM BREVE	BIENTÔT	DEMNÄCHST
+CONSOLATION REWARDS	PREMIOS DE CONSOLACIÓN	PRÊMIOS DE CONSOLAÇÃO	RÉCOMPENSES DE CONSOLATION	TROSTPREISE
+CONTINUE	CONTINUAR	CONTINUAR	CONTINUER	WEITER
+COSMETICS	ESTÉTICA	VISUAIS	COSMÉTIQUES	KOSMETIK
+CREATE AND PLAY	CREAR Y JUGAR	CRIAR E JOGAR	CRÉER ET JOUER	ERSTELLEN & SPIELEN
+Calls a minion to fight	Llama a un esbirro a luchar	Chama um lacaio para lutar	Appelle un serviteur au combat	Ruft einen Diener in den Kampf
+Calls down a massive bolt that damages and stuns enemies in an area.	Invoca un rayo enorme que daña y aturde a los enemigos en un área.	Invoca um raio enorme que causa dano e atordoa inimigos em uma área.	Fait tomber un éclair massif qui blesse et étourdit les ennemis dans une zone.	Ruft einen gewaltigen Blitz herab, der Feinde in einem Bereich verletzt und betäubt.
+Campaign stars {0}   •   Trophies {1}	Estrellas de campaña {0}   •   Trofeos {1}	Estrelas da campanha {0}   •   Troféus {1}	Étoiles de campagne {0}   •   Trophées {1}	Kampagnensterne {0}   •   Trophäen {1}
+Cards come from {0}'s army. Change god in the Gods page.	Las cartas salen del ejército de {0}. Cambia de dios en la página de Dioses.	As cartas vêm do exército de {0}. Troque de deus na página Deuses.	Les cartes viennent de l'armée de {0}. Change de dieu dans la page Dieux.	Die Karten stammen aus der Armee von {0}. Wechsle den Gott auf der Götter-Seite.
+Champion {0}	Campeón {0}	Campeão {0}	Champion {0}	Champion {0}
+Channels the raw storm through a crystal staff.	Canaliza la tormenta pura a través de un bastón de cristal.	Canaliza a tempestade pura por um cajado de cristal.	Canalise la tempête brute à travers un bâton de cristal.	Leitet den rohen Sturm durch einen Kristallstab.
+Cheap, numerous and annoyingly persistent.	Baratos, numerosos y molestamente persistentes.	Baratos, numerosos e irritantemente persistentes.	Pas chers, nombreux et agaçants de ténacité.	Billig, zahlreich und nervig hartnäckig.
+Checking…	Comprobando…	Verificando…	Vérification…	Prüfe…
+Checkpoint	Punto de control	Checkpoint	Point de contrôle	Kontrollpunkt
+Chests opened {0}   •   Hero upgrades {1}	Cofres abiertos {0}   •   Mejoras de héroes {1}	Baús abertos {0}   •   Melhorias de heróis {1}	Coffres ouverts {0}   •   Améliorations de héros {1}	Geöffnete Truhen {0}   •   Helden-Upgrades {1}
+Clear 100 waves	Supera 100 oleadas	Vença 100 ondas	Termine 100 vagues	Überstehe 100 Wellen
+Clear a wave to set your first <color=#FFD54A>record</color>	Supera una oleada para marcar tu primer <color=#FFD54A>récord</color>	Vença uma onda para marcar seu primeiro <color=#FFD54A>recorde</color>	Termine une vague pour établir ton premier <color=#FFD54A>record</color>	Überstehe eine Welle für deinen ersten <color=#FFD54A>Rekord</color>
+Clear the previous stage first	Supera antes la fase anterior	Vença a fase anterior primeiro	Termine d'abord le niveau précédent	Schaffe zuerst die vorige Stufe
+Clear {0} to unlock	Supera {0} para desbloquear	Vença {0} para desbloquear	Termine {0} pour débloquer	Schaffe {0} zum Freischalten
+Coils, waits, then fires.	Se enrosca, espera y dispara.	Se enrola, espera e dispara.	S'enroule, attend, puis frappe.	Rollt sich ein, wartet, dann feuert er.
+Collect 1 card to unlock	Consigue 1 carta para desbloquear	Colete 1 carta para desbloquear	Obtiens 1 carte pour débloquer	Sammle 1 Karte zum Freischalten
+Collects what is owed to the Underworld.	Cobra lo que se le debe al Inframundo.	Cobra o que é devido ao Submundo.	Récolte ce qui est dû aux Enfers.	Treibt ein, was der Unterwelt zusteht.
+Come back tomorrow for another one	Vuelve mañana por otro	Volte amanhã para outro	Reviens demain pour un autre	Komm morgen für die nächste wieder
+Coming in a future update.	Llegará en una futura actualización.	Chega em uma atualização futura.	Arrive dans une future mise à jour.	Kommt in einem zukünftigen Update.
+Coming soon	Próximamente	Em breve	Bientôt	Demnächst
+Cooldown	Recarga	Recarga	Recharge	Abklingzeit
+Cooldown {0}s.	Recarga {0} s.	Recarga {0} s.	Recharge {0} s.	Abklingzeit {0} s.
+Creating your account…	Creando tu cuenta…	Criando sua conta…	Création de ton compte…	Konto wird erstellt…
+Crushes every enemy around its target.	Aplasta a todos los enemigos alrededor de su objetivo.	Esmaga todos os inimigos ao redor do alvo.	Écrase tous les ennemis autour de sa cible.	Zermalmt alle Feinde um sein Ziel.
+Crystals {0}-{1}	Cristales {0}-{1}	Cristais {0}-{1}	Cristaux {0}-{1}	Kristalle {0}-{1}
+Cursed targets take 20% more damage for 3s.	Los objetivos malditos reciben un 20% más de daño durante 3 s.	Alvos amaldiçoados sofrem 20% mais dano por 3 s.	Les cibles maudites subissent 20 % de dégâts en plus pendant 3 s.	Verfluchte Ziele erleiden 3 s lang 20 % mehr Schaden.
+Cursed targets take {0}% more damage	Los objetivos malditos reciben un {0}% más de daño	Alvos amaldiçoados sofrem {0}% mais dano	Les cibles maudites subissent {0} % de dégâts en plus	Verfluchte Ziele erleiden {0} % mehr Schaden
+Curses spill out of the desert tombs.	Las maldiciones brotan de las tumbas del desierto.	Maldições escapam das tumbas do deserto.	Les malédictions s'échappent des tombeaux du désert.	Flüche quellen aus den Wüstengräbern.
+DAILY	DIARIO	DIÁRIO	QUOTIDIEN	TÄGLICH
+DAILY BLESSINGS	BENDICIONES DIARIAS	BÊNÇÃOS DIÁRIAS	BÉNÉDICTIONS DU JOUR	TÄGLICHE SEGEN
+DAILY BOSS	JEFE DIARIO	CHEFE DIÁRIO	BOSS DU JOUR	TAGESBOSS
+DAILY CRYSTALS	CRISTALES DIARIOS	CRISTAIS DIÁRIOS	CRISTAUX DU JOUR	TÄGLICHE KRISTALLE
+DAILY OFFERS	OFERTAS DIARIAS	OFERTAS DIÁRIAS	OFFRES DU JOUR	TAGESANGEBOTE
+DAMAGE NUMBERS: {0}	NÚMEROS DE DAÑO: {0}	NÚMEROS DE DANO: {0}	CHIFFRES DE DÉGÂTS : {0}	SCHADENSZAHLEN: {0}
+DAY {0}	DÍA {0}	DIA {0}	JOUR {0}	TAG {0}
+DEFEAT	DERROTA	DERROTA	DÉFAITE	NIEDERLAGE
+DELETE	BORRAR	EXCLUIR	SUPPRIMER	LÖSCHEN
+DELETE ACCOUNT	BORRAR CUENTA	EXCLUIR CONTA	SUPPRIMER LE COMPTE	KONTO LÖSCHEN
+DELETE ACCOUNT?	¿BORRAR CUENTA?	EXCLUIR CONTA?	SUPPRIMER LE COMPTE ?	KONTO LÖSCHEN?
+DIVINE CACHE	ALIJO DIVINO	TESOURO DIVINO	TRÉSOR DIVIN	GÖTTLICHER SCHATZ
+DIVINE CHESTS	COFRES DIVINOS	BAÚS DIVINOS	COFFRES DIVINS	GÖTTLICHE TRUHEN
+DIVINE!	¡DIVINO!	DIVINO!	DIVIN !	GÖTTLICH!
+DONE	HECHO	FEITO	FAIT	ERLEDIGT
+DUNGEON	MAZMORRA	MASMORRA	DONJON	VERLIES
+Daily Boss: {0}	Jefe diario: {0}	Chefe diário: {0}	Boss du jour : {0}	Tagesboss: {0}
+Daily blessing received!	¡Bendición diaria recibida!	Bênção diária recebida!	Bénédiction du jour reçue !	Tagessegen erhalten!
+Damage	Daño	Dano	Dégâts	Schaden
+Damage numbers	Números de daño	Números de dano	Chiffres de dégâts	Schadenszahlen
+Dashes into battle	Se lanza a la batalla	Avança para a batalha	Fonce dans la bataille	Stürmt in den Kampf
+Death could not keep it from the sky.	Ni la muerte pudo alejarlo del cielo.	Nem a morte o afastou do céu.	La mort n'a pu le tenir loin du ciel.	Nicht einmal der Tod hielt ihn vom Himmel fern.
+Deck is full ({0}). Remove a hero first	El mazo está lleno ({0}). Quita un héroe primero	O deck está cheio ({0}). Remova um herói primeiro	Le deck est plein ({0}). Retire d'abord un héros	Deck ist voll ({0}). Entferne zuerst einen Helden
+Defeat 150 enemies	Derrota a 150 enemigos	Derrote 150 inimigos	Vaincs 150 ennemis	Besiege 150 Feinde
+Defeat 1500 enemies	Derrota a 1500 enemigos	Derrote 1500 inimigos	Vaincs 1500 ennemis	Besiege 1500 Feinde
+Defeat 500 enemies	Derrota a 500 enemigos	Derrote 500 inimigos	Vaincs 500 ennemis	Besiege 500 Feinde
+Defeat 5000 enemies	Derrota a 5000 enemigos	Derrote 5000 inimigos	Vaincs 5000 ennemis	Besiege 5000 Feinde
+Defeated {0}	Derrotados {0}	Derrotados {0}	Vaincus {0}	Besiegt {0}
+Deleting…	Borrando…	Excluindo…	Suppression…	Wird gelöscht…
+Demigod	Semidiós	Semideus	Demi-dieu	Halbgott
+Dives onto the enemy back line. Repeats every 6 attacks.	Se lanza sobre la retaguardia enemiga. Se repite cada 6 ataques.	Mergulha na retaguarda inimiga. Repete a cada 6 ataques.	Plonge sur l'arrière-garde ennemie. Se répète toutes les 6 attaques.	Stürzt sich auf die hintere Reihe der Feinde. Alle 6 Angriffe.
+Divine Dungeon	Mazmorra divina	Masmorra divina	Donjon divin	Göttliches Verlies
+Divine Shards {0}   •   Essence {1}	Fragmentos divinos {0}   •   Esencia {1}	Fragmentos divinos {0}   •   Essência {1}	Éclats divins {0}   •   Essence {1}	Göttersplitter {0}   •   Essenz {1}
+Divine Shards {0}-{1}	Fragmentos divinos {0}-{1}	Fragmentos divinos {0}-{1}	Éclats divins {0}-{1}	Göttersplitter {0}-{1}
+Double daily blessing!	¡Bendición diaria doble!	Bênção diária dobrada!	Bénédiction du jour doublée !	Doppelter Tagessegen!
+Drag a hero onto its twin to MERGE!	¡Arrastra un héroe sobre su gemelo para FUSIONAR!	Arraste um herói até o gêmeo para FUNDIR!	Glisse un héros sur son jumeau pour FUSIONNER !	Zieh einen Helden auf seinen Zwilling zum VERSCHMELZEN!
+Draws enemy attacks	Atrae los ataques enemigos	Atrai ataques inimigos	Attire les attaques ennemies	Zieht feindliche Angriffe auf sich
+EFFECTS: {0}	EFECTOS: {0}	EFEITOS: {0}	EFFETS : {0}	EFFEKTE: {0}
+ENDLESS	INFINITO	INFINITO	SANS FIN	ENDLOS
+EQUIP	EQUIPAR	EQUIPAR	ÉQUIPER	AUSRÜSTEN
+EQUIPMENT	EQUIPO	EQUIPAMENTO	ÉQUIPEMENT	AUSRÜSTUNG
+EVOLUTION	EVOLUCIÓN	EVOLUÇÃO	ÉVOLUTION	EVOLUTION
+EVOLUTION! {0}	¡EVOLUCIÓN! {0}	EVOLUÇÃO! {0}	ÉVOLUTION ! {0}	EVOLUTION! {0}
+EVOLVE	EVOLUCIONAR	EVOLUIR	ÉVOLUER	ENTWICKELN
+EVOLVED!	¡EVOLUCIONADO!	EVOLUÍDO!	ÉVOLUÉ !	ENTWICKELT!
+EXCLUSIVE ARMY	EJÉRCITO EXCLUSIVO	EXÉRCITO EXCLUSIVO	ARMÉE EXCLUSIVE	EXKLUSIVE ARMEE
+EXECUTE	EJECUCIÓN	EXECUÇÃO	EXÉCUTION	HINRICHTUNG
+EXPEDITIONS	EXPEDICIONES	EXPEDIÇÕES	EXPÉDITIONS	EXPEDITIONEN
+Each bite strikes all nearby enemies.	Cada mordisco golpea a todos los enemigos cercanos.	Cada mordida atinge todos os inimigos próximos.	Chaque morsure frappe tous les ennemis proches.	Jeder Biss trifft alle Feinde in der Nähe.
+Each fallen hero has a {0}% chance to revive, once	Cada héroe caído tiene un {0}% de revivir, una vez	Cada herói caído tem {0}% de chance de reviver, uma vez	Chaque héros tombé a {0} % de chances de revivre, une fois	Jeder gefallene Held hat {0} % Chance, einmal wiederzukehren
+Each head breathes a different storm.	Cada cabeza exhala una tormenta distinta.	Cada cabeça sopra uma tempestade diferente.	Chaque tête souffle une tempête différente.	Jeder Kopf speit einen anderen Sturm.
+Each kill grants +{0} gold	Cada baja da +{0} de oro	Cada abate dá +{0} de ouro	Chaque élimination rapporte +{0} or	Jeder Kill gibt +{0} Gold
+Each kill restores {0} mana	Cada baja restaura {0} de maná	Cada abate restaura {0} de mana	Chaque élimination rend {0} mana	Jeder Kill stellt {0} Mana her
+Earn more XP in battle	Gana más XP en batalla	Ganhe mais XP na batalha	Gagne plus d'XP au combat	Verdiene mehr EP im Kampf
+Empty. Equipment drops from chests, the Daily Boss, Titan Hunt and long Endless runs.	Vacío. El equipo sale de cofres, el Jefe diario, la Caza de titanes y partidas largas de Infinito.	Vazio. Equipamentos vêm de baús, do Chefe diário, da Caça aos titãs e de partidas longas no Infinito.	Vide. L'équipement vient des coffres, du Boss du jour, de la Chasse aux titans et des longues parties Sans fin.	Leer. Ausrüstung gibt es aus Truhen, vom Tagesboss, der Titanenjagd und langen Endlos-Runden.
+Endless Survival	Supervivencia infinita	Sobrevivência infinita	Survie sans fin	Endloses Überleben
+Endless best wave	Mejor oleada en Infinito	Melhor onda no Infinito	Meilleure vague Sans fin	Beste Welle Endlos
+Enemies attack {0} faster	Los enemigos atacan {0} más rápido	Os inimigos atacam {0} mais rápido	Les ennemis attaquent {0} plus vite	Feinde greifen {0} schneller an
+Enemies defeated	Enemigos derrotados	Inimigos derrotados	Ennemis vaincus	Besiegte Feinde
+Enemies defeated {0}   •   Bosses {1}	Enemigos derrotados {0}   •   Jefes {1}	Inimigos derrotados {0}   •   Chefes {1}	Ennemis vaincus {0}   •   Boss {1}	Besiegte Feinde {0}   •   Bosse {1}
+Enemies that burn, freeze, are poisoned, slowed, stunned or cursed take +{0}% damage	Los enemigos quemados, congelados, envenenados, ralentizados, aturdidos o malditos reciben +{0}% de daño	Inimigos queimando, congelados, envenenados, lentos, atordoados ou amaldiçoados sofrem +{0}% de dano	Les ennemis brûlés, gelés, empoisonnés, ralentis, étourdis ou maudits subissent +{0} % de dégâts	Brennende, gefrorene, vergiftete, verlangsamte, betäubte oder verfluchte Feinde erleiden +{0} % Schaden
+Every 10 s heroes gain a shield of 5% max health	Cada 10 s los héroes ganan un escudo del 5% de su vida máxima	A cada 10 s os heróis ganham um escudo de 5% da vida máxima	Toutes les 10 s, les héros gagnent un bouclier de 5 % de leur vie max	Alle 10 s erhalten Helden einen Schild von 5 % ihrer max. Gesundheit
+Every 10 seconds heroes gain a shield of {0}% max health	Cada 10 segundos los héroes ganan un escudo del {0}% de su vida máxima	A cada 10 segundos os heróis ganham um escudo de {0}% da vida máxima	Toutes les 10 secondes, les héros gagnent un bouclier de {0} % de leur vie max	Alle 10 Sekunden erhalten Helden einen Schild von {0} % ihrer max. Gesundheit
+Every 20 s all enemies freeze for 0.8 s	Cada 20 s todos los enemigos se congelan 0,8 s	A cada 20 s todos os inimigos congelam por 0,8 s	Toutes les 20 s, tous les ennemis gèlent 0,8 s	Alle 20 s frieren alle Feinde 0,8 s ein
+Every 20 seconds all enemies freeze for {0}s	Cada 20 segundos todos los enemigos se congelan {0} s	A cada 20 segundos todos os inimigos congelam por {0} s	Toutes les 20 secondes, tous les ennemis gèlent {0} s	Alle 20 Sekunden frieren alle Feinde {0} s ein
+Every 2nd attack heals nearby allies.	Cada 2.º ataque cura a los aliados cercanos.	Cada 2º ataque cura aliados próximos.	Une attaque sur deux soigne les alliés proches.	Jeder 2. Angriff heilt Verbündete in der Nähe.
+Every 2nd cast heals nearby allies.	Cada 2.º hechizo cura a los aliados cercanos.	Cada 2º feitiço cura aliados próximos.	Un sort sur deux soigne les alliés proches.	Jeder 2. Zauber heilt Verbündete in der Nähe.
+Every 3rd attack freezes the target.	Cada 3.er ataque congela al objetivo.	Cada 3º ataque congela o alvo.	Une attaque sur trois gèle la cible.	Jeder 3. Angriff friert das Ziel ein.
+Every 3rd attack shields allies for 20% of max health.	Cada 3.er ataque da a los aliados un escudo del 20% de su vida máxima.	Cada 3º ataque dá aos aliados um escudo de 20% da vida máxima.	Une attaque sur trois protège les alliés d'un bouclier de 20 % de leur vie max.	Jeder 3. Angriff schützt Verbündete mit 20 % ihrer max. Gesundheit.
+Every 3rd strike knocks the enemy back.	Cada 3.er golpe empuja al enemigo.	Cada 3º golpe empurra o inimigo.	Un coup sur trois repousse l'ennemi.	Jeder 3. Schlag stößt den Feind zurück.
+Every 4th shot fires 2 extra charged arrows.	Cada 4.º disparo lanza 2 flechas cargadas extra.	Cada 4º tiro dispara 2 flechas carregadas extras.	Un tir sur quatre lance 2 flèches chargées en plus.	Jeder 4. Schuss feuert 2 zusätzliche geladene Pfeile.
+Every 5th attack raises a short-lived skeleton.	Cada 5.º ataque levanta un esqueleto temporal.	Cada 5º ataque ergue um esqueleto temporário.	Une attaque sur cinq relève un squelette éphémère.	Jeder 5. Angriff erweckt ein kurzlebiges Skelett.
+Every 5th slam raises 2 short-lived skeletons.	Cada 5.º golpe levanta 2 esqueletos temporales.	Cada 5º golpe ergue 2 esqueletos temporários.	Un coup sur cinq relève 2 squelettes éphémères.	Jeder 5. Hieb erweckt 2 kurzlebige Skelette.
+Every 5th strike shields nearby allies for 12% of their max health.	Cada 5.º golpe da a los aliados cercanos un escudo del 12% de su vida máxima.	Cada 5º golpe dá aos aliados próximos um escudo de 12% da vida máxima.	Un coup sur cinq protège les alliés proches d'un bouclier de 12 % de leur vie max.	Jeder 5. Schlag schützt Verbündete in der Nähe mit 12 % ihrer max. Gesundheit.
+Every 6 seconds a bolt strikes a random enemy for {0}% god damage	Cada 6 segundos un rayo golpea a un enemigo al azar con un {0}% del daño del dios	A cada 6 segundos um raio atinge um inimigo aleatório com {0}% do dano do deus	Toutes les 6 secondes, un éclair frappe un ennemi au hasard pour {0} % des dégâts du dieu	Alle 6 Sekunden trifft ein Blitz einen zufälligen Feind mit {0} % Gottschaden
+Every 8 seconds a wave slows and pushes back enemies near your army ({0}% god damage)	Cada 8 segundos una ola ralentiza y empuja a los enemigos cerca de tu ejército ({0}% del daño del dios)	A cada 8 segundos uma onda deixa lentos e empurra os inimigos perto do exército ({0}% do dano do deus)	Toutes les 8 secondes, une vague ralentit et repousse les ennemis près de ton armée ({0} % des dégâts du dieu)	Alle 8 Sekunden verlangsamt eine Welle Feinde nahe deiner Armee und stößt sie zurück ({0} % Gottschaden)
+Every 8 seconds heroes heal {0}% of max health (your god a quarter of that)	Cada 8 segundos los héroes curan un {0}% de su vida máxima (tu dios, una cuarta parte)	A cada 8 segundos os heróis curam {0}% da vida máxima (seu deus, um quarto disso)	Toutes les 8 secondes, les héros soignent {0} % de leur vie max (ton dieu, un quart)	Alle 8 Sekunden heilen Helden {0} % ihrer max. Gesundheit (dein Gott ein Viertel davon)
+Every attack hits 3 different enemies.	Cada ataque golpea a 3 enemigos distintos.	Cada ataque atinge 3 inimigos diferentes.	Chaque attaque touche 3 ennemis différents.	Jeder Angriff trifft 3 verschiedene Feinde.
+Every attack hits 3 enemies.	Cada ataque golpea a 3 enemigos.	Cada ataque atinge 3 inimigos.	Chaque attaque touche 3 ennemis.	Jeder Angriff trifft 3 Feinde.
+Every blow crushes all enemies around the target.	Cada golpe aplasta a todos los enemigos alrededor del objetivo.	Cada golpe esmaga todos os inimigos ao redor do alvo.	Chaque coup écrase tous les ennemis autour de la cible.	Jeder Hieb zermalmt alle Feinde um das Ziel.
+Every soul eventually comes home to him.	Toda alma acaba volviendo a él.	Toda alma acaba voltando para ele.	Chaque âme finit par lui revenir.	Jede Seele kehrt am Ende zu ihm heim.
+Evolution requires {0} Divine Shards and {1} Crystals (you have {2} / {3})	La evolución requiere {0} fragmentos divinos y {1} cristales (tienes {2} / {3})	A evolução exige {0} fragmentos divinos e {1} cristais (você tem {2} / {3})	L'évolution demande {0} éclats divins et {1} cristaux (tu as {2} / {3})	Die Evolution braucht {0} Göttersplitter und {1} Kristalle (du hast {2} / {3})
+FALLEN	CAÍDO	CAÍDO	TOMBÉ	GEFALLEN
+FIGHT	LUCHAR	LUTAR	COMBATTRE	KÄMPFEN
+FIGHT AGAIN	LUCHAR DE NUEVO	LUTAR DE NOVO	REJOUER	ERNEUT KÄMPFEN
+FINAL WAVE	OLEADA FINAL	ONDA FINAL	DERNIÈRE VAGUE	LETZTE WELLE
+FREE	GRATIS	GRÁTIS	GRATUIT	GRATIS
+FREE CHEST	COFRE GRATIS	BAÚ GRÁTIS	COFFRE GRATUIT	GRATIS-TRUHE
+FREE CHEST  {0}/{1}	COFRE GRATIS  {0}/{1}	BAÚ GRÁTIS  {0}/{1}	COFFRE GRATUIT  {0}/{1}	GRATIS-TRUHE  {0}/{1}
+FREE CHEST EARNED!	¡COFRE GRATIS GANADO!	BAÚ GRÁTIS GANHO!	COFFRE GRATUIT GAGNÉ !	GRATIS-TRUHE VERDIENT!
+FREE CHEST EARNED!  next {0}/{1}	¡COFRE GRATIS GANADO!  siguiente {0}/{1}	BAÚ GRÁTIS GANHO!  próximo {0}/{1}	COFFRE GRATUIT GAGNÉ !  suivant {0}/{1}	GRATIS-TRUHE VERDIENT!  nächste {0}/{1}
+FREE DAILY GIFT	REGALO DIARIO GRATIS	PRESENTE DIÁRIO GRÁTIS	CADEAU QUOTIDIEN	TÄGLICHES GESCHENK
+Face a world boss and its guards. Better rewards, harder fights.	Enfréntate a un jefe de mundo y sus guardias. Mejores premios, combates más duros.	Enfrente um chefe do mundo e seus guardas. Prêmios melhores, lutas mais difíceis.	Affronte un boss de monde et ses gardes. Meilleures récompenses, combats plus durs.	Stell dich einem Weltboss und seinen Wachen. Bessere Belohnungen, härtere Kämpfe.
+Fallen titans march on the warrior city.	Titanes caídos marchan sobre la ciudad guerrera.	Titãs caídos marcham sobre a cidade guerreira.	Des titans déchus marchent sur la cité guerrière.	Gefallene Titanen marschieren auf die Kriegerstadt.
+Faster than mortal fear.	Más rápido que el miedo mortal.	Mais rápido que o medo mortal.	Plus rapide que la peur des mortels.	Schneller als sterbliche Angst.
+Finishes enemies below {0}% health	Remata a los enemigos con menos del {0}% de vida	Finaliza inimigos abaixo de {0}% de vida	Achève les ennemis sous {0} % de vie	Erledigt Feinde unter {0} % Gesundheit
+Fires arrows carved from the souls of the damned.	Dispara flechas talladas con almas de condenados.	Dispara flechas esculpidas das almas dos condenados.	Tire des flèches taillées dans les âmes des damnés.	Verschießt Pfeile aus den Seelen der Verdammten.
+First one free, then watch an ad for each next one	El primero gratis, luego mira un anuncio por cada uno	O primeiro é grátis, depois veja um anúncio para cada um	Le premier est gratuit, puis regarde une pub pour chaque suivant	Der erste ist gratis, danach je eine Werbung pro Stufe
+Flying heroes gain +{0}% damage and attack speed	Los héroes voladores ganan +{0}% de daño y velocidad de ataque	Heróis voadores ganham +{0}% de dano e velocidade de ataque	Les héros volants gagnent +{0} % de dégâts et de vitesse d'attaque	Fliegende Helden erhalten +{0} % Schaden und Angriffstempo
+Found in chests and battle rewards	Se encuentra en cofres y premios de batalla	Encontrado em baús e prêmios de batalha	Trouvé dans les coffres et récompenses de combat	Aus Truhen und Kampfbelohnungen
+Free crystals every day	Cristales gratis cada día	Cristais grátis todo dia	Des cristaux gratuits chaque jour	Jeden Tag gratis Kristalle
+Frost giants climb the rainbow bridge.	Los gigantes de hielo suben el puente del arcoíris.	Gigantes de gelo sobem a ponte do arco-íris.	Les géants du givre gravissent le pont arc-en-ciel.	Frostriesen erklimmen die Regenbogenbrücke.
+GEAR	EQUIPO	EQUIP.	ÉQUIP.	AUSRÜSTUNG
+GLOBAL RANKINGS\n<size=65%>Online leaderboards and God vs God arrive with multiplayer. Your trophies are already being counted.</size>	CLASIFICACIÓN MUNDIAL\n<size=65%>Las clasificaciones en línea y Dios contra Dios llegarán con el multijugador. Tus trofeos ya se están contando.</size>	RANKING GLOBAL\n<size=65%>Rankings online e Deus contra Deus chegam com o multijogador. Seus troféus já estão sendo contados.</size>	CLASSEMENT MONDIAL\n<size=65%>Les classements en ligne et Dieu contre Dieu arriveront avec le multijoueur. Tes trophées sont déjà comptés.</size>	WELTRANGLISTE\n<size=65%>Online-Ranglisten und Gott gegen Gott kommen mit dem Mehrspieler-Modus. Deine Trophäen werden schon gezählt.</size>
+GOD OFFERS	OFERTAS DEL DIOS	OFERTAS DO DEUS	OFFRES DU DIEU	GÖTTERANGEBOTE
+GOD vs GOD	DIOS vs DIOS	DEUS vs DEUS	DIEU vs DIEU	GOTT vs GOTT
+GOD vs GOD arrives with online play	DIOS vs DIOS llegará con el juego en línea	DEUS vs DEUS chega com o modo online	DIEU vs DIEU arrivera avec le jeu en ligne	GOTT vs GOTT kommt mit dem Online-Modus
+GODS	DIOSES	DEUSES	DIEUX	GÖTTER
+GOLD	ORO	OURO	OR	GOLD
+Gathers {0} Gold an hour, Hero Essence and a Crystal every 4 hours while you're away (up to {1} hours).	Reúne {0} de oro por hora, esencia de héroe y un cristal cada 4 horas mientras no estás (hasta {1} horas).	Junta {0} de ouro por hora, essência de herói e um cristal a cada 4 horas enquanto você está fora (até {1} horas).	Récolte {0} or par heure, de l'essence de héros et un cristal toutes les 4 heures pendant ton absence (jusqu'à {1} heures).	Sammelt {0} Gold pro Stunde, Heldenessenz und alle 4 Stunden einen Kristall, während du weg bist (bis zu {1} Stunden).
+God skins, card frames and battlefield themes are coming soon.	Aspectos de dioses, marcos de cartas y temas de campo llegarán pronto.	Visuais de deuses, molduras de cartas e temas de campo chegam em breve.	Skins de dieux, cadres de cartes et thèmes de terrain arrivent bientôt.	Götter-Skins, Kartenrahmen und Schlachtfeld-Themen kommen bald.
+Gods unlocked {0}/{1}   •   Heroes {2}/{3}	Dioses desbloqueados {0}/{1}   •   Héroes {2}/{3}	Deuses desbloqueados {0}/{1}   •   Heróis {2}/{3}	Dieux débloqués {0}/{1}   •   Héros {2}/{3}	Götter freigeschaltet {0}/{1}   •   Helden {2}/{3}
+Gold {0}-{1}	Oro {0}-{1}	Ouro {0}-{1}	Or {0}-{1}	Gold {0}-{1}
+Guest	Invitado	Convidado	Invité	Gast
+HIGH	ALTO	ALTO	ÉLEVÉ	HOCH
+HUNT	CAZAR	CAÇAR	CHASSER	JAGEN
+Haptics	Vibración	Vibração	Vibrations	Vibration
+Heals and shields from your heroes are {0}% stronger	Las curas y escudos de tus héroes son un {0}% más fuertes	Curas e escudos dos seus heróis são {0}% mais fortes	Les soins et boucliers de tes héros sont {0} % plus forts	Heilungen und Schilde deiner Helden sind {0} % stärker
+Heals for 28% of damage dealt.	Se cura un 28% del daño infligido.	Cura 28% do dano causado.	Se soigne de 28 % des dégâts infligés.	Heilt sich um 28 % des verursachten Schadens.
+Heals from damage dealt	Se cura con el daño infligido	Cura com o dano causado	Se soigne grâce aux dégâts infligés	Heilt durch verursachten Schaden
+Heals the most wounded allies	Cura a los aliados más heridos	Cura os aliados mais feridos	Soigne les alliés les plus blessés	Heilt die am stärksten verletzten Verbündeten
+Health	Vida	Vida	Vie	Gesundheit
+Her coral arrows never miss a tide.	Sus flechas de coral nunca fallan una marea.	Suas flechas de coral nunca perdem uma maré.	Ses flèches de corail ne manquent jamais une marée.	Ihre Korallenpfeile verfehlen keine Flut.
+Hero attacks burn for {0}% of their damage per second	Los ataques de héroes queman un {0}% de su daño por segundo	Ataques de heróis queimam {0}% do dano por segundo	Les attaques des héros brûlent pour {0} % de leurs dégâts par seconde	Heldenangriffe verbrennen mit {0} % ihres Schadens pro Sekunde
+Hero attacks poison for {0}% of their damage per second	Los ataques de héroes envenenan un {0}% de su daño por segundo	Ataques de heróis envenenam {0}% do dano por segundo	Les attaques des héros empoisonnent pour {0} % de leurs dégâts par seconde	Heldenangriffe vergiften mit {0} % ihres Schadens pro Sekunde
+Hero attacks slow enemies by {0}%	Los ataques de héroes ralentizan a los enemigos un {0}%	Ataques de heróis deixam inimigos {0}% mais lentos	Les attaques des héros ralentissent les ennemis de {0} %	Heldenangriffe verlangsamen Feinde um {0} %
+Heroes heal for 4% of the damage they deal	Los héroes se curan un 4% del daño que hacen	Heróis curam 4% do dano que causam	Les héros se soignent de 4 % des dégâts infligés	Helden heilen sich um 4 % ihres Schadens
+Heroes heal for {0}% of damage dealt	Los héroes se curan un {0}% del daño infligido	Heróis curam {0}% do dano causado	Les héros se soignent de {0} % des dégâts infligés	Helden heilen sich um {0} % des verursachten Schadens
+Heroes merged	Héroes fusionados	Heróis fundidos	Héros fusionnés	Verschmolzene Helden
+Heroes reflect 12% of melee damage	Los héroes reflejan un 12% del daño cuerpo a cuerpo	Heróis refletem 12% do dano corpo a corpo	Les héros renvoient 12 % des dégâts de mêlée	Helden reflektieren 12 % des Nahkampfschadens
+Heroes reflect {0}% of melee damage	Los héroes reflejan un {0}% del daño cuerpo a cuerpo	Heróis refletem {0}% do dano corpo a corpo	Les héros renvoient {0} % des dégâts de mêlée	Helden reflektieren {0} % des Nahkampfschadens
+Heroes regenerate 0.9% health per second. Poseidon's attacks slow by 20%.	Los héroes regeneran un 0,9% de vida por segundo. Los ataques de Poseidón ralentizan un 20%.	Heróis regeneram 0,9% de vida por segundo. Os ataques de Poseidon deixam 20% mais lento.	Les héros régénèrent 0,9 % de vie par seconde. Les attaques de Poséidon ralentissent de 20 %.	Helden regenerieren 0,9 % Gesundheit pro Sekunde. Poseidons Angriffe verlangsamen um 20 %.
+Heroes summoned {0}   •   Merges {1}	Héroes invocados {0}   •   Fusiones {1}	Heróis invocados {0}   •   Fusões {1}	Héros invoqués {0}   •   Fusions {1}	Beschworene Helden {0}   •   Verschmelzungen {1}
+High quality effects	Efectos de alta calidad	Efeitos de alta qualidade	Effets haute qualité	Hochwertige Effekte
+Hits every enemy around the target	Golpea a todos los enemigos alrededor del objetivo	Atinge todos os inimigos ao redor do alvo	Touche tous les ennemis autour de la cible	Trifft alle Feinde um das Ziel
+Hits freeze the target	Sus golpes congelan al objetivo	Os golpes congelam o alvo	Les coups gèlent la cible	Treffer frieren das Ziel ein
+Hits poison the target	Sus golpes envenenan al objetivo	Os golpes envenenam o alvo	Les coups empoisonnent la cible	Treffer vergiften das Ziel
+Hits push enemies back	Sus golpes empujan a los enemigos	Os golpes empurram os inimigos	Les coups repoussent les ennemis	Treffer stoßen Feinde zurück
+Hits set the target on fire	Sus golpes incendian al objetivo	Os golpes incendeiam o alvo	Les coups enflamment la cible	Treffer setzen das Ziel in Brand
+Hits slow the target	Sus golpes ralentizan al objetivo	Os golpes deixam o alvo lento	Les coups ralentissent la cible	Treffer verlangsamen das Ziel
+Hits stun the target	Sus golpes aturden al objetivo	Os golpes atordoam o alvo	Les coups étourdissent la cible	Treffer betäuben das Ziel
+I HAVE AN ACCOUNT	TENGO CUENTA	JÁ TENHO CONTA	J'AI UN COMPTE	ICH HABE EIN KONTO
+I reached wave {0} with {1} in One God Army! Can you beat it?	¡Llegué a la oleada {0} con {1} en One God Army! ¿Puedes superarlo?	Cheguei à onda {0} com {1} em One God Army! Consegue superar?	J'ai atteint la vague {0} avec {1} dans One God Army ! Tu peux faire mieux ?	Ich habe Welle {0} mit {1} in One God Army erreicht! Schaffst du mehr?
+IMMORTALITY!	¡INMORTALIDAD!	IMORTALIDADE!	IMMORTALITÉ !	UNSTERBLICHKEIT!
+IN DECK	EN EL MAZO	NO DECK	DANS LE DECK	IM DECK
+Instantly kills non-boss enemies below 20% health.	Mata al instante a los enemigos que no son jefes con menos del 20% de vida.	Mata na hora inimigos que não são chefes abaixo de 20% de vida.	Tue instantanément les ennemis non-boss sous 20 % de vie.	Tötet Nicht-Boss-Feinde unter 20 % Gesundheit sofort.
+Its hits weaken healing: do not rely on sustain	Sus golpes debilitan las curas: no confíes en curarte	Seus golpes enfraquecem as curas: não conte com cura	Ses coups affaiblissent les soins : ne compte pas sur la survie	Seine Treffer schwächen Heilung: verlass dich nicht darauf
+JUDGED	JUZGADO	JULGADO	JUGÉ	GERICHTET
+KEEP	CONSERVAR	MANTER	GARDER	BEHALTEN
+KEEP IT	CONSERVARLA	MANTER	LA GARDER	BEHALTEN
+Keep summoning. Two of the same hero can MERGE!	Sigue invocando. ¡Dos héroes iguales pueden FUSIONARSE!	Continue invocando. Dois heróis iguais podem se FUNDIR!	Continue d'invoquer. Deux héros identiques peuvent FUSIONNER !	Beschwöre weiter. Zwei gleiche Helden können VERSCHMELZEN!
+Keeper of the sacred trident vault.	Guardián de la cámara del tridente sagrado.	Guardião do cofre do tridente sagrado.	Gardien de la chambre du trident sacré.	Hüter des heiligen Dreizack-Gewölbes.
+Keeps the others alive: take it down first	Mantiene vivos a los demás: elimínalo primero	Mantém os outros vivos: derrube-o primeiro	Garde les autres en vie : abats-le en premier	Hält die anderen am Leben: schalte ihn zuerst aus
+Kronos stirs in his prison beyond time.	Cronos se agita en su prisión más allá del tiempo.	Cronos se agita em sua prisão além do tempo.	Cronos s'agite dans sa prison hors du temps.	Kronos regt sich in seinem Gefängnis jenseits der Zeit.

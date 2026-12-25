@@ -327,6 +327,15 @@ namespace OneGodArmy
                 no.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(180, 100), new Vector2(320, 120));
             }, 520, 110, 42);
             reset.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(520, 110));
+            var langRow = UI.Row(content, 120);
+            TMP_Text langLabel = null;
+            var lang = UI.Button(langRow, "LANGUAGE: " + Loc.Names[Loc.Index], Palette.ButtonBlue, () =>
+            {
+                Loc.Next();
+                if (langLabel != null) langLabel.text = "LANGUAGE: " + Loc.Names[Loc.Index];
+            }, 520, 100, 36);
+            langLabel = lang.GetComponentInChildren<TMP_Text>();
+            lang.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(520, 100));
             var privRow = UI.Row(content, 120);
             var priv = UI.Button(privRow, "PRIVACY POLICY", Palette.ButtonGray, () => Application.OpenURL(OnlineConfig.PrivacyUrl), 520, 100, 36);
             priv.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(520, 100));

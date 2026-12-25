@@ -157,6 +157,7 @@ namespace OneGodArmy
             t.textWrappingMode = TextWrappingModes.Normal;
             t.overflowMode = TextOverflowModes.Overflow;
             t.enableAutoSizing = false;
+            rt.gameObject.AddComponent<LocText>().Apply();
             return t;
         }
 

@@ -1,0 +1,433 @@
+LEVEL UP	SUBIR NIVEL	SUBIR NÍVEL	NIVEAU SUP.	STUFE HOCH
+LEVEL {0}	NIVEL {0}	NÍVEL {0}	NIVEAU {0}	STUFE {0}
+LEVEL {0}  •  {1}	NIVEL {0}  •  {1}	NÍVEL {0}  •  {1}	NIVEAU {0}  •  {1}	STUFE {0}  •  {1}
+LEVEL {0}/{1}	NIVEL {0}/{1}	NÍVEL {0}/{1}	NIVEAU {0}/{1}	STUFE {0}/{1}
+LEVEL {0}/{1}   •   {2}   •   MASTERY {3}	NIVEL {0}/{1}   •   {2}   •   MAESTRÍA {3}	NÍVEL {0}/{1}   •   {2}   •   MAESTRIA {3}	NIVEAU {0}/{1}   •   {2}   •   MAÎTRISE {3}	STUFE {0}/{1}   •   {2}   •   MEISTERSCHAFT {3}
+LOCKED	BLOQUEADO	BLOQUEADO	VERROUILLÉ	GESPERRT
+LOG IN	ENTRAR	ENTRAR	CONNEXION	ANMELDEN
+LOG IN WITH CRAZYGAMES	ENTRAR CON CRAZYGAMES	ENTRAR COM CRAZYGAMES	CONNEXION AVEC CRAZYGAMES	MIT CRAZYGAMES ANMELDEN
+LOG OUT	SALIR	SAIR	DÉCONNEXION	ABMELDEN
+LOG OUT?	¿SALIR?	SAIR?	SE DÉCONNECTER ?	ABMELDEN?
+LOW	BAJO	BAIXO	FAIBLE	NIEDRIG
+LV {0}	NV {0}	NV {0}	NV {0}	ST {0}
+Legendary heroes deal +{0}% damage	Los héroes legendarios hacen +{0}% de daño	Heróis lendários causam +{0}% de dano	Les héros légendaires infligent +{0} % de dégâts	Legendäre Helden verursachen +{0} % Schaden
+Legendary is the highest rarity	Legendario es la rareza más alta	Lendário é a raridade máxima	Légendaire est la rareté maximale	Legendär ist die höchste Seltenheit
+Lightning breath explodes on impact.	Su aliento eléctrico explota al impactar.	Seu sopro elétrico explode no impacto.	Son souffle de foudre explose à l'impact.	Sein Blitzatem explodiert beim Aufprall.
+Lightning jumps to {0} more enemies	El rayo salta a {0} enemigos más	O raio salta para mais {0} inimigos	La foudre rebondit sur {0} ennemis de plus	Blitz springt auf {0} weitere Feinde über
+Loading ad…	Cargando anuncio…	Carregando anúncio…	Chargement de la pub…	Werbung lädt…
+Log in to bring your progress to this device.	Entra para traer tu progreso a este dispositivo.	Entre para trazer seu progresso para este aparelho.	Connecte-toi pour retrouver ta progression sur cet appareil.	Melde dich an, um deinen Fortschritt auf dieses Gerät zu holen.
+Logged in as {0}. Progress is saved to your account.	Has entrado como {0}. El progreso se guarda en tu cuenta.	Conectado como {0}. O progresso é salvo na sua conta.	Connecté en tant que {0}. La progression est sauvegardée sur ton compte.	Angemeldet als {0}. Der Fortschritt wird in deinem Konto gespeichert.
+Logging in…	Entrando…	Entrando…	Connexion…	Anmeldung…
+Login streak: {0} days	Racha de conexión: {0} días	Sequência de login: {0} dias	Série de connexions : {0} jours	Login-Serie: {0} Tage
+Lord of drowned kingdoms.	Señor de los reinos ahogados.	Senhor dos reinos afogados.	Seigneur des royaumes engloutis.	Herr der versunkenen Königreiche.
+MAX	MÁX	MÁX	MAX	MAX
+MAX LEVEL	NIVEL MÁX	NÍVEL MÁX	NIVEAU MAX	MAX. STUFE
+MERGE	FUSIONAR	FUNDIR	FUSIONNER	VERSCHMELZEN
+MINIONS!	¡ESBIRROS!	LACAIOS!	SERVITEURS !	DIENER!
+MISSIONS	MISIONES	MISSÕES	MISSIONS	MISSIONEN
+MY CHESTS	MIS COFRES	MEUS BAÚS	MES COFFRES	MEINE TRUHEN
+Mana regeneration -{0}	Regeneración de maná -{0}	Regeneração de mana -{0}	Régénération de mana -{0}	Mana-Regeneration -{0}
+Max level	Nivel máximo	Nível máximo	Niveau max	Max. Stufe
+Max level - merge to raise its rarity	Nivel máximo: fusiona para subir su rareza	Nível máximo: funda para subir a raridade	Niveau max : fusionne pour augmenter sa rareté	Max. Stufe: verschmelze für höhere Seltenheit
+Melee	Cuerpo a cuerpo	Corpo a corpo	Mêlée	Nahkampf
+Merge 3 {0} {1}s ({2}/3) into 1 {3}	Fusiona 3 {1} {0} ({2}/3) en 1 {3}	Funda 3 {1} {0} ({2}/3) em 1 {3}	Fusionne 3 {1} {0} ({2}/3) en 1 {3}	Verschmelze 3 {0} {1} ({2}/3) zu 1 {3}
+Merge heroes 25 times	Fusiona héroes 25 veces	Funda heróis 25 vezes	Fusionne des héros 25 fois	Verschmelze 25-mal Helden
+Merge heroes 5 times	Fusiona héroes 5 veces	Funda heróis 5 vezes	Fusionne des héros 5 fois	Verschmelze 5-mal Helden
+Mortal God: passive, active ability and ultimate.	Dios Mortal: pasiva, habilidad activa y definitiva.	Deus Mortal: passiva, habilidade ativa e suprema.	Dieu Mortel : passif, capacité active et ultime.	Sterblicher Gott: Passiv, aktive Fähigkeit und Ultimative.
+Much tougher, worth three times the Battle XP	Mucho más duro, vale el triple de XP de batalla	Bem mais forte, vale o triplo de XP de batalha	Bien plus coriace, vaut trois fois plus d'XP de combat	Viel zäher, bringt dreifache Kampf-EP
+Music	Música	Música	Musique	Musik
+NAME	NOMBRE	NOME	NOM	NAME
+NEW GEAR\n{0}	EQUIPO NUEVO\n{0}	EQUIPAMENTO NOVO\n{0}	NOUVEL ÉQUIPEMENT\n{0}	NEUE AUSRÜSTUNG\n{0}
+NEW HERO\n{0}	HÉROE NUEVO\n{0}	HERÓI NOVO\n{0}	NOUVEAU HÉROS\n{0}	NEUER HELD\n{0}
+NEW HERO!	¡HÉROE NUEVO!	HERÓI NOVO!	NOUVEAU HÉROS !	NEUER HELD!
+NEW PLAYER	JUGADOR NUEVO	NOVO JOGADOR	NOUVEAU JOUEUR	NEUER SPIELER
+NEW: {0}	NUEVO: {0}	NOVO: {0}	NOUVEAU : {0}	NEU: {0}
+NEXT	SIGUIENTE	PRÓXIMA	SUIVANT	WEITER
+NEXT WAVE	SIGUIENTE OLEADA	PRÓXIMA ONDA	VAGUE SUIVANTE	NÄCHSTE WELLE
+NO THANKS	NO, GRACIAS	NÃO, OBRIGADO	NON MERCI	NEIN DANKE
+NOW {0}   NEXT {1}	AHORA {0}   SIGUIENTE {1}	AGORA {0}   PRÓXIMO {1}	ACTUEL {0}   SUIVANT {1}	JETZT {0}   NÄCHSTE {1}
+Nearby allies attack 25% faster.	Los aliados cercanos atacan un 25% más rápido.	Aliados próximos atacam 25% mais rápido.	Les alliés proches attaquent 25 % plus vite.	Verbündete in der Nähe greifen 25 % schneller an.
+Nearby allies attack faster	Los aliados cercanos atacan más rápido	Aliados próximos atacam mais rápido	Les alliés proches attaquent plus vite	Verbündete in der Nähe greifen schneller an
+No ad right now.	No hay anuncio ahora.	Sem anúncio agora.	Pas de pub pour l'instant.	Gerade keine Werbung.
+No ad right now. Try again later.	No hay anuncio ahora. Inténtalo más tarde.	Sem anúncio agora. Tente mais tarde.	Pas de pub pour l'instant. Réessaie plus tard.	Gerade keine Werbung. Versuch es später.
+No chests yet.\nWin battles and finish achievements to earn them.	Aún no hay cofres.\nGana batallas y completa logros para conseguirlos.	Nenhum baú ainda.\nVença batalhas e complete conquistas para ganhá-los.	Pas encore de coffres.\nGagne des combats et termine des succès pour en obtenir.	Noch keine Truhen.\nGewinne Kämpfe und schließe Erfolge ab, um welche zu bekommen.
+No internet connection. Check it and try again.	Sin conexión a internet. Revísala e inténtalo de nuevo.	Sem conexão com a internet. Verifique e tente de novo.	Pas de connexion internet. Vérifie-la et réessaie.	Keine Internetverbindung. Prüfe sie und versuch es erneut.
+No points: level up your god for more	Sin puntos: sube de nivel a tu dios para tener más	Sem pontos: suba o nível do seu deus para ganhar mais	Pas de points : monte ton dieu de niveau pour en avoir plus	Keine Punkte: steigere deinen Gott für mehr
+No {0} yet	Aún no hay {0}	Nenhum {0} ainda	Pas encore de {0}	Noch kein {0}
+Normal enemies below 5% health are executed	Los enemigos normales con menos del 5% de vida son ejecutados	Inimigos normais abaixo de 5% de vida são executados	Les ennemis normaux sous 5 % de vie sont exécutés	Normale Feinde unter 5 % Gesundheit werden hingerichtet
+Normal enemies below {0}% health are executed	Los enemigos normales con menos del {0}% de vida son ejecutados	Inimigos normais abaixo de {0}% de vida são executados	Les ennemis normaux sous {0} % de vie sont exécutés	Normale Feinde unter {0} % Gesundheit werden hingerichtet
+Not enough Crystals	No tienes suficientes cristales	Cristais insuficientes	Pas assez de cristaux	Nicht genug Kristalle
+Not enough Divine Shards	No tienes suficientes fragmentos divinos	Fragmentos divinos insuficientes	Pas assez d'éclats divins	Nicht genug Göttersplitter
+Not enough Gold	No tienes suficiente oro	Ouro insuficiente	Pas assez d'or	Nicht genug Gold
+Not enough cards	No tienes suficientes cartas	Cartas insuficientes	Pas assez de cartes	Nicht genug Karten
+Not enough {0}	No tienes suficiente {0}	{0} insuficiente	Pas assez de {0}	Nicht genug {0}
+OFF	NO	NÃO	NON	AUS
+ON	SÍ	SIM	OUI	AN
+ONE MORE TRY	OTRO INTENTO	MAIS UMA VEZ	ENCORE UN ESSAI	NOCH EIN VERSUCH
+OPEN	ABRIR	ABRIR	OUVRIR	ÖFFNEN
+Olympus' front-line guard in storm-forged plate.	La guardia de primera línea del Olimpo, con armadura forjada en la tormenta.	A guarda de linha de frente do Olimpo, em armadura forjada na tempestade.	La garde de première ligne de l'Olympe, en armure forgée dans la tempête.	Die Frontwache des Olymp in sturmgeschmiedeter Rüstung.
+Only {0} more to a FREE CHEST!	¡Solo {0} más para un COFRE GRATIS!	Só mais {0} para um BAÚ GRÁTIS!	Plus que {0} pour un COFFRE GRATUIT !	Nur noch {0} bis zur GRATIS-TRUHE!
+Open 10 chests	Abre 10 cofres	Abra 10 baús	Ouvre 10 coffres	Öffne 10 Truhen
+Open 5 chests	Abre 5 cofres	Abra 5 baús	Ouvre 5 coffres	Öffne 5 Truhen
+PASSIVE	PASIVA	PASSIVA	PASSIF	PASSIV
+PASSWORD	CONTRASEÑA	SENHA	MOT DE PASSE	PASSWORT
+PAUSED	PAUSA	PAUSADO	PAUSE	PAUSE
+PLAY	JUGAR	JOGAR	JOUER	SPIELEN
+PLAY AGAIN	JUGAR OTRA VEZ	JOGAR DE NOVO	REJOUER	NOCHMAL SPIELEN
+POINTS <color=#FFD54A>{0}</color>  <size=70%><color=#A9B4D6>1 point for every {1} level</color></size>	PUNTOS <color=#FFD54A>{0}</color>  <size=70%><color=#A9B4D6>1 punto por cada nivel de {1}</color></size>	PONTOS <color=#FFD54A>{0}</color>  <size=70%><color=#A9B4D6>1 ponto por nível de {1}</color></size>	POINTS <color=#FFD54A>{0}</color>  <size=70%><color=#A9B4D6>1 point par niveau de {1}</color></size>	PUNKTE <color=#FFD54A>{0}</color>  <size=70%><color=#A9B4D6>1 Punkt pro Stufe von {1}</color></size>
+POWER {0}	PODER {0}	PODER {0}	PUISSANCE {0}	MACHT {0}
+PRIVACY POLICY	PRIVACIDAD	PRIVACIDADE	CONFIDENTIALITÉ	DATENSCHUTZ
+PROFILE	PERFIL	PERFIL	PROFIL	PROFIL
+Pick 40 blessings	Elige 40 bendiciones	Escolha 40 bênçãos	Choisis 40 bénédictions	Wähle 40 Segen
+Pick a name. Nobody else can have it.	Elige un nombre. Nadie más podrá tenerlo.	Escolha um nome. Ninguém mais poderá usá-lo.	Choisis un nom. Personne d'autre ne pourra l'avoir.	Wähle einen Namen. Niemand sonst kann ihn haben.
+Picture saved: {0}	Imagen guardada: {0}	Imagem salva: {0}	Image enregistrée : {0}	Bild gespeichert: {0}
+Player level {0}   •   XP {1}/{2}	Nivel de jugador {0}   •   XP {1}/{2}	Nível do jogador {0}   •   XP {1}/{2}	Niveau du joueur {0}   •   XP {1}/{2}	Spielerstufe {0}   •   EP {1}/{2}
+Player level {0}! +{1} Crystals	¡Nivel de jugador {0}! +{1} cristales	Nível do jogador {0}! +{1} cristais	Niveau du joueur {0} ! +{1} cristaux	Spielerstufe {0}! +{1} Kristalle
+Playing as a guest. Log in to keep your progress on every device.	Juegas como invitado. Entra para guardar tu progreso en todos tus dispositivos.	Jogando como convidado. Entre para manter seu progresso em todos os aparelhos.	Tu joues en invité. Connecte-toi pour garder ta progression sur tous tes appareils.	Du spielst als Gast. Melde dich an, um deinen Fortschritt auf allen Geräten zu behalten.
+Progress is saved on this device automatically.	El progreso se guarda automáticamente en este dispositivo.	O progresso é salvo automaticamente neste aparelho.	La progression est sauvegardée automatiquement sur cet appareil.	Der Fortschritt wird automatisch auf diesem Gerät gespeichert.
+Progress is saved to your CrazyGames account.	El progreso se guarda en tu cuenta de CrazyGames.	O progresso é salvo na sua conta CrazyGames.	La progression est sauvegardée sur ton compte CrazyGames.	Der Fortschritt wird in deinem CrazyGames-Konto gespeichert.
+Pulls enemy attention to itself.	Atrae la atención de los enemigos.	Atrai a atenção dos inimigos.	Attire l'attention des ennemis.	Zieht die Aufmerksamkeit der Feinde auf sich.
+QUESTS	MISIONES	MISSÕES	QUÊTES	AUFGABEN
+Quick chest opening	Apertura rápida de cofres	Abertura rápida de baús	Ouverture rapide des coffres	Schnelles Truhenöffnen
+RANK	RANGO	RANKING	RANG	RANG
+RANK MAX	RANGO MÁX	NÍVEL MÁX	RANG MAX	MAX. RANG
+RANK {0}/{1}	RANGO {0}/{1}	NÍVEL {0}/{1}	RANG {0}/{1}	RANG {0}/{1}
+READY	LISTO	PRONTO	PRÊT	BEREIT
+RECOMMENDED POWER {0}     YOUR POWER {1}	PODER RECOMENDADO {0}     TU PODER {1}	PODER RECOMENDADO {0}     SEU PODER {1}	PUISSANCE CONSEILLÉE {0}     TA PUISSANCE {1}	EMPFOHLENE MACHT {0}     DEINE MACHT {1}
+RECORDS	RÉCORDS	RECORDES	RECORDS	REKORDE
+REINFORCEMENTS!	¡REFUERZOS!	REFORÇOS!	RENFORTS !	VERSTÄRKUNG!
+REMOVE	QUITAR	REMOVER	RETIRER	ENTFERNEN
+RESET	REINICIAR	REINICIAR	RÉINITIALISER	ZURÜCKSETZEN
+RESET PROGRESS	REINICIAR PROGRESO	REINICIAR PROGRESSO	RÉINITIALISER	FORTSCHRITT LÖSCHEN
+RESUME	REANUDAR	CONTINUAR	REPRENDRE	FORTSETZEN
+RESURRECTED	RESUCITADO	RESSUSCITADO	RESSUSCITÉ	AUFERSTANDEN
+REVIVED!	¡REVIVIDO!	REVIVIDO!	RESSUSCITÉ !	WIEDERBELEBT!
+REWARDS	PREMIOS	PRÊMIOS	RÉCOMPENSES	BELOHNUNGEN
+REWARDS DOUBLED!	¡PREMIOS DOBLES!	PRÊMIOS DOBRADOS!	RÉCOMPENSES DOUBLÉES !	BELOHNUNGEN VERDOPPELT!
+RISE!	¡LEVÁNTATE!	LEVANTE-SE!	DEBOUT !	ERHEBE DICH!
+RISES!	¡SE LEVANTA!	SE LEVANTA!	SE RELÈVE !	ERHEBT SICH!
+RIVAL GOD	DIOS RIVAL	DEUS RIVAL	DIEU RIVAL	RIVALE GOTTHEIT
+Raises 6 empowered skeletons for 18 seconds and drains life from every enemy.	Levanta 6 esqueletos potenciados durante 18 segundos y drena vida de cada enemigo.	Ergue 6 esqueletos fortalecidos por 18 segundos e drena a vida de cada inimigo.	Relève 6 squelettes renforcés pendant 18 secondes et draine la vie de chaque ennemi.	Erweckt 18 Sekunden lang 6 verstärkte Skelette und entzieht jedem Feind Leben.
+Range	Alcance	Alcance	Portée	Reichweite
+Ranged	A distancia	À distância	Distance	Fernkampf
+Rare and Super Rare heroes gain +{0}% damage and health	Los héroes raros y súper raros ganan +{0}% de daño y vida	Heróis raros e super raros ganham +{0}% de dano e vida	Les héros rares et super rares gagnent +{0} % de dégâts et de vie	Seltene und super seltene Helden erhalten +{0} % Schaden und Gesundheit
+Reach this world in the campaign first	Llega antes a este mundo en la campaña	Chegue a este mundo na campanha primeiro	Atteins d'abord ce monde dans la campagne	Erreiche diese Welt zuerst in der Kampagne
+Ready: {0} Gold, {1} Essence	Listo: {0} de oro, {1} de esencia	Pronto: {0} de ouro, {1} de essência	Prêt : {0} or, {1} essence	Bereit: {0} Gold, {1} Essenz
+Reassembles once after death with 40% health. Summons 2.	Se recompone una vez tras morir con un 40% de vida. Invoca 2.	Se remonta uma vez após morrer com 40% de vida. Invoca 2.	Se reconstitue une fois après la mort avec 40 % de vie. En invoque 2.	Setzt sich nach dem Tod einmal mit 40 % Gesundheit neu zusammen. Beschwört 2.
+Rebels storm the floating temples of the gods.	Los rebeldes asaltan los templos flotantes de los dioses.	Rebeldes invadem os templos flutuantes dos deuses.	Des rebelles prennent d'assaut les temples flottants des dieux.	Rebellen stürmen die schwebenden Tempel der Götter.
+Reborn in golden flame from Zeus' altar.	Renacido en llama dorada del altar de Zeus.	Renascido em chama dourada do altar de Zeus.	Né à nouveau d'une flamme dorée sur l'autel de Zeus.	Wiedergeboren in goldener Flamme auf Zeus' Altar.
+Record: wave {0}. Start from a later wave: you get the blessings and the army a full run would have by then, and a few calm seconds to place it.	Récord: oleada {0}. Empieza en una oleada más avanzada: recibes las bendiciones y el ejército que tendrías en una partida completa, y unos segundos de calma para colocarlo.	Recorde: onda {0}. Comece de uma onda mais avançada: você recebe as bênçãos e o exército de uma partida completa até ali, e alguns segundos de calma para posicioná-lo.	Record : vague {0}. Commence plus loin : tu reçois les bénédictions et l'armée d'une partie complète jusque-là, et quelques secondes de calme pour la placer.	Rekord: Welle {0}. Starte später: Du bekommst die Segen und die Armee eines vollen Laufs bis dahin und ein paar ruhige Sekunden zum Aufstellen.
+Reflects 35% of melee damage taken.	Refleja un 35% del daño cuerpo a cuerpo recibido.	Reflete 35% do dano corpo a corpo recebido.	Renvoie 35 % des dégâts de mêlée subis.	Reflektiert 35 % des erlittenen Nahkampfschadens.
+Reflects melee damage	Refleja daño cuerpo a cuerpo	Reflete dano corpo a corpo	Renvoie les dégâts de mêlée	Reflektiert Nahkampfschaden
+Returns once after falling	Vuelve una vez tras caer	Volta uma vez após cair	Revient une fois après sa chute	Kehrt nach dem Fall einmal zurück
+Rewards doubled!	¡Premios dobles!	Prêmios dobrados!	Récompenses doublées !	Belohnungen verdoppelt!
+Rises once after death	Se levanta una vez tras morir	Levanta uma vez após morrer	Se relève une fois après la mort	Erhebt sich nach dem Tod einmal
+Royal Chest + {0}	Cofre real + {0}	Baú real + {0}	Coffre royal + {0}	Königstruhe + {0}
+Ruler of the sky. His storms answer only to him.	Señor del cielo. Sus tormentas solo le obedecen a él.	Senhor do céu. Suas tempestades só obedecem a ele.	Maître du ciel. Ses tempêtes n'obéissent qu'à lui.	Herrscher des Himmels. Seine Stürme gehorchen nur ihm.
+Rules the souls Hades does not bother with.	Gobierna las almas de las que Hades no se ocupa.	Governa as almas com que Hades não se importa.	Règne sur les âmes dont Hadès ne s'occupe pas.	Herrscht über die Seelen, um die sich Hades nicht kümmert.
+Runs past the front line: guard your ranged heroes	Pasa la primera línea: protege a tus héroes a distancia	Passa da linha de frente: proteja seus heróis à distância	Passe la première ligne : protège tes héros à distance	Läuft an der Front vorbei: schütze deine Fernkämpfer
+SELECT	ELEGIR	ESCOLHER	CHOISIR	WÄHLEN
+SELECTED	ELEGIDO	ESCOLHIDO	CHOISI	GEWÄHLT
+SEND	ENVIAR	ENVIAR	ENVOYER	SENDEN
+SETTINGS	AJUSTES	CONFIGURAÇÕES	PARAMÈTRES	EINSTELLUNGEN
+SHARE	COMPARTIR	COMPARTILHAR	PARTAGER	TEILEN
+SHOP	TIENDA	LOJA	BOUTIQUE	SHOP
+SKIP	SALTAR	PULAR	PASSER	ÜBERSPRINGEN
+SOLD	VENDIDO	VENDIDO	VENDU	VERKAUFT
+SOMETHING LEGENDARY STIRS...	ALGO LEGENDARIO SE AGITA...	ALGO LENDÁRIO DESPERTA...	QUELQUE CHOSE DE LÉGENDAIRE S'ÉVEILLE...	ETWAS LEGENDÄRES REGT SICH...
+START	EMPEZAR	COMEÇAR	COMMENCER	START
+STAY	QUEDARSE	FICAR	RESTER	BLEIBEN
+STUN	ATURDIDO	ATORDOADO	ÉTOURDI	BETÄUBT
+SUPER {0}	SÚPER {0}	SUPER {0}	SUPER {0}	SUPER {0}
+SURRENDER	RENDIRSE	DESISTIR	ABANDONNER	AUFGEBEN
+Send your 3 strongest free heroes on a mission. They still fight for you while away.	Envía a tus 3 héroes libres más fuertes a una misión. Siguen luchando por ti mientras tanto.	Envie seus 3 heróis livres mais fortes em uma missão. Eles continuam lutando por você enquanto isso.	Envoie tes 3 héros libres les plus forts en mission. Ils se battent toujours pour toi pendant ce temps.	Schick deine 3 stärksten freien Helden auf eine Mission. Sie kämpfen trotzdem weiter für dich.
+Several bosses attack together	Varios jefes atacan juntos	Vários chefes atacam juntos	Plusieurs boss attaquent ensemble	Mehrere Bosse greifen gemeinsam an
+Shield-wall fighter of the Atlantean guard.	Luchador del muro de escudos de la guardia atlante.	Lutador da muralha de escudos da guarda atlante.	Combattant du mur de boucliers de la garde atlante.	Schildwall-Kämpfer der atlantischen Garde.
+Shields nearby allies	Protege con escudo a los aliados cercanos	Dá escudo aos aliados próximos	Protège les alliés proches	Schützt Verbündete in der Nähe
+Shots explode on impact	Los disparos explotan al impactar	Os tiros explodem no impacto	Les tirs explosent à l'impact	Schüsse explodieren beim Aufprall
+Skeletal hands erupt, rooting and poisoning enemies in an area.	Manos esqueléticas brotan, inmovilizando y envenenando a los enemigos en un área.	Mãos esqueléticas surgem, prendendo e envenenando inimigos em uma área.	Des mains squelettiques jaillissent, immobilisant et empoisonnant les ennemis dans une zone.	Skeletthände brechen hervor, halten Feinde in einem Bereich fest und vergiften sie.
+Slain enemies have a 20% chance to rise as skeletons that fight for Hades for 14 seconds.	Los enemigos abatidos tienen un 20% de levantarse como esqueletos que luchan por Hades durante 14 segundos.	Inimigos mortos têm 20% de chance de se erguer como esqueletos que lutam por Hades por 14 segundos.	Les ennemis tués ont 20 % de chances de se relever en squelettes qui combattent pour Hadès pendant 14 secondes.	Getötete Feinde erheben sich mit 20 % Chance als Skelette, die 14 Sekunden für Hades kämpfen.
+Sleeps beneath the trench. Rarely.	Duerme bajo la fosa. Rara vez.	Dorme sob a fossa. Raramente.	Dort sous la fosse. Rarement.	Schläft unter dem Graben. Selten.
+Slows your mana while it lives	Ralentiza tu maná mientras vive	Deixa seu mana mais lento enquanto vive	Ralentit ton mana tant qu'il vit	Verlangsamt dein Mana, solange er lebt
+Soul Reap chance +{0}%	Probabilidad de Cosecha de almas +{0}%	Chance de Colheita de almas +{0}%	Chance de Moisson d'âmes +{0} %	Chance auf Seelenernte +{0} %
+Soul beams chain between 4 enemies.	Rayos de almas encadenan a 4 enemigos.	Raios de almas encadeiam 4 inimigos.	Des rayons d'âmes s'enchaînent entre 4 ennemis.	Seelenstrahlen springen zwischen 4 Feinden.
+Sound effects	Efectos de sonido	Efeitos sonoros	Effets sonores	Soundeffekte
+Speaks the forbidden names of the dead.	Pronuncia los nombres prohibidos de los muertos.	Pronuncia os nomes proibidos dos mortos.	Prononce les noms interdits des morts.	Spricht die verbotenen Namen der Toten.
+Spend {0} in {1}	Gasta {0} en {1}	Gaste {0} em {1}	Dépense {0} dans {1}	Gib {0} in {1} aus
+Spend {0} points in {1} first	Gasta antes {0} puntos en {1}	Gaste {0} pontos em {1} primeiro	Dépense d'abord {0} points dans {1}	Gib zuerst {0} Punkte in {1} aus
+Summon 30 heroes	Invoca 30 héroes	Invoque 30 heróis	Invoque 30 héros	Beschwöre 30 Helden
+Supreme God: empowered ultimate and the supreme crown.	Dios Supremo: definitiva potenciada y la corona suprema.	Deus Supremo: suprema fortalecida e a coroa suprema.	Dieu Suprême : ultime renforcé et couronne suprême.	Höchster Gott: verstärkte Ultimative und die höchste Krone.
+Swift marksman whose arrows crackle with static.	Tirador veloz cuyas flechas chisporrotean de electricidad.	Atirador veloz cujas flechas estalam de eletricidade.	Tireur rapide dont les flèches crépitent d'électricité.	Flinker Schütze, dessen Pfeile vor Spannung knistern.
+TAKEN	TOMADO	PEGO	PRIS	GENOMMEN
+TALENTS	TALENTOS	TALENTOS	TALENTS	TALENTE
+TAP TO CONTINUE	TOCA PARA CONTINUAR	TOQUE PARA CONTINUAR	TOUCHE POUR CONTINUER	TIPPEN ZUM FORTFAHREN
+TAP TO OPEN	TOCA PARA ABRIR	TOQUE PARA ABRIR	TOUCHE POUR OUVRIR	TIPPEN ZUM ÖFFNEN
+TEMPLE	TEMPLO	TEMPLO	TEMPLE	TEMPEL
+TEMPLE OF OFFERINGS	TEMPLO DE OFRENDAS	TEMPLO DAS OFERENDAS	TEMPLE DES OFFRANDES	TEMPEL DER OPFERGABEN
+THE HORDE GROWS FURIOUS	LA HORDA SE ENFURECE	A HORDA FICA FURIOSA	LA HORDE DEVIENT FURIEUSE	DIE HORDE WIRD RASEND
+TIME STOPS!	¡EL TIEMPO SE DETIENE!	O TEMPO PARA!	LE TEMPS S'ARRÊTE !	DIE ZEIT STEHT STILL!
+TITAN HUNT	CAZA DE TITANES	CAÇA AOS TITÃS	CHASSE AUX TITANS	TITANENJAGD
+TODAY: {0}\n<size=70%>{1}</size>	HOY: {0}\n<size=70%>{1}</size>	HOJE: {0}\n<size=70%>{1}</size>	AUJOURD'HUI : {0}\n<size=70%>{1}</size>	HEUTE: {0}\n<size=70%>{1}</size>
+TOMORROW	MAÑANA	AMANHÃ	DEMAIN	MORGEN
+TOWER	TORRE	TORRE	TOUR	TURM
+TOWER GUARDIAN	GUARDIÁN DE LA TORRE	GUARDIÃO DA TORRE	GARDIEN DE LA TOUR	TURMWÄCHTER
+Talent at its highest rank	Talento en su rango máximo	Talento no nível máximo	Talent à son rang maximal	Talent auf höchstem Rang
+Tamed by Poseidon, feared by everyone else.	Domado por Poseidón, temido por todos los demás.	Domado por Poseidon, temido por todos os outros.	Dompté par Poséidon, redouté de tous les autres.	Von Poseidon gezähmt, von allen anderen gefürchtet.
+Tanks gain +{0}% max health	Los tanques ganan +{0}% de vida máxima	Tanques ganham +{0}% de vida máxima	Les tanks gagnent +{0} % de vie max	Tanks erhalten +{0} % max. Gesundheit
+Tap a hero card to SUMMON it!	¡Toca una carta de héroe para INVOCARLO!	Toque em uma carta de herói para INVOCÁ-LO!	Touche une carte de héros pour l'INVOQUER !	Tippe auf eine Heldenkarte, um ihn zu BESCHWÖREN!
+Tap your god's POWER to strike!	¡Toca el PODER de tu dios para atacar!	Toque no PODER do seu deus para atacar!	Touche le POUVOIR de ton dieu pour frapper !	Tippe auf die MACHT deines Gottes zum Zuschlagen!
+Temple at max level	Templo al nivel máximo	Templo no nível máximo	Temple au niveau max	Tempel auf Maximalstufe
+Temple level {0}: {1} Gold an hour. Upgrade it for more.	Templo nivel {0}: {1} de oro por hora. Mejóralo para ganar más.	Templo nível {0}: {1} de ouro por hora. Melhore para ganhar mais.	Temple niveau {0} : {1} or par heure. Améliore-le pour plus.	Tempel Stufe {0}: {1} Gold pro Stunde. Verbessere ihn für mehr.
+Temple sentinel blessed with an unbreakable aegis.	Centinela del templo bendecido con una égida irrompible.	Sentinela do templo abençoado com uma égide inquebrável.	Sentinelle du temple bénie d'une égide incassable.	Tempelwächter, gesegnet mit einer unzerbrechlichen Ägis.
+Tentacles slam every enemy in reach.	Sus tentáculos golpean a todo enemigo a su alcance.	Seus tentáculos golpeiam todo inimigo ao alcance.	Ses tentacules frappent tous les ennemis à portée.	Tentakel schlagen jeden Feind in Reichweite.
+The dead have broken loose from the river Styx.	Los muertos han escapado del río Estigia.	Os mortos escaparam do rio Estige.	Les morts se sont échappés du Styx.	Die Toten sind aus dem Fluss Styx ausgebrochen.
+The drowned city rises with its monstrous guardians.	La ciudad sumergida emerge con sus guardianes monstruosos.	A cidade afogada ressurge com seus guardiões monstruosos.	La cité engloutie refait surface avec ses gardiens monstrueux.	Die versunkene Stadt erhebt sich mit ihren monströsen Wächtern.
+The full run	La partida completa	A partida completa	La partie complète	Der ganze Lauf
+The guardian of the gate, now unleashed.	El guardián de la puerta, ahora desatado.	O guardião do portão, agora solto.	Le gardien de la porte, désormais déchaîné.	Der Wächter des Tores, nun entfesselt.
+The ocean rises when he is angry. He is often angry.	El océano sube cuando se enfada. Se enfada a menudo.	O oceano sobe quando ele se irrita. Ele se irrita com frequência.	L'océan monte quand il est en colère. Il l'est souvent.	Der Ozean steigt, wenn er zornig ist. Er ist oft zornig.
+The password needs at least {0} characters.	La contraseña necesita al menos {0} caracteres.	A senha precisa ter pelo menos {0} caracteres.	Le mot de passe doit contenir au moins {0} caractères.	Das Passwort braucht mindestens {0} Zeichen.
+The sea itself, given teeth.	El propio mar, con dientes.	O próprio mar, com dentes.	La mer elle-même, avec des dents.	Das Meer selbst, mit Zähnen.
+The server did not answer. Try again in a moment.	El servidor no respondió. Inténtalo en un momento.	O servidor não respondeu. Tente de novo em instantes.	Le serveur n'a pas répondu. Réessaie dans un instant.	Der Server hat nicht geantwortet. Versuch es gleich noch einmal.
+This deletes all gods, heroes, currencies and campaign progress. It cannot be undone.	Esto borra todos los dioses, héroes, monedas y el progreso de la campaña. No se puede deshacer.	Isso apaga todos os deuses, heróis, moedas e o progresso da campanha. Não pode ser desfeito.	Cela supprime tous les dieux, héros, monnaies et la progression de campagne. C'est irréversible.	Dies löscht alle Götter, Helden, Währungen und den Kampagnenfortschritt. Das kann nicht rückgängig gemacht werden.
+This deletes the account {0} and all its progress for good. It cannot be undone.	Esto borra para siempre la cuenta {0} y todo su progreso. No se puede deshacer.	Isso apaga para sempre a conta {0} e todo o progresso. Não pode ser desfeito.	Cela supprime définitivement le compte {0} et toute sa progression. C'est irréversible.	Dies löscht das Konto {0} und seinen gesamten Fortschritt endgültig. Das kann nicht rückgängig gemacht werden.
+This god's army arrives in a future update	El ejército de este dios llegará en una futura actualización	O exército deste deus chega em uma atualização futura	L'armée de ce dieu arrive dans une future mise à jour	Die Armee dieses Gottes kommt in einem zukünftigen Update
+This name is already taken	Ese nombre ya está en uso	Esse nome já está em uso	Ce nom est déjà pris	Dieser Name ist schon vergeben
+This name is already taken. Try another one.	Ese nombre ya está en uso. Prueba con otro.	Esse nome já está em uso. Tente outro.	Ce nom est déjà pris. Essaie-en un autre.	Dieser Name ist schon vergeben. Versuch einen anderen.
+This name is free	Ese nombre está libre	Esse nome está livre	Ce nom est libre	Dieser Name ist frei
+Titan Hunt: {0}	Caza de titanes: {0}	Caça aos titãs: {0}	Chasse aux titans : {0}	Titanenjagd: {0}
+Titans hunted	Titanes cazados	Titãs caçados	Titans chassés	Gejagte Titanen
+Tower of Gods - Floor {0}	Torre de los dioses - Piso {0}	Torre dos deuses - Andar {0}	Tour des dieux - Étage {0}	Turm der Götter - Etage {0}
+Tower of Gods floor	Piso de la Torre de los dioses	Andar da Torre dos deuses	Étage de la Tour des dieux	Etage im Turm der Götter
+Toxic breath explodes and poisons the area.	Su aliento tóxico explota y envenena la zona.	Seu sopro tóxico explode e envenena a área.	Son souffle toxique explose et empoisonne la zone.	Giftatem explodiert und vergiftet das Gebiet.
+ULTIMATE	DEFINITIVA	SUPREMA	ULTIME	ULTIMATIVE
+UNEQUIP	QUITAR	REMOVER	RETIRER	ABLEGEN
+UNLOCK  {0}	DESBLOQUEAR  {0}	DESBLOQUEAR  {0}	DÉBLOQUER  {0}	FREISCHALTEN  {0}
+UPGRADE {0}	MEJORAR {0}	MELHORAR {0}	AMÉLIORER {0}	VERBESSERN {0}
+UPGRADE\n<size=70%>{0} Gold</size>	MEJORAR\n<size=70%>{0} de oro</size>	MELHORAR\n<size=70%>{0} de ouro</size>	AMÉLIORER\n<size=70%>{0} or</size>	VERBESSERN\n<size=70%>{0} Gold</size>
+Ultimate charges 20% faster	La definitiva se carga un 20% más rápido	A suprema carrega 20% mais rápido	L'ultime se charge 20 % plus vite	Ultimative lädt 20 % schneller
+Ultimate charges {0} slower	La definitiva se carga {0} más lento	A suprema carrega {0} mais devagar	L'ultime se charge {0} plus lentement	Ultimative lädt {0} langsamer
+Ultimates unleashed	Definitivas desatadas	Supremas usadas	Ultimes déclenchés	Entfesselte Ultimative
+Unleash 3 ultimates	Desata 3 definitivas	Use 3 supremas	Déclenche 3 ultimes	Entfessle 3 Ultimative
+Unlock heroes first	Desbloquea héroes primero	Desbloqueie heróis primeiro	Débloque d'abord des héros	Schalte zuerst Helden frei
+Unlock {0} in the Gods page	Desbloquea a {0} en la página de Dioses	Desbloqueie {0} na página Deuses	Débloque {0} dans la page Dieux	Schalte {0} auf der Götter-Seite frei
+Upgrade heroes 10 times	Mejora héroes 10 veces	Melhore heróis 10 vezes	Améliore des héros 10 fois	Verbessere 10-mal Helden
+Use 20 ultimates	Usa 20 definitivas	Use 20 supremas	Utilise 20 ultimes	Nutze 20 Ultimative
+Use {0}-{1} letters, numbers or _.	Usa {0}-{1} letras, números o _.	Use {0}-{1} letras, números ou _.	Utilise {0}-{1} lettres, chiffres ou _.	Nutze {0}-{1} Buchstaben, Zahlen oder _.
+VICTORY!	¡VICTORIA!	VITÓRIA!	VICTOIRE !	SIEG!
+WARNING	AVISO	AVISO	ATTENTION	WARNUNG
+WATCH AD: COLLECT x2	VER ANUNCIO: RECOGER x2	VER ANÚNCIO: COLETAR x2	PUB : RÉCOLTER x2	WERBUNG: x2 EINSAMMELN
+WATCH AD: REVIVE	VER ANUNCIO: REVIVIR	VER ANÚNCIO: REVIVER	PUB : RESSUSCITER	WERBUNG: WIEDERBELEBEN
+WATCH AD: x2 REWARDS	VER ANUNCIO: PREMIOS x2	VER ANÚNCIO: PRÊMIOS x2	PUB : RÉCOMPENSES x2	WERBUNG: x2 BELOHNUNG
+WAVE	OLEADA	ONDA	VAGUE	WELLE
+WAVE {0}	OLEADA {0}	ONDA {0}	VAGUE {0}	WELLE {0}
+WAVE {0}/{1}	OLEADA {0}/{1}	ONDA {0}/{1}	VAGUE {0}/{1}	WELLE {0}/{1}
+WAVES {0}	OLEADAS {0}	ONDAS {0}	VAGUES {0}	WELLEN {0}
+WEEKLY	SEMANAL	SEMANAL	HEBDO	WÖCHENTLICH
+WELCOME BACK!	¡BIENVENIDO DE NUEVO!	BEM-VINDO DE VOLTA!	BON RETOUR !	WILLKOMMEN ZURÜCK!
+WORLD BOSS	JEFE DEL MUNDO	CHEFE DO MUNDO	BOSS DE MONDE	WELTBOSS
+WORLD {0}: {1}	MUNDO {0}: {1}	MUNDO {0}: {1}	MONDE {0} : {1}	WELT {0}: {1}
+Watch an ad to rise again with full health (once per battle)	Mira un anuncio para volver con toda la vida (una vez por batalla)	Veja um anúncio para voltar com vida cheia (uma vez por batalha)	Regarde une pub pour revenir avec toute ta vie (une fois par combat)	Sieh dir Werbung an, um mit voller Gesundheit zurückzukehren (einmal pro Kampf)
+Watch an ad, get a Basic Chest. Once a day.	Mira un anuncio y consigue un cofre básico. Una vez al día.	Veja um anúncio e ganhe um baú básico. Uma vez por dia.	Regarde une pub, obtiens un coffre basique. Une fois par jour.	Werbung ansehen, Basistruhe bekommen. Einmal pro Tag.
+Water jets pierce through 2 enemies.	Sus chorros de agua atraviesan a 2 enemigos.	Seus jatos de água atravessam 2 inimigos.	Ses jets d'eau transpercent 2 ennemis.	Wasserstrahlen durchbohren 2 Feinde.
+Welcome back, {0}!	¡Bienvenido de nuevo, {0}!	Bem-vindo de volta, {0}!	Bon retour, {0} !	Willkommen zurück, {0}!
+Welcome, {0}!	¡Bienvenido, {0}!	Bem-vindo, {0}!	Bienvenue, {0} !	Willkommen, {0}!
+Win 100 battles	Gana 100 batallas	Vença 100 batalhas	Gagne 100 combats	Gewinne 100 Kämpfe
+Win 20 battles	Gana 20 batallas	Vença 20 batalhas	Gagne 20 combats	Gewinne 20 Kämpfe
+Win 25 battles	Gana 25 batallas	Vença 25 batalhas	Gagne 25 combats	Gewinne 25 Kämpfe
+Win 3 battles	Gana 3 batallas	Vença 3 batalhas	Gagne 3 combats	Gewinne 3 Kämpfe
+Win chests and bosses to find equipment	Gana cofres y jefes para encontrar equipo	Vença baús e chefes para encontrar equipamento	Gagne des coffres et des boss pour trouver de l'équipement	Gewinne Truhen und Bosse, um Ausrüstung zu finden
+Win your first battle	Gana tu primera batalla	Vença sua primeira batalha	Gagne ton premier combat	Gewinne deinen ersten Kampf
+With a front-liner, a ranged hero and a healer or support alive, all heroes deal +{0}% damage and take that much less	Con un héroe de primera línea, uno a distancia y un sanador o apoyo vivos, todos los héroes hacen +{0}% de daño y reciben eso mismo menos	Com um herói de linha de frente, um à distância e um curador ou suporte vivos, todos os heróis causam +{0}% de dano e sofrem o mesmo a menos	Avec un héros de première ligne, un à distance et un soigneur ou soutien en vie, tous les héros infligent +{0} % de dégâts et en subissent autant de moins	Lebt ein Frontkämpfer, ein Fernkämpfer und ein Heiler oder Unterstützer, verursachen alle Helden +{0} % Schaden und erleiden entsprechend weniger
+Wrong name or password.	Nombre o contraseña incorrectos.	Nome ou senha incorretos.	Nom ou mot de passe incorrect.	Falscher Name oder falsches Passwort.
+XP {0} / {1}	XP {0} / {1}	XP {0} / {1}	XP {0} / {1}	EP {0} / {1}
+XP {0}/{1}	XP {0}/{1}	XP {0}/{1}	XP {0}/{1}	EP {0}/{1}
+YOUR GOD HAS FALLEN	TU DIOS HA CAÍDO	SEU DEUS CAIU	TON DIEU EST TOMBÉ	DEIN GOTT IST GEFALLEN
+You matched your record of <color=#FFD54A>{0}</color> waves	Igualaste tu récord de <color=#FFD54A>{0}</color> oleadas	Você igualou seu recorde de <color=#FFD54A>{0}</color> ondas	Tu as égalé ton record de <color=#FFD54A>{0}</color> vagues	Du hast deinen Rekord von <color=#FFD54A>{0}</color> Wellen eingestellt
+You need 3 items of this slot and rarity	Necesitas 3 objetos de esta ranura y rareza	Você precisa de 3 itens deste espaço e raridade	Il te faut 3 objets de cet emplacement et de cette rareté	Du brauchst 3 Gegenstände dieses Platzes und dieser Seltenheit
+You reached the <color=#FFD54A>final wave</color>!	¡Llegaste a la <color=#FFD54A>oleada final</color>!	Você chegou à <color=#FFD54A>onda final</color>!	Tu as atteint la <color=#FFD54A>dernière vague</color> !	Du hast die <color=#FFD54A>letzte Welle</color> erreicht!
+You reached wave <color=#FFD54A>{0}/{1}</color>	Llegaste a la oleada <color=#FFD54A>{0}/{1}</color>	Você chegou à onda <color=#FFD54A>{0}/{1}</color>	Tu as atteint la vague <color=#FFD54A>{0}/{1}</color>	Du hast Welle <color=#FFD54A>{0}/{1}</color> erreicht
+Your deck needs at least one hero	Tu mazo necesita al menos un héroe	Seu deck precisa de pelo menos um herói	Ton deck doit contenir au moins un héros	Dein Deck braucht mindestens einen Helden
+Your furthest checkpoint	Tu punto de control más lejano	Seu checkpoint mais distante	Ton point de contrôle le plus lointain	Dein weitester Kontrollpunkt
+Your god and heroes take {0}% less damage	Tu dios y tus héroes reciben un {0}% menos de daño	Seu deus e heróis sofrem {0}% menos dano	Ton dieu et tes héros subissent {0} % de dégâts en moins	Dein Gott und deine Helden erleiden {0} % weniger Schaden
+Your god name	Nombre de tu dios	Nome do seu deus	Nom de ton dieu	Name deines Gottes
+Your god regenerates {0}% health per second	Tu dios regenera un {0}% de vida por segundo	Seu deus regenera {0}% de vida por segundo	Ton dieu régénère {0} % de vie par seconde	Dein Gott regeneriert {0} % Gesundheit pro Sekunde
+Your god revives once per battle with 30% health	Tu dios revive una vez por batalla con un 30% de vida	Seu deus revive uma vez por batalha com 30% de vida	Ton dieu revit une fois par combat avec 30 % de vie	Dein Gott wird einmal pro Kampf mit 30 % Gesundheit wiederbelebt
+Your god revives once per battle with {0}% health	Tu dios revive una vez por batalla con un {0}% de vida	Seu deus revive uma vez por batalha com {0}% de vida	Ton dieu revit une fois par combat avec {0} % de vie	Dein Gott wird einmal pro Kampf mit {0} % Gesundheit wiederbelebt
+Your progress is saved to your account.	Tu progreso se guarda en tu cuenta.	Seu progresso é salvo na sua conta.	Ta progression est sauvegardée sur ton compte.	Dein Fortschritt wird in deinem Konto gespeichert.
+Your progress stays in the account {0}. Log in again with the same name and password to continue.	Tu progreso queda en la cuenta {0}. Vuelve a entrar con el mismo nombre y contraseña para continuar.	Seu progresso fica na conta {0}. Entre de novo com o mesmo nome e senha para continuar.	Ta progression reste sur le compte {0}. Reconnecte-toi avec le même nom et mot de passe pour continuer.	Dein Fortschritt bleibt im Konto {0}. Melde dich mit demselben Namen und Passwort wieder an, um weiterzuspielen.
+Your temple gathered offerings for {0}	Tu templo reunió ofrendas durante {0}	Seu templo juntou oferendas por {0}	Ton temple a récolté des offrandes pendant {0}	Dein Tempel hat {0} lang Opfergaben gesammelt
+Zeus' bolts chain to 2 extra enemies for 25% damage.	Los rayos de Zeus saltan a 2 enemigos más con un 25% de daño.	Os raios de Zeus saltam para mais 2 inimigos com 25% de dano.	Les éclairs de Zeus rebondissent sur 2 ennemis de plus à 25 % des dégâts.	Zeus' Blitze springen auf 2 weitere Feinde über (25 % Schaden).
+Zeus' sacred eagle hunts the weakest prey.	El águila sagrada de Zeus caza a la presa más débil.	A águia sagrada de Zeus caça a presa mais fraca.	L'aigle sacré de Zeus chasse la proie la plus faible.	Zeus' heiliger Adler jagt die schwächste Beute.
+2 stars:	2 estrellas:	2 estrelas:	2 étoiles :	2 Sterne:
+3 stars:	3 estrellas:	3 estrelas:	3 étoiles :	3 Sterne:
+It is full: collect every {0} hours so nothing is lost!	¡Está lleno: recoge cada {0} horas para no perder nada!	Está cheio: colete a cada {0} horas para não perder nada!	Il est plein : récolte toutes les {0} heures pour ne rien perdre !	Er ist voll: sammle alle {0} Stunden ein, damit nichts verloren geht!
+Epic and higher items get a second stat	Los objetos épicos o superiores tienen un segundo atributo	Itens épicos ou superiores ganham um segundo atributo	Les objets épiques et plus ont une seconde stat	Epische und höhere Gegenstände haben einen zweiten Wert
+Guaranteed: {0}x {1} or better	Garantizado: {0}x {1} o mejor	Garantido: {0}x {1} ou melhor	Garanti : {0}x {1} ou mieux	Garantiert: {0}x {1} oder besser
+No Legendary in {0} purchased chests guarantees one. Cards favour heroes you don't own yet.	Si no sale un legendario en {0} cofres comprados, el siguiente lo garantiza. Las cartas favorecen a los héroes que aún no tienes.	Sem lendário em {0} baús comprados, um é garantido. As cartas favorecem heróis que você ainda não tem.	Sans Légendaire en {0} coffres achetés, le suivant en garantit un. Les cartes favorisent les héros que tu n'as pas encore.	Kein Legendärer in {0} gekauften Truhen garantiert einen. Karten bevorzugen Helden, die du noch nicht hast.
+x{0} COMBO!	¡COMBO x{0}!	COMBO x{0}!	COMBO x{0} !	x{0} COMBO!
+{0}  {1}-{2}   {3} STARS   MAP >	{0}  {1}-{2}   {3} ESTRELLAS   MAPA >	{0}  {1}-{2}   {3} ESTRELAS   MAPA >	{0}  {1}-{2}   {3} ÉTOILES   CARTE >	{0}  {1}-{2}   {3} STERNE   KARTE >
+{0} ({1} stars) learned {2}: {3}	{0} ({1} estrellas) aprendió {2}: {3}	{0} ({1} estrelas) aprendeu {2}: {3}	{0} ({1} étoiles) a appris {2} : {3}	{0} ({1} Sterne) lernte {2}: {3}
+{0} Gold + {1} Crystals every day	{0} de oro + {1} cristales cada día	{0} de ouro + {1} cristais todo dia	{0} or + {1} cristaux chaque jour	{0} Gold + {1} Kristalle jeden Tag
+{0} IS ENRAGED!	¡{0} ESTÁ FURIOSO!	{0} ESTÁ FURIOSO!	{0} EST ENRAGÉ !	{0} IST RASEND!
+{0} Mastery {1}!	¡{0} Maestría {1}!	{0} Maestria {1}!	{0} Maîtrise {1} !	{0} Meisterschaft {1}!
+{0} TROPHIES\n<size=55%>Player level {1}  •  {2} campaign stars</size>	{0} TROFEOS\n<size=55%>Nivel de jugador {1}  •  {2} estrellas de campaña</size>	{0} TROFÉUS\n<size=55%>Nível do jogador {1}  •  {2} estrelas da campanha</size>	{0} TROPHÉES\n<size=55%>Niveau du joueur {1}  •  {2} étoiles de campagne</size>	{0} TROPHÄEN\n<size=55%>Spielerstufe {1}  •  {2} Kampagnensterne</size>
+{0} arrives in a future update	{0} llegará en una futura actualización	{0} chega em uma atualização futura	{0} arrive dans une future mise à jour	{0} kommt in einem zukünftigen Update
+{0} fell in {1}. One more try in One God Army!	{0} cayó en {1}. ¡Otro intento en One God Army!	{0} caiu em {1}. Mais uma tentativa em One God Army!	{0} est tombé à {1}. Encore un essai dans One God Army !	{0} fiel in {1}. Noch ein Versuch in One God Army!
+{0} has joined you!	¡{0} se ha unido a ti!	{0} se juntou a você!	{0} t'a rejoint !	{0} hat sich dir angeschlossen!
+{0} minutes	{0} minutos	{0} minutos	{0} minutes	{0} Minuten
+{0} hours	{0} horas	{0} horas	{0} heures	{0} Stunden
+{0} hour	{0} hora	{0} hora	{0} heure	{0} Stunde
+{0} of enemies rise once after death	El {0} de los enemigos se levanta una vez tras morir	{0} dos inimigos se levantam uma vez após morrer	{0} des ennemis se relèvent une fois après la mort	{0} der Feinde erheben sich nach dem Tod einmal
+{0} reached level {1}!	¡{0} alcanzó el nivel {1}!	{0} chegou ao nível {1}!	{0} a atteint le niveau {1} !	{0} hat Stufe {1} erreicht!
+{0} won {1} in One God Army!	¡{0} ganó {1} en One God Army!	{0} venceu {1} em One God Army!	{0} a gagné {1} dans One God Army !	{0} hat {1} in One God Army gewonnen!
+{0}% chance to summon a second unit if Army Capacity allows	{0}% de probabilidad de invocar una segunda unidad si la capacidad del ejército lo permite	{0}% de chance de invocar uma segunda unidade se a capacidade do exército permitir	{0} % de chances d'invoquer une seconde unité si la capacité d'armée le permet	{0} % Chance, eine zweite Einheit zu beschwören, wenn die Armeekapazität reicht
+{0}/{1} cards	{0}/{1} cartas	{0}/{1} cartas	{0}/{1} cartes	{0}/{1} Karten
+{0} + 3 starter heroes	{0} + 3 héroes iniciales	{0} + 3 heróis iniciais	{0} + 3 héros de départ	{0} + 3 Starthelden
++{0} Gold	+{0} de oro	+{0} de ouro	+{0} or	+{0} Gold
++{0} Gold  +Mana	+{0} de oro  +Maná	+{0} de ouro  +Mana	+{0} or  +Mana	+{0} Gold  +Mana
++{0} Gold, +{1} Essence	+{0} de oro, +{1} de esencia	+{0} de ouro, +{1} de essência	+{0} or, +{1} essence	+{0} Gold, +{1} Essenz
++{0} mana at the start of each wave	+{0} de maná al inicio de cada oleada	+{0} de mana no início de cada onda	+{0} mana au début de chaque vague	+{0} Mana zu Beginn jeder Welle
++{0} {1} cards	+{0} cartas de {1}	+{0} cartas de {1}	+{0} cartes {1}	+{0} {1}-Karten
++{0}% battle gold	+{0}% de oro de batalla	+{0}% de ouro de batalha	+{0} % d'or de combat	+{0} % Kampfgold
++{0}% critical damage	+{0}% de daño crítico	+{0}% de dano crítico	+{0} % de dégâts critiques	+{0} % kritischer Schaden
++{0}% faster summon cooldowns	Invocaciones un +{0}% más rápidas	Invocações +{0}% mais rápidas	Invocations +{0} % plus rapides	+{0} % schnellere Beschwörung
++{0}% god attack range	+{0}% de alcance de ataque del dios	+{0}% de alcance de ataque do deus	+{0} % de portée d'attaque du dieu	+{0} % Angriffsreichweite des Gottes
++{0}% god damage	+{0}% de daño del dios	+{0}% de dano do deus	+{0} % de dégâts du dieu	+{0} % Gottschaden
++{0}% god max health	+{0}% de vida máxima del dios	+{0}% de vida máxima do deus	+{0} % de vie max du dieu	+{0} % max. Gesundheit des Gottes
++{0}% hero attack speed	+{0}% de velocidad de ataque de héroes	+{0}% de velocidade de ataque dos heróis	+{0} % de vitesse d'attaque des héros	+{0} % Angriffstempo der Helden
++{0}% hero critical chance	+{0}% de probabilidad de crítico de héroes	+{0}% de chance crítica dos heróis	+{0} % de chances de critique des héros	+{0} % kritische Chance der Helden
++{0}% hero damage	+{0}% de daño de héroes	+{0}% de dano dos heróis	+{0} % de dégâts des héros	+{0} % Heldenschaden
++{0}% hero max health	+{0}% de vida máxima de héroes	+{0}% de vida máxima dos heróis	+{0} % de vie max des héros	+{0} % max. Heldengesundheit
++{0}% hero movement speed	+{0}% de velocidad de movimiento de héroes	+{0}% de velocidade de movimento dos heróis	+{0} % de vitesse de déplacement des héros	+{0} % Bewegungstempo der Helden
++{0}% lightning damage	+{0}% de daño de rayo	+{0}% de dano de raio	+{0} % de dégâts de foudre	+{0} % Blitzschaden
++{0}% mana regeneration	+{0}% de regeneración de maná	+{0}% de regeneração de mana	+{0} % de régénération de mana	+{0} % Mana-Regeneration
+{0}% battle XP	{0}% de XP de batalla	{0}% de XP de batalha	{0} % d'XP de combat	{0} % Kampf-EP
+{0}% battle gold	{0}% de oro de batalla	{0}% de ouro de batalha	{0} % d'or de combat	{0} % Kampfgold
+{0}% faster Ultimate	Definitiva un {0}% más rápida	Suprema {0}% mais rápida	Ultime {0} % plus rapide	{0} % schnellere Ultimative
+{0}% god damage	{0}% de daño del dios	{0}% de dano do deus	{0} % de dégâts du dieu	{0} % Gottschaden
+{0}% god health	{0}% de vida del dios	{0}% de vida do deus	{0} % de vie du dieu	{0} % Gottgesundheit
+{0}% hero critical chance	{0}% de probabilidad de crítico de héroes	{0}% de chance crítica dos heróis	{0} % de chances de critique des héros	{0} % kritische Chance der Helden
+{0}% hero damage	{0}% de daño de héroes	{0}% de dano dos heróis	{0} % de dégâts des héros	{0} % Heldenschaden
+{0}% hero health	{0}% de vida de héroes	{0}% de vida dos heróis	{0} % de vie des héros	{0} % Heldengesundheit
+{0}% mana regeneration	{0}% de regeneración de maná	{0}% de regeneração de mana	{0} % de régénération de mana	{0} % Mana-Regeneration
+{0} Army Capacity	{0} de capacidad del ejército	{0} de capacidade do exército	{0} de capacité d'armée	{0} Armeekapazität
+-{0}% god ability cooldown	-{0}% de recarga de la habilidad del dios	-{0}% de recarga da habilidade do deus	-{0} % de recharge de la capacité du dieu	-{0} % Abklingzeit der Gottfähigkeit
+-{0}% ultimate recharge time	-{0}% de tiempo de recarga de la definitiva	-{0}% de tempo de recarga da suprema	-{0} % de temps de recharge de l'ultime	-{0} % Aufladezeit der Ultimative
++{0}\n<size=70%>GOD XP</size>	+{0}\n<size=70%>XP DIOS</size>	+{0}\n<size=70%>XP DEUS</size>	+{0}\n<size=70%>XP DIEU</size>	+{0}\n<size=70%>GOTT-EP</size>
++{0}\n<size=70%>XP</size>	+{0}\n<size=70%>XP</size>	+{0}\n<size=70%>XP</size>	+{0}\n<size=70%>XP</size>	+{0}\n<size=70%>EP</size>
+{0} Crystals	{0} cristales	{0} cristais	{0} cristaux	{0} Kristalle
+{0} Gold	{0} de oro	{0} de ouro	{0} or	{0} Gold
+{0} Essence	{0} de esencia	{0} de essência	{0} essence	{0} Essenz
+BOSS POWER: {0}	PODER DE JEFE: {0}	PODER DE CHEFE: {0}	POUVOIR DE BOSS : {0}	BOSSKRAFT: {0}
+Dropped by {0}	Soltado por {0}	Dropado por {0}	Lâché par {0}	Fallengelassen von {0}
+NEW RECORD: WAVE {0}!	¡NUEVO RÉCORD: OLEADA {0}!	NOVO RECORDE: ONDA {0}!	NOUVEAU RECORD : VAGUE {0} !	NEUER REKORD: WELLE {0}!
+God level {0} is ready: level up!	¡El nivel {0} del dios está listo: súbelo!	O nível {0} do deus está pronto: suba!	Le niveau {0} du dieu est prêt : monte de niveau !	Gottstufe {0} ist bereit: steig auf!
+{0} XP	{0} XP	{0} XP	{0} XP	{0} EP
+ to god level {0}	 para el nivel de dios {0}	 para o nível de deus {0}	 jusqu'au niveau de dieu {0}	 bis Gottstufe {0}
+{0} SET	CONJUNTO {0}	CONJUNTO {0}	ENSEMBLE {0}	SET {0}
+({0}/6 worn)	({0}/6 puestos)	({0}/6 equipados)	({0}/6 portés)	({0}/6 getragen)
+YOU  •  {0}	TÚ  •  {0}	VOCÊ  •  {0}	TOI  •  {0}	DU  •  {0}
+ (old rules: {0})	 (reglas antiguas: {0})	 (regras antigas: {0})	 (anciennes règles : {0})	 (alte Regeln: {0})
+ ({0} more)	 ({0} más)	 (mais {0})	 ({0} de plus)	 ({0} mehr)
+ - LEVEL UP READY!	 - ¡LISTO PARA SUBIR!	 - PRONTO PARA SUBIR!	 - NIVEAU SUP. PRÊT !	 - STUFENAUFSTIEG BEREIT!
+ and a chest!	 ¡y un cofre!	 e um baú!	 et un coffre !	 und eine Truhe!
+ • Shards	 • Fragmentos	 • Fragmentos	 • Éclats	 • Splitter
+ APPROACHES	 SE ACERCA	 SE APROXIMA	 APPROCHE	 NAHT
+ BOSSES APPROACH	 JEFES SE ACERCAN	 CHEFES SE APROXIMAM	 BOSS APPROCHENT	 BOSSE NAHEN
+{0} cards	{0} cartas	{0} cartas	{0} cartes	{0} Karten
+Basic Chest	Cofre básico	Baú básico	Coffre basique	Basistruhe
+Royal Chest	Cofre real	Baú real	Coffre royal	Königstruhe
+Epic Chest	Cofre épico	Baú épico	Coffre épique	Epische Truhe
+Mythic Chest	Cofre mítico	Baú mítico	Coffre mythique	Mythische Truhe
+Legendary Chest	Cofre legendario	Baú lendário	Coffre légendaire	Legendäre Truhe
+BASIC CHEST	COFRE BÁSICO	BAÚ BÁSICO	COFFRE BASIQUE	BASISTRUHE
+ROYAL CHEST	COFRE REAL	BAÚ REAL	COFFRE ROYAL	KÖNIGSTRUHE
+EPIC CHEST	COFRE ÉPICO	BAÚ ÉPICO	COFFRE ÉPIQUE	EPISCHE TRUHE
+MYTHIC CHEST	COFRE MÍTICO	BAÚ MÍTICO	COFFRE MYTHIQUE	MYTHISCHE TRUHE
+LEGENDARY CHEST	COFRE LEGENDARIO	BAÚ LENDÁRIO	COFFRE LÉGENDAIRE	LEGENDÄRE TRUHE
+King of Olympus	Rey del Olimpo	Rei do Olimpo	Roi de l'Olympe	König des Olymp
+KING OF OLYMPUS	REY DEL OLIMPO	REI DO OLIMPO	ROI DE L'OLYMPE	KÖNIG DES OLYMP
+Lord of the Underworld	Señor del Inframundo	Senhor do Submundo	Seigneur des Enfers	Herr der Unterwelt
+LORD OF THE UNDERWORLD	SEÑOR DEL INFRAMUNDO	SENHOR DO SUBMUNDO	SEIGNEUR DES ENFERS	HERR DER UNTERWELT
+Lord of the Seas	Señor de los Mares	Senhor dos Mares	Seigneur des Mers	Herr der Meere
+God of War	Dios de la Guerra	Deus da Guerra	Dieu de la Guerre	Gott des Krieges
+Goddess of Wisdom	Diosa de la Sabiduría	Deusa da Sabedoria	Déesse de la Sagesse	Göttin der Weisheit
+God of Thunder	Dios del Trueno	Deus do Trovão	Dieu du Tonnerre	Gott des Donners
+God of Mischief	Dios del Engaño	Deus da Trapaça	Dieu de la Malice	Gott des Schabernacks
+Lord of Time	Señor del Tiempo	Senhor do Tempo	Seigneur du Temps	Herr der Zeit
+Rare	Raro	Raro	Rare	Selten
+Super Rare	Súper raro	Super raro	Super rare	Super selten
+Epic	Épico	Épico	Épique	Episch
+Mythic	Mítico	Mítico	Mythique	Mythisch
+Legendary	Legendario	Lendário	Légendaire	Legendär
+RARE	RARO	RARO	RARE	SELTEN
+SUPER RARE	SÚPER RARO	SUPER RARO	SUPER RARE	SUPER SELTEN
+EPIC	ÉPICO	ÉPICO	ÉPIQUE	EPISCH
+MYTHIC	MÍTICO	MÍTICO	MYTHIQUE	MYTHISCH
+LEGENDARY	LEGENDARIO	LENDÁRIO	LÉGENDAIRE	LEGENDÄR
+Crystals	Cristales	Cristais	Cristaux	Kristalle
+Gold	Oro	Ouro	Or	Gold
+Essence	Esencia	Essência	Essence	Essenz
+Divine Shards	Fragmentos divinos	Fragmentos divinos	Éclats divins	Göttersplitter
+LANGUAGE: {0}	IDIOMA: {0}	IDIOMA: {0}	LANGUE : {0}	SPRACHE: {0}
+ONE GOD\nARMY	ONE GOD\nARMY	ONE GOD\nARMY	ONE GOD\nARMY	ONE GOD\nARMY
+ONE GOD ARMY	ONE GOD ARMY	ONE GOD ARMY	ONE GOD ARMY	ONE GOD ARMY
+{0}-{1} letters, numbers or _	{0}-{1} letras, números o _	{0}-{1} letras, números ou _	{0}-{1} lettres, chiffres ou _	{0}-{1} Buchstaben, Zahlen oder _
+{0}  - LEVEL UP READY!	{0}  - ¡LISTO PARA SUBIR!	{0}  - PRONTO PARA SUBIR!	{0}  - NIVEAU SUP. PRÊT !	{0}  - STUFENAUFSTIEG BEREIT!
+Mortal God	Dios Mortal	Deus Mortal	Dieu Mortel	Sterblicher Gott
+Awakened God	Dios Despertado	Deus Despertado	Dieu Éveillé	Erwachter Gott
+Ascended God	Dios Ascendido	Deus Ascendido	Dieu Ascendu	Aufgestiegener Gott
+Supreme God	Dios Supremo	Deus Supremo	Dieu Suprême	Höchster Gott
+MORTAL GOD	DIOS MORTAL	DEUS MORTAL	DIEU MORTEL	STERBLICHER GOTT
+AWAKENED GOD	DIOS DESPERTADO	DEUS DESPERTADO	DIEU ÉVEILLÉ	ERWACHTER GOTT
+ASCENDED GOD	DIOS ASCENDIDO	DEUS ASCENDIDO	DIEU ASCENDU	AUFGESTIEGENER GOTT
+SUPREME GOD	DIOS SUPREMO	DEUS SUPREMO	DIEU SUPRÊME	HÖCHSTER GOTT
+GOD CHEST	COFRE DIVINO	BAÚ DIVINO	COFFRE DIVIN	GÖTTERTRUHE
+God Chest	Cofre divino	Baú divino	Coffre divin	Göttertruhe
+S.RARE	S.RARO	S.RARO	S.RARE	S.SELTEN
+{0} cards • {1}+ • Shards	{0} cartas • {1}+ • Fragmentos	{0} cartas • {1}+ • Fragmentos	{0} cartes • {1}+ • Éclats	{0} Karten • {1}+ • Splitter
+{0} cards • {1}+	{0} cartas • {1}+	{0} cartas • {1}+	{0} cartes • {1}+	{0} Karten • {1}+
+{0} cards • Shards	{0} cartas • Fragmentos	{0} cartas • Fragmentos	{0} cartes • Éclats	{0} Karten • Splitter
+• {0}	• {0}	• {0}	• {0}	• {0}
+"{0}"	«{0}»	“{0}”	« {0} »	„{0}“
+{0}  Cooldown {1}s.	{0}  Recarga {1} s.	{0}  Recarga {1} s.	{0}  Recharge {1} s.	{0}  Abklingzeit {1} s.
+PASSIVE: {0}	PASIVA: {0}	PASSIVA: {0}	PASSIF : {0}	PASSIV: {0}
+ACTIVE: {0}	ACTIVA: {0}	ATIVA: {0}	ACTIVE : {0}	AKTIV: {0}
+ULTIMATE: {0}	DEFINITIVA: {0}	SUPREMA: {0}	ULTIME : {0}	ULTIMATIVE: {0}
+{0}  LV {1}	{0}  NV {1}	{0}  NV {1}	{0}  NV {1}	{0}  ST {1}
+LEVEL UP  {0}	SUBIR NIVEL  {0}	SUBIR NÍVEL  {0}	NIVEAU SUP.  {0}	STUFE HOCH  {0}
+EVOLVE  {0}	EVOLUCIONAR  {0}	EVOLUIR  {0}	ÉVOLUER  {0}	ENTWICKELN  {0}
+{0}  •  {1}	{0}  •  {1}	{0}  •  {1}	{0}  •  {1}	{0}  •  {1}
+{0}  ({1}/{2})	{0}  ({1}/{2})	{0}  ({1}/{2})	{0}  ({1}/{2})	{0}  ({1}/{2})
+{0} +CHEST	{0} +COFRE	{0} +BAÚ	{0} +COFFRE	{0} +TRUHE
+FIRST VICTORY	PRIMERA VICTORIA	PRIMEIRA VITÓRIA	PREMIÈRE VICTOIRE	ERSTER SIEG
+WARLORD	SEÑOR DE LA GUERRA	SENHOR DA GUERRA	SEIGNEUR DE GUERRE	KRIEGSHERR
+CONQUEROR	CONQUISTADOR	CONQUISTADOR	CONQUÉRANT	EROBERER
+SLAYER	EXTERMINADOR	EXTERMINADOR	EXTERMINATEUR	SCHLÄCHTER
+DIVINE EXECUTIONER	VERDUGO DIVINO	CARRASCO DIVINO	BOURREAU DIVIN	GÖTTLICHER HENKER
+DIVINE EVOLUTION	EVOLUCIÓN DIVINA	EVOLUÇÃO DIVINA	ÉVOLUTION DIVINE	GÖTTLICHE EVOLUTION
+WRATH UNLEASHED	IRA DESATADA	FÚRIA LIBERTADA	COLÈRE DÉCHAÎNÉE	ENTFESSELTER ZORN
+TREASURE HUNTER	CAZATESOROS	CAÇADOR DE TESOUROS	CHASSEUR DE TRÉSORS	SCHATZJÄGER
+ARMY BUILDER	FORJADOR DE EJÉRCITOS	CONSTRUTOR DE EXÉRCITOS	BÂTISSEUR D'ARMÉE	ARMEEBAUER
+UNBREAKABLE	INQUEBRANTABLE	INQUEBRÁVEL	INÉBRANLABLE	UNZERBRECHLICH
+First Victory	Primera victoria	Primeira vitória	Première victoire	Erster Sieg
+Warlord	Señor de la guerra	Senhor da guerra	Seigneur de guerre	Kriegsherr
+Conqueror	Conquistador	Conquistador	Conquérant	Eroberer
+Slayer	Exterminador	Exterminador	Exterminateur	Schlächter
+Divine Executioner	Verdugo divino	Carrasco divino	Bourreau divin	Göttlicher Henker
+Divine Evolution	Evolución divina	Evolução divina	Évolution divine	Göttliche Evolution
+Wrath Unleashed	Ira desatada	Fúria libertada	Colère déchaînée	Entfesselter Zorn
+Treasure Hunter	Cazatesoros	Caçador de tesouros	Chasseur de trésors	Schatzjäger
+Army Builder	Forjador de ejércitos	Construtor de exércitos	Bâtisseur d'armée	Armeebauer
+Unbreakable	Inquebrantable	Inquebrável	Inébranlable	Unzerbrechlich
+PHYSICAL	FÍSICO	FÍSICO	PHYSIQUE	PHYSISCH
+LIGHTNING	RAYO	RAIO	FOUDRE	BLITZ
+UNDEAD	NO MUERTO	MORTO-VIVO	MORT-VIVANT	UNTOT
+WATER	AGUA	ÁGUA	EAU	WASSER
+FIRE	FUEGO	FOGO	FEU	FEUER
+PROTECTION	PROTECCIÓN	PROTEÇÃO	PROTECTION	SCHUTZ
+CURSE	MALDICIÓN	MALDIÇÃO	MALÉDICTION	FLUCH
+THUNDER	TRUENO	TROVÃO	TONNERRE	DONNER
+ILLUSION	ILUSIÓN	ILUSÃO	ILLUSION	ILLUSION
+ARCANE	ARCANO	ARCANO	ARCANES	ARKAN
+TIME	TIEMPO	TEMPO	TEMPS	ZEIT
