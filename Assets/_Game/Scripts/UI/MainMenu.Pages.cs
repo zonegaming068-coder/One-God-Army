@@ -402,6 +402,7 @@ namespace OneGodArmy
             fb.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-190, 0), new Vector2(320, 120));
             if (Profile.FreeRewardAvailable) UIAnimator.On(fb).pulse = 0.04f;
             CrystalChainRow(content);
+            if (Ads.Available) AdChestRow(content);
 
             // Chests
             Section(content, "DIVINE CHESTS");
@@ -504,6 +505,37 @@ namespace OneGodArmy
             t.rectTransform.Stretch(10, 10, 0, 0);
             var line = UI.Img(r, SpriteFactory.Flat(SpriteFactory.Shape.Box), Palette.Gold.WithAlpha(0.4f), "line");
             line.rectTransform.HBand(0, 4, 4, 10, 10, 0f);
+        }
+
+        /// <summary>A free Basic chest once a day for an ad.</summary>
+        void AdChestRow(RectTransform content)
+        {
+            var chestDef = GameDatabase.Instance.Chest(ChestId.Basic);
+            if (chestDef == null) return;
+            bool ready = Profile.AdChestAvailable;
+            var row = UI.Row(content, 170);
+            var panel = UI.Panel(row, new Color(0.36f, 0.2f, 0.06f, 0.95f), "adChest");
+            panel.rectTransform.Stretch();
+            var art = ChestArt.Create(panel.transform, chestDef, 130);
+            art.Place(new Vector2(0, 0.5f), new Vector2(90, 0), new Vector2(130, 130));
+            UIAnimator.On(art).bob = 4;
+            var t = UI.Text(panel.transform, "FREE CHEST", 46, Color.white, true, TextAlignmentOptions.Left);
+            t.rectTransform.Stretch(180, 20, 400, 70);
+            var d = UI.Text(panel.transform, ready ? "Watch an ad, get a Basic Chest. Once a day." : "Come back tomorrow for another one", 28, Palette.TextLight, false, TextAlignmentOptions.Left);
+            d.rectTransform.Stretch(180, 90, 400, 16);
+            var b = UI.Button(panel.transform, ready ? "AD: OPEN" : "TOMORROW", ready ? Palette.ButtonOrange : Palette.ButtonGray, () =>
+            {
+                if (!Profile.AdChestAvailable) return;
+                Ads.Rewarded(ok =>
+                {
+                    if (!ok) { Toaster.Show("No ad right now. Try again later."); return; }
+                    Profile.MarkAdChest();
+                    var reward = ChestService.Open(chestDef, Profile.Data.selectedGod, true);
+                    ChestOpening.Show(canvas.transform, reward, () => BuildPage(0));
+                });
+            }, 320, 120, 44);
+            b.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-190, 0), new Vector2(320, 120));
+            if (ready) UIAnimator.On(b).pulse = 0.04f;
         }
 
         /// <summary>Daily crystals: 10 free, then 20, 30, 40, 50, each for an ad (ads only where the site has them).</summary>

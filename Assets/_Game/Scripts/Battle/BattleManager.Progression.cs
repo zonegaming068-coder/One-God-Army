@@ -133,6 +133,18 @@ namespace OneGodArmy
             BlessingOffered?.Invoke(offers);
         }
 
+        /// <summary>Once per battle (for an ad): three new blessings in place of the ones on offer.</summary>
+        public bool adRerollUsed;
+        public void RerollBlessings()
+        {
+            if (state != State.Blessing || currentOffers == null) return;
+            var offers = blessings.RollOffers(GameDatabase.Instance.blessings, setup.god, setup.deck, 3, progress.Level >= 5);
+            if (offers.Count == 0) return;
+            adRerollUsed = true;
+            currentOffers = offers;
+            BlessingOffered?.Invoke(offers);
+        }
+
         public void ChooseBlessing(BlessingDefinition b)
         {
             if (state != State.Blessing || currentOffers == null || !currentOffers.Contains(b)) return;

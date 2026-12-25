@@ -523,6 +523,10 @@ namespace OneGodArmy
         public static readonly int[] CrystalChain = { 10, 20, 30, 40, 50 };
         public static int CrystalChainStep => Data.crystalChainDate == Today ? Data.crystalChainStep : 0;
 
+        /// <summary>One free Basic chest a day for an ad.</summary>
+        public static bool AdChestAvailable => Data.adChestDate != Today;
+        public static void MarkAdChest() { Data.adChestDate = Today; Save(); }
+
         public static bool ClaimCrystalChain()
         {
             int step = CrystalChainStep;
@@ -561,13 +565,13 @@ namespace OneGodArmy
         /// <summary>One crystal for every 4 full hours away.</summary>
         public static int TempleCrystalsPending() => (int)(TempleHours / 4.0);
 
-        public static int CollectTemple()
+        public static int CollectTemple(int mult = 1)
         {
-            int g = TemplePending();
+            int g = TemplePending() * mult;
             if (g <= 0) return 0;
             Add(Currency.Gold, g);
-            Add(Currency.Essence, TempleEssencePending());
-            Add(Currency.Crystals, TempleCrystalsPending());
+            Add(Currency.Essence, TempleEssencePending() * mult);
+            Add(Currency.Crystals, TempleCrystalsPending() * mult);
             Data.templeLastCollectTicks = DateTime.UtcNow.Ticks;
             Save();
             return g;

@@ -120,6 +120,7 @@ namespace OneGodArmy
         public string lastFreeRewardDate = "";
         public string crystalChainDate = "";
         public int crystalChainStep;
+        public string adChestDate = "";
         public string dailyOfferDate = "";
         public List<string> dailyOffersBought = new List<string>();
         public string dailyQuestDate = "";

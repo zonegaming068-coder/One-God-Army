@@ -413,6 +413,15 @@ namespace OneGodArmy
                 });
                 card.transform.localScale = Vector3.zero;
                 UI.TweenScale(card.transform, Vector3.zero, Vector3.one, 0.4f, Ease.OutBack, 0.15f + i * 0.12f);
+                if (i == offers.Count - 1 && Ads.Available && !bm.adRerollUsed)
+                {
+                    var re = UI.Button(o, "AD: NEW CHOICES", Palette.ButtonOrange, () => Ads.Rewarded(ok =>
+                    {
+                        if (ok) bm.RerollBlessings();
+                        else Toaster.Show("No ad right now.");
+                    }), 520, 110, 40);
+                    re.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), new Vector2(0, -h / 2 - 90), new Vector2(520, 110));
+                }
                 // reveal flourish from the Hero & Effects pack, drawn over the card as it pops in
                 var reveal = UIFx.Behind(card.rectTransform, "blessing_reveal", new Vector2(w * 1.25f, w * 1.25f), false, false, 0.75f);
                 if (reveal != null) { reveal.transform.SetAsLastSibling(); ((RectTransform)reveal.transform).anchoredPosition = new Vector2(0, h * 0.22f); }

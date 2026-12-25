@@ -615,6 +615,19 @@ namespace OneGodArmy
                 p.Close(); m.Rebuild();
             }, 480, 140, 56);
             collect.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 120), new Vector2(480, 140));
+            if (Ads.Available && gold > 0)
+            {
+                collect.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(-200, 120), new Vector2(380, 140));
+                var ad = UI.Button(b, "AD: x2", Palette.ButtonOrange, () => Ads.Rewarded(ok =>
+                {
+                    if (!ok) { Toaster.Show("No ad right now. Try again later."); return; }
+                    int got = Profile.CollectTemple(2);
+                    if (got > 0) { Fx.Shake(0.06f); Toaster.Show($"+{UI.Format(got)} Gold"); }
+                    p.Close(); m.Rebuild();
+                }), 380, 140, 52);
+                ad.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(200, 120), new Vector2(380, 140));
+                UIAnimator.On(ad.transform).pulse = 0.05f;
+            }
             UIAnimator.On(collect.transform).pulse = 0.05f;
         }
 
@@ -656,6 +669,18 @@ namespace OneGodArmy
                 else Toaster.Show("Not enough Gold");
             }, 380, 130, 38);
             up.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(200, 110), new Vector2(380, 130));
+            if (Ads.Available && pending > 0)
+            {
+                var ad = UI.Button(b, "WATCH AD: COLLECT x2", Palette.ButtonOrange, () => Ads.Rewarded(ok =>
+                {
+                    if (!ok) { Toaster.Show("No ad right now. Try again later."); return; }
+                    int got = Profile.CollectTemple(2);
+                    if (got > 0) { Fx.Shake(0.06f); Toaster.Show($"+{UI.Format(got)} Gold"); }
+                    p.Close(); m.Rebuild();
+                }), 780, 110, 42);
+                ad.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 250), new Vector2(780, 110));
+                UIAnimator.On(ad.transform).pulse = 0.04f;
+            }
         }
     }
 
