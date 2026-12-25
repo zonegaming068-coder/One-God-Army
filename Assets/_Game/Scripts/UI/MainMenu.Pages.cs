@@ -274,9 +274,9 @@ namespace OneGodArmy
                 }
             }
 
-            AbilityRow(content, "PASSIVE", g.passive.name, g.passive.description, g.themeColor, null);
-            AbilityRow(content, "ACTIVE", g.active.name, g.active.description + (g.playable ? $"  Cooldown {g.active.cooldown:0}s." : ""), g.themeColor, gp.unlocked && g.playable ? (System.Action)(() => { if (Profile.UpgradeGodAbility(gp, false)) BuildPage(3); }) : null, gp.activeLevel);
-            AbilityRow(content, "ULTIMATE", g.ultimate.name, g.ultimate.description, g.accentColor, gp.unlocked && g.playable ? (System.Action)(() => { if (Profile.UpgradeGodAbility(gp, true)) BuildPage(3); }) : null, gp.ultimateLevel);
+            AbilityRow(content, "PASSIVE", g.passive.name, g.passive.description, g.themeColor, null, 0, BlessingIcons.Ability(g, 0));
+            AbilityRow(content, "ACTIVE", g.active.name, g.active.description + (g.playable ? $"  Cooldown {g.active.cooldown:0}s." : ""), g.themeColor, gp.unlocked && g.playable ? (System.Action)(() => { if (Profile.UpgradeGodAbility(gp, false)) BuildPage(3); }) : null, gp.activeLevel, BlessingIcons.Ability(g, 1));
+            AbilityRow(content, "ULTIMATE", g.ultimate.name, g.ultimate.description, g.accentColor, gp.unlocked && g.playable ? (System.Action)(() => { if (Profile.UpgradeGodAbility(gp, true)) BuildPage(3); }) : null, gp.ultimateLevel, BlessingIcons.Ability(g, 2));
 
             // evolution preview
             var evoHead = UI.Row(content, 60);
@@ -338,15 +338,29 @@ namespace OneGodArmy
             refreshables[3] = () => BuildPage(3);
         }
 
-        void AbilityRow(RectTransform content, string kind, string name, string desc, Color c, System.Action upgrade, int level = 0)
+        void AbilityRow(RectTransform content, string kind, string name, string desc, Color c, System.Action upgrade, int level = 0, Sprite icon = null)
         {
             var row = UI.Row(content, 170);
             var panel = UI.Panel(row, new Color(0.06f, 0.08f, 0.18f, 0.9f), "ability", false);
             panel.rectTransform.Stretch();
             var orb = UI.Img(panel.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), c, "orb");
             orb.rectTransform.Place(new Vector2(0, 0.5f), new Vector2(85, 0), new Vector2(120, 120));
-            var k = UI.Text(orb.transform, kind.Substring(0, 1), 64, Color.white, true);
-            k.rectTransform.Stretch();
+            if (icon != null)
+            {
+                // painted picture of the power on a darker orb, with a small P / A / U tag
+                orb.color = Color.Lerp(c, Color.black, 0.45f);
+                var ic = UI.Img(orb.transform, icon, Color.white, "icon");
+                ic.preserveAspect = true;
+                ic.rectTransform.Stretch(10, 10, 10, 10);
+                var tagBack = UI.Img(orb.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), c, "tag");
+                tagBack.rectTransform.Place(new Vector2(0, 0), new Vector2(14, 14), new Vector2(46, 46));
+                UI.Text(tagBack.transform, kind.Substring(0, 1), 30, Color.white, true).rectTransform.Stretch();
+            }
+            else
+            {
+                var k = UI.Text(orb.transform, kind.Substring(0, 1), 64, Color.white, true);
+                k.rectTransform.Stretch();
+            }
             var title = UI.Text(panel.transform, $"{kind}: {name.ToUpperInvariant()}" + (level > 0 ? $"  LV {level}" : ""), 36, Palette.Gold, true, TextAlignmentOptions.Left);
             title.rectTransform.HBand(1, -12, 50, 170, upgrade != null ? 220 : 20, 1f);
             var d = UI.Text(panel.transform, desc, 28, Palette.TextLight, false, TextAlignmentOptions.TopLeft);
