@@ -111,6 +111,7 @@ namespace OneGodArmy.EditorTools
             // crop in art pixels (origin bottom-left): the head and the raised bolt glow
             float cx = 0.5f, cy = 0.79f, half = 0.25f; // centre and half-size as a fraction of the art width
             float aspect = art != null ? (float)art.width / art.height : 1f;
+            cy = Mathf.Min(cy, 1f - half * aspect - 0.002f);   // keep the crop inside the art (it wrapped the bottom edge onto the top)
             Texture2D bolt = null;
             if (art == null) { BlessingIcons.KeepReadable = true; BlessingIcons.ClearCache(); bolt = BlessingIcons.Ui(BlessingIcons.UiIcon.Battle).texture; }
             for (int y = 0; y < size; y++)
