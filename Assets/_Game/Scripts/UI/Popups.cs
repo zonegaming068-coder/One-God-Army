@@ -170,7 +170,7 @@ namespace OneGodArmy
         {
             var cfg = Profile.Cfg;
             var p = Popup.Open(Root(m), "DAILY BLESSINGS", 980, 1120);
-            var sub = UI.Text(p.body, $"Login streak: {Profile.Data.loginStreak} days", 34, Palette.TextDim, false);
+            var sub = UI.Text(p.body, Profile.Data.loginStreak == 1 ? "Login streak: 1 day" : $"Login streak: {Profile.Data.loginStreak} days", 34, Palette.TextDim, false);
             sub.rectTransform.HBand(1, -130, 50, 30, 30, 1f);
             int today = Profile.LoginDayIndex;
             bool claimed = Profile.Data.loginClaimedToday;

@@ -57,10 +57,15 @@ namespace OneGodArmy
             BuildBottom();
             extra.Build(this, bm, safe, ultCdText);
 
-            mergeHint = UI.Text(safe, "Drag a hero onto its twin to MERGE!", 36, new Color(1f, 0.92f, 0.6f), false);
-            mergeHint.rectTransform.HBand(0, 680, 60);
-            UIAnimator.On(mergeHint).pulse = 0.05f;
-            mergeHint.gameObject.SetActive(false);
+            // a dark pill behind the hint keeps it readable on bright floors
+            var hintBack = UI.Img(safe, SpriteFactory.UIRound(30, 0), new Color(0.05f, 0.05f, 0.12f, 0.72f), "mergeHint");
+            hintBack.rectTransform.HBand(0, 676, 68, 110, 110);
+            hintBack.raycastTarget = false;
+            mergeHint = UI.Text(hintBack.transform, "Drag a hero onto its twin to MERGE!", 34, new Color(1f, 0.92f, 0.6f), true);
+            mergeHint.rectTransform.Stretch(10, 0, 10, 0);
+            mergeHint.raycastTarget = false;
+            UIAnimator.On(hintBack).pulse = 0.04f;
+            hintBack.gameObject.SetActive(false);
 
             Toaster.Init(root);
             bm.WaveStarted += _ => { };
@@ -273,7 +278,7 @@ namespace OneGodArmy
             blessingRow.anchoredPosition = new Vector2(blessingRow.anchoredPosition.x, bossPanel.gameObject.activeSelf ? -360 : -240);
 
             bool canMerge = bm.state == BattleManager.State.Fighting && bm.MergeablePairs().Any();
-            mergeHint.gameObject.SetActive(canMerge && Profile.Data.stats.merges < 5);
+            mergeHint.transform.parent.gameObject.SetActive(canMerge && Profile.Data.stats.merges < 5);
 
             if (bm.blessings.Count != blessingCountShown) RefreshBlessingRow();
         }
@@ -399,13 +404,13 @@ namespace OneGodArmy
                 var desc = UI.Text(inner.transform, b.RichDescriptionAt(stacks + 1, "16A34A"), 30, new Color(0.2f, 0.17f, 0.32f), false);
                 desc.rectTransform.HBand(1f, -400, 130, 18, 18);
                 desc.enableAutoSizing = true; desc.fontSizeMin = 17; desc.fontSizeMax = 30;
-                if (stacks > 0)
-                {
-                    var now = UI.Text(inner.transform, $"NOW {b.value * stacks:0.##}   NEXT {b.value * (stacks + 1):0.##}", 24, new Color(0.09f, 0.55f, 0.25f), false);
-                    now.rectTransform.HBand(1f, -482, 32);
-                }
-                var tag = UI.Text(inner.transform, Palette.Name(b.rarity) + (b.hasGodRestriction ? "  \u2022  " + b.exclusiveGod.ToString().ToUpper() : ""), 24, rc.Lerp(Color.black, 0.35f), true);
+                // an upgrade shows NOW/NEXT where the rarity tag sits (the rank badge already says it is an upgrade),
+                // so the two lines never overlap on short phone screens
+                var tag = stacks > 0
+                    ? UI.Text(inner.transform, $"NOW {b.value * stacks:0.##}  \u2192  NEXT {b.value * (stacks + 1):0.##}", 24, new Color(0.09f, 0.55f, 0.25f), true)
+                    : UI.Text(inner.transform, Palette.Name(b.rarity) + (b.hasGodRestriction ? "  \u2022  " + b.exclusiveGod.ToString().ToUpper() : ""), 24, rc.Lerp(Color.black, 0.35f), true);
                 tag.rectTransform.HBand(0f, 92, 34);
+                tag.enableAutoSizing = true; tag.fontSizeMin = 16; tag.fontSizeMax = 24;
                 var btn = card.gameObject.AddComponent<Button>();
                 btn.transition = Selectable.Transition.None;
                 card.gameObject.AddComponent<ButtonFx>();

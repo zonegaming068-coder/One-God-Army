@@ -489,3 +489,4 @@ GOLDEN ARMORY	ARMERÍA DE ORO	ARSENAL DE OURO	ARMURERIE D'OR	GOLD-WAFFENTRUHE
 2 items	2 objetos	2 itens	2 objets	2 Gegenstände
 3 items, one Epic or better	3 objetos, uno épico o mejor	3 itens, um épico ou melhor	3 objets, dont un épique ou mieux	3 Gegenstände, einer episch oder besser
 4 items, one Mythic or better	4 objetos, uno mítico o mejor	4 itens, um mítico ou melhor	4 objets, dont un mythique ou mieux	4 Gegenstände, einer mythisch oder besser
+Login streak: 1 day	Racha de conexión: 1 día	Sequência de login: 1 dia	Série de connexions : 1 jour	Login-Serie: 1 Tag
