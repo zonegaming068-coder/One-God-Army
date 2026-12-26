@@ -177,6 +177,141 @@ namespace OneGodArmy
             }
         }
 
+        // ------------------------------------------------------------------ olympus pass
+
+        public static void PassPopup(MainMenu m)
+        {
+            var p = Popup.Open(m.canvas.transform, "OLYMPUS PASS", 980, 1640, new Color(0.16f, 0.09f, 0.3f));
+            var b = p.body;
+            var left = SeasonPass.EndsIn;
+            UI.Text(b, string.Format(Loc.T("{0} SEASON  •  ends in {1}d {2}h"), Loc.T(SeasonPass.SeasonName), left.Days, left.Hours), 34, new Color(0.85f, 0.75f, 1f), true)
+                .rectTransform.HBand(1, -130, 50, 30, 30, 1f);
+            int tier = SeasonPass.Tier, pts = SeasonPass.Points;
+            var bar = UI.Bar(b, new Color(0.7f, 0.45f, 1f), 820, 52, "passBar");
+            bar.GetComponent<RectTransform>().Place(new Vector2(0.5f, 1), new Vector2(0, -215), new Vector2(820, 52));
+            bool maxed = tier >= SeasonPass.Tiers;
+            int inTier = pts - tier * SeasonPass.PointsPerTier;
+            bar.Set(maxed ? 1f : inTier / (float)SeasonPass.PointsPerTier, maxed ? Loc.T("SEASON COMPLETE!") : string.Format(Loc.T("TIER {0}  •  {1}/{2} to the next"), tier, inTier, SeasonPass.PointsPerTier));
+            UI.Text(b, string.Format(Loc.T("Win battles for {0} points, lose for {1}. First daily boss or challenge win: +{2}."), SeasonPass.WinPoints, SeasonPass.LossPoints, SeasonPass.DailyBonus), 26, Palette.TextLight, false)
+                .rectTransform.HBand(1, -285, 70, 50, 50, 1f);
+
+            var holder = UI.Rect(b, "tiers");
+            holder.Stretch(24, 340, 24, 210);
+            var content = UI.ScrollList(holder, out var scroll, 10, new RectOffset(8, 8, 6, 20));
+            scroll.GetComponent<RectTransform>().Stretch();
+            int claimed = SeasonPass.Claimed;
+            for (int t = 1; t <= SeasonPass.Tiers; t++)
+            {
+                var r = SeasonPass.RewardOf(t);
+                bool got = t <= claimed, ready = !got && t <= tier;
+                var row = UI.Row(content, r.big ? 130 : 104);
+                var fill = got ? new Color(0.12f, 0.12f, 0.18f, 0.9f) : ready ? new Color(0.2f, 0.45f, 0.25f, 0.97f) : r.big ? new Color(0.32f, 0.18f, 0.5f, 0.95f) : new Color(0.18f, 0.14f, 0.3f, 0.95f);
+                var panel = UI.Panel(row, fill, "tier" + t, r.big);
+                panel.rectTransform.Stretch();
+                UI.Text(panel.transform, t.ToString(), 46, got ? Palette.TextDim : Color.white, true).rectTransform.Place(new Vector2(0, 0.5f), new Vector2(62, 0), new Vector2(100, 80));
+                var icon = PassIcon(panel.transform, r, r.big ? 104 : 80);
+                icon.Place(new Vector2(0, 0.5f), new Vector2(180, 0), new Vector2(r.big ? 104 : 80, r.big ? 104 : 80));
+                UI.Text(panel.transform, SeasonPass.Label(r), r.big ? 38 : 32, got ? Palette.TextDim : Color.white, r.big, TextAlignmentOptions.Left).rectTransform.Stretch(250, 6, 230, 6);
+                string state = got ? Loc.T("CLAIMED") : ready ? Loc.T("READY") : "";
+                if (state != "") UI.Text(panel.transform, state, 30, got ? Palette.TextDim : new Color(0.55f, 1f, 0.6f), true).rectTransform.Place(new Vector2(1, 0.5f), new Vector2(-110, 0), new Vector2(200, 60));
+                else UI.Img(panel.transform, BlessingIcons.Ui(BlessingIcons.UiIcon.Lock), new Color(1, 1, 1, 0.45f), "lock").rectTransform.Place(new Vector2(1, 0.5f), new Vector2(-80, 0), new Vector2(54, 54));
+            }
+            // open the list near the first unclaimed tier
+            Canvas.ForceUpdateCanvases();
+            scroll.verticalNormalizedPosition = Mathf.Clamp01(1f - claimed / (float)(SeasonPass.Tiers - 4));
+
+            int readyN = SeasonPass.ReadyCount;
+            var claim = UI.Button(b, readyN > 0 ? string.Format(Loc.T("CLAIM ({0})"), readyN) : Loc.T("PLAY TO EARN TIERS"), readyN > 0 ? Palette.ButtonGreen : Palette.ButtonGray, () =>
+            {
+                if (SeasonPass.ReadyCount <= 0) return;
+                ChestReward armory = null;
+                int gotN = 0;
+                while (SeasonPass.ReadyCount > 0)
+                {
+                    var opened = SeasonPass.ClaimNext(out bool ok);
+                    if (!ok) break;
+                    gotN++;
+                    if (opened != null)
+                    {
+                        if (armory == null) armory = opened;
+                        else { armory.gear.AddRange(opened.gear); }
+                    }
+                }
+                Sfx.Play("ui_reward");
+                p.Close();
+                if (armory != null) ChestOpening.Show(m.canvas.transform, armory, () => { m.Rebuild(); PassPopup(m); });
+                else { Toaster.Show(string.Format(Loc.T("{0} rewards claimed!"), gotN)); m.Rebuild(); PassPopup(m); }
+            }, 560, 130, 50);
+            claim.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 100), new Vector2(560, 130));
+            if (readyN > 0) UIAnimator.On(claim.transform).pulse = 0.05f;
+        }
+
+        static RectTransform PassIcon(Transform parent, SeasonPass.Reward r, float size)
+        {
+            switch (r.kind)
+            {
+                case SeasonPass.Kind.Gold: return UI.Icon(parent, Currency.Gold, size);
+                case SeasonPass.Kind.Crystals: return UI.Icon(parent, Currency.Crystals, size);
+                case SeasonPass.Kind.Essence: return UI.Icon(parent, Currency.Essence, size);
+                case SeasonPass.Kind.Armory: return ChestArt.Create(parent, GearChests.Kinds[r.armory].Def, size);
+                default: return ChestArt.Create(parent, GameDatabase.Instance.Chest(r.chest), size);
+            }
+        }
+
+        // ------------------------------------------------------------------ daily challenge
+
+        /// <summary>A small red "new" dot in a button's top-right corner.</summary>
+        public static void Dot(Transform button)
+        {
+            var d = UI.Img(button, SpriteFactory.Circle, new Color(0.95f, 0.2f, 0.2f), "dot");
+            d.rectTransform.Place(new Vector2(1, 1), new Vector2(-12, -12), new Vector2(30, 30));
+            d.raycastTarget = false;
+            UIAnimator.On(d).pulse = 0.12f;
+        }
+
+        public static void ChallengePopup(MainMenu m)
+        {
+            var s = BattleSetup.Challenge();
+            var rule = s.challengeRule;
+            bool done = DailyChallenge.WonToday;
+            var tint = DailyChallenge.Tint(rule);
+            var p = Popup.Open(m.canvas.transform, "DAILY CHALLENGE", 940, 1360, Color.Lerp(new Color(0.08f, 0.1f, 0.2f), tint, 0.25f));
+            var b = p.body;
+            var glow = UI.Img(b, SpriteFactory.Glow, tint.WithAlpha(0.5f), "glow");
+            glow.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -230), new Vector2(520, 520));
+            UIAnimator.On(glow).pulse = 0.06f;
+            var star = UI.Img(b, SpriteFactory.Shaded(SpriteFactory.Shape.Star), tint.Lerp(Color.white, 0.35f), "icon");
+            star.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -230), new Vector2(230, 230));
+            UIAnimator.On(star).pulse = 0.05f;
+            var name = UI.Text(b, DailyChallenge.Name(rule), 66, Color.white, true);
+            name.rectTransform.HBand(1, -420, 90, 20, 20, 1f);
+            name.Gradient(Color.white, tint.Lerp(Color.white, 0.4f));
+            var box = UI.Img(b, SpriteFactory.UIRound(24, 1), tint.Mul(0.4f), "rule");
+            box.rectTransform.HBand(1, -530, 150, 60, 60, 1f);
+            UI.Text(box.transform, DailyChallenge.Describe(rule), 36, Color.white, false).rectTransform.Stretch(24, 10, 24, 10);
+            UI.Text(b, string.Format(Loc.T("5 waves in {0}. Same challenge for every player today."), s.World.displayName), 30, Palette.TextLight, false)
+                .rectTransform.HBand(1, -700, 80, 50, 50, 1f);
+            // the army for today (role rules swap the deck)
+            var deckRow = UI.Rect(b, "deck");
+            deckRow.HBand(1, -790, 190, 40, 40, 1f);
+            int n = Mathf.Min(6, s.deck.Count);
+            for (int i = 0; i < n; i++)
+            {
+                var h = s.deck[i];
+                var cell = UI.Rect(deckRow, "hero");
+                cell.Place(new Vector2((i + 0.5f) / n, 0.5f), Vector2.zero, new Vector2(140, 190));
+                var cv = CardView.Create(cell, h, 132, 180, false, false);
+                cv.Rt.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(132, 180));
+            }
+            string reward = done
+                ? string.Format(Loc.T("Won today! New challenge in {0}.\nPlay again for a little gold."), Popups.HoursToMidnight())
+                : string.Format(Loc.T("First win today: {0} Crystals, {1} Gold, a chest and an item"), DailyChallenge.FirstWinCrystals, DailyChallenge.FirstWinGold);
+            UI.Text(b, reward, 32, done ? Palette.TextLight : new Color(1f, 0.85f, 0.35f), false).rectTransform.HBand(1, -1000, 110, 40, 40, 1f);
+            var fight = UI.Button(b, done ? "PLAY AGAIN" : "FIGHT", done ? Palette.ButtonGray : Palette.ButtonGreen, () => { p.Close(); App.StartBattle(BattleSetup.Challenge()); }, 480, 140, 56);
+            fight.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 110), new Vector2(480, 140));
+            if (!done) UIAnimator.On(fight.transform).pulse = 0.05f;
+        }
+
         // ------------------------------------------------------------------ real-money store
 
         static void OnIapGranted(Iap.Pack p, ChestReward reward)

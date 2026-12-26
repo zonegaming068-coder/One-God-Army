@@ -21,6 +21,7 @@ namespace OneGodArmy
         public int previousBest, startWave = 1;
         /// <summary>Chest meter before and after this battle (0..100), and whether it paid a chest.</summary>
         public int meterBefore, meterAfter;
+        public int passBefore, passAfter;
         public bool meterChest;
         public float time;
         public string title;
@@ -272,6 +273,7 @@ namespace OneGodArmy
             WaveStarted?.Invoke(i);
             string label = setup.endless ? $"WAVE {i + 1}" : (IsLastWave ? "FINAL WAVE" : $"WAVE {i + 1}/{setup.waveCount}");
             if (setup.mode == GameMode.TitanHunt) label = setup.daily ? "DAILY BOSS" : "TITAN HUNT";
+            if (setup.challenge && i == 0) label = DailyChallenge.Name(setup.challengeRule);
             Banner?.Invoke(label, IsLastWave ? new Color(1f, 0.4f, 0.3f) : Color.white);
             Sfx.Play("wave");
         }
@@ -412,12 +414,12 @@ namespace OneGodArmy
         public int FieldHeroes => players.Count(p => (p.Alive || p.spawning) && !p.isGod && !p.isSummon);
         public bool ArmyFull => UsedCapacity >= MaxCapacity || FieldHeroes >= Cfg.maxFieldHeroes;
 
-        public bool ActiveReady => activeCooldown <= 0f && state == State.Fighting && enemies.Any(e => e.Alive);
-        public bool UltimateReady => ultCharge >= 1f && !UltimateActive && state == State.Fighting && enemies.Any(e => e.Alive);
+        public bool ActiveReady => !DailyChallenge.GodPowersSealed(setup) && activeCooldown <= 0f && state == State.Fighting && enemies.Any(e => e.Alive);
+        public bool UltimateReady => !DailyChallenge.GodPowersSealed(setup) && ultCharge >= 1f && !UltimateActive && state == State.Fighting && enemies.Any(e => e.Alive);
 
         public int HeroLevel(HeroDefinition h)
         {
-            if (setup.mode == GameMode.DivineDungeon)
+            if (setup.mode == GameMode.DivineDungeon || (setup.challenge && !Profile.IsUnlocked(h)))
             {
                 var owned = Profile.Data.heroes.Where(x => x.unlocked).ToList();
                 return owned.Count == 0 ? 1 : Mathf.Max(1, Mathf.RoundToInt((float)owned.Average(x => x.level)));

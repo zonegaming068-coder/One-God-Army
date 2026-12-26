@@ -114,6 +114,11 @@ namespace OneGodArmy
         public int titanHuntBest;
         /// <summary>Daily Boss: UTC date key of the last first-win, the day before's key and the win streak in days.</summary>
         public string dailyBossWon = "", dailyBossLast = "";
+        public string challengeWon = "";
+        // Olympus Pass (monthly season)
+        public string passSeason = "";
+        public int passPoints, passClaimed;
+        public int challengesWon;
         public int dailyBossStreak;
         public int towerFloor;
         public int dungeonBest;

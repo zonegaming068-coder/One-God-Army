@@ -168,6 +168,8 @@ namespace OneGodArmy
             float healthMul = u.isSummon ? Bal.summonHealth * u.summonPower : Bal.heroHealth;
             u.maxHp = h.health * lvl * Cfg.starHealthMult[s] * (1f + HealthBonusPct(h) / 100f) * healthMul * (1f + gearArmyHealth);
             u.damage = h.damage * lvl * Cfg.starDamageMult[s] * (1f + DamageBonusPct(u) / 100f) * summonMul * (1f + gearArmyDamage);
+            u.maxHp *= DailyChallenge.HeroHealthMul(setup);
+            u.damage *= DailyChallenge.HeroDamageMul(setup);
             u.attackSpeed = h.attackSpeed * Cfg.starAttackSpeedMult[s] * (1f + (blessings.Sum(BlessingEffect.AttackSpeedPct) + (h.visual.flying ? blessings.Sum(BlessingEffect.FlyingPct) : 0f)) / 100f);
             u.moveSpeed = h.moveSpeed * (1f + blessings.Sum(BlessingEffect.MoveSpeedPct) / 100f);
             u.range = h.range;
@@ -202,13 +204,13 @@ namespace OneGodArmy
         {
             var e = s.enemy;
             bool elite = (s.traits & EnemyTrait.Elite) != 0;
-            var u = NewUnit(e.displayName, Team.Enemy, e.visual, new Color(0, 0, 0, 0), pos, false, true, elite ? 1.25f : 1f);
+            var u = NewUnit(e.displayName, Team.Enemy, e.visual, new Color(0, 0, 0, 0), pos, false, true, (elite ? 1.25f : 1f) * DailyChallenge.EnemyScale(setup));
             u.traits = s.traits;
             u.xpValue = XpOf(e, s.traits, s.xpMult);
             float power = s.power;
             u.enemy = e;
-            u.maxHp = u.hp = e.health * power;
-            u.damage = e.damage * (s.damagePower >= 0f ? s.damagePower : Mathf.Pow(power, 0.85f));
+            u.maxHp = u.hp = e.health * power * DailyChallenge.EnemyHealthMul(setup);
+            u.damage = e.damage * (s.damagePower >= 0f ? s.damagePower : Mathf.Pow(power, 0.85f)) * DailyChallenge.EnemyDamageMul(setup);
             u.attackSpeed = e.attackSpeed;
             u.range = e.range;
             u.moveSpeed = e.moveSpeed;

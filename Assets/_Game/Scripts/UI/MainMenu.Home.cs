@@ -51,11 +51,12 @@ namespace OneGodArmy
 
             var evo = Profile.Stage(gp);
             var info = UI.Panel(p, new Color(0.05f, 0.07f, 0.16f, 0.85f), "info");
-            info.rectTransform.Place(new Vector2(0.5f, 1f), new Vector2(0, -300), new Vector2(720, 120));
+            info.rectTransform.Place(new Vector2(0.5f, 1f), new Vector2(0, -300), new Vector2(610, 120));
             var lvl = UI.Text(info.transform, $"LEVEL {gp.level}  •  {cfg.evolutionNames[(int)evo].ToUpperInvariant()}", 38, Palette.Gold, true);
             lvl.rectTransform.HBand(1, -8, 50, 10, 10, 1f);
-            var xpBar = UI.Bar(info.transform, g.accentColor, 640, 40);
-            xpBar.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 32), new Vector2(640, 40));
+            lvl.enableAutoSizing = true; lvl.fontSizeMin = 24; lvl.fontSizeMax = 38;
+            var xpBar = UI.Bar(info.transform, g.accentColor, 550, 40);
+            xpBar.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 32), new Vector2(550, 40));
             int need = cfg.GodXpForLevel(gp.level);
             xpBar.Set((float)gp.xp / need, gp.level >= cfg.maxGodLevel ? "MAX" : $"XP {gp.xp}/{need}" + (gp.xp >= need ? "  - LEVEL UP READY!" : ""));
 
@@ -100,6 +101,8 @@ namespace OneGodArmy
             UI.Button(modes, "TITAN HUNT", Palette.ButtonRed, () => Popups.TitanHunt(this), 0, 110, 36);
             UI.Button(modes, "TOWER", Palette.ButtonBlue, () => App.StartBattle(BattleSetup.Tower(Profile.Data.towerFloor)), 0, 110, 36);
             UI.Button(modes, "DUNGEON", new Color(0.1f, 0.55f, 0.45f), () => App.StartBattle(BattleSetup.Dungeon()), 0, 110, 36);
+            var ch = UI.Button(modes, "CHALLENGE", new Color(0.85f, 0.5f, 0.1f), () => LiveOpsUI.ChallengePopup(this), 0, 110, 36);
+            if (!DailyChallenge.WonToday) LiveOpsUI.Dot(ch.transform);
             UI.Button(modes, "GOD vs GOD", Palette.ButtonGray, () => VsScreen.Teaser(canvas.transform), 0, 110, 36, sfx: "ui_locked");
 
             // Side buttons
@@ -112,6 +115,7 @@ namespace OneGodArmy
             SideButton(p, new Vector2(1, 0.38f), "GEAR", Palette.ButtonBlue, Profile.Data.gearNew, () => GearUI.Inventory(this));
             SideButton(p, new Vector2(0, 0.26f), "ALBUM", new Color(0.2f, 0.4f, 0.75f), Collection.ReadyCount, () => LiveOpsUI.CollectionPopup(this));
             SideButton(p, new Vector2(1, 0.26f), "WHEEL", new Color(0.85f, 0.45f, 0.1f), LuckyWheel.FreeAvailable ? 1 : 0, () => LuckyWheel.Open(this));
+            SideButton(p, new Vector2(1, 0.86f), "PASS", new Color(0.55f, 0.3f, 0.85f), SeasonPass.ReadyCount, () => LiveOpsUI.PassPopup(this));
             SideButton(p, new Vector2(1, 0.5f), "DAILY", Palette.ButtonGreen, Profile.Data.loginClaimedToday ? 0 : 1, () => Popups.DailyLogin(this));
             refreshables[2] = () => { };
         }
@@ -136,6 +140,7 @@ namespace OneGodArmy
                 "TALENTS" => BlessingIcons.Ui(BlessingIcons.UiIcon.LevelUp),
                 "WHEEL" => BlessingIcons.Ui(BlessingIcons.UiIcon.Star),
                 "ALBUM" => BlessingIcons.Ui(BlessingIcons.UiIcon.Crown),
+                "PASS" => BlessingIcons.Ui(BlessingIcons.UiIcon.Trophy),
                 _ => BlessingIcons.Ui(BlessingIcons.UiIcon.Calendar),
             };
             var ai = UI.Img(icon, art, Color.white, "art");

@@ -553,7 +553,7 @@ namespace OneGodArmy
                 else if (gap == 0) lines.Add($"You matched your record of <color=#FFD54A>{r.previousBest}</color> waves");
                 else lines.Add($"Only <color=#FFD54A>{gap} wave{(gap == 1 ? "" : "s")}</color> to your record ({r.previousBest})");
             }
-            else if (bm.setup.mode == GameMode.Campaign || bm.setup.mode == GameMode.TowerOfGods)
+            else if (bm.setup.mode == GameMode.Campaign || bm.setup.mode == GameMode.TowerOfGods || bm.setup.mode == GameMode.DailyChallenge)
             {
                 int total = Mathf.Max(1, bm.setup.waveCount);
                 lines.Add(bm.wave >= total - 1 ? "You reached the <color=#FFD54A>final wave</color>!" : $"You reached wave <color=#FFD54A>{bm.wave + 1}/{total}</color>");
@@ -613,6 +613,12 @@ namespace OneGodArmy
                     bar.Set(r.meterAfter / full, $"FREE CHEST EARNED!  next {r.meterAfter}/{BattleRewards.ChestMeterFull}");
                 }
                 else bar.Set(to, $"Only {BattleRewards.ChestMeterFull - r.meterAfter} more to a FREE CHEST!");
+                if (r.passAfter > r.passBefore)
+                {
+                    var pass = UI.Text(panel, string.Format(Loc.T("OLYMPUS PASS +{0}  •  tier {1}/{2}"), r.passAfter - r.passBefore, r.passAfter / SeasonPass.PointsPerTier, SeasonPass.Tiers), 26, new Color(0.8f, 0.65f, 1f), true);
+                    pass.rectTransform.Place(new Vector2(0.5f, 0f), new Vector2(40, 14), new Vector2(640, 34));
+                    UI.PopIn(pass.transform, 0f);
+                }
             }
 
             yield return new WaitForSecondsRealtime(0.8f);
@@ -760,7 +766,7 @@ namespace OneGodArmy
             var home = UI.Button(btnRow, "CONTINUE", Palette.ButtonGreen, () => App.ReturnToMenu(), 440, 150, 60);
             bool canNext = r.victory && bm.setup.mode == GameMode.Campaign;
             bool canRetry = !r.victory && bm.setup.mode == GameMode.Campaign;
-            if (canNext || canRetry || bm.setup.mode == GameMode.TowerOfGods || bm.setup.mode == GameMode.EndlessSurvival)
+            if (canNext || canRetry || bm.setup.mode == GameMode.TowerOfGods || bm.setup.mode == GameMode.EndlessSurvival || bm.setup.mode == GameMode.DailyChallenge)
             {
                 home.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), new Vector2(-240, 0), new Vector2(440, 150));
                 string label = canNext ? "NEXT" : r.victory ? "PLAY AGAIN" : "ONE MORE TRY";
@@ -780,6 +786,7 @@ namespace OneGodArmy
                     }
                     else if (setup.mode == GameMode.TowerOfGods) s = BattleSetup.Tower(Profile.Data.towerFloor);
                     else if (setup.mode == GameMode.EndlessSurvival) s = BattleSetup.Endless(setup.startWave);
+                    else if (setup.mode == GameMode.DailyChallenge) s = BattleSetup.Challenge();
                     App.StartBattle(s);
                 }, 440, 150, r.victory ? 60 : 52);
                 if (!r.victory) UIAnimator.On(next.transform).pulse = 0.05f;

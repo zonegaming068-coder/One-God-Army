@@ -514,7 +514,7 @@ namespace OneGodArmy
             if (!done) UIAnimator.On(fight.transform).pulse = 0.05f;
         }
 
-        static string HoursToMidnight()
+        public static string HoursToMidnight()
         {
             var left = System.DateTime.UtcNow.Date.AddDays(1) - System.DateTime.UtcNow;
             return left.TotalHours >= 1 ? $"{(int)left.TotalHours}h {left.Minutes}m" : $"{left.Minutes}m";

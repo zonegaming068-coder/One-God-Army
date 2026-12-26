@@ -15,6 +15,7 @@ namespace OneGodArmy
             var r = new BattleResult { victory = victory, kills = bm.kills, time = bm.elapsed, wavesCleared = victory ? s.waveCount : bm.wave, title = s.Title };
             float rewardMul = 1f + bm.blessings.Sum(BlessingEffect.RewardPct) / 100f + Gear.Bonus(GearStat.Gold) + ProgressionBonuses.Get(s.god, MetaStat.GoldPct) / 100f;
             float frac = victory ? 1f : cfg.defeatRewardFraction;
+            bool firstDaily = false;   // first daily boss / daily challenge win today: a pass bonus
 
             switch (s.mode)
             {
@@ -101,6 +102,7 @@ namespace OneGodArmy
                     if (victory) r.stars = 3;
                     if (first)
                     {
+                        firstDaily = true;
                         Profile.Data.dailyBossWon = BattleSetup.DailyKey;
                         Profile.Data.dailyBossStreak = Profile.Data.dailyBossLast == System.DateTime.UtcNow.AddDays(-1).ToString("yyyyMMdd") ? Profile.Data.dailyBossStreak + 1 : 1;
                         Profile.Data.dailyBossLast = BattleSetup.DailyKey;
@@ -108,6 +110,29 @@ namespace OneGodArmy
                         r.chest = ChestId.Royal;
                         r.gear.Add(Gear.Drop(Gear.GreatDrop));
                         if (Random.value < 0.3f && Gear.GrantUnique(s.world) is GearItem du) r.gear.Add(du);
+                    }
+                    break;
+                }
+                case GameMode.DailyChallenge:
+                {
+                    // first win of the day pays crystals, a chest and an item; replays give a little gold
+                    bool first = victory && !DailyChallenge.WonToday;
+                    r.gold = Mathf.RoundToInt((first ? DailyChallenge.FirstWinGold : DailyChallenge.ReplayGold) * frac * rewardMul) + bm.goldFromKills;
+                    r.playerXp = Mathf.RoundToInt(70 * frac);
+                    r.godXp = Mathf.RoundToInt(90 * frac);
+                    r.essence = victory ? 12 : 3;
+                    if (victory)
+                    {
+                        r.stars = 3;
+                        Profile.Data.challengesWon++;
+                    }
+                    if (first)
+                    {
+                        firstDaily = true;
+                        Profile.Data.challengeWon = BattleSetup.DailyKey;
+                        r.crystals = DailyChallenge.FirstWinCrystals;
+                        r.chest = ChestId.Battle;
+                        r.gear.Add(Gear.Drop(Gear.GoodDrop));
                     }
                     break;
                 }
@@ -190,6 +215,9 @@ namespace OneGodArmy
                 r.meterChest = true;
             }
             r.meterAfter = Profile.Data.chestMeter;
+            r.passBefore = SeasonPass.Points;
+            SeasonPass.AddPoints(SeasonPass.PointsFor(s, victory, firstDaily, Mathf.Max(0, bm.wave - (s.startWave - 1))));
+            r.passAfter = SeasonPass.Points;
             if (!Profile.Data.tutorialDone && victory) Profile.Data.tutorialDone = true;
             Profile.Save();
             return r;

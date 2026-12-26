@@ -20,6 +20,9 @@ namespace OneGodArmy
         /// <summary>Daily Boss: today's boss fight (Titan Hunt rules plus a daily rule and guards).</summary>
         public bool daily;
         public WaveModifier dailyRule;
+        /// <summary>Daily Challenge: 5 waves in a reached world with the rule of the day.</summary>
+        public bool challenge;
+        public ChallengeRule challengeRule;
 
         public WorldDefinition World => GameDatabase.Instance.World(world);
         public bool IsWorldBossStage => mode == GameMode.Campaign && stage == World.stageCount - 1;
@@ -31,6 +34,7 @@ namespace OneGodArmy
             GameMode.TitanHunt => daily ? $"Daily Boss: {World.boss.displayName}" : $"Titan Hunt: {World.boss.displayName}",
             GameMode.TowerOfGods => $"Tower of Gods - Floor {floor + 1}",
             GameMode.DivineDungeon => "Divine Dungeon",
+            GameMode.DailyChallenge => "Daily Challenge",
             _ => "Battle",
         };
 
@@ -86,6 +90,23 @@ namespace OneGodArmy
             s.dailyRule = DailyRules[(seed * 13 + 5) % DailyRules.Length];
             s.power = db.World(s.world).difficulty * 1.25f;
             s.FillDeck();
+            return s;
+        }
+
+        /// <summary>Today's challenge: a reached world picked by the date, 5 waves, one twist for everyone.</summary>
+        public static BattleSetup Challenge()
+        {
+            var db = GameDatabase.Instance;
+            int seed = int.Parse(DailyKey);
+            int open = 0;
+            for (int i = 0; i < db.worlds.Count; i++) if (Profile.WorldUnlocked(i)) open = i + 1;
+            var s = new BattleSetup { mode = GameMode.DailyChallenge, challenge = true, god = Profile.Data.selectedGod, waveCount = 5 };
+            s.world = (seed * 5 + 1) % Mathf.Max(1, open);
+            s.stage = 4;
+            s.challengeRule = DailyChallenge.Today;
+            s.power = db.World(s.world).difficulty * (1f + 4 * db.config.balance.stagePowerStep);
+            s.FillDeck();
+            s.deck = DailyChallenge.Deck(s.god, s.challengeRule, s.deck);
             return s;
         }
 
@@ -171,7 +192,7 @@ namespace OneGodArmy
                     power *= 1f + waveIndex * 0.07f;
                     break;
             }
-            count = Mathf.Min(count, 40);
+            count = Mathf.Min(Mathf.RoundToInt(count * DailyChallenge.EnemyCountMul(s)), 60);
 
             float t = 0.6f;
             for (int i = 0; i < count; i++)

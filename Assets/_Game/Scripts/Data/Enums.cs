@@ -78,7 +78,7 @@ namespace OneGodArmy
         DamageReduction, TankHealthPct, RangedDamagePct, HealingPct, FlyingPct, ElementalResonance, Phalanx
     }
 
-    public enum GameMode { Campaign, EndlessSurvival, TitanHunt, TowerOfGods, DivineDungeon, GodVsGod }
+    public enum GameMode { Campaign, EndlessSurvival, TitanHunt, TowerOfGods, DivineDungeon, GodVsGod, DailyChallenge }
 
     public enum EnemyArchetype { Grunt, Brute, Archer, Flyer, Runner, Shaman, Boss }
 

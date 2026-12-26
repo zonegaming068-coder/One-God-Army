@@ -515,3 +515,49 @@ FREE: OPEN	GRATIS: ABRIR	GRÁTIS: ABRIR	GRATUIT : OUVRIR	GRATIS: ÖFFNEN
 FREE: SPIN	GRATIS: GIRAR	GRÁTIS: GIRAR	GRATUIT : TOURNER	GRATIS: DREHEN
 FREE: x2	GRATIS: x2	GRÁTIS: x2	GRATUIT : x2	GRATIS: x2
 FREE: NEW CHOICES	GRATIS: NUEVAS OPCIONES	GRÁTIS: NOVAS ESCOLHAS	GRATUIT : NOUVEAUX CHOIX	GRATIS: NEUE AUSWAHL
+DAILY CHALLENGE	DESAFÍO DIARIO	DESAFIO DIÁRIO	DÉFI DU JOUR	TÄGLICHE HERAUSFORDERUNG
+Daily Challenge	Desafío diario	Desafio diário	Défi du jour	Tägliche Herausforderung
+CHALLENGE	DESAFÍO	DESAFIO	DÉFI	HERAUSFORDERUNG
+ARCHERS & MAGES	ARQUEROS Y MAGOS	ARQUEIROS E MAGOS	ARCHERS ET MAGES	BOGENSCHÜTZEN & MAGIER
+SHIELD WALL	MURO DE ESCUDOS	MURALHA DE ESCUDOS	MUR DE BOUCLIERS	SCHILDWALL
+MANA RUSH	FIEBRE DE MANÁ	FÚRIA DE MANA	RUÉE DE MANA	MANA-RAUSCH
+SILENT GODS	DIOSES SILENCIADOS	DEUSES SILENCIADOS	DIEUX SILENCIEUX	STUMME GÖTTER
+GLASS ARMY	EJÉRCITO DE CRISTAL	EXÉRCITO DE VIDRO	ARMÉE DE VERRE	GLÄSERNE ARMEE
+LAND OF GIANTS	TIERRA DE GIGANTES	TERRA DE GIGANTES	PAYS DES GÉANTS	LAND DER RIESEN
+THE SWARM	EL ENJAMBRE	O ENXAME	LA NUÉE	DER SCHWARM
+Only ranged heroes and mages join your army.	Solo héroes a distancia y magos se unen a tu ejército.	Só heróis à distância e magos entram no seu exército.	Seuls les héros à distance et les mages rejoignent ton armée.	Nur Fernkämpfer und Magier ziehen mit deiner Armee.
+Only tanks and melee fighters join your army.	Solo tanques y luchadores cuerpo a cuerpo se unen a tu ejército.	Só tanques e lutadores corpo a corpo entram no seu exército.	Seuls les tanks et les combattants au corps à corps rejoignent ton armée.	Nur Tanks und Nahkämpfer ziehen mit deiner Armee.
+Mana flows twice as fast, but half again as many enemies come.	El maná fluye el doble de rápido, pero llegan un 50% más de enemigos.	A mana flui duas vezes mais rápido, mas vêm 50% mais inimigos.	Le mana coule deux fois plus vite, mais 50 % d'ennemis en plus arrivent.	Mana fließt doppelt so schnell, aber es kommen 50 % mehr Feinde.
+Your god's powers are sealed. Mana flows 30% faster.	Los poderes de tu dios están sellados. El maná fluye un 30% más rápido.	Os poderes do seu deus estão selados. A mana flui 30% mais rápido.	Les pouvoirs de ton dieu sont scellés. Le mana coule 30 % plus vite.	Die Kräfte deines Gottes sind versiegelt. Mana fließt 30 % schneller.
+Your heroes hit 60% harder but have half their health.	Tus héroes golpean un 60% más fuerte pero tienen la mitad de salud.	Seus heróis batem 60% mais forte, mas têm metade da vida.	Tes héros frappent 60 % plus fort mais ont moitié moins de vie.	Deine Helden schlagen 60 % härter zu, haben aber nur halbe Lebenspunkte.
+Half as many enemies, but each is huge and strong.	La mitad de enemigos, pero cada uno es enorme y fuerte.	Metade dos inimigos, mas cada um é enorme e forte.	Deux fois moins d'ennemis, mais chacun est énorme et fort.	Halb so viele Feinde, aber jeder ist riesig und stark.
+Twice as many enemies, each with half the health.	El doble de enemigos, cada uno con la mitad de salud.	O dobro de inimigos, cada um com metade da vida.	Deux fois plus d'ennemis, chacun avec moitié moins de vie.	Doppelt so viele Feinde, jeder mit halben Lebenspunkten.
+5 waves in {0}. Same challenge for every player today.	5 oleadas en {0}. El mismo desafío para todos hoy.	5 ondas em {0}. O mesmo desafio para todos hoje.	5 vagues dans {0}. Le même défi pour tous aujourd'hui.	5 Wellen in {0}. Heute dieselbe Herausforderung für alle.
+Won today! New challenge in {0}.\nPlay again for a little gold.	¡Ganado hoy! Nuevo desafío en {0}.\nJuega otra vez por un poco de oro.	Vencido hoje! Novo desafio em {0}.\nJogue de novo por um pouco de ouro.	Gagné aujourd'hui ! Nouveau défi dans {0}.\nRejoue pour un peu d'or.	Heute gewonnen! Neue Herausforderung in {0}.\nSpiel nochmal für etwas Gold.
+First win today: {0} Crystals, {1} Gold, a chest and an item	Primera victoria de hoy: {0} cristales, {1} de oro, un cofre y un objeto	Primeira vitória hoje: {0} cristais, {1} de ouro, um baú e um item	Première victoire du jour : {0} cristaux, {1} or, un coffre et un objet	Erster Sieg heute: {0} Kristalle, {1} Gold, eine Truhe und ein Gegenstand
+OLYMPUS PASS	PASE DEL OLIMPO	PASSE DO OLIMPO	PASSE DE L'OLYMPE	OLYMP-PASS
+PASS	PASE	PASSE	PASSE	PASS
+{0} SEASON  •  ends in {1}d {2}h	TEMPORADA DE {0}  •  termina en {1}d {2}h	TEMPORADA DE {0}  •  termina em {1}d {2}h	SAISON DE {0}  •  fin dans {1}j {2}h	SAISON {0}  •  endet in {1}T {2}Std
+SEASON COMPLETE!	¡TEMPORADA COMPLETA!	TEMPORADA COMPLETA!	SAISON TERMINÉE !	SAISON ABGESCHLOSSEN!
+TIER {0}  •  {1}/{2} to the next	NIVEL {0}  •  {1}/{2} para el siguiente	NÍVEL {0}  •  {1}/{2} para o próximo	PALIER {0}  •  {1}/{2} pour le suivant	STUFE {0}  •  {1}/{2} bis zur nächsten
+Win battles for {0} points, lose for {1}. First daily boss or challenge win: +{2}.	Gana batallas: {0} puntos; pierde: {1}. Primera victoria diaria de jefe o desafío: +{2}.	Vencer batalhas: {0} pontos; perder: {1}. Primeira vitória diária de chefe ou desafio: +{2}.	Victoire : {0} points, défaite : {1}. Première victoire du jour contre le boss ou au défi : +{2}.	Sieg: {0} Punkte, Niederlage: {1}. Erster täglicher Boss- oder Herausforderungssieg: +{2}.
+CLAIM ({0})	RECLAMAR ({0})	RESGATAR ({0})	RÉCUPÉRER ({0})	ABHOLEN ({0})
+PLAY TO EARN TIERS	JUEGA PARA SUBIR DE NIVEL	JOGUE PARA SUBIR DE NÍVEL	JOUE POUR GAGNER DES PALIERS	SPIELE FÜR NEUE STUFEN
+{0} rewards claimed!	¡{0} recompensas reclamadas!	{0} recompensas resgatadas!	{0} récompenses récupérées !	{0} Belohnungen abgeholt!
+Olympus Pass tier {0} reached!	¡Nivel {0} del Pase del Olimpo alcanzado!	Nível {0} do Passe do Olimpo alcançado!	Palier {0} du Passe de l'Olympe atteint !	Olymp-Pass Stufe {0} erreicht!
+OLYMPUS PASS +{0}  •  tier {1}/{2}	PASE DEL OLIMPO +{0}  •  nivel {1}/{2}	PASSE DO OLIMPO +{0}  •  nível {1}/{2}	PASSE DE L'OLYMPE +{0}  •  palier {1}/{2}	OLYMP-PASS +{0}  •  Stufe {1}/{2}
+Bronze Armory	Armería de bronce	Arsenal de bronze	Armurerie de bronze	Bronze-Waffentruhe
+Silver Armory	Armería de plata	Arsenal de prata	Armurerie d'argent	Silber-Waffentruhe
+Golden Armory	Armería de oro	Arsenal de ouro	Armurerie d'or	Gold-Waffentruhe
+JANUARY	ENERO	JANEIRO	JANVIER	JANUAR
+FEBRUARY	FEBRERO	FEVEREIRO	FÉVRIER	FEBRUAR
+MARCH	MARZO	MARÇO	MARS	MÄRZ
+APRIL	ABRIL	ABRIL	AVRIL	APRIL
+MAY	MAYO	MAIO	MAI	MAI
+JUNE	JUNIO	JUNHO	JUIN	JUNI
+JULY	JULIO	JULHO	JUILLET	JULI
+AUGUST	AGOSTO	AGOSTO	AOÛT	AUGUST
+SEPTEMBER	SEPTIEMBRE	SETEMBRO	SEPTEMBRE	SEPTEMBER
+OCTOBER	OCTUBRE	OUTUBRO	OCTOBRE	OKTOBER
+NOVEMBER	NOVIEMBRE	NOVEMBRO	NOVEMBRE	NOVEMBER
+DECEMBER	DICIEMBRE	DEZEMBRO	DÉCEMBRE	DEZEMBER
