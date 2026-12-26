@@ -129,12 +129,9 @@ namespace OneGodArmy
             var ped = Sprite("pedestalShadow", SpriteFactory.Shadow, Color.white, -870);
             ped.transform.position = new Vector3(0, godY - 0.1f, 0);
             ped.transform.localScale = new Vector3(3.4f, 1.2f, 1);
-            var pedTop = Sprite("pedestal", SpriteFactory.Shaded(SpriteFactory.Shape.Circle), w.groundA.Lerp(Color.white, 0.25f), -869);
+            var pedTop = Sprite("pedestal", PropArt.Dais(PropArt.Marble(w), w.accent), Color.white, -869);
             pedTop.transform.position = new Vector3(0, godY, 0);
-            pedTop.transform.localScale = new Vector3(2.1f, 0.75f, 1);
-            var pedRim = Sprite("pedestalRim", SpriteFactory.RingSprite, Palette.Gold, -868, true);
-            pedRim.transform.position = new Vector3(0, godY, 0);
-            pedRim.transform.localScale = new Vector3(2.2f, 0.8f, 1);
+            pedTop.transform.localScale = new Vector3(0.95f, 0.95f, 1);
             var pedGlow = Sprite("pedestalGlow", SpriteFactory.Glow, god.visual.glow.WithAlpha(0.45f), -867, true);
             pedGlow.transform.position = new Vector3(0, godY, 0);
             pedGlow.transform.localScale = new Vector3(4.5f, 1.8f, 1);
@@ -196,58 +193,40 @@ namespace OneGodArmy
             root.SetParent(transform, false);
             root.position = new Vector3(x, y, 0);
             root.localScale = Vector3.one * s;
-            var rock = Child(root, "rock", SpriteFactory.Shaded(SpriteFactory.Shape.Triangle), w.groundB.Mul(0.7f), order);
-            rock.transform.localPosition = new Vector3(0, -0.55f, 0);
-            rock.transform.localRotation = Quaternion.Euler(0, 0, 180);
-            rock.transform.localScale = new Vector3(1.2f, 0.9f, 1);
-            var top = Child(root, "top", SpriteFactory.Shaded(SpriteFactory.Shape.Circle), w.groundA.Lerp(w.accent, 0.1f), order + 1);
-            top.transform.localScale = new Vector3(1.45f, 0.35f, 1);
-            // temple
-            int cols = 2 + rnd.Next(0, 3);
-            for (int i = 0; i < cols; i++)
-            {
-                var c = Child(root, "col", SpriteFactory.Shaded(SpriteFactory.Shape.Box, 0.04f), Color.white.Mul(0.93f), order + 2);
-                c.transform.localPosition = new Vector3(Mathf.Lerp(-0.45f, 0.45f, cols == 1 ? 0.5f : (float)i / (cols - 1)), 0.32f, 0);
-                c.transform.localScale = new Vector3(0.08f, 0.45f, 1);
-            }
-            var roof = Child(root, "roof", SpriteFactory.Shaded(SpriteFactory.Shape.Triangle, 0.04f), w.accent.Lerp(Color.white, 0.5f), order + 3);
-            roof.transform.localPosition = new Vector3(0, 0.68f, 0);
-            roof.transform.localScale = new Vector3(0.75f, 0.22f, 1);
-            var glow = Child(root, "glow", SpriteFactory.Glow, w.accent.WithAlpha(0.3f), order - 1, true);
-            glow.transform.localScale = Vector3.one * 2.6f;
+            var glow = Child(root, "glow", SpriteFactory.Glow, w.accent.WithAlpha(0.25f), order - 1, true);
+            glow.transform.localScale = Vector3.one * 2.2f;
+            var art = Child(root, "rock", PropArt.Island(w.groundB * 0.85f, PropArt.IslandTop(w), PropArt.Marble(w), w.accent, rnd.Next(0, 3)), Color.Lerp(Color.white, w.fog, 0.25f), order);
+            art.transform.localScale = Vector3.one * 1.6f;
+            if (rnd.Next(0, 2) == 0) art.flipX = true;
             return root;
         }
 
         void Column(Vector3 pos, WorldDefinition w)
         {
             var shadow = Sprite("colShadow", SpriteFactory.Shadow, Color.white, -860);
-            shadow.transform.position = pos + new Vector3(0, -0.05f, 0);
-            shadow.transform.localScale = new Vector3(0.9f, 0.3f, 1);
-            var col = Sprite("column", SpriteFactory.Shaded(SpriteFactory.Shape.Box, 0.04f), w.groundA.Lerp(Color.white, 0.55f), Mathf.RoundToInt(-pos.y * 100f));
-            col.transform.position = pos + new Vector3(0, 0.75f, 0);
-            col.transform.localScale = new Vector3(0.3f, 1.25f, 1);
-            var cap = Sprite("capital", SpriteFactory.Shaded(SpriteFactory.Shape.Box, 0.05f), w.accent.Lerp(Color.white, 0.4f), Mathf.RoundToInt(-pos.y * 100f) + 1);
-            cap.transform.position = pos + new Vector3(0, 1.55f, 0);
-            cap.transform.localScale = new Vector3(0.42f, 0.12f, 1);
-            var bas = Sprite("base", SpriteFactory.Shaded(SpriteFactory.Shape.Box, 0.05f), w.groundB.Lerp(Color.white, 0.3f), Mathf.RoundToInt(-pos.y * 100f) + 1);
-            bas.transform.position = pos + new Vector3(0, 0.0f, 0);
-            bas.transform.localScale = new Vector3(0.42f, 0.12f, 1);
+            shadow.transform.position = pos + new Vector3(0.12f, -0.02f, 0);
+            shadow.transform.localScale = new Vector3(1f, 0.32f, 1);
+            var col = Sprite("column", PropArt.Column(PropArt.Marble(w), w.accent), Color.white, Mathf.RoundToInt(-pos.y * 100f));
+            col.transform.position = pos + new Vector3(0, -0.08f, 0);
+            col.transform.localScale = new Vector3(0.48f, 0.42f, 1);
         }
 
         void Brazier(Vector3 pos, Color flame)
         {
-            var bowl = Sprite("brazier", SpriteFactory.Shaded(SpriteFactory.Shape.Crescent), new Color(0.55f, 0.4f, 0.25f), Mathf.RoundToInt(-pos.y * 100f));
-            bowl.transform.position = pos + new Vector3(0, 0.25f, 0);
-            bowl.transform.rotation = Quaternion.Euler(0, 0, -90);
-            bowl.transform.localScale = new Vector3(0.28f, 0.35f, 1);
+            var shadow = Sprite("brazierShadow", SpriteFactory.Shadow, Color.white, -860);
+            shadow.transform.position = pos + new Vector3(0, 0.02f, 0);
+            shadow.transform.localScale = new Vector3(0.7f, 0.22f, 1);
+            var bowl = Sprite("brazier", PropArt.Brazier(new Color(1f, 0.6f, 0.2f)), Color.white, Mathf.RoundToInt(-pos.y * 100f));
+            bowl.transform.position = pos + new Vector3(0, -0.05f, 0);
+            bowl.transform.localScale = Vector3.one * 0.55f;
             var glow = Sprite("brazierGlow", SpriteFactory.Glow, new Color(1f, 0.6f, 0.2f, 0.6f), 13000, true);
-            glow.transform.position = pos + new Vector3(0, 0.45f, 0);
+            glow.transform.position = pos + new Vector3(0, 0.55f, 0);
             glow.transform.localScale = Vector3.one * 1.6f;
             bobbers.Add((glow.transform, glow.transform.position, 7f, 0f));
             var fireRoot = new GameObject("fire").transform;
             fireRoot.SetParent(transform, false);
-            fireRoot.position = pos + new Vector3(0, 0.4f, 0);
-            var ps = Fx.CreateAmbient(fireRoot, new Color(1f, 0.6f, 0.2f, 1f), new Vector2(0.15f, 0.05f), 14, 0.8f, 0.22f, -0.2f, SpriteFactory.SoftDot, true, 13001);
+            fireRoot.position = pos + new Vector3(0, 0.48f, 0);
+            var ps = Fx.CreateAmbient(fireRoot, new Color(1f, 0.6f, 0.2f, 1f), new Vector2(0.3f, 0.05f), 16, 0.8f, 0.22f, -0.2f, SpriteFactory.SoftDot, true, 13001);
             var main = ps.main;
             main.startLifetime = new ParticleSystem.MinMaxCurve(0.4f, 0.8f);
         }

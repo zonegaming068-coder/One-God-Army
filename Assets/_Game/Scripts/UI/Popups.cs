@@ -649,15 +649,9 @@ namespace OneGodArmy
             // temple drawn from shapes
             var t = UI.Rect(b, "temple");
             t.Place(new Vector2(0.5f, 1), new Vector2(0, -370), new Vector2(400, 320));
-            var roof = UI.Img(t, SpriteFactory.Shaded(SpriteFactory.Shape.Triangle), new Color(0.95f, 0.9f, 0.8f), "roof");
-            roof.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -50), new Vector2(420, 110));
-            for (int i = 0; i < 4; i++)
-            {
-                var col = UI.Img(t, SpriteFactory.Shaded(SpriteFactory.Shape.Box), new Color(0.92f, 0.88f, 0.8f), "col");
-                col.rectTransform.Place(new Vector2(0.5f, 0), new Vector2(-135 + i * 90, 140), new Vector2(46, 200));
-            }
-            var stepI = UI.Img(t, SpriteFactory.Shaded(SpriteFactory.Shape.Box), new Color(0.8f, 0.75f, 0.68f), "step");
-            stepI.rectTransform.Place(new Vector2(0.5f, 0), new Vector2(0, 25), new Vector2(420, 50));
+            var temple = UI.Img(t, PropArt.Temple(new Color(0.96f, 0.93f, 0.86f), Palette.Gold), Color.white, "templeArt");
+            temple.rectTransform.Stretch(-20, -10, -20, 0);
+            temple.preserveAspect = true;
             UIAnimator.On(t).bob = 5;
 
             int pending = Profile.TemplePending();

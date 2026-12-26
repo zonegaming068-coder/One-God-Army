@@ -268,11 +268,9 @@ namespace OneGodArmy
                 }
                 default:
                 {
-                    var cup = Img(rt, SpriteFactory.Shaded(SpriteFactory.Shape.Crescent), col, "cup");
-                    cup.rectTransform.Stretch();
-                    cup.rectTransform.localRotation = Quaternion.Euler(0, 0, 90);
-                    var st = Img(rt, SpriteFactory.Shaded(SpriteFactory.Shape.Star, 0f), Color.white, "star");
-                    st.rectTransform.Stretch(size * 0.3f, size * 0.25f, size * 0.3f, size * 0.35f);
+                    var cup = Img(rt, BlessingIcons.Ui(BlessingIcons.UiIcon.Trophy), Color.white, "cup");
+                    cup.rectTransform.Stretch(-size * 0.1f, -size * 0.1f, -size * 0.1f, -size * 0.1f);
+                    cup.preserveAspect = true;
                     break;
                 }
             }

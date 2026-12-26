@@ -188,18 +188,12 @@ namespace OneGodArmy
                 float y = 0.3f + (float)rnd.NextDouble() * 0.55f;
                 float s = 120 + (float)rnd.NextDouble() * 180;
                 isl.Place(new Vector2(x, y), Vector2.zero, new Vector2(s, s));
-                var rock = UI.Img(isl, SpriteFactory.Shaded(SpriteFactory.Shape.Triangle), g.backgroundBottom.Lerp(g.themeColor, 0.25f).WithAlpha(0.85f), "rock");
-                rock.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(0, -s * 0.2f), new Vector2(s, s * 0.7f));
-                rock.rectTransform.localRotation = Quaternion.Euler(0, 0, 180);
-                var top = UI.Img(isl, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), g.themeColor.Lerp(Color.white, 0.4f).WithAlpha(0.85f), "top");
-                top.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(0, s * 0.12f), new Vector2(s * 1.15f, s * 0.28f));
-                for (int c = 0; c < 3; c++)
-                {
-                    var col = UI.Img(isl, SpriteFactory.Shaded(SpriteFactory.Shape.Box, 0.03f), new Color(1f, 0.97f, 0.9f, 0.8f), "col");
-                    col.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2((c - 1) * s * 0.25f, s * 0.32f), new Vector2(s * 0.08f, s * 0.35f));
-                }
-                var roof = UI.Img(isl, SpriteFactory.Shaded(SpriteFactory.Shape.Triangle, 0.03f), g.accentColor.Lerp(Color.white, 0.5f).WithAlpha(0.85f), "roof");
-                roof.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(0, s * 0.55f), new Vector2(s * 0.75f, s * 0.2f));
+                var world = GameDatabase.Instance.worlds[Mathf.Clamp(g.id == GodId.Hades ? 1 : 0, 0, GameDatabase.Instance.worlds.Count - 1)];
+                var art = UI.Img(isl, PropArt.Island(Color.Lerp(world.groundB, g.backgroundBottom, 0.35f), PropArt.IslandTop(world), PropArt.Marble(world), g.accentColor, i % 3),
+                    Color.Lerp(Color.white, g.backgroundTop, 0.3f + (1f - s / 300f) * 0.35f), "island");
+                art.rectTransform.Stretch(-s * 0.2f, -s * 0.2f, -s * 0.2f, -s * 0.2f);
+                art.preserveAspect = true;
+                if (i % 2 == 1) art.rectTransform.localScale = new Vector3(-1, 1, 1);
                 var a = UIAnimator.On(isl);
                 a.bob = 10 + (float)rnd.NextDouble() * 12;
                 a.bobSpeed = 0.5f + (float)rnd.NextDouble() * 0.6f;

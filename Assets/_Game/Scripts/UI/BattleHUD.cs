@@ -183,11 +183,11 @@ namespace OneGodArmy
 
             // God abilities
             var god = bm.godDef;
-            activeBtn = AbilityButton(bottom, god.active.name, god.themeColor, new Vector2(0, 1), new Vector2(110, 60), () => bm.CastActive(), out activeFill, out activeGlow, out activeCdText);
-            ultBtn = AbilityButton(bottom, god.ultimate.name, god.accentColor, new Vector2(1, 1), new Vector2(-110, 60), () => bm.CastUltimate(), out ultFill, out ultGlow, out ultCdText);
+            activeBtn = AbilityButton(bottom, god.active.name, god.themeColor, BlessingIcons.Ability(god, 1), new Vector2(0, 1), new Vector2(110, 60), () => bm.CastActive(), out activeFill, out activeGlow, out activeCdText);
+            ultBtn = AbilityButton(bottom, god.ultimate.name, god.accentColor, BlessingIcons.Ability(god, 2), new Vector2(1, 1), new Vector2(-110, 60), () => bm.CastUltimate(), out ultFill, out ultGlow, out ultCdText);
         }
 
-        Button AbilityButton(Transform parent, string label, Color color, Vector2 anchor, Vector2 pos, System.Action onClick, out Image fill, out Image glow, out TextMeshProUGUI cdText)
+        Button AbilityButton(Transform parent, string label, Color color, Sprite art, Vector2 anchor, Vector2 pos, System.Action onClick, out Image fill, out Image glow, out TextMeshProUGUI cdText)
         {
             var holder = UI.Rect(parent, "ability_" + label);
             holder.Place(anchor, pos, new Vector2(170, 170));
@@ -201,8 +201,22 @@ namespace OneGodArmy
             btn.onClick.AddListener(() => onClick());
             var inner = UI.Img(holder, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), color, "inner");
             inner.rectTransform.Stretch(12, 12, 12, 12);
-            var icon = UI.Img(inner.transform, SpriteFactory.Shaded(bm.godDef.id == GodId.Hades ? SpriteFactory.Shape.Crescent : bm.godDef.id == GodId.Poseidon ? SpriteFactory.Shape.Teardrop : SpriteFactory.Shape.Star, 0.05f), Color.white, "icon");
-            icon.rectTransform.Stretch(30, 30, 30, 30);
+            Image icon;
+            if (art != null)
+            {
+                inner.gameObject.AddComponent<Mask>().showMaskGraphic = true;
+                icon = UI.Img(inner.transform, art, Color.white, "icon");
+                icon.rectTransform.Stretch(-4, -4, -4, -4);
+                icon.preserveAspect = true;
+                var shine = UI.Img(holder, SpriteFactory.Glow, new Color(1f, 1f, 1f, 0.18f), "shine");
+                shine.rectTransform.Place(new Vector2(0.38f, 0.7f), Vector2.zero, new Vector2(90, 60));
+                shine.raycastTarget = false;
+            }
+            else
+            {
+                icon = UI.Img(inner.transform, SpriteFactory.Shaded(bm.godDef.id == GodId.Hades ? SpriteFactory.Shape.Crescent : bm.godDef.id == GodId.Poseidon ? SpriteFactory.Shape.Teardrop : SpriteFactory.Shape.Star, 0.05f), Color.white, "icon");
+                icon.rectTransform.Stretch(30, 30, 30, 30);
+            }
             fill = UI.Img(holder, SpriteFactory.Circle, new Color(0, 0, 0, 0.65f), "cooldown");
             fill.rectTransform.Stretch(12, 12, 12, 12);
             fill.type = Image.Type.Filled;
