@@ -142,7 +142,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -156,7 +156,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 240
+  spritePixelsToUnits: 62.5
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -205,11 +205,11 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: WebGL
-    maxTextureSize: 1024
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: 29
     textureCompression: 1
-    compressionQuality: 35
+    compressionQuality: 70
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
@@ -249,12 +249,12 @@ TextureImporter:
       name: chaos_primordial_10
       rect:
         serializedVersion: 2
-        x: 1196
-        y: 1206
-        width: 299
-        height: 301
+        x: 513
+        y: 846
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -271,12 +271,12 @@ TextureImporter:
       name: chaos_primordial_11
       rect:
         serializedVersion: 2
-        x: 1495
-        y: 1206
-        width: 299
-        height: 301
+        x: 684
+        y: 846
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -293,12 +293,12 @@ TextureImporter:
       name: chaos_primordial_12
       rect:
         serializedVersion: 2
-        x: 0
-        y: 905
-        width: 299
-        height: 301
+        x: 855
+        y: 846
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -315,12 +315,12 @@ TextureImporter:
       name: chaos_primordial_13
       rect:
         serializedVersion: 2
-        x: 299
-        y: 905
-        width: 299
-        height: 301
+        x: 1026
+        y: 846
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -337,12 +337,12 @@ TextureImporter:
       name: chaos_primordial_14
       rect:
         serializedVersion: 2
-        x: 598
-        y: 905
-        width: 299
-        height: 301
+        x: 0
+        y: 705
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -359,12 +359,12 @@ TextureImporter:
       name: chaos_primordial_15
       rect:
         serializedVersion: 2
-        x: 897
-        y: 905
-        width: 299
-        height: 301
+        x: 171
+        y: 705
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -381,12 +381,12 @@ TextureImporter:
       name: chaos_primordial_16
       rect:
         serializedVersion: 2
-        x: 1196
-        y: 905
-        width: 299
-        height: 301
+        x: 342
+        y: 705
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -403,12 +403,12 @@ TextureImporter:
       name: chaos_primordial_17
       rect:
         serializedVersion: 2
-        x: 1495
-        y: 905
-        width: 299
-        height: 301
+        x: 513
+        y: 705
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -425,12 +425,12 @@ TextureImporter:
       name: chaos_primordial_18
       rect:
         serializedVersion: 2
-        x: 0
-        y: 604
-        width: 299
-        height: 301
+        x: 684
+        y: 705
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -447,12 +447,12 @@ TextureImporter:
       name: chaos_primordial_19
       rect:
         serializedVersion: 2
-        x: 299
-        y: 604
-        width: 299
-        height: 301
+        x: 855
+        y: 705
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -469,12 +469,12 @@ TextureImporter:
       name: chaos_primordial_20
       rect:
         serializedVersion: 2
-        x: 598
-        y: 604
-        width: 299
-        height: 301
+        x: 1026
+        y: 705
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -491,12 +491,12 @@ TextureImporter:
       name: chaos_primordial_21
       rect:
         serializedVersion: 2
-        x: 897
-        y: 604
-        width: 299
-        height: 301
+        x: 0
+        y: 564
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -513,12 +513,12 @@ TextureImporter:
       name: chaos_primordial_22
       rect:
         serializedVersion: 2
-        x: 1196
-        y: 604
-        width: 299
-        height: 301
+        x: 171
+        y: 564
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -535,12 +535,12 @@ TextureImporter:
       name: chaos_primordial_23
       rect:
         serializedVersion: 2
-        x: 1495
-        y: 604
-        width: 299
-        height: 301
+        x: 342
+        y: 564
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -557,12 +557,12 @@ TextureImporter:
       name: chaos_primordial_24
       rect:
         serializedVersion: 2
-        x: 0
-        y: 303
-        width: 299
-        height: 301
+        x: 513
+        y: 564
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -579,12 +579,12 @@ TextureImporter:
       name: chaos_primordial_25
       rect:
         serializedVersion: 2
-        x: 299
-        y: 303
-        width: 299
-        height: 301
+        x: 684
+        y: 564
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -601,12 +601,12 @@ TextureImporter:
       name: chaos_primordial_26
       rect:
         serializedVersion: 2
-        x: 598
-        y: 303
-        width: 299
-        height: 301
+        x: 855
+        y: 564
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -623,12 +623,12 @@ TextureImporter:
       name: chaos_primordial_27
       rect:
         serializedVersion: 2
-        x: 897
-        y: 303
-        width: 299
-        height: 301
+        x: 1026
+        y: 564
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -645,12 +645,12 @@ TextureImporter:
       name: chaos_primordial_28
       rect:
         serializedVersion: 2
-        x: 1196
-        y: 303
-        width: 299
-        height: 301
+        x: 0
+        y: 423
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -667,12 +667,12 @@ TextureImporter:
       name: chaos_primordial_29
       rect:
         serializedVersion: 2
-        x: 1495
-        y: 303
-        width: 299
-        height: 301
+        x: 171
+        y: 423
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -689,12 +689,12 @@ TextureImporter:
       name: chaos_primordial_30
       rect:
         serializedVersion: 2
-        x: 0
-        y: 2
-        width: 299
-        height: 301
+        x: 342
+        y: 423
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -711,12 +711,12 @@ TextureImporter:
       name: chaos_primordial_31
       rect:
         serializedVersion: 2
-        x: 299
-        y: 2
-        width: 299
-        height: 301
+        x: 513
+        y: 423
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -733,12 +733,12 @@ TextureImporter:
       name: chaos_primordial_32
       rect:
         serializedVersion: 2
-        x: 598
-        y: 2
-        width: 299
-        height: 301
+        x: 684
+        y: 423
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -755,12 +755,12 @@ TextureImporter:
       name: chaos_primordial_33
       rect:
         serializedVersion: 2
-        x: 897
-        y: 2
-        width: 299
-        height: 301
+        x: 855
+        y: 423
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -777,12 +777,12 @@ TextureImporter:
       name: chaos_primordial_34
       rect:
         serializedVersion: 2
-        x: 1196
-        y: 2
-        width: 299
-        height: 301
+        x: 1026
+        y: 423
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -799,12 +799,12 @@ TextureImporter:
       name: chaos_primordial_35
       rect:
         serializedVersion: 2
-        x: 1495
-        y: 2
-        width: 299
-        height: 301
+        x: 0
+        y: 282
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -822,11 +822,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 1507
-        width: 299
-        height: 301
+        y: 987
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -843,12 +843,12 @@ TextureImporter:
       name: chaos_primordial_01
       rect:
         serializedVersion: 2
-        x: 299
-        y: 1507
-        width: 299
-        height: 301
+        x: 171
+        y: 987
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -865,12 +865,12 @@ TextureImporter:
       name: chaos_primordial_02
       rect:
         serializedVersion: 2
-        x: 598
-        y: 1507
-        width: 299
-        height: 301
+        x: 342
+        y: 987
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -887,12 +887,12 @@ TextureImporter:
       name: chaos_primordial_03
       rect:
         serializedVersion: 2
-        x: 897
-        y: 1507
-        width: 299
-        height: 301
+        x: 513
+        y: 987
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -909,12 +909,12 @@ TextureImporter:
       name: chaos_primordial_04
       rect:
         serializedVersion: 2
-        x: 1196
-        y: 1507
-        width: 299
-        height: 301
+        x: 684
+        y: 987
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -931,12 +931,12 @@ TextureImporter:
       name: chaos_primordial_05
       rect:
         serializedVersion: 2
-        x: 1495
-        y: 1507
-        width: 299
-        height: 301
+        x: 855
+        y: 987
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -953,12 +953,12 @@ TextureImporter:
       name: chaos_primordial_06
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1206
-        width: 299
-        height: 301
+        x: 1026
+        y: 987
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -975,12 +975,12 @@ TextureImporter:
       name: chaos_primordial_07
       rect:
         serializedVersion: 2
-        x: 299
-        y: 1206
-        width: 299
-        height: 301
+        x: 0
+        y: 846
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -997,12 +997,12 @@ TextureImporter:
       name: chaos_primordial_08
       rect:
         serializedVersion: 2
-        x: 598
-        y: 1206
-        width: 299
-        height: 301
+        x: 171
+        y: 846
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1019,12 +1019,12 @@ TextureImporter:
       name: chaos_primordial_09
       rect:
         serializedVersion: 2
-        x: 897
-        y: 1206
-        width: 299
-        height: 301
+        x: 342
+        y: 846
+        width: 171
+        height: 141
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.20921986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1033,6 +1033,358 @@ TextureImporter:
       bones: []
       spriteID: 77ba96d5265f240b081fe354b72b7580
       internalID: 219166250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chaos_primordial_36
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 282
+        width: 171
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20921986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03609c961c6e748dc9fab9c233b83126
+      internalID: 1980452062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chaos_primordial_37
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 282
+        width: 171
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20921986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c49bd717e8d8d4fe0bf071e0c92cb23c
+      internalID: 1720896846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chaos_primordial_38
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 282
+        width: 171
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20921986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdc55df75467142da85180c56bfd44df
+      internalID: -653506034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chaos_primordial_39
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 282
+        width: 171
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20921986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b13a4b439d074f2e959a41e510f39aa
+      internalID: 298868618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chaos_primordial_40
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 282
+        width: 171
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20921986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 725a8f5b7c37c4181bf0e6ec97ff3221
+      internalID: 1250190304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chaos_primordial_41
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 282
+        width: 171
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20921986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c613dc0d5bd64ffba0578628c8d812e
+      internalID: 78404175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chaos_primordial_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 141
+        width: 171
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20921986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c30b318037354a0e89e875d68ce9057
+      internalID: 1367785210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chaos_primordial_43
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 141
+        width: 171
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20921986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 242ed79c64d4f4874adbd002798c98a4
+      internalID: -716954689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chaos_primordial_44
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 141
+        width: 171
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20921986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11912b25210b84f7f9c315a7504c76c2
+      internalID: 1835867241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chaos_primordial_45
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 141
+        width: 171
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20921986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ecfe5feee00741958af30ac852086be
+      internalID: 1028445879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chaos_primordial_46
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 141
+        width: 171
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20921986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f841a5dd74fd42c7b5650f6004fb1d0
+      internalID: -305848762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chaos_primordial_47
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 141
+        width: 171
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20921986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f52e352a6811e44789adfee05bd770aa
+      internalID: -1326395904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chaos_primordial_48
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 141
+        width: 171
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20921986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10b79f80bdf1f4ac59227f497edf72b0
+      internalID: 1049399592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chaos_primordial_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 171
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20921986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfbe20d51fc4e4a17ba525007a808a6f
+      internalID: -1692111340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chaos_primordial_50
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 0
+        width: 171
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20921986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4f79ca7e0826460babfb830d8aad8dd
+      internalID: 1164970391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chaos_primordial_51
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 0
+        width: 171
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20921986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0029ae51ed124b2db487fc3d9869515
+      internalID: -222002548
       vertices: []
       indices: 
       edges: []
@@ -1087,6 +1439,22 @@ TextureImporter:
       chaos_primordial_33: -6169315714549425015
       chaos_primordial_34: 6898803508896187154
       chaos_primordial_35: 352499096813878001
+      chaos_primordial_36: 1980452062
+      chaos_primordial_37: 1720896846
+      chaos_primordial_38: -653506034
+      chaos_primordial_39: 298868618
+      chaos_primordial_40: 1250190304
+      chaos_primordial_41: 78404175
+      chaos_primordial_42: 1367785210
+      chaos_primordial_43: -716954689
+      chaos_primordial_44: 1835867241
+      chaos_primordial_45: 1028445879
+      chaos_primordial_46: -305848762
+      chaos_primordial_47: -1326395904
+      chaos_primordial_48: 1049399592
+      chaos_primordial_49: -1692111340
+      chaos_primordial_50: 1164970391
+      chaos_primordial_51: -222002548
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

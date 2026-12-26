@@ -22,6 +22,22 @@ BOSSES = {
         "death": ("Dead", None, 8, False, None), "special": ("Attack", None, 7, False, 3),
         "entrance": ("Idle", slice(0, 6), 8, False, None), "enrage": ("Attack", [0, 1, 2, 0, 1, 2], 10, False, None),
         "special_ground_slam": ("Attack", None, 7, False, 3), "special_charge": ("Walk", None, 18, False, 6)}),
+    # one sheet, one row per clip (file "Sheet#row:count"); faces left in the source, so mirrored
+    "chaos_primordial": dict(src="Free/NightBorne", fs=80, k=4, cx=37, feet=64, ppu=125, mirror=True, bright=1.6, clips={
+        "idle": ("NightBorne#0:9", None, 10, True, None), "walk": ("NightBorne#1:6", None, 12, True, None),
+        "attack": ("NightBorne#2:12", None, 14, False, 9), "hit": ("NightBorne#3:5", None, 14, False, None),
+        "death": ("NightBorne#4:23", None, 14, False, None), "special": ("NightBorne#2:12", None, 11, False, 9),
+        "entrance": ("NightBorne#1:6", [0, 1, 2, 3, 4, 5, 0, 1], 12, False, None), "enrage": ("NightBorne#2:12", [2, 3, 4, 5, 6, 7, 8], 10, False, None),
+        "special_ground_slam": ("NightBorne#2:12", None, 11, False, 9), "special_summon": ("NightBorne#0:9", None, 12, False, 4),
+        "special_volley": ("NightBorne#2:12", None, 14, False, 9), "special_time_stop": ("NightBorne#2:12", None, 9, False, 9)}),
+    # 256x192 cells, one clip over two rows ("Sheet#row:count,row:count"); cells are padded to squares
+    "kraken": dict(src="Free/SharkWarrior", fs=256, fh=192, k=2, cx=113, feet=233, ppu=190, clips={
+        "idle": ("Role1#0:4,1:1", None, 8, True, None), "walk": ("Role1#2:4,3:2", None, 10, True, None),
+        "attack": ("Role1#4:4,5:2", None, 10, False, 2), "hit": ("Role1#6:1,7:2", None, 10, False, None),
+        "death": ("Role1#8:4,9:3", None, 9, False, None), "special": ("Role1#4:4,5:2", None, 8, False, 2),
+        "entrance": ("Role1#6:4,7:2", None, 9, False, None),
+        "special_ground_slam": ("Role1#6:4,7:2", None, 10, False, 4), "special_summon": ("Role1#0:4,1:1", None, 8, False, 3),
+        "special_regeneration": ("Role1#0:4,1:1", None, 6, False, 3)}),
     "cerberus": dict(src="CraftPix/EvilWizard2", fs=250, k=2, cx=128, feet=167, ppu=120, clips={
         "idle": ("Idle", None, 10, True, None), "walk": ("Run", None, 12, True, None),
         "attack": ("Attack1", None, 12, False, 4), "hit": ("Take_hit", None, 12, False, None),
@@ -38,11 +54,30 @@ def main(bid):
     os.makedirs(grid_dir, exist_ok=True)
     fs, k = c["fs"], c["k"]
     feet_y = FW - B.GROUND * FW
-    ox, oy = int(FW / 2 - c["cx"] * k), int(feet_y - c["feet"] * k)
+    cx = fs - c["cx"] if c.get("mirror") else c["cx"]
+    ox, oy = int(FW / 2 - cx * k), int(feet_y - c["feet"] * k)
+
+    fh = c.get("fh", fs)
 
     def strip(name):
+        rows = [(0, None)]
+        if "#" in name:
+            name, rc = name.split("#")
+            rows = [tuple(int(x) for x in part.split(":")) for part in rc.split(",")]
         s = Image.open(os.path.join(src, name + ".png")).convert("RGBA")
-        return [s.crop((i * fs, 0, i * fs + fs, fs)) for i in range(s.width // fs)]
+        fr = []
+        for row, count in rows:
+            for i in range(count or s.width // fs):
+                cell = s.crop((i * fs, row * fh, i * fs + fs, row * fh + fh))
+                if fh != fs:  # pad to a square, figure at the bottom
+                    sq = Image.new("RGBA", (fs, fs), (0, 0, 0, 0))
+                    sq.paste(cell, (0, fs - fh))
+                    cell = sq
+                fr.append(cell)
+        if c.get("bright"):  # lift very dark art so it reads on the dark arenas
+            from PIL import ImageEnhance
+            fr = [Image.merge("RGBA", (*ImageEnhance.Brightness(f.convert("RGB")).enhance(c["bright"]).split(), f.getchannel("A"))) for f in fr]
+        return [f.transpose(Image.FLIP_LEFT_RIGHT) for f in fr] if c.get("mirror") else fr
 
     def grid(frames, out):
         cols, rows = 4, (len(frames) + 3) // 4
@@ -60,7 +95,7 @@ def main(bid):
         fr = fr if sel is None else (fr[sel] if isinstance(sel, slice) else [fr[i] for i in sel])
         grid(fr, name)
         anims.append({"animation": name, "path": "grid/%s.png" % name, "frames": len(fr), "frameWidth": FW, "frameHeight": FW, "fps": fps, "loop": loop, "impactFrame": imp})
-    cache["Idle"][0].resize((512, 512), Image.NEAREST).save(os.path.join(grid_dir, "portrait.png"))
+    cache[c["clips"]["idle"][0]][0].resize((512, 512), Image.NEAREST).save(os.path.join(grid_dir, "portrait.png"))
 
     m = json.load(open(os.path.join(B.SRC, "manifest.json")))
     e = dict([x for x in m["enemies"] if x["id"] == bid][0])
