@@ -138,7 +138,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 240
+  spritePixelsToUnits: 150
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -191,7 +191,7 @@ TextureImporter:
     resizeAlgorithm: 0
     textureFormat: 29
     textureCompression: 1
-    compressionQuality: 35
+    compressionQuality: 70
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
@@ -231,12 +231,12 @@ TextureImporter:
       name: minotaur_king_10
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1014
-        width: 342
-        height: 338
+        x: 1036
+        y: 766
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -253,12 +253,12 @@ TextureImporter:
       name: minotaur_king_11
       rect:
         serializedVersion: 2
-        x: 342
-        y: 1014
-        width: 342
-        height: 338
+        x: 1295
+        y: 766
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -275,12 +275,12 @@ TextureImporter:
       name: minotaur_king_12
       rect:
         serializedVersion: 2
-        x: 684
-        y: 1014
-        width: 342
-        height: 338
+        x: 0
+        y: 575
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -297,12 +297,12 @@ TextureImporter:
       name: minotaur_king_13
       rect:
         serializedVersion: 2
-        x: 1026
-        y: 1014
-        width: 342
-        height: 338
+        x: 259
+        y: 575
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -319,12 +319,12 @@ TextureImporter:
       name: minotaur_king_14
       rect:
         serializedVersion: 2
-        x: 1368
-        y: 1014
-        width: 342
-        height: 338
+        x: 518
+        y: 575
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -341,12 +341,12 @@ TextureImporter:
       name: minotaur_king_15
       rect:
         serializedVersion: 2
-        x: 0
-        y: 676
-        width: 342
-        height: 338
+        x: 777
+        y: 575
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -363,12 +363,12 @@ TextureImporter:
       name: minotaur_king_16
       rect:
         serializedVersion: 2
-        x: 342
-        y: 676
-        width: 342
-        height: 338
+        x: 1036
+        y: 575
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -385,12 +385,12 @@ TextureImporter:
       name: minotaur_king_17
       rect:
         serializedVersion: 2
-        x: 684
-        y: 676
-        width: 342
-        height: 338
+        x: 1295
+        y: 575
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -407,12 +407,12 @@ TextureImporter:
       name: minotaur_king_18
       rect:
         serializedVersion: 2
-        x: 1026
-        y: 676
-        width: 342
-        height: 338
+        x: 0
+        y: 384
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -429,12 +429,12 @@ TextureImporter:
       name: minotaur_king_19
       rect:
         serializedVersion: 2
-        x: 1368
-        y: 676
-        width: 342
-        height: 338
+        x: 259
+        y: 384
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -451,12 +451,12 @@ TextureImporter:
       name: minotaur_king_20
       rect:
         serializedVersion: 2
-        x: 0
-        y: 338
-        width: 342
-        height: 338
+        x: 518
+        y: 384
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -473,12 +473,12 @@ TextureImporter:
       name: minotaur_king_21
       rect:
         serializedVersion: 2
-        x: 342
-        y: 338
-        width: 342
-        height: 338
+        x: 777
+        y: 384
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -495,12 +495,12 @@ TextureImporter:
       name: minotaur_king_22
       rect:
         serializedVersion: 2
-        x: 684
-        y: 338
-        width: 342
-        height: 338
+        x: 1036
+        y: 384
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -517,12 +517,12 @@ TextureImporter:
       name: minotaur_king_23
       rect:
         serializedVersion: 2
-        x: 1026
-        y: 338
-        width: 342
-        height: 338
+        x: 1295
+        y: 384
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -539,12 +539,12 @@ TextureImporter:
       name: minotaur_king_24
       rect:
         serializedVersion: 2
-        x: 1368
-        y: 338
-        width: 342
-        height: 338
+        x: 0
+        y: 193
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -561,12 +561,12 @@ TextureImporter:
       name: minotaur_king_25
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 342
-        height: 338
+        x: 259
+        y: 193
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -583,12 +583,12 @@ TextureImporter:
       name: minotaur_king_26
       rect:
         serializedVersion: 2
-        x: 342
-        y: 0
-        width: 342
-        height: 338
+        x: 518
+        y: 193
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -605,12 +605,12 @@ TextureImporter:
       name: minotaur_king_27
       rect:
         serializedVersion: 2
-        x: 684
-        y: 0
-        width: 342
-        height: 338
+        x: 777
+        y: 193
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -627,12 +627,12 @@ TextureImporter:
       name: minotaur_king_28
       rect:
         serializedVersion: 2
-        x: 1026
-        y: 0
-        width: 342
-        height: 338
+        x: 1036
+        y: 193
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -649,12 +649,12 @@ TextureImporter:
       name: minotaur_king_29
       rect:
         serializedVersion: 2
-        x: 1368
-        y: 0
-        width: 342
-        height: 338
+        x: 1295
+        y: 193
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -672,11 +672,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 1690
-        width: 342
-        height: 338
+        y: 957
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -693,12 +693,12 @@ TextureImporter:
       name: minotaur_king_01
       rect:
         serializedVersion: 2
-        x: 342
-        y: 1690
-        width: 342
-        height: 338
+        x: 259
+        y: 957
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -715,12 +715,12 @@ TextureImporter:
       name: minotaur_king_02
       rect:
         serializedVersion: 2
-        x: 684
-        y: 1690
-        width: 342
-        height: 338
+        x: 518
+        y: 957
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -737,12 +737,12 @@ TextureImporter:
       name: minotaur_king_03
       rect:
         serializedVersion: 2
-        x: 1026
-        y: 1690
-        width: 342
-        height: 338
+        x: 777
+        y: 957
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -759,12 +759,12 @@ TextureImporter:
       name: minotaur_king_04
       rect:
         serializedVersion: 2
-        x: 1368
-        y: 1690
-        width: 342
-        height: 338
+        x: 1036
+        y: 957
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -781,12 +781,12 @@ TextureImporter:
       name: minotaur_king_05
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1352
-        width: 342
-        height: 338
+        x: 1295
+        y: 957
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -803,12 +803,12 @@ TextureImporter:
       name: minotaur_king_06
       rect:
         serializedVersion: 2
-        x: 342
-        y: 1352
-        width: 342
-        height: 338
+        x: 0
+        y: 766
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -825,12 +825,12 @@ TextureImporter:
       name: minotaur_king_07
       rect:
         serializedVersion: 2
-        x: 684
-        y: 1352
-        width: 342
-        height: 338
+        x: 259
+        y: 766
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -847,12 +847,12 @@ TextureImporter:
       name: minotaur_king_08
       rect:
         serializedVersion: 2
-        x: 1026
-        y: 1352
-        width: 342
-        height: 338
+        x: 518
+        y: 766
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -869,12 +869,12 @@ TextureImporter:
       name: minotaur_king_09
       rect:
         serializedVersion: 2
-        x: 1368
-        y: 1352
-        width: 342
-        height: 338
+        x: 777
+        y: 766
+        width: 259
+        height: 191
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.007853403}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -883,6 +883,116 @@ TextureImporter:
       bones: []
       spriteID: 5df16056959f3426b93e0af0b961a703
       internalID: 1293191500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minotaur_king_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 259
+        height: 191
+      alignment: 9
+      pivot: {x: 0.5, y: 0.007853403}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 670e21d15805e459daa27877099e75b3
+      internalID: -929062790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minotaur_king_31
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 2
+        width: 259
+        height: 191
+      alignment: 9
+      pivot: {x: 0.5, y: 0.007853403}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 907af7ae908864166a4a44ac58d0d004
+      internalID: -1731537945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minotaur_king_32
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 2
+        width: 259
+        height: 191
+      alignment: 9
+      pivot: {x: 0.5, y: 0.007853403}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b905a282bc7044562b5d0544787b36c8
+      internalID: -558804167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minotaur_king_33
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 2
+        width: 259
+        height: 191
+      alignment: 9
+      pivot: {x: 0.5, y: 0.007853403}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48b9d889207e8410d8dfc73a5fba6131
+      internalID: 2065764194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minotaur_king_34
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 2
+        width: 259
+        height: 191
+      alignment: 9
+      pivot: {x: 0.5, y: 0.007853403}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e85b595e0a164e2aa5af594aef4c1e6
+      internalID: -1748193569
       vertices: []
       indices: 
       edges: []
@@ -931,6 +1041,11 @@ TextureImporter:
       minotaur_king_27: 4263836692754259091
       minotaur_king_28: 6531313225605456888
       minotaur_king_29: 1738355953687714711
+      minotaur_king_30: -929062790
+      minotaur_king_31: -1731537945
+      minotaur_king_32: -558804167
+      minotaur_king_33: 2065764194
+      minotaur_king_34: -1748193569
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
