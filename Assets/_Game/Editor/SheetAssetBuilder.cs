@@ -33,6 +33,7 @@ namespace OneGodArmy.EditorTools
             Build("ArtSource/HeroEffects/fx_sprites.json", "Assets/_Game/Art/Fx", "fx", "FxSheets", 1024);
             Build("ArtSource/HeroEffects/ui_sprites.json", "Assets/_Game/Art/UIAnim", "ui", "UISheets", 2048);
             AssetDatabase.SaveAssets();
+            PvfxBuilder.Build(); // PVFX pixel effects replace / extend the pack's VFX sheets
         }
 
         static void Build(string json, string dir, string prefix, string libName, int maxSize)

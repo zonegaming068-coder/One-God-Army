@@ -120,13 +120,15 @@ namespace OneGodArmy
         public static void BossEntrance(Unit b)
         {
             if (b == null || b.view == null) return;
-            SheetFx.Play("physical_impact", new Vector3(b.Pos.x, b.Pos.y + 0.1f, 0), 4f, new Color(1f, 0.45f, 0.3f, 0.8f), true, 19100);
+            if (!SheetFx.Play("boss_roar", new Vector3(b.Pos.x, b.Pos.y + 0.4f, 0), 4.5f, Color.white, false, 19100))
+                SheetFx.Play("physical_impact", new Vector3(b.Pos.x, b.Pos.y + 0.1f, 0), 4f, new Color(1f, 0.45f, 0.3f, 0.8f), true, 19100);
         }
 
         public static void Enrage(Unit b)
         {
             if (b == null || b.view == null) return;
-            SheetFx.Play("fire_impact", b.view.CenterWorld, 3.5f * Mathf.Max(1f, b.view.Height / 1.5f), new Color(1f, 0.3f, 0.15f), true, 19200, b.transform, 0f, 0.8f);
+            if (!SheetFx.Play("enrage_flare", b.view.CenterWorld, 2.6f * Mathf.Max(1f, b.view.Height / 1.5f), Color.white, false, 19200, b.transform, 1.6f))
+                SheetFx.Play("fire_impact", b.view.CenterWorld, 3.5f * Mathf.Max(1f, b.view.Height / 1.5f), new Color(1f, 0.3f, 0.15f), true, 19200, b.transform, 0f, 0.8f);
         }
 
         /// <summary>Mechanic tell over the boss (clip key: ground_slam, summon, charge, volley, regeneration, time_stop).</summary>
@@ -135,7 +137,7 @@ namespace OneGodArmy
             if (b == null || b.view == null) return;
             switch (mech)
             {
-                case "ground_slam": SheetFx.Play("physical_impact", new Vector3(b.Pos.x, b.Pos.y, 0), 4.5f, new Color(1f, 0.55f, 0.3f, 0.8f), true, 19100, null, 0f, 0.7f); break;
+                case "ground_slam": if (SheetFx.Play("ground_slam", new Vector3(b.Pos.x, b.Pos.y + 0.2f, 0), 4.5f, Color.white, false, 19100)) break; SheetFx.Play("physical_impact", new Vector3(b.Pos.x, b.Pos.y, 0), 4.5f, new Color(1f, 0.55f, 0.3f, 0.8f), true, 19100, null, 0f, 0.7f); break;
                 case "summon": SheetFx.Play("hades_portal", new Vector3(b.Pos.x, b.Pos.y + 0.8f, 0), 3f, new Color(1f, 0.4f, 0.35f, 0.8f), true, 19100); break;
                 case "charge": SheetFx.Play("haste", b.view.CenterWorld, 2.8f, new Color(1f, 0.5f, 0.3f, 0.8f), true, 19100, b.transform); break;
                 case "volley": SheetFx.Play("fire_impact", b.view.CenterWorld + Vector3.up * 0.4f, 2.4f, new Color(1f, 0.35f, 0.25f, 0.8f), true, 19100, b.transform); break;

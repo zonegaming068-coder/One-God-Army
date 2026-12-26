@@ -66,6 +66,8 @@ namespace OneGodArmy
             e.baseAlpha = color.a;
             e.started = Time.time;
             e.r.sprite = s.frames[0];
+            if (s.fullColor) { color = new Color(1f, 1f, 1f, Mathf.Max(0.9f, color.a)); additive = false; }
+            e.baseAlpha = color.a;
             e.r.sharedMaterial = additive ? Mats.Additive : Mats.Sprite;
             e.r.sortingOrder = order;
             e.r.color = color;

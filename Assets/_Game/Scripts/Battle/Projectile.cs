@@ -83,9 +83,12 @@ namespace OneGodArmy
             if (sheet != null)
             {
                 sheetR.sprite = sheet.frames[0];
-                sheetR.color = (s == ProjectileStyle.Fireball ? new Color(1f, 0.55f, 0.15f) : tint.Lerp(Color.white, 0.25f)).WithAlpha(0.85f);
-                sheetR.transform.localScale = Vector3.one * (0.85f / sheet.frameWorld);
+                sheetR.color = sheet.fullColor ? Color.white : (s == ProjectileStyle.Fireball ? new Color(1f, 0.55f, 0.15f) : tint.Lerp(Color.white, 0.25f)).WithAlpha(0.85f);
+                sheetR.sharedMaterial = sheet.fullColor ? Mats.Sprite : Mats.Additive;
+                sheetR.transform.localScale = Vector3.one * ((sheet.fullColor ? 1.1f : 0.85f) / sheet.frameWorld);
             }
+            // a full-colour flight sprite is the whole projectile: no procedural core under it
+            body.gameObject.SetActive(sheet == null || !sheet.fullColor);
             glow.sprite = SpriteFactory.Glow;
             glow.color = tint.WithAlpha(0.7f);
             body.color = Color.white;
@@ -161,8 +164,9 @@ namespace OneGodArmy
                 sheetT += dt;
                 int n = sheet.frames.Length;
                 int inner = Mathf.Max(1, n - 2);
-                sheetR.sprite = sheet.frames[n > 2 ? 1 + Mathf.FloorToInt(sheetT * sheet.fps) % inner : 0];
-                sheetR.transform.rotation = Quaternion.Euler(0, 0, ang);
+                // PVFX flight loops use every frame and point right; the pack's sheets point up with fade frames at the ends
+                sheetR.sprite = sheet.fullColor ? sheet.frames[Mathf.FloorToInt(sheetT * sheet.fps) % n] : sheet.frames[n > 2 ? 1 + Mathf.FloorToInt(sheetT * sheet.fps) % inner : 0];
+                sheetR.transform.rotation = Quaternion.Euler(0, 0, sheet.fullColor ? ang + 90f : ang);
             }
 
             if (piercing)

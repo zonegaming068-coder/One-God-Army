@@ -22,6 +22,8 @@ namespace OneGodArmy
             public bool loop;
             [Tooltip("World size of one full source frame at scale 1 (VFX).")]
             public float frameWorld = 1.7f;
+            [Tooltip("Full-colour art (PVFX pixel effects): played untinted with alpha blending.")]
+            public bool fullColor;
             public float Length => frames == null ? 0f : frames.Length / Mathf.Max(1f, fps);
         }
 
