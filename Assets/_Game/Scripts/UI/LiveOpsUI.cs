@@ -175,6 +175,66 @@ namespace OneGodArmy
             }
         }
 
+        // ------------------------------------------------------------------ armory chests
+
+        /// <summary>Shop section: equipment-only chests, and a free Bronze one each day for an ad.</summary>
+        public static void ArmoryShop(RectTransform content, MainMenu m)
+        {
+            var note = UI.Row(content, 60);
+            UI.Text(note, "Weapons, helmets, armor and rings for your god. Better chests, rarer items.", 28, Palette.TextDim, false).rectTransform.Stretch();
+            if (Ads.Available)
+            {
+                bool ready = GearChests.FreeAvailable;
+                var k0 = GearChests.Kinds[0];
+                var row = UI.Row(content, 170);
+                var panel = UI.Panel(row, new Color(0.22f, 0.16f, 0.12f, 0.95f), "adArmory");
+                panel.rectTransform.Stretch();
+                var art = ChestArt.Create(panel.transform, k0.Def, 130);
+                art.Place(new Vector2(0, 0.5f), new Vector2(90, 0), new Vector2(130, 130));
+                UIAnimator.On(art).bob = 4;
+                UI.Text(panel.transform, "FREE ARMORY CHEST", 42, Color.white, true, TextAlignmentOptions.Left).rectTransform.Stretch(180, 20, 400, 70);
+                UI.Text(panel.transform, ready ? "Watch an ad, get a Bronze Armory. Once a day." : "Come back tomorrow for another one", 28, Palette.TextLight, false, TextAlignmentOptions.Left).rectTransform.Stretch(180, 90, 400, 16);
+                var b = UI.Button(panel.transform, ready ? "AD: OPEN" : "TOMORROW", ready ? Palette.ButtonOrange : Palette.ButtonGray, () =>
+                {
+                    if (!GearChests.FreeAvailable) return;
+                    Ads.Rewarded(ok =>
+                    {
+                        if (!ok) { Toaster.Show("No ad right now. Try again later."); return; }
+                        var reward = GearChests.OpenFree();
+                        ChestOpening.Show(m.canvas.transform, reward, () => m.Rebuild());
+                    });
+                }, 320, 120, 44);
+                b.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-190, 0), new Vector2(320, 120));
+                if (ready) UIAnimator.On(b).pulse = 0.04f;
+            }
+            var kinds = GearChests.Kinds;
+            var tiles = UI.Row(content, 470);
+            for (int i = 0; i < kinds.Length; i++)
+                ArmoryTile(tiles, kinds[i], new Vector2((i + 0.5f) / kinds.Length, 0.5f), m);
+        }
+
+        static void ArmoryTile(RectTransform row, GearChests.Kind k, Vector2 anchor, MainMenu m)
+        {
+            var tile = UI.Panel(row, Color.Lerp(Palette.PanelDark, k.wood, 0.45f), "armory_" + k.id);
+            tile.rectTransform.Place(anchor, Vector2.zero, new Vector2(320, 460));
+            var glow = UI.Img(tile.transform, SpriteFactory.Glow, k.trim.WithAlpha(0.45f), "glow");
+            glow.rectTransform.Place(new Vector2(0.5f, 0.6f), Vector2.zero, new Vector2(300, 300));
+            var chest = ChestArt.Create(tile.transform, k.Def, 170);
+            chest.Place(new Vector2(0.5f, 0.6f), Vector2.zero, new Vector2(170, 170));
+            UIAnimator.On(chest).bob = 5;
+            var sw = UI.Img(tile.transform, BlessingIcons.Gear(GearSlot.Weapon, 0), Color.white, "item");
+            sw.rectTransform.Place(new Vector2(0.5f, 0.6f), new Vector2(90, -50), new Vector2(90, 90));
+            sw.preserveAspect = true;
+            UI.Text(tile.transform, k.name.ToUpperInvariant(), 34, Color.white, true).rectTransform.HBand(1, -16, 50, 6, 6, 1f);
+            UI.Text(tile.transform, k.blurb, 24, Palette.TextLight, false).rectTransform.HBand(0, 132, 56, 10, 10, 0f);
+            var buy = UI.Button(tile.transform, k.price.ToString(), Palette.ButtonGreen, () =>
+            {
+                if (GearChests.Buy(k, out var reward)) { Sfx.Play("ui_purchase"); ChestOpening.Show(m.canvas.transform, reward, () => m.Rebuild()); }
+            }, 260, 96, 42);
+            buy.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 66), new Vector2(260, 96));
+            UI.Icon(buy.transform, Currency.Crystals, 50).Place(new Vector2(0, 0.5f), new Vector2(40, 0), new Vector2(50, 50));
+        }
+
         // ------------------------------------------------------------------ cosmetics
 
         /// <summary>Shop section: card frames and arena themes.</summary>

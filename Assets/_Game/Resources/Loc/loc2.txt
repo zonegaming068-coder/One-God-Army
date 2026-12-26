@@ -479,3 +479,13 @@ Starlight	Luz estelar	Luz estelar	Lumière d'étoile	Sternenlicht
 EQUIPPED	EQUIPADO	EQUIPADO	ÉQUIPÉ	AUSGERÜSTET
 BATTLEFIELDS	CAMPOS DE BATALLA	CAMPOS DE BATALHA	CHAMPS DE BATAILLE	SCHLACHTFELDER
 Each world's own floor	El suelo de cada mundo	O chão de cada mundo	Le sol de chaque monde	Der Boden jeder Welt
+ARMORY CHESTS	COFRES DE ARMERÍA	BAÚS DE ARSENAL	COFFRES D'ARMURERIE	WAFFENTRUHEN
+Weapons, helmets, armor and rings for your god. Better chests, rarer items.	Armas, cascos, armaduras y anillos para tu dios. Mejores cofres, objetos más raros.	Armas, elmos, armaduras e anéis para o seu deus. Baús melhores, itens mais raros.	Armes, casques, armures et anneaux pour ton dieu. Meilleurs coffres, objets plus rares.	Waffen, Helme, Rüstungen und Ringe für deinen Gott. Bessere Truhen, seltenere Gegenstände.
+FREE ARMORY CHEST	COFRE DE ARMERÍA GRATIS	BAÚ DE ARSENAL GRÁTIS	COFFRE D'ARMURERIE GRATUIT	GRATIS-WAFFENTRUHE
+Watch an ad, get a Bronze Armory. Once a day.	Mira un anuncio y llévate una Armería de bronce. Una vez al día.	Assista a um anúncio e ganhe um Arsenal de bronze. Uma vez por dia.	Regarde une pub pour une Armurerie de bronze. Une fois par jour.	Sieh Werbung und erhalte eine Bronze-Waffentruhe. Einmal am Tag.
+BRONZE ARMORY	ARMERÍA DE BRONCE	ARSENAL DE BRONZE	ARMURERIE DE BRONZE	BRONZE-WAFFENTRUHE
+SILVER ARMORY	ARMERÍA DE PLATA	ARSENAL DE PRATA	ARMURERIE D'ARGENT	SILBER-WAFFENTRUHE
+GOLDEN ARMORY	ARMERÍA DE ORO	ARSENAL DE OURO	ARMURERIE D'OR	GOLD-WAFFENTRUHE
+2 items	2 objetos	2 itens	2 objets	2 Gegenstände
+3 items, one Epic or better	3 objetos, uno épico o mejor	3 itens, um épico ou melhor	3 objets, dont un épique ou mieux	3 Gegenstände, einer episch oder besser
+4 items, one Mythic or better	4 objetos, uno mítico o mejor	4 itens, um mítico ou melhor	4 objets, dont un mythique ou mieux	4 Gegenstände, einer mythisch oder besser

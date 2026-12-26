@@ -128,6 +128,7 @@ namespace OneGodArmy
         public string crystalChainDate = "";
         public int crystalChainStep;
         public string adChestDate = "";
+        public string adGearChestDate = "";
         public string wheelDate = "";
         public int wheelSpins;
         public string dailyOfferDate = "";

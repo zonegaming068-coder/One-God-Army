@@ -300,8 +300,10 @@ namespace OneGodArmy
             AddCur(Currency.Gold, reward.gold);
             AddCur(Currency.Crystals, reward.crystals);
             AddCur(Currency.DivineShards, reward.shards);
+            bool gearOnly = reward.cards.Count == 0 && reward.gear.Count > 0;
             foreach (var g in reward.gear)
             {
+                if (gearOnly) break;
                 var tile = GearUI.Tile(cur, g, 90, null);
                 tile.sizeDelta = new Vector2(90, 90);
             }
@@ -325,6 +327,26 @@ namespace OneGodArmy
                 UI.PopIn(cv.transform, 0.05f * i++);
                 var t = UI.Text(cell, $"x{card.count}" + (card.isNew ? " NEW" : ""), 38, card.isNew ? Palette.Positive : Color.white, true);
                 t.rectTransform.HBand(0, 0, 50, 0, 0, 0f);
+            }
+            if (gearOnly)
+            {
+                // an armory chest: big item tiles with name, rarity and main stat
+                glg.cellSize = new Vector2(380, 420);
+                glg.constraintCount = 2;
+                glg.spacing = new Vector2(30, 30);
+                foreach (var g in reward.gear.OrderByDescending(x => x.rarity))
+                {
+                    var cell = UI.Rect(grid, "item");
+                    var rc = Palette.Of(g.rarity);
+                    var glow = UI.Img(cell, SpriteFactory.Glow, rc.WithAlpha(0.55f), "glow");
+                    glow.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -130), new Vector2(330, 330));
+                    var tile = GearUI.Tile(cell, g, 220, null);
+                    tile.Place(new Vector2(0.5f, 1), new Vector2(0, -130), new Vector2(220, 220));
+                    UI.Text(cell, Gear.Name(g).ToUpperInvariant(), 32, Color.white, true).rectTransform.HBand(1, -260, 46, 0, 0, 1f);
+                    UI.Text(cell, Palette.Name(g.rarity) + "  •  " + Gear.SlotName(g.slot), 26, rc.Lerp(Color.white, 0.3f), true).rectTransform.HBand(1, -306, 36, 0, 0, 1f);
+                    UI.Text(cell, Gear.Line(Gear.DesignOf(g).main, Gear.MainValue(g)), 26, Palette.TextLight, false).rectTransform.HBand(1, -346, 36, 0, 0, 1f);
+                    UI.PopIn(cell, 0.08f * i++);
+                }
             }
             var ok = UI.Button(panel.transform, "COLLECT", Palette.ButtonGreen, Close, 520, 140, 58);
             ok.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 110), new Vector2(520, 140));

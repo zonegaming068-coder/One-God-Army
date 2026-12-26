@@ -17,7 +17,7 @@ namespace OneGodArmy
         public int gold, crystals, shards;
         public List<CardReward> cards = new List<CardReward>();
         public List<GearItem> gear = new List<GearItem>();
-        public Rarity BestRarity => cards.Count == 0 ? Rarity.Rare : cards.Max(c => c.hero.rarity);
+        public Rarity BestRarity => (Rarity)Mathf.Max(cards.Count == 0 ? 0 : (int)cards.Max(c => c.hero.rarity), gear.Count == 0 ? 0 : (int)gear.Max(g => g.rarity));
     }
 
     /// <summary>Rolls chest contents using each chest's configurable probabilities and the global guarantee rules.</summary>

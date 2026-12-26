@@ -492,6 +492,9 @@ namespace OneGodArmy
                 UI.Icon(b.transform, Currency.Crystals, 54).Place(new Vector2(0, 0.5f), new Vector2(42, 0), new Vector2(54, 54));
             }
 
+            Section(content, "ARMORY CHESTS");
+            LiveOpsUI.ArmoryShop(content, this);
+
             Section(content, "COSMETICS");
             LiveOpsUI.CosmeticsShop(content, this);
             refreshables[0] = () => BuildPage(0);
