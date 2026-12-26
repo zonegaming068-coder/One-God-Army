@@ -116,6 +116,7 @@ namespace OneGodArmy
                 return u;
             }
             // summon effect
+            if (u.Flying) Sfx.Play("cb_wings");
             u.view.PlaySpawn();
             HeroFx.Portal(u.Pos, h.god, h.rarity);
             Fx.Flash(u.view.CenterWorld, Palette.Of(h.rarity), 2.2f, 0.35f);
@@ -140,10 +141,13 @@ namespace OneGodArmy
             float hgt = u.view.Height * u.view.transform.localScale.y;
             int order = Mathf.RoundToInt(-u.Pos.y * 100f) + 10 + (u.Flying ? 3000 : 0);
             HadesFx.MinionSpawn(u.transform.position, hgt, hgt * 0.8f, u.Flying, order);
+            Schedule(HadesFx.SwapDelay * 0.5f, () => { if (u != null && !u.dead) Sfx.Play("hades_fog"); }); // the fog thickens over the risen skeleton
             Schedule(HadesFx.SwapDelay, () =>
             {
                 if (u == null || u.dead || !u.spawning) return;
                 u.spawning = false;
+                Sfx.Play("hades_reveal");
+                if (u.Flying) Sfx.Play("cb_wings");
                 if (HadesFx.LogTimings) Debug.Log($"[Hades] minion {u.hero?.id} revealed t={Time.time:0.000}");
                 u.view.gameObject.SetActive(true);
                 if (u.bar != null) u.bar.gameObject.SetActive(true);
@@ -218,6 +222,7 @@ namespace OneGodArmy
             if (e.archetype == EnemyArchetype.Runner) u.targeting = TargetPriority.Backline;
             if (HasModifier(WaveModifier.BloodMoon)) u.attackSpeedMul = 1f + Bal.bloodMoonAttackSpeed * modifierStrength;
             SetupTraits(u);
+            if (u.Flying) Sfx.Play("cb_wings");
             u.AttachBar(HealthBar.Create(unitRoot));
             enemies.Add(u);
             u.RefreshBar();
@@ -264,6 +269,7 @@ namespace OneGodArmy
             Banner?.Invoke(b.displayName.ToUpperInvariant(), new Color(1f, 0.35f, 0.25f));
             Fx.Shake(champion ? 0.25f : 0.45f, 0.8f);
             Fx.Flash(new Vector3(0, TopY - 1f, 0), new Color(1f, 0.3f, 0.2f), 10f, 0.8f);
+            CombatAudio.BossEntrance(u);
             Sfx.Music("boss");
         }
 
@@ -273,6 +279,7 @@ namespace OneGodArmy
             var godHeroes = GameDatabase.Instance.God(setup.god).heroes;
             var basis = setup.god == GodId.Hades ? godHeroes.First(h => h.displayName == "Skeleton Warrior") : godHeroes.First(h => h.rarity == Rarity.Rare);
             var u = SpawnHero(basis, pos, owner != null && owner.hero != null ? owner.heroLevel : HeroLevel(basis), 1, pool, powerMul);
+            Sfx.Play("{god}_spawn");
             return u;
         }
 
@@ -516,6 +523,7 @@ namespace OneGodArmy
         void ResolveAttack(Unit u, Unit target, bool ranged, bool proc)
         {
             u.attackCount++;
+            CombatAudio.Attack(u, proc);
 
             var targets = new List<Unit> { target };
             if (proc && u.ability == HeroAbility.Multishot) targets.AddRange(NearestEnemiesOf(u, target, Mathf.RoundToInt(u.abilityV1 * (u.stars >= 3 ? 1.5f : 1f)), 6f));
@@ -562,6 +570,7 @@ namespace OneGodArmy
                         p.Launch(u, tt, u.view.MuzzleWorld, u.damage, u.projectile, ElementColor(u), pierce, (proj, hitUnit) =>
                         {
                             if (hitUnit == null || !hitUnit.Alive) return;
+                            CombatAudio.ProjectileHit(u, hitUnit);
                             float dealt = DealDamage(u, hitUnit, proj.damage, u.element, true, false);
                             OnHitEffects(u, hitUnit, dealt, proc);
                         });
@@ -835,7 +844,7 @@ namespace OneGodArmy
             }
 
             if (t.hp <= 0f) Die(t, src);
-            if (t.isGod && (simTime - lastGodHitShake) > 0.5f && dealt > t.maxHp * 0.03f) { lastGodHitShake = simTime; Fx.Shake(0.08f, 0.15f); }
+            if (t.isGod && (simTime - lastGodHitShake) > 0.5f && dealt > t.maxHp * 0.03f) { lastGodHitShake = simTime; Fx.Shake(0.08f, 0.15f); CombatAudio.GodHurt(); }
             return dealt;
         }
 
@@ -908,6 +917,7 @@ namespace OneGodArmy
                 u.hp = u.maxHp * blessings.Sum(BlessingEffect.GodRevive) / 100f;
                 u.statuses.Clear();
                 Banner?.Invoke("IMMORTALITY!", new Color(1f, 0.9f, 0.4f));
+                Sfx.Play("{god}_revive");
                 GodGesture("revive"); // Hades: purple souls orbit him and restore his energy (standing heal, no corpse)
                 Fx.Flash(u.view.CenterWorld, new Color(1f, 0.9f, 0.5f), 6f, 0.8f);
                 Fx.Burst(u.view.CenterWorld, new Color(1f, 0.9f, 0.5f), 30, 5f, 0.3f, 1f, 1f);
@@ -962,6 +972,7 @@ namespace OneGodArmy
             u.dead = true;
             u.hp = 0;
             u.pendingImpact = null;
+            CombatAudio.Death(u);
             u.RefreshBar();
             Fx.Burst(u.view.CenterWorld, u.team == Team.Enemy ? new Color(1f, 0.85f, 0.5f) : new Color(0.7f, 0.85f, 1f), u.isBoss ? 40 : 8, u.isBoss ? 6f : 3f, 0.22f, 0.6f, 3f);
             Fx.Smoke(u.Pos, new Color(0.9f, 0.9f, 0.95f, 0.5f), u.isBoss ? 10 : 3, u.isBoss ? 1.5f : 0.5f);
@@ -1071,7 +1082,7 @@ namespace OneGodArmy
             if (!buildingArmy) MergeUnlocked?.Invoke(keep, gained);
             Profile.Data.stats.merges++;
             Profile.Track(QuestType.MergeHeroes, 1);
-            Sfx.Play("merge");
+            Sfx.Play(keep.stars >= 3 ? "merge_3star" : "merge_2star");
             Haptics.Medium();
             return true;
         }

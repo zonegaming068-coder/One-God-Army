@@ -84,6 +84,7 @@ namespace OneGodArmy
                     var c = BestClusterPoint(a.radius);
                     float r = a.radius * (evolution >= EvolutionStage.Ascended ? 1.3f : 1f);
                     SkyBolt(c, new Color(0.6f, 0.85f, 1f), 1.6f);
+                    Sfx.Play("zeus_impact");
                     HeroFx.GodAbility("thunderbolt", (Vector3)c + Vector3.up * 1.4f, 1.6f, new Color(0.6f, 0.88f, 1f));
                     Schedule(0.08f, () => SkyBolt(c + Random.insideUnitCircle * 0.5f, Color.white, 1f));
                     Fx.Burst(c, new Color(0.6f, 0.9f, 1f), 24, 6f, 0.25f, 0.5f, 2f);
@@ -101,9 +102,11 @@ namespace OneGodArmy
                     // root and poison land exactly once, on the slam's ground impact; then the hands sink away.
                     var c = BestClusterPoint(a.radius);
                     float cast = GodCastTime("special");
-                    Schedule(cast, () => HadesFx.SpectralHands(c, a.radius, Color.white));
+                    Schedule(cast, () => { HadesFx.SpectralHands(c, a.radius, Color.white); Sfx.Play("hades_hands_rise"); });
+                    Schedule(cast + HadesFx.HandsImpactDelay + 0.5f, () => Sfx.Play("hades_hands_vanish")); // hands sink after the slam
                     Schedule(cast + HadesFx.HandsImpactDelay, () =>
                     {
+                        Sfx.Play("hades_hands_slam");
                         if (state != State.Fighting) return;
                         if (HadesFx.LogTimings) Debug.Log($"[Hades] grasp damage t={Time.time:0.000} targets={InRadius(enemies, c, a.radius).Count}");
                         Fx.Ring(c, new Color(0.7f, 0.4f, 1f), a.radius * 2.2f, 0.5f);
@@ -145,6 +148,7 @@ namespace OneGodArmy
                 case GodAbilityType.TidalWave:
                 {
                     float waveY = GodY + 0.5f;
+                    Sfx.Play("pos_tidal_wave");
                     for (int k = -1; k <= 1; k++) HeroFx.GodAbility("tidal_wave", new Vector3(k * HalfWidth * 0.6f, waveY + 1.5f, 0), 1.6f, new Color(0.35f, 0.85f, 1f));
                     float hitWidth = a.radius;
                     var hitSet = new System.Collections.Generic.HashSet<Unit>();
@@ -247,7 +251,7 @@ namespace OneGodArmy
                                 UltHit(e, dmg * 0.35f, Element.Lightning, true);
                                 if (e.Alive) e.AddStatus(StatusType.Stun, 0.3f, 1f);
                             }
-                            if (alive.Count > 0) Fx.Shake(0.12f, 0.15f);
+                            if (alive.Count > 0) { Fx.Shake(0.12f, 0.15f); Sfx.Play("zeus_impact"); }
                         });
                     }
                     break;
@@ -289,6 +293,8 @@ namespace OneGodArmy
                     break;
             }
             Sfx.Play("ultimate");
+            CombatAudio.UltimateStarted();
+            Schedule(Mathf.Max(1f, u.duration), CombatAudio.UltimateEnded);
             return true;
         }
 
@@ -303,6 +309,7 @@ namespace OneGodArmy
             {
                 // Arrival: the boss stops at the field edge for its Entrance clip (mechanics start after it).
                 b.entrancePlayed = true;
+                CombatAudio.HeavyStep(b);
                 if (b.view.PlayEntrance()) { HeroFx.BossEntrance(b); Fx.Shake(0.2f, 0.35f); }
             }
 
@@ -315,6 +322,7 @@ namespace OneGodArmy
                 if (b.pendingImpact != null) { var prev = b.pendingImpact; b.pendingImpact = null; prev(); }
                 b.view.PlayEnrage();
                 HeroFx.Enrage(b);
+                CombatAudio.BossEnrage(b);
                 Fx.Shake(0.3f, 0.5f);
             }
 
@@ -336,6 +344,7 @@ namespace OneGodArmy
             };
             bool special = b.view.PlayMechanic(clipKey, mech == BossMechanic.GroundSlam ? 0.8f : mech == BossMechanic.Charge ? 0.5f : 0f);
             HeroFx.BossMechanic(b, clipKey);
+            CombatAudio.BossSpecial(b);
             switch (mech)
             {
                 case BossMechanic.GroundSlam:
@@ -373,6 +382,7 @@ namespace OneGodArmy
                     var dir = (target.Pos - start).normalized;
                     var end = start + dir * Mathf.Min(3.5f, Vector2.Distance(start, target.Pos) - 1f);
                     Fx.Number(b.view.HeadWorld, "CHARGE!", new Color(1f, 0.4f, 0.2f), 1f);
+                    Schedule(0.5f, () => { if (b.Alive) CombatAudio.HeavyStep(b); });
                     for (int i = 1; i <= 8; i++)
                     {
                         float k = i / 8f;

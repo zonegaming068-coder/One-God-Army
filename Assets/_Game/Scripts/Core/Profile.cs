@@ -161,6 +161,7 @@ namespace OneGodArmy
             if (!CanAfford(c, amount))
             {
                 Notify($"Not enough {Palette.Glyph(c)}");
+                if (!InSandbox) Sfx.Play("ui_error");
                 return false;
             }
             Add(c, -amount);

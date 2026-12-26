@@ -169,7 +169,7 @@ namespace OneGodArmy
             return t;
         }
 
-        public static Button Button(Transform parent, string label, Color color, Action onClick, float w = 360, float h = 120, float fontSize = 54, string name = "button")
+        public static Button Button(Transform parent, string label, Color color, Action onClick, float w = 360, float h = 120, float fontSize = 54, string name = "button", string sfx = "button")
         {
             var img = Img(parent, SpriteFactory.UIRound(32, 1), color, name, true);
             img.rectTransform.sizeDelta = new Vector2(w, h);
@@ -192,7 +192,7 @@ namespace OneGodArmy
                 t.fontSizeMin = 18;
                 t.fontSizeMax = fontSize;
             }
-            if (onClick != null) b.onClick.AddListener(() => { Sfx.Play("button"); onClick(); });
+            if (onClick != null) b.onClick.AddListener(() => { Sfx.Play(sfx); onClick(); });
             return b;
         }
 

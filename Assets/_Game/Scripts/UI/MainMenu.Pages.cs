@@ -40,7 +40,7 @@ namespace OneGodArmy
                 {
                     if (!Profile.God(gg.id).unlocked) { Toaster.Show($"Unlock {gg.displayName} in the Gods page"); return; }
                     armyGod = gg.id; BuildPage(1);
-                }, 0, 90, 40);
+                }, 0, 90, 40, sfx: unlocked ? "ui_tab" : "ui_locked");
                 if (!unlocked) b.GetComponent<Image>().color = Palette.ButtonGray.Mul(0.6f);
             }
 
@@ -82,11 +82,11 @@ namespace OneGodArmy
             filters.HBand(1, -555, 76, 24, 24, 1f);
             var fl = filters.gameObject.AddComponent<HorizontalLayoutGroup>();
             fl.spacing = 8; fl.childControlWidth = true; fl.childForceExpandWidth = true; fl.childControlHeight = true;
-            UI.Button(filters, "ALL", rarityFilter < 0 ? Palette.Gold : Palette.PanelLight, () => { rarityFilter = -1; BuildPage(1); }, 0, 76, 30);
+            UI.Button(filters, "ALL", rarityFilter < 0 ? Palette.Gold : Palette.PanelLight, () => { rarityFilter = -1; BuildPage(1); }, 0, 76, 30, sfx: "ui_tab");
             for (int r = 0; r < 5; r++)
             {
                 int rr = r;
-                var b = UI.Button(filters, Palette.Name((Rarity)r).Replace("SUPER ", "S."), rarityFilter == r ? Palette.Of((Rarity)r) : Palette.Of((Rarity)r).Mul(0.45f), () => { rarityFilter = rr; BuildPage(1); }, 0, 76, 28);
+                var b = UI.Button(filters, Palette.Name((Rarity)r).Replace("SUPER ", "S."), rarityFilter == r ? Palette.Of((Rarity)r) : Palette.Of((Rarity)r).Mul(0.45f), () => { rarityFilter = rr; BuildPage(1); }, 0, 76, 28, sfx: "ui_tab");
             }
 
             // collection grid
@@ -205,9 +205,9 @@ namespace OneGodArmy
                 UI.Text(rb.transform, "COMING SOON", 54, Color.white, true).rectTransform.Stretch(90, 14, 90, 12);
             }
 
-            var left = UI.Button(preview, "<", Palette.PanelLight, () => { godIndex = (godIndex - 1 + gods.Count) % gods.Count; BuildPage(3); }, 110, 150, 70);
+            var left = UI.Button(preview, "<", Palette.PanelLight, () => { godIndex = (godIndex - 1 + gods.Count) % gods.Count; BuildPage(3); CombatAudio.GodPreview(gods[godIndex].id); }, 110, 150, 70);
             left.GetComponent<RectTransform>().Place(new Vector2(0, 0.5f), new Vector2(70, 0), new Vector2(110, 150));
-            var right = UI.Button(preview, ">", Palette.PanelLight, () => { godIndex = (godIndex + 1) % gods.Count; BuildPage(3); }, 110, 150, 70);
+            var right = UI.Button(preview, ">", Palette.PanelLight, () => { godIndex = (godIndex + 1) % gods.Count; BuildPage(3); CombatAudio.GodPreview(gods[godIndex].id); }, 110, 150, 70);
             right.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-70, 0), new Vector2(110, 150));
 
             var name = UI.Text(p, g.displayName, 96, Color.white, true);
@@ -221,14 +221,14 @@ namespace OneGodArmy
             actions.HBand(1, -900, 120, 60, 60, 1f);
             if (!g.playable)
             {
-                var b = UI.Button(actions, "COMING SOON", Palette.ButtonGray, () => Toaster.Show($"{g.displayName} arrives in a future update"), 760, 120, 46);
+                var b = UI.Button(actions, "COMING SOON", Palette.ButtonGray, () => Toaster.Show($"{g.displayName} arrives in a future update"), 760, 120, 46, sfx: "ui_locked");
                 b.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(760, 120));
             }
             else if (!gp.unlocked)
             {
                 var b = UI.Button(actions, $"UNLOCK  {g.unlockCostCrystals}", Palette.ButtonGreen, () =>
                 {
-                    if (Profile.UnlockGod(g)) { bgGod = (GodId)(-1); BuildBackground(); BuildPage(3); Fx.Shake(0.1f); }
+                    if (Profile.UnlockGod(g)) { Sfx.Play("ui_god_unlock"); bgGod = (GodId)(-1); BuildBackground(); BuildPage(3); Fx.Shake(0.1f); }
                 }, 640, 120, 56);
                 b.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(640, 120));
                 var ic = UI.Icon(b.transform, Currency.Crystals, 70);
@@ -239,7 +239,7 @@ namespace OneGodArmy
                 bool selected = Profile.Data.selectedGod == g.id;
                 var sel = UI.Button(actions, selected ? "SELECTED" : "SELECT", selected ? Palette.ButtonGray : Palette.ButtonBlue, () =>
                 {
-                    Profile.Data.selectedGod = g.id; armyGod = g.id; Profile.Save(); bgGod = (GodId)(-1); BuildBackground(); BuildPage(3);
+                    Profile.Data.selectedGod = g.id; armyGod = g.id; Profile.Save(); CombatAudio.GodPreview(g.id); bgGod = (GodId)(-1); BuildBackground(); BuildPage(3);
                 }, 400, 120, 50);
                 sel.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), new Vector2(-215, 0), new Vector2(400, 120));
                 var cost = Profile.GodLevelCost(gp);
@@ -247,7 +247,8 @@ namespace OneGodArmy
                 string lbl = gp.level >= cfg.maxGodLevel ? "MAX LEVEL" : (evolve ? "EVOLVE" : "LEVEL UP") + $"  {UI.Format(cost.gold)}";
                 var up = UI.Button(actions, lbl, Profile.CanLevelGod(gp, out _) ? Palette.ButtonGreen : Palette.ButtonGray.Mul(0.9f), () =>
                 {
-                    if (Profile.LevelGod(gp)) { Fx.Shake(0.1f); UIFx.Celebrate("god_upgrade"); BuildPage(3); }
+                    if (Profile.LevelGod(gp)) { Sfx.Play("ui_god_upgrade"); Fx.Shake(0.1f); UIFx.Celebrate("god_upgrade"); BuildPage(3); }
+                    else Sfx.Play("ui_error");
                 }, 400, 120, 42);
                 up.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), new Vector2(215, 0), new Vector2(400, 120));
             }
@@ -277,8 +278,8 @@ namespace OneGodArmy
             }
 
             AbilityRow(content, "PASSIVE", g.passive.name, g.passive.description, g.themeColor, null, 0, BlessingIcons.Ability(g, 0));
-            AbilityRow(content, "ACTIVE", g.active.name, g.active.description + (g.playable ? $"  Cooldown {g.active.cooldown:0}s." : ""), g.themeColor, gp.unlocked && g.playable ? (System.Action)(() => { if (Profile.UpgradeGodAbility(gp, false)) BuildPage(3); }) : null, gp.activeLevel, BlessingIcons.Ability(g, 1));
-            AbilityRow(content, "ULTIMATE", g.ultimate.name, g.ultimate.description, g.accentColor, gp.unlocked && g.playable ? (System.Action)(() => { if (Profile.UpgradeGodAbility(gp, true)) BuildPage(3); }) : null, gp.ultimateLevel, BlessingIcons.Ability(g, 2));
+            AbilityRow(content, "ACTIVE", g.active.name, g.active.description + (g.playable ? $"  Cooldown {g.active.cooldown:0}s." : ""), g.themeColor, gp.unlocked && g.playable ? (System.Action)(() => { if (Profile.UpgradeGodAbility(gp, false)) { Sfx.Play("ui_god_upgrade"); BuildPage(3); } }) : null, gp.activeLevel, BlessingIcons.Ability(g, 1));
+            AbilityRow(content, "ULTIMATE", g.ultimate.name, g.ultimate.description, g.accentColor, gp.unlocked && g.playable ? (System.Action)(() => { if (Profile.UpgradeGodAbility(gp, true)) { Sfx.Play("ui_god_upgrade"); BuildPage(3); } }) : null, gp.ultimateLevel, BlessingIcons.Ability(g, 2));
 
             // evolution preview
             var evoHead = UI.Row(content, 60);
@@ -397,7 +398,7 @@ namespace OneGodArmy
             fd.rectTransform.Stretch(30, 90, 400, 16);
             var fb = UI.Button(fp.transform, Profile.FreeRewardAvailable ? "CLAIM" : "TOMORROW", Profile.FreeRewardAvailable ? Palette.ButtonGreen : Palette.ButtonGray, () =>
             {
-                if (Profile.ClaimFreeReward()) { Toaster.Show("Gift claimed!"); BuildPage(0); }
+                if (Profile.ClaimFreeReward()) { Sfx.Play("ui_reward"); Toaster.Show("Gift claimed!"); BuildPage(0); }
             }, 320, 120, 48);
             fb.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-190, 0), new Vector2(320, 120));
             if (Profile.FreeRewardAvailable) UIAnimator.On(fb).pulse = 0.04f;
@@ -438,7 +439,7 @@ namespace OneGodArmy
                 amt.rectTransform.HBand(0.32f, 0, 70);
                 var buy = UI.Button(tile.transform, pack.crystals.ToString(), Palette.ButtonBlue, () =>
                 {
-                    if (Profile.TrySpend(Currency.Crystals, pack.crystals)) { Profile.Add(Currency.Gold, pack.gold); Profile.Save(); Toaster.Show($"+{UI.Format(pack.gold)} Gold"); }
+                    if (Profile.TrySpend(Currency.Crystals, pack.crystals)) { Sfx.Play("ui_purchase"); Profile.Add(Currency.Gold, pack.gold); Profile.Save(); Toaster.Show($"+{UI.Format(pack.gold)} Gold"); }
                 }, 240, 90, 44);
                 buy.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 60), new Vector2(240, 90));
                 UI.Icon(buy.transform, Currency.Crystals, 48).Place(new Vector2(0, 0.5f), new Vector2(40, 0), new Vector2(48, 48));
@@ -462,6 +463,7 @@ namespace OneGodArmy
                     if (Profile.Data.dailyOffersBought.Contains(key)) return;
                     if (Profile.TrySpend(Currency.Gold, price))
                     {
+                        Sfx.Play("ui_purchase");
                         Profile.AddHeroCards(hero.id, count);
                         Profile.Data.dailyOffersBought.Add(key);
                         Profile.Save();
@@ -485,7 +487,7 @@ namespace OneGodArmy
                 var t = UI.Text(panel.transform, $"{g.displayName}\n<size=60%>{g.title} + 3 starter heroes</size>", 52, Color.white, true, TextAlignmentOptions.Left);
                 t.rectTransform.Stretch(240, 10, 330, 10);
                 var gg = g;
-                var b = UI.Button(panel.transform, g.unlockCostCrystals.ToString(), Palette.ButtonGreen, () => { if (Profile.UnlockGod(gg)) { bgGod = (GodId)(-1); BuildBackground(); BuildPage(0); } }, 270, 110, 46);
+                var b = UI.Button(panel.transform, g.unlockCostCrystals.ToString(), Palette.ButtonGreen, () => { if (Profile.UnlockGod(gg)) { Sfx.Play("ui_god_unlock"); bgGod = (GodId)(-1); BuildBackground(); BuildPage(0); } }, 270, 110, 46);
                 b.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-160, 0), new Vector2(270, 110));
                 UI.Icon(b.transform, Currency.Crystals, 54).Place(new Vector2(0, 0.5f), new Vector2(42, 0), new Vector2(54, 54));
             }
@@ -558,7 +560,7 @@ namespace OneGodArmy
                 var b = UI.Button(panel.transform, label, col, () =>
                 {
                     if (idx != Profile.CrystalChainStep) return;
-                    void Take() { if (Profile.ClaimCrystalChain()) { Toaster.Show($"+{chain[idx]} Crystals!"); BuildPage(0); } }
+                    void Take() { if (Profile.ClaimCrystalChain()) { Sfx.Play("ui_reward"); Toaster.Show($"+{chain[idx]} Crystals!"); BuildPage(0); } }
                     if (idx == 0) Take();
                     else Ads.Rewarded(ok => { if (ok) Take(); else Toaster.Show("No ad right now. Try again later."); });
                 }, (int)w, 80, 30);
@@ -589,7 +591,7 @@ namespace OneGodArmy
             info.GetComponent<RectTransform>().Place(new Vector2(1, 1), new Vector2(-50, -100), new Vector2(70, 70));
             var buy = UI.Button(tile.transform, c.costCrystals.ToString(), Palette.ButtonGreen, () =>
             {
-                if (ChestService.Buy(c, Profile.Data.selectedGod, out var reward)) ChestOpening.Show(canvas.transform, reward, () => BuildPage(0));
+                if (ChestService.Buy(c, Profile.Data.selectedGod, out var reward)) { Sfx.Play("ui_purchase"); ChestOpening.Show(canvas.transform, reward, () => BuildPage(0)); }
             }, 300, 100, 48);
             buy.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 70), new Vector2(300, 100));
             UI.Icon(buy.transform, Currency.Crystals, 56).Place(new Vector2(0, 0.5f), new Vector2(46, 0), new Vector2(56, 56));
@@ -673,7 +675,7 @@ namespace OneGodArmy
                 var aa = a;
                 var b = UI.Button(panel.transform, prog.claimed ? "DONE" : $"{a.rewardCrystals}" + (a.givesChest ? " +CHEST" : ""), ready ? Palette.ButtonGreen : Palette.ButtonGray, () =>
                 {
-                    if (Profile.ClaimAchievement(aa)) { Toaster.Show($"+{aa.rewardCrystals} Crystals" + (aa.givesChest ? " and a chest!" : "")); BuildPage(4); }
+                    if (Profile.ClaimAchievement(aa)) { Sfx.Play("ui_reward"); Toaster.Show($"+{aa.rewardCrystals} Crystals" + (aa.givesChest ? " and a chest!" : "")); BuildPage(4); }
                 }, 250, 100, 36);
                 b.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-150, 0), new Vector2(250, 100));
                 if (ready) UIAnimator.On(b).pulse = 0.05f;

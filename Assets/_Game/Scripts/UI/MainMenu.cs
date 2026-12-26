@@ -107,6 +107,8 @@ namespace OneGodArmy
             current = i;
             BuildPage(i);
             if (!instant) Polish.Entrance(pages[i]);
+            Sfx.Music(i == 3 ? "godselect" : "menu");
+            if (i == 3) CombatAudio.GodPreview(Profile.Data.selectedGod);
             float from = pageOffset;
             if (instant) pageOffset = i;
             else Tweener.Add(this, 0.3f, 0, k => pageOffset = Mathf.LerpUnclamped(from, i, k), Ease.OutCubic, null);
@@ -280,7 +282,7 @@ namespace OneGodArmy
                 int idx = i;
                 bool battle = i == 2;
                 float w = battle ? 230 : 190, h = battle ? 170 : 140;
-                var btn = UI.Button(nav, navNames[i], Palette.PanelLight, () => ShowPage(idx), w, h, battle ? 48 : 36);
+                var btn = UI.Button(nav, navNames[i], Palette.PanelLight, () => ShowPage(idx), w, h, battle ? 48 : 36, sfx: "ui_nav");
                 var rt = btn.GetComponent<RectTransform>();
                 rt.Place(new Vector2((i + 0.5f) / 5f, 0.5f), new Vector2(0, battle ? 18 : 0), new Vector2(w, h));
                 var label = btn.transform.Find("label").GetComponent<RectTransform>();
@@ -333,6 +335,7 @@ namespace OneGodArmy
             int target = menu.Current;
             if (d.x < -Screen.width * 0.15f) target++;
             else if (d.x > Screen.width * 0.15f) target--;
+            if (Mathf.Clamp(target, 0, 4) != menu.Current) Sfx.Play("ui_nav");
             menu.ShowPage(target);
         }
     }

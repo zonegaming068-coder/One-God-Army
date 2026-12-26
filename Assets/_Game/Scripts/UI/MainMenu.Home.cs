@@ -100,7 +100,7 @@ namespace OneGodArmy
             UI.Button(modes, "TITAN HUNT", Palette.ButtonRed, () => Popups.TitanHunt(this), 0, 110, 36);
             UI.Button(modes, "TOWER", Palette.ButtonBlue, () => App.StartBattle(BattleSetup.Tower(Profile.Data.towerFloor)), 0, 110, 36);
             UI.Button(modes, "DUNGEON", new Color(0.1f, 0.55f, 0.45f), () => App.StartBattle(BattleSetup.Dungeon()), 0, 110, 36);
-            UI.Button(modes, "GOD vs GOD", Palette.ButtonGray, () => VsScreen.Teaser(canvas.transform), 0, 110, 36);
+            UI.Button(modes, "GOD vs GOD", Palette.ButtonGray, () => VsScreen.Teaser(canvas.transform), 0, 110, 36, sfx: "ui_locked");
 
             // Side buttons
             SideButton(p, new Vector2(0, 0.62f), "CHESTS", Palette.ButtonOrange, Profile.Data.chestInventory.Count, () => Popups.ChestInventory(this));

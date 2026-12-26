@@ -19,6 +19,7 @@ namespace OneGodArmy
         Image[] manaPips;
         Button activeBtn, ultBtn, speedBtn;
         Image activeFill, ultFill, ultGlow, activeGlow;
+        bool ultWasReady;
         TextMeshProUGUI activeCdText, ultCdText;
         RectTransform bossPanel;
         ProgressBar bossBar;
@@ -248,6 +249,9 @@ namespace OneGodArmy
             activeGlow.enabled = activeReady;
             activeGlow.transform.localScale = Vector3.one * (1f + Mathf.Sin(Time.unscaledTime * 5f) * 0.08f);
             ultFill.fillAmount = 1f - bm.ultCharge;
+            bool ultFull = bm.ultCharge >= 1f; // once per charge: UltimateReady also flips whenever enemies come and go
+            if (ultFull && !ultWasReady) Sfx.Play("ui_ult_ready");
+            ultWasReady = ultFull;
             ultGlow.enabled = bm.UltimateReady;
             ultGlow.transform.localScale = Vector3.one * (1.1f + Mathf.Sin(Time.unscaledTime * 6f) * 0.12f);
 
@@ -355,6 +359,7 @@ namespace OneGodArmy
         void ShowBlessings(List<BlessingDefinition> offers)
         {
             var o = Overlay("blessings");
+            Sfx.Play("ui_blessing_reveal");
             var title = UI.Text(o, "CHOOSE A DIVINE BLESSING", 76, Palette.Gold, true);
             title.rectTransform.HBand(0.82f, 0, 120, 40, 40);
             title.Gradient(new Color(1f, 0.97f, 0.8f), Palette.Gold);
@@ -407,7 +412,7 @@ namespace OneGodArmy
                 var chosen = b;
                 btn.onClick.AddListener(() =>
                 {
-                    Sfx.Play("blessing");
+                    Sfx.Play("ui_blessing_select");
                     CloseOverlay();
                     bm.ChooseBlessing(chosen);
                 });
@@ -776,6 +781,14 @@ namespace OneGodArmy
                 next.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), new Vector2(240, 0), new Vector2(440, 150));
             }
             else home.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(520, 150));
+
+            // sounds follow the reward cells popping in
+            yield return new WaitForSecondsRealtime(0.8f);
+            if (r.gold > 0) Sfx.Play("ui_gold");
+            yield return new WaitForSecondsRealtime(0.15f);
+            if (r.crystals > 0) Sfx.Play("ui_crystal");
+            yield return new WaitForSecondsRealtime(0.45f);
+            if (r.newHeroes.Count > 0) Sfx.Play("ui_hero_unlock");
         }
 
         // ------------------------------------------------------------ helpers for card dragging
@@ -859,7 +872,10 @@ namespace OneGodArmy
         /// <summary>Says why nothing was summoned (no mana or cooldown is spent).</summary>
         void Refuse()
         {
-            if (bm.CheckSummon(index) == BattleManager.SummonBlock.Capacity)
+            var block = bm.CheckSummon(index);
+            if (block == BattleManager.SummonBlock.Mana) Sfx.Play("ui_no_mana");
+            else if (block == BattleManager.SummonBlock.Capacity) Sfx.Play("ui_army_full");
+            if (block == BattleManager.SummonBlock.Capacity)
                 Toaster.Show($"Army full ({bm.UsedCapacity}/{bm.MaxCapacity}). Merge twins to make room");
             Deny();
         }

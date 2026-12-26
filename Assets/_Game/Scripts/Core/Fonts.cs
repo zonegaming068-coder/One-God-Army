@@ -32,11 +32,5 @@ namespace OneGodArmy
     }
 
     /// <summary>Audio hooks. Clips can be assigned later without touching gameplay code.</summary>
-    public static class Sfx
-    {
-        public static float Volume = 1f;
-        public static float MusicVolume = 0.7f;
-        public static void Play(string id) { /* hook: summon, hit, crit, lightning, wave, victory, defeat, chest, button */ }
-        public static void Music(string id) { /* hook: menu, battle, boss */ }
-    }
+    // Sfx moved to Scripts/Audio/Sfx.cs (Divine Audio update).
 }

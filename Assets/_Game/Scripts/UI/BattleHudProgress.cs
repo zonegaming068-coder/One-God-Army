@@ -92,6 +92,7 @@ namespace OneGodArmy
         void OnLevel(int level)
         {
             if (badge == null) return;
+            Sfx.Play("ui_battle_levelup");
             levelText.text = level.ToString();
             UI.TweenScale(badge, Vector3.one * 1.7f, Vector3.one, 0.5f, Ease.OutBack);
             xpGlow.color = xpGlow.color.WithAlpha(1f);

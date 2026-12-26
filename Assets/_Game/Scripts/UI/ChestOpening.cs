@@ -142,6 +142,7 @@ namespace OneGodArmy
                 hint.gameObject.SetActive(false);
 
                 // charge up: three escalating shakes, glow tinted by best rarity
+                int buildup = skip ? 0 : Sfx.PlayHandle("chest_buildup");
                 for (int i = 0; i < 3 && !skip; i++)
                 {
                     float k = (i + 1) / 3f;
@@ -153,6 +154,7 @@ namespace OneGodArmy
                     yield return Wait(best >= Rarity.Mythic ? 0.45f : 0.3f);
                 }
 
+                Sfx.Stop(buildup, 0.2f);
                 // burst
                 if (!skip)
                 {
@@ -244,6 +246,7 @@ namespace OneGodArmy
             cv.Rt.Place(new Vector2(0.5f, 0.55f), Vector2.zero, new Vector2(500, 680));
             Tweener.Add(cv, 0.22f, 0, k => cv.transform.localScale = new Vector3(k, 1, 1), Ease.OutBack, null);
             Sfx.Play(legendary ? "reveal_legendary" : "reveal");
+            CombatAudio.PlayRarity(card.hero.rarity);
 
             if (mythic)
             {
@@ -267,6 +270,7 @@ namespace OneGodArmy
             var hint = UI.Text(stage, "TAP TO CONTINUE", 34, Palette.TextDim, true);
             hint.rectTransform.HBand(0.07f, 0, 60);
             yield return Wait(0.3f);
+            if (card.isNew && !skip) Sfx.Play("ui_hero_unlock");
             yield return WaitTap(legendary ? 6f : 3f);
         }
 
@@ -329,6 +333,7 @@ namespace OneGodArmy
 
         void Close()
         {
+            Sfx.Play("ui_reward");
             UI.TweenAlpha(root.Group(), 1, 0, 0.15f, 0, () =>
             {
                 onDone?.Invoke();

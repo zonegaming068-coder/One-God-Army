@@ -31,7 +31,7 @@ namespace OneGodArmy
             Profile.PlayerLevelUp += OnPlayerLevelUp;
         }
 
-        static void OnPlayerLevelUp(int level) => UIFx.Celebrate("level_up");
+        static void OnPlayerLevelUp(int level) { Sfx.Play("ui_player_levelup"); UIFx.Celebrate("level_up"); }
 
         void Start()
         {

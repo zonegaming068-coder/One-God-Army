@@ -99,12 +99,13 @@ namespace OneGodArmy
             {
                 if (Profile.UpgradeHero(h))
                 {
+                    Sfx.Play("ui_hero_upgrade");
                     Fx.Shake(0.08f);
                     UIFx.Celebrate("hero_upgrade");
                     Toaster.Show($"{h.displayName} reached level {Profile.Hero(h.id).level}!");
                     p.Close(); m.Rebuild(); HeroDetail(m, h);
                 }
-                else if (!maxed) Toaster.Show(hp.cards < need ? "Not enough cards" : "Not enough Gold");
+                else if (!maxed) { Sfx.Play("ui_error"); Toaster.Show(hp.cards < need ? "Not enough cards" : "Not enough Gold"); }
             }, 400, 130, 40);
             uBtn.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(215, 110), new Vector2(400, 130));
             if (Profile.CanUpgradeHero(h)) UIAnimator.On(uBtn).pulse = 0.04f;
@@ -208,7 +209,7 @@ namespace OneGodArmy
             }
             var btn = UI.Button(p.body, claimed ? "COME BACK TOMORROW" : "CLAIM", claimed ? Palette.ButtonGray : Palette.ButtonGreen, () =>
             {
-                if (Profile.ClaimLogin()) { Fx.Shake(0.06f); p.Close(); m.Rebuild(); m.WelcomeAfterLogin(); Toaster.Show("Daily blessing received!"); }
+                if (Profile.ClaimLogin()) { Sfx.Play("ui_reward"); Fx.Shake(0.06f); p.Close(); m.Rebuild(); m.WelcomeAfterLogin(); Toaster.Show("Daily blessing received!"); }
                 else p.Close();
             }, 600, 130, 50);
             btn.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 110), new Vector2(600, 130));
@@ -290,7 +291,6 @@ namespace OneGodArmy
                     no.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(180, 100), new Vector2(320, 120));
                 }, 420, 100, 34);
                 del.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(420, 100));
-            }
             }
             else if (CrazyGames.IsGuest)
             {
@@ -397,10 +397,10 @@ namespace OneGodArmy
             bg.rectTransform.Stretch(24, 10, 24, 24);
             bg.gameObject.AddComponent<RectMask2D>();
 
-            var prev = UI.Button(area, "<", Palette.PanelLight, () => { mapWorld = Mathf.Max(0, mapWorld - 1); area.gameObject.SetActive(false); Object.Destroy(area.gameObject); BuildMap(m, p); }, 100, 110, 60);
+            var prev = UI.Button(area, "<", Palette.PanelLight, () => { mapWorld = Mathf.Max(0, mapWorld - 1); area.gameObject.SetActive(false); Object.Destroy(area.gameObject); BuildMap(m, p); }, 100, 110, 60, sfx: "ui_tab");
             prev.GetComponent<RectTransform>().Place(new Vector2(0, 1), new Vector2(90, -70), new Vector2(100, 110));
             prev.gameObject.SetActive(mapWorld > 0);
-            var next = UI.Button(area, ">", Palette.PanelLight, () => { mapWorld = Mathf.Min(db.worlds.Count - 1, mapWorld + 1); Object.Destroy(area.gameObject); BuildMap(m, p); }, 100, 110, 60);
+            var next = UI.Button(area, ">", Palette.PanelLight, () => { mapWorld = Mathf.Min(db.worlds.Count - 1, mapWorld + 1); Object.Destroy(area.gameObject); BuildMap(m, p); }, 100, 110, 60, sfx: "ui_tab");
             next.GetComponent<RectTransform>().Place(new Vector2(1, 1), new Vector2(-90, -70), new Vector2(100, 110));
             next.gameObject.SetActive(mapWorld < db.worlds.Count - 1);
 
@@ -443,7 +443,7 @@ namespace OneGodArmy
                     Profile.Data.selectedWorld = mapWorld;
                     p.Close();
                     App.StartBattle(BattleSetup.Campaign(mapWorld, stage));
-                }, size, size, boss ? 40 : 52);
+                }, size, size, boss ? 40 : 52, sfx: open ? "button" : "ui_locked");
                 node.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), Pos(i), new Vector2(size, size));
                 if (open && !cleared) UIAnimator.On(node).pulse = 0.06f;
                 int need = CombatPower.Recommended(mapWorld, i);
@@ -543,7 +543,7 @@ namespace OneGodArmy
                     if (!Profile.WorldUnlocked(wi)) { Toaster.Show("Reach this world in the campaign first"); return; }
                     p.Close();
                     App.StartBattle(BattleSetup.TitanHunt(wi));
-                }, 230, 110, 44);
+                }, 230, 110, 44, sfx: open ? "button" : "ui_locked");
                 b.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-140, 0), new Vector2(230, 110));
             }
         }
@@ -570,7 +570,7 @@ namespace OneGodArmy
                 var s = spec;
                 var b = UI.Button(panel.transform, prog.claimed ? "DONE" : $"{spec.rewardAmount}", ready ? Palette.ButtonGreen : Palette.ButtonGray, () =>
                 {
-                    if (Profile.ClaimQuest(s)) { Toaster.Show($"+{s.rewardAmount} {s.rewardCurrency}"); p.Close(); Quests(m); m.Rebuild(); }
+                    if (Profile.ClaimQuest(s)) { Sfx.Play("ui_reward"); Toaster.Show($"+{s.rewardAmount} {s.rewardCurrency}"); p.Close(); Quests(m); m.Rebuild(); }
                 }, 240, 100, 40);
                 b.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-145, 0), new Vector2(240, 100));
                 if (!prog.claimed) UI.Icon(b.transform, spec.rewardCurrency, 48).Place(new Vector2(0, 0.5f), new Vector2(36, 0), new Vector2(48, 48));
@@ -668,7 +668,7 @@ namespace OneGodArmy
             var collect = UI.Button(b, "COLLECT", pending > 0 ? Palette.ButtonGreen : Palette.ButtonGray, () =>
             {
                 int got = Profile.CollectTemple();
-                if (got > 0) Toaster.Show($"+{got} Gold");
+                if (got > 0) { Sfx.Play("ui_gold"); Toaster.Show($"+{got} Gold"); }
                 p.Close(); m.Rebuild();
             }, 380, 130, 50);
             collect.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(-200, 110), new Vector2(380, 130));

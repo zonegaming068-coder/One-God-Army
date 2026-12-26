@@ -2,6 +2,24 @@
 
 Branch: `claude/one-god-army-v1` · Unity 6000.6.12f1 (URP 2D)
 
+## 2026-12-14: Divine Audio Update
+
+Full report: `AUDIO_REPORT.md`. Not committed yet.
+
+**Assets.** 166 sound events with 494 clips, plus 14 music tracks, in `Assets/_Game/Audio/Resources/OGA_Audio`. All
+were generated in advance with ElevenLabs: 9,494 of 40,000 credits on the Starter plan, commercial use allowed. The
+game makes no API calls at runtime and contains no keys.
+
+**Code** (`Assets/_Game/Scripts/Audio`). `AudioManager.cs` (voices, music, ducking), `Sfx.cs` (what gameplay code
+calls), `AudioEventLibrary.cs` (settings per event), `CombatAudio.cs` (picks the sound for a unit or boss).
+
+**Hooks.** Battle, bosses, gods, chests and menus. They fire on gameplay events, never every frame.
+
+**Tests.** 0 compile errors. Play Mode runs with Zeus, Hades and Poseidon gave no audio warnings or exceptions.
+
+**Open.** Listen to the mix by ear. Make a WebGL build. Optionally add an AudioMixer asset. The countdown, equipment
+and blessing reroll sounds wait for those features.
+
 ## 2026-12-24: Equal capacity, merge abilities, short Endless, "one more try"
 
 - **Army Capacity:** every hero takes one place whatever its rarity (`BattleManager.CapacityCost`); the cost badge on

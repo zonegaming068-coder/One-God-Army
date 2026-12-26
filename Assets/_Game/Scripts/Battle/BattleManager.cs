@@ -131,6 +131,7 @@ namespace OneGodArmy
             if (first > 0) StartFromCheckpoint(first);
             Schedule(VsScreen.ShouldShow(s) ? 2.5f : 1.6f, () => { StartWave(first); if (first > 0) BuildCheckpointArmy(first); });
             Profile.Data.stats.battlesPlayed++;
+            Sfx.BattleContext(s.god, s.world, s.endless || s.mode == GameMode.EndlessSurvival);
             Sfx.Music(s.IsWorldBossStage ? "boss" : "battle");
         }
 
@@ -301,6 +302,7 @@ namespace OneGodArmy
                 Finish(true);
                 return;
             }
+            Sfx.Play("ui_wave_done");
             // heroes catch their breath (the god does not)
             foreach (var p in players) if (p.Alive && !p.isGod) Heal(p, p.maxHp * Bal.waveHeal, false, true);
             Intermission();
@@ -340,6 +342,7 @@ namespace OneGodArmy
                 if (t != null)
                 {
                     SkyBolt(t.view.CenterWorld, godDef.visual.glow, 1.1f);
+                    Sfx.Play("zeus_impact");
                     DealDamage(god, t, god.damage * blessings.Sum(BlessingEffect.StormCaller) / 100f, Element.Lightning, true, true);
                 }
             }
@@ -383,12 +386,15 @@ namespace OneGodArmy
             Time.timeScale = 1f;
             foreach (var p in projectiles) p.Deactivate();
             var result = BattleRewards.Grant(this, victory);
+            CombatAudio.BattleEnded();
+            Sfx.Music(victory ? "victory" : "defeat");
             if (victory)
             {
                 Fx.Shake(0.15f, 0.4f);
                 if (god != null && god.Alive) god.view.PlayMechanic("victory"); // Hades: victory pose, holds its last frame
                 foreach (var u in players) if (u.Alive) Fx.Burst(u.view.CenterWorld, new Color(1f, 0.85f, 0.3f), 8, 3f, 0.2f, 1f, 2f);
                 Sfx.Play("victory");
+                if (god != null && god.Alive) Sfx.Play("{god}_victory");
             }
             else Sfx.Play("defeat");
             Ended?.Invoke(result);

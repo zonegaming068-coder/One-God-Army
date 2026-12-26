@@ -243,6 +243,7 @@ namespace OneGodArmy
 
         // ------------------------------------------------------------ ultimate
 
+        const float UltChargeCue = 0.8f; // the build-up sound plays when the charge passes this
         float ultActiveUntil;
         /// <summary>The Ultimate is still doing its work (no charging, no second cast).</summary>
         public bool UltimateActive => simTime < ultActiveUntil || UltimateSummons > 0;
@@ -260,7 +261,9 @@ namespace OneGodArmy
             if (state != State.Fighting) return;
             foreach (var e in enemies) if (e.Alive) { combatActive = true; break; }
             if (!combatActive || UltimateActive || ultCharge >= 1f) return;
+            float before = ultCharge;
             ultCharge = Mathf.Min(1f, ultCharge + dt * UltRate / UltCooldown);
+            if (before < UltChargeCue && ultCharge >= UltChargeCue) Sfx.Play("{god}_ult_charge"); // once per charge
         }
 
         /// <summary>One hit of an Ultimate: a boss never loses more than the configured share of its health per cast.</summary>
