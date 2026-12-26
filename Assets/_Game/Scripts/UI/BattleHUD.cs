@@ -446,9 +446,7 @@ namespace OneGodArmy
                     }), 520, 110, 40);
                     re.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), new Vector2(0, -h / 2 - 90), new Vector2(520, 110));
                 }
-                // reveal flourish from the Hero & Effects pack, drawn over the card as it pops in
-                var reveal = UIFx.Behind(card.rectTransform, "blessing_reveal", new Vector2(w * 1.25f, w * 1.25f), false, false, 0.75f);
-                if (reveal != null) { reveal.transform.SetAsLastSibling(); ((RectTransform)reveal.transform).anchoredPosition = new Vector2(0, h * 0.22f); }
+                // (the pack's "blessing_reveal" sheet is drawn on a dark rectangular panel, which showed as black boxes over the cards)
             }
         }
 
