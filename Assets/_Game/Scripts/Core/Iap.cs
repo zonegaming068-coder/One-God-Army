@@ -2,13 +2,17 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
-#if UNITY_ANDROID || UNITY_IOS || UNITY_EDITOR
+#if OGA_IAP && (UNITY_ANDROID || UNITY_IOS || UNITY_EDITOR)
 using UnityEngine.Purchasing;
 #endif
 
 namespace OneGodArmy
 {
     /// <summary>
+    /// Off for now: the game ships on CrazyGames only, so the Google Play / App Store package (com.unity.purchasing)
+    /// was removed to keep the web download small. To bring it back for phones: install com.unity.purchasing 5.6+
+    /// and add the scripting define OGA_IAP. For CrazyGames, the same packs will be wired to its Xsolla payments
+    /// once CrazyGames enables in-game purchases for the game.
     /// Real-money store (Google Play / App Store through Unity IAP 5). The web build has no store: CrazyGames only allows
     /// purchases by invitation, through its own payment provider, so <see cref="Supported"/> is false there and the
     /// shop hides the section. In the Editor Unity's fake store answers, so the whole flow can be tried without paying.
@@ -49,7 +53,7 @@ namespace OneGodArmy
         public static bool Patron => Owns("divine_patron");
         public static bool Busy { get; private set; }
 
-#if UNITY_ANDROID || UNITY_IOS || UNITY_EDITOR
+#if OGA_IAP && (UNITY_ANDROID || UNITY_IOS || UNITY_EDITOR)
         public static bool Supported => true;
         public static bool Ready { get; private set; }
         public static bool NeedsRestoreButton => Application.platform == RuntimePlatform.IPhonePlayer;
