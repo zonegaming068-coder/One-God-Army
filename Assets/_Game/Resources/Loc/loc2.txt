@@ -431,3 +431,26 @@ THUNDER	TRUENO	TROVÃO	TONNERRE	DONNER
 ILLUSION	ILUSIÓN	ILUSÃO	ILLUSION	ILLUSION
 ARCANE	ARCANO	ARCANO	ARCANES	ARKAN
 TIME	TIEMPO	TEMPO	TEMPS	ZEIT
+LUCKY WHEEL	RUEDA DE LA SUERTE	RODA DA SORTE	ROUE DE LA FORTUNE	GLÜCKSRAD
+WHEEL	RUEDA	RODA	ROUE	GLÜCKSRAD
+FREE SPIN	GIRO GRATIS	GIRO GRÁTIS	TOUR GRATUIT	GRATIS DREHEN
+AD: SPIN	ANUNCIO: GIRAR	ANÚNCIO: GIRAR	PUB : TOURNER	WERBUNG: DREHEN
+One free spin every day	Un giro gratis cada día	Um giro grátis todo dia	Un tour gratuit chaque jour	Jeden Tag einmal gratis drehen
+Watch an ad for one more spin today	Mira un anuncio para girar otra vez hoy	Assista a um anúncio para girar mais uma vez hoje	Regarde une pub pour un tour de plus aujourd'hui	Sieh dir Werbung an und dreh heute noch einmal
+Come back tomorrow for more spins	Vuelve mañana para girar más	Volte amanhã para girar mais	Reviens demain pour d'autres tours	Komm morgen wieder für mehr Drehungen
+{0} Gold	{0} Oro	{0} Ouro	{0} Or	{0} Gold
+{0} Crystals	{0} Cristales	{0} Cristais	{0} Cristaux	{0} Kristalle
+{0} Essence	{0} Esencia	{0} Essência	{0} Essence	{0} Essenz
++{0} Crystals	+{0} Cristales	+{0} Cristais	+{0} Cristaux	+{0} Kristalle
++{0} Essence	+{0} Esencia	+{0} Essência	+{0} Essence	+{0} Essenz
++{0}  (CHESTS)	+{0}  (COFRES)	+{0}  (BAÚS)	+{0}  (COFFRES)	+{0}  (TRUHEN)
+WEEKLY LEADERBOARD	CLASIFICACIÓN SEMANAL	RANKING SEMANAL	CLASSEMENT DE LA SEMAINE	WOCHEN-RANGLISTE
+Best Endless wave this week	Mejor oleada en Infinito de la semana	Melhor onda no Infinito da semana	Meilleure vague sans fin de la semaine	Beste Endlos-Welle dieser Woche
+Best Endless wave this week  •  ends in {0}	Mejor oleada en Infinito de la semana  •  termina en {0}	Melhor onda no Infinito da semana  •  termina em {0}	Meilleure vague sans fin de la semaine  •  fin dans {0}	Beste Endlos-Welle dieser Woche  •  endet in {0}
+Your place: #{0} of {1}  •  wave {2}	Tu puesto: #{0} de {1}  •  oleada {2}	Sua posição: #{0} de {1}  •  onda {2}	Ta place : #{0} sur {1}  •  vague {2}	Dein Platz: #{0} von {1}  •  Welle {2}
+Log in to CrazyGames to join the board	Inicia sesión en CrazyGames para entrar en la clasificación	Entre no CrazyGames para entrar no ranking	Connecte-toi à CrazyGames pour rejoindre le classement	Melde dich bei CrazyGames an, um in die Rangliste zu kommen
+Sign in to join the board	Inicia sesión para entrar en la clasificación	Entre para participar do ranking	Connecte-toi pour rejoindre le classement	Melde dich an, um in die Rangliste zu kommen
+Play Endless to get on the board	Juega a Infinito para entrar en la clasificación	Jogue Infinito para entrar no ranking	Joue au mode sans fin pour entrer au classement	Spiel Endlos, um in die Rangliste zu kommen
+Could not reach the leaderboard. Try again later.	No se pudo cargar la clasificación. Inténtalo más tarde.	Não foi possível carregar o ranking. Tente mais tarde.	Impossible de charger le classement. Réessaie plus tard.	Rangliste nicht erreichbar. Versuch es später noch einmal.
+Loading...	Cargando...	Carregando...	Chargement...	Lädt...
+Nobody is on the board yet this week. Be the first!	Aún no hay nadie esta semana. ¡Sé el primero!	Ninguém no ranking ainda esta semana. Seja o primeiro!	Personne au classement cette semaine. Sois le premier !	Diese Woche ist noch niemand dabei. Sei der Erste!

@@ -84,6 +84,7 @@ namespace OneGodArmy
                     r.godXp = 20 + paid * cfg.endlessGodXpPerWave;
                     r.essence = paid / 3;
                     if (waves > Profile.Data.endlessBestWave) { Profile.Data.endlessBestWave = waves; r.crystals += 10; }
+                    Leaderboard.Submit(waves);
                     if (waves >= 10) r.chest = ChestId.Battle;
                     if (played >= 10) r.gear.Add(Gear.Drop(played >= 30 ? Gear.GreatDrop : played >= 20 ? Gear.GoodDrop : Gear.CommonDrop));
                     r.stars = waves >= 20 ? 3 : waves >= 10 ? 2 : waves >= 5 ? 1 : 0;

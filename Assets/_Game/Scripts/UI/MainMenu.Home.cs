@@ -109,6 +109,7 @@ namespace OneGodArmy
             SideButton(p, new Vector2(0, 0.74f), "TALENTS", new Color(0.75f, 0.3f, 0.25f), Talents.Instance.PointsAvailable(Profile.Data.selectedGod), () => TalentUI.Open(this));
             SideButton(p, new Vector2(1, 0.74f), "MISSIONS", new Color(0.1f, 0.55f, 0.45f), Expeditions.ReadyCount + Expeditions.IdleCount, () => ExpeditionUI.Open(this));
             SideButton(p, new Vector2(1, 0.38f), "GEAR", Palette.ButtonBlue, Profile.Data.gearNew, () => GearUI.Inventory(this));
+            SideButton(p, new Vector2(1, 0.26f), "WHEEL", new Color(0.85f, 0.45f, 0.1f), LuckyWheel.FreeAvailable ? 1 : 0, () => LuckyWheel.Open(this));
             SideButton(p, new Vector2(1, 0.5f), "DAILY", Palette.ButtonGreen, Profile.Data.loginClaimedToday ? 0 : 1, () => Popups.DailyLogin(this));
             refreshables[2] = () => { };
         }
@@ -131,6 +132,7 @@ namespace OneGodArmy
                 "MISSIONS" => BlessingIcons.Ui(BlessingIcons.UiIcon.Boot),
                 "TEMPLE" => BlessingIcons.Ui(BlessingIcons.UiIcon.Temple),
                 "TALENTS" => BlessingIcons.Ui(BlessingIcons.UiIcon.LevelUp),
+                "WHEEL" => BlessingIcons.Ui(BlessingIcons.UiIcon.Star),
                 _ => BlessingIcons.Ui(BlessingIcons.UiIcon.Calendar),
             };
             var ai = UI.Img(icon, art, Color.white, "art");

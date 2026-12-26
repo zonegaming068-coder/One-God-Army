@@ -633,10 +633,7 @@ namespace OneGodArmy
             var tt = UI.Text(tp.transform, $"{d.trophies} TROPHIES\n<size=55%>Player level {d.playerLevel}  •  {Profile.TotalStars()} campaign stars</size>", 64, Palette.Gold, true, TextAlignmentOptions.Left);
             tt.rectTransform.Stretch(230, 10, 20, 10);
 
-            var online = UI.Row(content, 150);
-            var op = UI.Panel(online, new Color(0.08f, 0.1f, 0.22f, 0.9f), "online");
-            op.rectTransform.Stretch();
-            UI.Text(op.transform, "GLOBAL RANKINGS\n<size=65%>Online leaderboards and God vs God arrive with multiplayer. Your trophies are already being counted.</size>", 44, Color.white, true).rectTransform.Stretch(30, 10, 30, 10);
+            LeaderboardRows(content);
 
             Section(content, "RECORDS");
             var stats = new (string, string)[]
@@ -684,6 +681,68 @@ namespace OneGodArmy
                 if (ready) UIAnimator.On(b).pulse = 0.05f;
             }
             refreshables[4] = () => BuildPage(4);
+        }
+
+        /// <summary>This week's Endless leaderboard (top 100 and the player's place), loaded from the server.</summary>
+        void LeaderboardRows(RectTransform content)
+        {
+            if (!Leaderboard.Available) return;
+            var board = Leaderboard.Last;
+            if (Leaderboard.Stale && !Leaderboard.Loading)
+                Leaderboard.Refresh(() => { if (this != null && current == 4) BuildPage(4); });
+
+            var head = UI.Row(content, 200);
+            var hp = UI.Panel(head, new Color(0.3f, 0.12f, 0.45f, 0.95f), "lbHead");
+            hp.rectTransform.Stretch();
+            var ti = UI.Img(hp.transform, BlessingIcons.Ui(BlessingIcons.UiIcon.Trophy), Color.white, "icon");
+            ti.rectTransform.Place(new Vector2(0, 0.5f), new Vector2(100, 0), new Vector2(130, 130));
+            ti.preserveAspect = true;
+            UI.Text(hp.transform, "WEEKLY LEADERBOARD", 50, Palette.Gold, true, TextAlignmentOptions.Left).rectTransform.HBand(1, -20, 66, 190, 20, 1f);
+            string sub = board != null ? $"Best Endless wave this week  •  ends in {Leaderboard.EndsIn(board.ends_in)}" : "Best Endless wave this week";
+            UI.Text(hp.transform, sub, 28, Palette.TextLight, false, TextAlignmentOptions.Left).rectTransform.HBand(1, -88, 40, 190, 20, 1f);
+            string me;
+            if (!Leaderboard.CanJoin)
+                me = CrazyGames.Active ? "Log in to CrazyGames to join the board" : "Sign in to join the board";
+            else if (board != null && board.me != null && board.me.score > 0)
+                me = $"Your place: #{board.me.rank} of {board.players}  •  wave {board.me.score}";
+            else me = "Play Endless to get on the board";
+            UI.Text(hp.transform, me, 32, Color.white, true, TextAlignmentOptions.Left).rectTransform.HBand(1, -134, 46, 190, 20, 1f);
+            if (CrazyGames.Active && !Leaderboard.CanJoin)
+            {
+                var lb = UI.Button(hp.transform, "LOG IN", Palette.ButtonGreen, () => CrazyGames.ShowLogin(), 220, 90, 34);
+                lb.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-130, 0), new Vector2(220, 90));
+            }
+
+            if (board == null)
+            {
+                var r = UI.Row(content, 90);
+                UI.Text(r, Leaderboard.Failed ? "Could not reach the leaderboard. Try again later." : "Loading...", 32, Palette.TextDim, false).rectTransform.Stretch();
+                return;
+            }
+            if (board.top.Length == 0)
+            {
+                var r = UI.Row(content, 90);
+                UI.Text(r, "Nobody is on the board yet this week. Be the first!", 32, Palette.TextDim, false).rectTransform.Stretch();
+                return;
+            }
+            var medal = new[] { new Color(1f, 0.8f, 0.2f), new Color(0.82f, 0.85f, 0.92f), new Color(0.85f, 0.55f, 0.3f) };
+            for (int i = 0; i < board.top.Length; i++)
+            {
+                var e = board.top[i];
+                var r = UI.Row(content, 74);
+                var back = UI.Img(r, SpriteFactory.UIRound(20, 0), e.mine ? new Color(0.2f, 0.45f, 0.2f, 0.75f) : new Color(0, 0, 0, i % 2 == 0 ? 0.32f : 0.2f), "back");
+                back.rectTransform.Stretch();
+                if (i < 3)
+                {
+                    var m = UI.Img(r, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), medal[i], "medal");
+                    m.rectTransform.Place(new Vector2(0, 0.5f), new Vector2(56, 0), new Vector2(58, 58));
+                }
+                UI.Text(r, (i + 1).ToString(), 34, i < 3 ? new Color(0.2f, 0.12f, 0.05f) : Palette.TextLight, true).rectTransform.Place(new Vector2(0, 0.5f), new Vector2(56, 0), new Vector2(90, 60));
+                UI.Text(r, e.name, 34, e.mine ? Color.white : Palette.TextLight, e.mine, TextAlignmentOptions.Left).rectTransform.Stretch(110, 0, 330, 0);
+                if (!string.IsNullOrEmpty(e.god))
+                    UI.Text(r, e.god.ToUpperInvariant(), 26, Palette.TextDim, false, TextAlignmentOptions.Right).rectTransform.Stretch(0, 0, 180, 0);
+                UI.Text(r, $"WAVE {e.score}", 34, Palette.Gold, true, TextAlignmentOptions.Right).rectTransform.Stretch(0, 0, 24, 0);
+            }
         }
     }
 }

@@ -86,6 +86,8 @@ namespace OneGodArmy
         /// <summary>Saves written before versioning mattered read as 1. Kept at 1 here so a missing field is migrated too.</summary>
         public int version = 1;
         public string playerName = "Demigod";
+        public string playerId = "";      // random id for the weekly leaderboard (players without a game account)
+        public int lbPending;              // best Endless wave not yet sent to the leaderboard
         public int playerLevel = 1;
         public int playerXp;
         public int gold;
@@ -121,6 +123,8 @@ namespace OneGodArmy
         public string crystalChainDate = "";
         public int crystalChainStep;
         public string adChestDate = "";
+        public string wheelDate = "";
+        public int wheelSpins;
         public string dailyOfferDate = "";
         public List<string> dailyOffersBought = new List<string>();
         public string dailyQuestDate = "";

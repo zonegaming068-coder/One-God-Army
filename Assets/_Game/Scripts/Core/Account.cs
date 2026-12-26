@@ -26,7 +26,7 @@ namespace OneGodArmy
         public static bool NeedsLogin => Online && !LoggedIn;
 
         static Account inst;
-        static Account Runner
+        internal static Account Runner
         {
             get
             {
@@ -55,7 +55,7 @@ namespace OneGodArmy
         [Serializable] class ServerError { public string message; }
 
         /// <summary>Calls a database function on the server. done(ok, body or error message).</summary>
-        static IEnumerator Rpc(string fn, string json, Action<bool, string> done)
+        internal static IEnumerator Rpc(string fn, string json, Action<bool, string> done)
         {
             var url = OnlineConfig.Url.TrimEnd('/') + "/rest/v1/rpc/" + fn;
             using (var req = new UnityWebRequest(url, "POST"))
@@ -80,7 +80,7 @@ namespace OneGodArmy
             }
         }
 
-        static string Q(string s) => "\"" + (s ?? "").Replace("\\", "\\\\").Replace("\"", "\\\"") + "\"";
+        internal static string Q(string s) => "\"" + (s ?? "").Replace("\\", "\\\\").Replace("\"", "\\\"") + "\"";
 
         /// <summary>Plain words for the server's answers.</summary>
         public static string Explain(string code) => code switch
