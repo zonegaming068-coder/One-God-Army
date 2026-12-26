@@ -45,6 +45,14 @@ BOSSES = {
         "death": ("Death", None, 9, False, None), "special": ("Attack", None, 8, False, 4),
         "entrance": ("Move", None, 10, False, None), "enrage": ("Hurt", [7, 6, 5, 4, 3, 2, 1, 0], 10, False, None),
         "special_ground_slam": ("Attack", None, 8, False, 4), "special_volley": ("Attack", None, 12, False, 4)}),
+    # 100 px grids, row-major ("file@count" = first count cells)
+    "kronos": dict(src="Free/UndeadExecutioner", fs=100, k=4, cx=46, feet=84, ppu=200, clips={
+        "idle": ("idle2@8", None, 8, True, None), "walk": ("idle@4", [0, 1, 2, 3], 8, True, None),
+        "attack": ("attacking@13", None, 14, False, 3), "hit": ("summon@5", [1, 0], 10, False, None),
+        "death": ("death@18", None, 12, False, None), "special": ("skill1@12", None, 12, False, 7),
+        "entrance": ("summon@5", None, 8, False, None), "enrage": ("skill1@12", [4, 5, 6, 7, 8, 9], 10, False, None),
+        "special_summon": ("summon@5", None, 8, False, 3), "special_volley": ("attacking@13", None, 14, False, 3),
+        "special_time_stop": ("skill1@12", None, 10, False, 7)}),
     "cerberus": dict(src="CraftPix/EvilWizard2", fs=250, k=2, cx=128, feet=167, ppu=120, clips={
         "idle": ("Idle", None, 10, True, None), "walk": ("Run", None, 12, True, None),
         "attack": ("Attack1", None, 12, False, 4), "hit": ("Take_hit", None, 12, False, None),
@@ -68,11 +76,19 @@ def main(bid):
 
     def strip(name):
         rows = [(0, None)]
+        grid_n = None
+        if "@" in name:
+            name, grid_n = name.split("@")
+            grid_n = int(grid_n)
         if "#" in name:
             name, rc = name.split("#")
             rows = [tuple(int(x) for x in part.split(":")) for part in rc.split(",")]
         s = Image.open(os.path.join(src, name + ".png")).convert("RGBA")
         fr = []
+        if grid_n:
+            cols = s.width // fs
+            rows = []
+            fr = [s.crop((i % cols * fs, i // cols * fh, i % cols * fs + fs, i // cols * fh + fh)) for i in range(grid_n)]
         for row, count in rows:
             for i in range(count or s.width // fs):
                 cell = s.crop((i * fs, row * fh, i * fs + fs, row * fh + fh))

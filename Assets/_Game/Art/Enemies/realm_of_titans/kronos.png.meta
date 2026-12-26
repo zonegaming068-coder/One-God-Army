@@ -124,7 +124,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -138,7 +138,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 240
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -187,11 +187,11 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: WebGL
-    maxTextureSize: 1024
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: 29
     textureCompression: 1
-    compressionQuality: 35
+    compressionQuality: 70
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
@@ -231,12 +231,12 @@ TextureImporter:
       name: kronos_10
       rect:
         serializedVersion: 2
-        x: 0
-        y: 942
-        width: 389
-        height: 314
+        x: 609
+        y: 906
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -253,12 +253,12 @@ TextureImporter:
       name: kronos_11
       rect:
         serializedVersion: 2
-        x: 389
-        y: 942
-        width: 389
-        height: 314
+        x: 812
+        y: 906
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -275,12 +275,12 @@ TextureImporter:
       name: kronos_12
       rect:
         serializedVersion: 2
-        x: 778
-        y: 942
-        width: 389
-        height: 314
+        x: 1015
+        y: 906
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -297,12 +297,12 @@ TextureImporter:
       name: kronos_13
       rect:
         serializedVersion: 2
-        x: 1167
-        y: 942
-        width: 389
-        height: 314
+        x: 1218
+        y: 906
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -319,12 +319,12 @@ TextureImporter:
       name: kronos_14
       rect:
         serializedVersion: 2
-        x: 1556
-        y: 942
-        width: 389
-        height: 314
+        x: 0
+        y: 755
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -341,12 +341,12 @@ TextureImporter:
       name: kronos_15
       rect:
         serializedVersion: 2
-        x: 0
-        y: 628
-        width: 389
-        height: 314
+        x: 203
+        y: 755
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -363,12 +363,12 @@ TextureImporter:
       name: kronos_16
       rect:
         serializedVersion: 2
-        x: 389
-        y: 628
-        width: 389
-        height: 314
+        x: 406
+        y: 755
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -385,12 +385,12 @@ TextureImporter:
       name: kronos_17
       rect:
         serializedVersion: 2
-        x: 778
-        y: 628
-        width: 389
-        height: 314
+        x: 609
+        y: 755
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -407,12 +407,12 @@ TextureImporter:
       name: kronos_18
       rect:
         serializedVersion: 2
-        x: 1167
-        y: 628
-        width: 389
-        height: 314
+        x: 812
+        y: 755
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -429,12 +429,12 @@ TextureImporter:
       name: kronos_19
       rect:
         serializedVersion: 2
-        x: 1556
-        y: 628
-        width: 389
-        height: 314
+        x: 1015
+        y: 755
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -451,12 +451,12 @@ TextureImporter:
       name: kronos_20
       rect:
         serializedVersion: 2
-        x: 0
-        y: 314
-        width: 389
-        height: 314
+        x: 1218
+        y: 755
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -473,12 +473,12 @@ TextureImporter:
       name: kronos_21
       rect:
         serializedVersion: 2
-        x: 389
-        y: 314
-        width: 389
-        height: 314
+        x: 0
+        y: 604
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -495,12 +495,12 @@ TextureImporter:
       name: kronos_22
       rect:
         serializedVersion: 2
-        x: 778
-        y: 314
-        width: 389
-        height: 314
+        x: 203
+        y: 604
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -517,12 +517,12 @@ TextureImporter:
       name: kronos_23
       rect:
         serializedVersion: 2
-        x: 1167
-        y: 314
-        width: 389
-        height: 314
+        x: 406
+        y: 604
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -539,12 +539,12 @@ TextureImporter:
       name: kronos_24
       rect:
         serializedVersion: 2
-        x: 1556
-        y: 314
-        width: 389
-        height: 314
+        x: 609
+        y: 604
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -561,12 +561,12 @@ TextureImporter:
       name: kronos_25
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 389
-        height: 314
+        x: 812
+        y: 604
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -583,12 +583,12 @@ TextureImporter:
       name: kronos_26
       rect:
         serializedVersion: 2
-        x: 389
-        y: 0
-        width: 389
-        height: 314
+        x: 1015
+        y: 604
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -605,12 +605,12 @@ TextureImporter:
       name: kronos_27
       rect:
         serializedVersion: 2
-        x: 778
-        y: 0
-        width: 389
-        height: 314
+        x: 1218
+        y: 604
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -627,12 +627,12 @@ TextureImporter:
       name: kronos_28
       rect:
         serializedVersion: 2
-        x: 1167
-        y: 0
-        width: 389
-        height: 314
+        x: 0
+        y: 453
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -649,12 +649,12 @@ TextureImporter:
       name: kronos_29
       rect:
         serializedVersion: 2
-        x: 1556
-        y: 0
-        width: 389
-        height: 314
+        x: 203
+        y: 453
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -672,11 +672,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 1570
-        width: 389
-        height: 314
+        y: 1057
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -693,12 +693,12 @@ TextureImporter:
       name: kronos_01
       rect:
         serializedVersion: 2
-        x: 389
-        y: 1570
-        width: 389
-        height: 314
+        x: 203
+        y: 1057
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -715,12 +715,12 @@ TextureImporter:
       name: kronos_02
       rect:
         serializedVersion: 2
-        x: 778
-        y: 1570
-        width: 389
-        height: 314
+        x: 406
+        y: 1057
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -737,12 +737,12 @@ TextureImporter:
       name: kronos_03
       rect:
         serializedVersion: 2
-        x: 1167
-        y: 1570
-        width: 389
-        height: 314
+        x: 609
+        y: 1057
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -759,12 +759,12 @@ TextureImporter:
       name: kronos_04
       rect:
         serializedVersion: 2
-        x: 1556
-        y: 1570
-        width: 389
-        height: 314
+        x: 812
+        y: 1057
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -781,12 +781,12 @@ TextureImporter:
       name: kronos_05
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1256
-        width: 389
-        height: 314
+        x: 1015
+        y: 1057
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -803,12 +803,12 @@ TextureImporter:
       name: kronos_06
       rect:
         serializedVersion: 2
-        x: 389
-        y: 1256
-        width: 389
-        height: 314
+        x: 1218
+        y: 1057
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -825,12 +825,12 @@ TextureImporter:
       name: kronos_07
       rect:
         serializedVersion: 2
-        x: 778
-        y: 1256
-        width: 389
-        height: 314
+        x: 0
+        y: 906
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -847,12 +847,12 @@ TextureImporter:
       name: kronos_08
       rect:
         serializedVersion: 2
-        x: 1167
-        y: 1256
-        width: 389
-        height: 314
+        x: 203
+        y: 906
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -869,12 +869,12 @@ TextureImporter:
       name: kronos_09
       rect:
         serializedVersion: 2
-        x: 1556
-        y: 1256
-        width: 389
-        height: 314
+        x: 406
+        y: 906
+        width: 203
+        height: 151
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.009933775}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -883,6 +883,512 @@ TextureImporter:
       bones: []
       spriteID: 9f789876ca8a141169d90c9e9825a481
       internalID: 252578446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_30
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 453
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ad09e71dc72f4f45aff90ab7bdef41c
+      internalID: -192018973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_31
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 453
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a50b138964de412fb46c21a0313d031
+      internalID: 1935229413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_32
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 453
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35873374aece0448ca3619ad16fe2717
+      internalID: -1202291344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_33
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 453
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ad503e31df8e4b30b1b742e6935f267
+      internalID: 1122057536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_34
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 453
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56f5328494d1343cdb77230d82ed6a4a
+      internalID: -1924129447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 302
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9f03ce26d25b441a9b90bf4f8cd6571
+      internalID: -1709125177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_36
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 302
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19aa3a804753c4fc296a85f6910a1887
+      internalID: -820380606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_37
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 302
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f2dcbdddb5244ac58cab13057546365
+      internalID: -2063171604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_38
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 302
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e72febbbba4b4fb7a0e4cb08922d844
+      internalID: 1074701480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_39
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 302
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e843d00f77a894639ba35690da3470b3
+      internalID: 37461065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_40
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 302
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 753aaa9064ec64eeba411f4122f3cbf7
+      internalID: 1541531224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_41
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 302
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d43003b0f5ecc45179dab92817c46dab
+      internalID: -1840023068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 151
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d6f6bb6f79f8470c916a5fd6e187a23
+      internalID: -2051335260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_43
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 151
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fab1b180813154c3798000672b625638
+      internalID: -1733003334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_44
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 151
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cf63f12d028b487e8bf5a6521401ece
+      internalID: 1412893166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_45
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 151
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03ce6f5ee4c224e9d926ce3fb90d1d9f
+      internalID: -934899356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_46
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 151
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7d6d6afd76514c9faff16ce92cfb554
+      internalID: -754901607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_47
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 151
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d3d1e849c23e4c7a996ad807fbbc0ac
+      internalID: 1164598628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_48
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 151
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4e359e4f73004b61825e0c9b7a64737
+      internalID: -687979800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c867c8e9461e84da391971338fa910ab
+      internalID: -826296713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_50
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 0
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4435a588c2034d54877b9dde595238d
+      internalID: 1117302219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_51
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 0
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4a7dc1b049d843f895a2b3cda0392c5
+      internalID: -1910377021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kronos_52
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 0
+        width: 203
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009933775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4a8f68a5350e4f5baca7cbbcd9dc383
+      internalID: 1588580615
       vertices: []
       indices: 
       edges: []
@@ -931,6 +1437,29 @@ TextureImporter:
       kronos_27: -3455670970438788037
       kronos_28: 7520413601101189230
       kronos_29: -3221412646869743109
+      kronos_30: -192018973
+      kronos_31: 1935229413
+      kronos_32: -1202291344
+      kronos_33: 1122057536
+      kronos_34: -1924129447
+      kronos_35: -1709125177
+      kronos_36: -820380606
+      kronos_37: -2063171604
+      kronos_38: 1074701480
+      kronos_39: 37461065
+      kronos_40: 1541531224
+      kronos_41: -1840023068
+      kronos_42: -2051335260
+      kronos_43: -1733003334
+      kronos_44: 1412893166
+      kronos_45: -934899356
+      kronos_46: -754901607
+      kronos_47: 1164598628
+      kronos_48: -687979800
+      kronos_49: -826296713
+      kronos_50: 1117302219
+      kronos_51: -1910377021
+      kronos_52: 1588580615
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
