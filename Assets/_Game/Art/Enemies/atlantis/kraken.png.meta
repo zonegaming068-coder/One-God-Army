@@ -156,7 +156,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 240
+  spritePixelsToUnits: 95
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -205,11 +205,11 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: WebGL
-    maxTextureSize: 1024
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: 29
     textureCompression: 1
-    compressionQuality: 35
+    compressionQuality: 70
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
@@ -249,12 +249,12 @@ TextureImporter:
       name: kraken_10
       rect:
         serializedVersion: 2
-        x: 1196
-        y: 1206
-        width: 299
-        height: 301
+        x: 0
+        y: 563
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -271,12 +271,12 @@ TextureImporter:
       name: kraken_11
       rect:
         serializedVersion: 2
-        x: 1495
-        y: 1206
-        width: 299
-        height: 301
+        x: 259
+        y: 563
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -293,12 +293,12 @@ TextureImporter:
       name: kraken_12
       rect:
         serializedVersion: 2
-        x: 0
-        y: 905
-        width: 299
-        height: 301
+        x: 518
+        y: 563
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -315,12 +315,12 @@ TextureImporter:
       name: kraken_13
       rect:
         serializedVersion: 2
-        x: 299
-        y: 905
-        width: 299
-        height: 301
+        x: 777
+        y: 563
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -337,12 +337,12 @@ TextureImporter:
       name: kraken_14
       rect:
         serializedVersion: 2
-        x: 598
-        y: 905
-        width: 299
-        height: 301
+        x: 1036
+        y: 563
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -359,12 +359,12 @@ TextureImporter:
       name: kraken_15
       rect:
         serializedVersion: 2
-        x: 897
-        y: 905
-        width: 299
-        height: 301
+        x: 0
+        y: 376
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -381,12 +381,12 @@ TextureImporter:
       name: kraken_16
       rect:
         serializedVersion: 2
-        x: 1196
-        y: 905
-        width: 299
-        height: 301
+        x: 259
+        y: 376
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -403,12 +403,12 @@ TextureImporter:
       name: kraken_17
       rect:
         serializedVersion: 2
-        x: 1495
-        y: 905
-        width: 299
-        height: 301
+        x: 518
+        y: 376
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -425,12 +425,12 @@ TextureImporter:
       name: kraken_18
       rect:
         serializedVersion: 2
-        x: 0
-        y: 604
-        width: 299
-        height: 301
+        x: 777
+        y: 376
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -447,12 +447,12 @@ TextureImporter:
       name: kraken_19
       rect:
         serializedVersion: 2
-        x: 299
-        y: 604
-        width: 299
-        height: 301
+        x: 1036
+        y: 376
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -469,12 +469,12 @@ TextureImporter:
       name: kraken_20
       rect:
         serializedVersion: 2
-        x: 598
-        y: 604
-        width: 299
-        height: 301
+        x: 0
+        y: 189
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -491,12 +491,12 @@ TextureImporter:
       name: kraken_21
       rect:
         serializedVersion: 2
-        x: 897
-        y: 604
-        width: 299
-        height: 301
+        x: 259
+        y: 189
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -513,12 +513,12 @@ TextureImporter:
       name: kraken_22
       rect:
         serializedVersion: 2
-        x: 1196
-        y: 604
-        width: 299
-        height: 301
+        x: 518
+        y: 189
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -535,12 +535,12 @@ TextureImporter:
       name: kraken_23
       rect:
         serializedVersion: 2
-        x: 1495
-        y: 604
-        width: 299
-        height: 301
+        x: 777
+        y: 189
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -557,12 +557,12 @@ TextureImporter:
       name: kraken_24
       rect:
         serializedVersion: 2
-        x: 0
-        y: 303
-        width: 299
-        height: 301
+        x: 1036
+        y: 189
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -579,12 +579,12 @@ TextureImporter:
       name: kraken_25
       rect:
         serializedVersion: 2
-        x: 299
-        y: 303
-        width: 299
-        height: 301
+        x: 0
+        y: 2
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -601,12 +601,12 @@ TextureImporter:
       name: kraken_26
       rect:
         serializedVersion: 2
-        x: 598
-        y: 303
-        width: 299
-        height: 301
+        x: 259
+        y: 2
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -623,12 +623,12 @@ TextureImporter:
       name: kraken_27
       rect:
         serializedVersion: 2
-        x: 897
-        y: 303
-        width: 299
-        height: 301
+        x: 518
+        y: 2
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -645,12 +645,12 @@ TextureImporter:
       name: kraken_28
       rect:
         serializedVersion: 2
-        x: 1196
-        y: 303
-        width: 299
-        height: 301
+        x: 777
+        y: 2
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -667,12 +667,12 @@ TextureImporter:
       name: kraken_29
       rect:
         serializedVersion: 2
-        x: 1495
-        y: 303
-        width: 299
-        height: 301
+        x: 1036
+        y: 2
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -686,147 +686,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: kraken_30
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 2
-        width: 299
-        height: 301
-      alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ce152badefd9f1530800000000000000
-      internalID: 3827951926204584428
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: kraken_31
-      rect:
-        serializedVersion: 2
-        x: 299
-        y: 2
-        width: 299
-        height: 301
-      alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d1ec3319f04770730800000000000000
-      internalID: 3965265607132433949
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: kraken_32
-      rect:
-        serializedVersion: 2
-        x: 598
-        y: 2
-        width: 299
-        height: 301
-      alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f70b5515c6cd27760800000000000000
-      internalID: 7454262691030741119
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: kraken_33
-      rect:
-        serializedVersion: 2
-        x: 897
-        y: 2
-        width: 299
-        height: 301
-      alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 31cbf8bfabd4fd8b0800000000000000
-      internalID: -5125292385444578285
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: kraken_34
-      rect:
-        serializedVersion: 2
-        x: 1196
-        y: 2
-        width: 299
-        height: 301
-      alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a4a4eabd8e231ec60800000000000000
-      internalID: 7845608001555548746
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: kraken_35
-      rect:
-        serializedVersion: 2
-        x: 1495
-        y: 2
-        width: 299
-        height: 301
-      alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d567a2c96558ad7a0800000000000000
-      internalID: -6351617717418953123
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: kraken_00
       rect:
         serializedVersion: 2
         x: 0
-        y: 1507
-        width: 299
-        height: 301
+        y: 937
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -843,12 +711,12 @@ TextureImporter:
       name: kraken_01
       rect:
         serializedVersion: 2
-        x: 299
-        y: 1507
-        width: 299
-        height: 301
+        x: 259
+        y: 937
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -865,12 +733,12 @@ TextureImporter:
       name: kraken_02
       rect:
         serializedVersion: 2
-        x: 598
-        y: 1507
-        width: 299
-        height: 301
+        x: 518
+        y: 937
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -887,12 +755,12 @@ TextureImporter:
       name: kraken_03
       rect:
         serializedVersion: 2
-        x: 897
-        y: 1507
-        width: 299
-        height: 301
+        x: 777
+        y: 937
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -909,12 +777,12 @@ TextureImporter:
       name: kraken_04
       rect:
         serializedVersion: 2
-        x: 1196
-        y: 1507
-        width: 299
-        height: 301
+        x: 1036
+        y: 937
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -931,12 +799,12 @@ TextureImporter:
       name: kraken_05
       rect:
         serializedVersion: 2
-        x: 1495
-        y: 1507
-        width: 299
-        height: 301
+        x: 0
+        y: 750
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -953,12 +821,12 @@ TextureImporter:
       name: kraken_06
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1206
-        width: 299
-        height: 301
+        x: 259
+        y: 750
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -975,12 +843,12 @@ TextureImporter:
       name: kraken_07
       rect:
         serializedVersion: 2
-        x: 299
-        y: 1206
-        width: 299
-        height: 301
+        x: 518
+        y: 750
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -997,12 +865,12 @@ TextureImporter:
       name: kraken_08
       rect:
         serializedVersion: 2
-        x: 598
-        y: 1206
-        width: 299
-        height: 301
+        x: 777
+        y: 750
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1019,12 +887,12 @@ TextureImporter:
       name: kraken_09
       rect:
         serializedVersion: 2
-        x: 897
-        y: 1206
-        width: 299
-        height: 301
+        x: 1036
+        y: 750
+        width: 259
+        height: 187
       alignment: 9
-      pivot: {x: 0.5, y: 0.021276595}
+      pivot: {x: 0.5, y: 0.0882353}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1081,12 +949,6 @@ TextureImporter:
       kraken_27: -8350494359217549034
       kraken_28: 3130222023338260321
       kraken_29: -2481251524635423027
-      kraken_30: 3827951926204584428
-      kraken_31: 3965265607132433949
-      kraken_32: 7454262691030741119
-      kraken_33: -5125292385444578285
-      kraken_34: 7845608001555548746
-      kraken_35: -6351617717418953123
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
