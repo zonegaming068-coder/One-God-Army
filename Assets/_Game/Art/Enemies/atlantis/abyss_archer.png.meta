@@ -135,7 +135,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 112.5
+  spritePixelsToUnits: 100.19
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -162,7 +162,7 @@ TextureImporter:
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 2
-    compressionQuality: 70
+    compressionQuality: 90
     crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
@@ -188,7 +188,7 @@ TextureImporter:
     resizeAlgorithm: 0
     textureFormat: 29
     textureCompression: 1
-    compressionQuality: 35
+    compressionQuality: 90
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
@@ -228,12 +228,12 @@ TextureImporter:
       name: abyss_archer_10
       rect:
         serializedVersion: 2
-        x: 576
-        y: 402
-        width: 144
-        height: 133
+        x: 672
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -250,12 +250,12 @@ TextureImporter:
       name: abyss_archer_11
       rect:
         serializedVersion: 2
-        x: 720
-        y: 402
-        width: 144
-        height: 133
+        x: 840
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -273,11 +273,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 269
-        width: 144
-        height: 133
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -294,12 +294,12 @@ TextureImporter:
       name: abyss_archer_13
       rect:
         serializedVersion: 2
-        x: 144
-        y: 269
-        width: 144
-        height: 133
+        x: 168
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -316,12 +316,12 @@ TextureImporter:
       name: abyss_archer_14
       rect:
         serializedVersion: 2
-        x: 288
-        y: 269
-        width: 144
-        height: 133
+        x: 336
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -338,12 +338,12 @@ TextureImporter:
       name: abyss_archer_15
       rect:
         serializedVersion: 2
-        x: 432
-        y: 269
-        width: 144
-        height: 133
+        x: 504
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -360,12 +360,12 @@ TextureImporter:
       name: abyss_archer_16
       rect:
         serializedVersion: 2
-        x: 576
-        y: 269
-        width: 144
-        height: 133
+        x: 672
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -382,12 +382,12 @@ TextureImporter:
       name: abyss_archer_17
       rect:
         serializedVersion: 2
-        x: 720
-        y: 269
-        width: 144
-        height: 133
+        x: 840
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -405,11 +405,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 136
-        width: 144
-        height: 133
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -426,12 +426,12 @@ TextureImporter:
       name: abyss_archer_19
       rect:
         serializedVersion: 2
-        x: 144
-        y: 136
-        width: 144
-        height: 133
+        x: 168
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -448,12 +448,12 @@ TextureImporter:
       name: abyss_archer_20
       rect:
         serializedVersion: 2
-        x: 288
-        y: 136
-        width: 144
-        height: 133
+        x: 336
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -470,12 +470,12 @@ TextureImporter:
       name: abyss_archer_21
       rect:
         serializedVersion: 2
-        x: 432
-        y: 136
-        width: 144
-        height: 133
+        x: 504
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -492,12 +492,12 @@ TextureImporter:
       name: abyss_archer_22
       rect:
         serializedVersion: 2
-        x: 576
-        y: 136
-        width: 144
-        height: 133
+        x: 672
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -514,12 +514,12 @@ TextureImporter:
       name: abyss_archer_23
       rect:
         serializedVersion: 2
-        x: 720
-        y: 136
-        width: 144
-        height: 133
+        x: 840
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -537,11 +537,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 3
-        width: 144
-        height: 133
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -558,12 +558,12 @@ TextureImporter:
       name: abyss_archer_25
       rect:
         serializedVersion: 2
-        x: 144
-        y: 3
-        width: 144
-        height: 133
+        x: 168
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -580,12 +580,12 @@ TextureImporter:
       name: abyss_archer_26
       rect:
         serializedVersion: 2
-        x: 288
-        y: 3
-        width: 144
-        height: 133
+        x: 336
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -602,12 +602,12 @@ TextureImporter:
       name: abyss_archer_27
       rect:
         serializedVersion: 2
-        x: 432
-        y: 3
-        width: 144
-        height: 133
+        x: 504
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -624,12 +624,12 @@ TextureImporter:
       name: abyss_archer_28
       rect:
         serializedVersion: 2
-        x: 576
-        y: 3
-        width: 144
-        height: 133
+        x: 672
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -647,11 +647,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 535
-        width: 144
-        height: 133
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -668,12 +668,12 @@ TextureImporter:
       name: abyss_archer_01
       rect:
         serializedVersion: 2
-        x: 144
-        y: 535
-        width: 144
-        height: 133
+        x: 168
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -690,12 +690,12 @@ TextureImporter:
       name: abyss_archer_02
       rect:
         serializedVersion: 2
-        x: 288
-        y: 535
-        width: 144
-        height: 133
+        x: 336
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -712,12 +712,12 @@ TextureImporter:
       name: abyss_archer_03
       rect:
         serializedVersion: 2
-        x: 432
-        y: 535
-        width: 144
-        height: 133
+        x: 504
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -734,12 +734,12 @@ TextureImporter:
       name: abyss_archer_04
       rect:
         serializedVersion: 2
-        x: 576
-        y: 535
-        width: 144
-        height: 133
+        x: 672
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -756,12 +756,12 @@ TextureImporter:
       name: abyss_archer_05
       rect:
         serializedVersion: 2
-        x: 720
-        y: 535
-        width: 144
-        height: 133
+        x: 840
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -779,11 +779,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 402
-        width: 144
-        height: 133
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -800,12 +800,12 @@ TextureImporter:
       name: abyss_archer_07
       rect:
         serializedVersion: 2
-        x: 144
-        y: 402
-        width: 144
-        height: 133
+        x: 168
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -822,12 +822,12 @@ TextureImporter:
       name: abyss_archer_08
       rect:
         serializedVersion: 2
-        x: 288
-        y: 402
-        width: 144
-        height: 133
+        x: 336
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -844,12 +844,12 @@ TextureImporter:
       name: abyss_archer_09
       rect:
         serializedVersion: 2
-        x: 432
-        y: 402
-        width: 144
-        height: 133
+        x: 504
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.033898305}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -858,6 +858,160 @@ TextureImporter:
       bones: []
       spriteID: 3e8450870612c43bd95c6a9c6a16a785
       internalID: 1021512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_29
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 168
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9ef18d942b994a54bbe134db2cd4e45
+      internalID: 444320455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 496bfa1e2089d4bc5b98054711ed516f
+      internalID: 592840622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_31
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 185e2d308990f4b319abf2a3482d642b
+      internalID: 982043908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_32
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6afa15ec5369448618e82c6fd10145eb
+      internalID: -2011895269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_33
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fddd0819090f48208927fa2d424cfcb
+      internalID: 687283393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_34
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d60eee8d1ad8d42c8b241e62a4a19600
+      internalID: -208017862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyss_archer_35
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23408b76391fb429aa189a71949da0ae
+      internalID: -1531425174
       vertices: []
       indices: 
       edges: []
@@ -905,6 +1059,13 @@ TextureImporter:
       abyss_archer_26: -655257343874905323
       abyss_archer_27: 2558279623709477701
       abyss_archer_28: -955690612435636070
+      abyss_archer_29: 444320455
+      abyss_archer_30: 592840622
+      abyss_archer_31: 982043908
+      abyss_archer_32: -2011895269
+      abyss_archer_33: 687283393
+      abyss_archer_34: -208017862
+      abyss_archer_35: -1531425174
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

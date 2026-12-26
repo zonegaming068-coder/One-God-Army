@@ -123,7 +123,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 112.5
+  spritePixelsToUnits: 97.895
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -150,7 +150,7 @@ TextureImporter:
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 2
-    compressionQuality: 70
+    compressionQuality: 90
     crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
@@ -176,7 +176,7 @@ TextureImporter:
     resizeAlgorithm: 0
     textureFormat: 29
     textureCompression: 1
-    compressionQuality: 35
+    compressionQuality: 90
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
@@ -216,12 +216,12 @@ TextureImporter:
       name: frost_giant_10
       rect:
         serializedVersion: 2
-        x: 0
-        y: 272
-        width: 162
-        height: 136
+        x: 672
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -238,12 +238,12 @@ TextureImporter:
       name: frost_giant_11
       rect:
         serializedVersion: 2
-        x: 162
-        y: 272
-        width: 162
-        height: 136
+        x: 840
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -260,12 +260,12 @@ TextureImporter:
       name: frost_giant_12
       rect:
         serializedVersion: 2
-        x: 324
-        y: 272
-        width: 162
-        height: 136
+        x: 0
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -282,12 +282,12 @@ TextureImporter:
       name: frost_giant_13
       rect:
         serializedVersion: 2
-        x: 486
-        y: 272
-        width: 162
-        height: 136
+        x: 168
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -304,12 +304,12 @@ TextureImporter:
       name: frost_giant_14
       rect:
         serializedVersion: 2
-        x: 648
-        y: 272
-        width: 162
-        height: 136
+        x: 336
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -326,12 +326,12 @@ TextureImporter:
       name: frost_giant_15
       rect:
         serializedVersion: 2
-        x: 0
-        y: 136
-        width: 162
-        height: 136
+        x: 504
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -348,12 +348,12 @@ TextureImporter:
       name: frost_giant_16
       rect:
         serializedVersion: 2
-        x: 162
-        y: 136
-        width: 162
-        height: 136
+        x: 672
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -370,12 +370,12 @@ TextureImporter:
       name: frost_giant_17
       rect:
         serializedVersion: 2
-        x: 324
-        y: 136
-        width: 162
-        height: 136
+        x: 840
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -392,12 +392,12 @@ TextureImporter:
       name: frost_giant_18
       rect:
         serializedVersion: 2
-        x: 486
-        y: 136
-        width: 162
-        height: 136
+        x: 0
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -414,12 +414,12 @@ TextureImporter:
       name: frost_giant_19
       rect:
         serializedVersion: 2
-        x: 648
-        y: 136
-        width: 162
-        height: 136
+        x: 168
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -436,12 +436,12 @@ TextureImporter:
       name: frost_giant_20
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 162
-        height: 136
+        x: 336
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -458,12 +458,12 @@ TextureImporter:
       name: frost_giant_21
       rect:
         serializedVersion: 2
-        x: 162
-        y: 0
-        width: 162
-        height: 136
+        x: 504
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -480,12 +480,12 @@ TextureImporter:
       name: frost_giant_22
       rect:
         serializedVersion: 2
-        x: 324
-        y: 0
-        width: 162
-        height: 136
+        x: 672
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -502,12 +502,12 @@ TextureImporter:
       name: frost_giant_23
       rect:
         serializedVersion: 2
-        x: 486
-        y: 0
-        width: 162
-        height: 136
+        x: 840
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -524,12 +524,12 @@ TextureImporter:
       name: frost_giant_24
       rect:
         serializedVersion: 2
-        x: 648
-        y: 0
-        width: 162
-        height: 136
+        x: 0
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -547,11 +547,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 544
-        width: 162
-        height: 136
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -568,12 +568,12 @@ TextureImporter:
       name: frost_giant_01
       rect:
         serializedVersion: 2
-        x: 162
-        y: 544
-        width: 162
-        height: 136
+        x: 168
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -590,12 +590,12 @@ TextureImporter:
       name: frost_giant_02
       rect:
         serializedVersion: 2
-        x: 324
-        y: 544
-        width: 162
-        height: 136
+        x: 336
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -612,12 +612,12 @@ TextureImporter:
       name: frost_giant_03
       rect:
         serializedVersion: 2
-        x: 486
-        y: 544
-        width: 162
-        height: 136
+        x: 504
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -634,12 +634,12 @@ TextureImporter:
       name: frost_giant_04
       rect:
         serializedVersion: 2
-        x: 648
-        y: 544
-        width: 162
-        height: 136
+        x: 672
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -656,12 +656,12 @@ TextureImporter:
       name: frost_giant_05
       rect:
         serializedVersion: 2
-        x: 0
-        y: 408
-        width: 162
-        height: 136
+        x: 840
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -678,12 +678,12 @@ TextureImporter:
       name: frost_giant_06
       rect:
         serializedVersion: 2
-        x: 162
-        y: 408
-        width: 162
-        height: 136
+        x: 0
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -700,12 +700,12 @@ TextureImporter:
       name: frost_giant_07
       rect:
         serializedVersion: 2
-        x: 324
-        y: 408
-        width: 162
-        height: 136
+        x: 168
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -722,12 +722,12 @@ TextureImporter:
       name: frost_giant_08
       rect:
         serializedVersion: 2
-        x: 486
-        y: 408
-        width: 162
-        height: 136
+        x: 336
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -744,12 +744,12 @@ TextureImporter:
       name: frost_giant_09
       rect:
         serializedVersion: 2
-        x: 648
-        y: 408
-        width: 162
-        height: 136
+        x: 504
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03314917}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -758,6 +758,248 @@ TextureImporter:
       bones: []
       spriteID: cdc657aa6082c47c99b634ccc9fc90ef
       internalID: 585925987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_giant_25
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 168
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 050f9cd249e584730b3acba6f315f9a3
+      internalID: -8198645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_giant_26
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 168
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a50bbed69a4514c1aa432988f666b121
+      internalID: -715150786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_giant_27
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 168
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28a0153db87cb4febb1b0efbe4dd3b28
+      internalID: -1656855840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_giant_28
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 168
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54354a6771dd0463e8c095f34ad3f41e
+      internalID: 572529140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_giant_29
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 168
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f35456e2c34e43d59fd7cb474f03c30
+      internalID: 1515360221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_giant_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bce849a531e9f4bd58bb2ec3aa1de5d5
+      internalID: 70993855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_giant_31
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15ae2a53e2acf4e5e89376bdf56811ec
+      internalID: 526958490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_giant_32
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fc6d48a2cac74f3bbf15c6d72888763
+      internalID: -244318064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_giant_33
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acb7ec4fff8044a3bbcc9e72455ec596
+      internalID: 38905198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_giant_34
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0d84b6c9f894412481e01b4e278f266
+      internalID: -435968688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_giant_35
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efd997cc50e8f4c0d96e76c4753089d7
+      internalID: 1616102277
       vertices: []
       indices: 
       edges: []
@@ -801,6 +1043,17 @@ TextureImporter:
       frost_giant_22: 2769318765726253791
       frost_giant_23: 1860623303679553151
       frost_giant_24: -1298854694418432241
+      frost_giant_25: -8198645
+      frost_giant_26: -715150786
+      frost_giant_27: -1656855840
+      frost_giant_28: 572529140
+      frost_giant_29: 1515360221
+      frost_giant_30: 70993855
+      frost_giant_31: 526958490
+      frost_giant_32: -244318064
+      frost_giant_33: 38905198
+      frost_giant_34: -435968688
+      frost_giant_35: 1616102277
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

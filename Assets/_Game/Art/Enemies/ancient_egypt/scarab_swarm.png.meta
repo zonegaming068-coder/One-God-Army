@@ -135,7 +135,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 112.5
+  spritePixelsToUnits: 48.564
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -162,7 +162,7 @@ TextureImporter:
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 2
-    compressionQuality: 70
+    compressionQuality: 90
     crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
@@ -188,7 +188,7 @@ TextureImporter:
     resizeAlgorithm: 0
     textureFormat: 29
     textureCompression: 1
-    compressionQuality: 35
+    compressionQuality: 90
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
@@ -228,12 +228,12 @@ TextureImporter:
       name: scarab_swarm_10
       rect:
         serializedVersion: 2
-        x: 448
-        y: 346
-        width: 112
-        height: 115
+        x: 672
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -250,12 +250,12 @@ TextureImporter:
       name: scarab_swarm_11
       rect:
         serializedVersion: 2
-        x: 560
-        y: 346
-        width: 112
-        height: 115
+        x: 840
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -273,11 +273,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 231
-        width: 112
-        height: 115
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -294,12 +294,12 @@ TextureImporter:
       name: scarab_swarm_13
       rect:
         serializedVersion: 2
-        x: 112
-        y: 231
-        width: 112
-        height: 115
+        x: 168
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -316,12 +316,12 @@ TextureImporter:
       name: scarab_swarm_14
       rect:
         serializedVersion: 2
-        x: 224
-        y: 231
-        width: 112
-        height: 115
+        x: 336
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -338,12 +338,12 @@ TextureImporter:
       name: scarab_swarm_15
       rect:
         serializedVersion: 2
-        x: 336
-        y: 231
-        width: 112
-        height: 115
+        x: 504
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -360,12 +360,12 @@ TextureImporter:
       name: scarab_swarm_16
       rect:
         serializedVersion: 2
-        x: 448
-        y: 231
-        width: 112
-        height: 115
+        x: 672
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -382,12 +382,12 @@ TextureImporter:
       name: scarab_swarm_17
       rect:
         serializedVersion: 2
-        x: 560
-        y: 231
-        width: 112
-        height: 115
+        x: 840
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -405,11 +405,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 116
-        width: 112
-        height: 115
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -426,12 +426,12 @@ TextureImporter:
       name: scarab_swarm_19
       rect:
         serializedVersion: 2
-        x: 112
-        y: 116
-        width: 112
-        height: 115
+        x: 168
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -448,12 +448,12 @@ TextureImporter:
       name: scarab_swarm_20
       rect:
         serializedVersion: 2
-        x: 224
-        y: 116
-        width: 112
-        height: 115
+        x: 336
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -470,12 +470,12 @@ TextureImporter:
       name: scarab_swarm_21
       rect:
         serializedVersion: 2
-        x: 336
-        y: 116
-        width: 112
-        height: 115
+        x: 504
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -492,12 +492,12 @@ TextureImporter:
       name: scarab_swarm_22
       rect:
         serializedVersion: 2
-        x: 448
-        y: 116
-        width: 112
-        height: 115
+        x: 672
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -514,12 +514,12 @@ TextureImporter:
       name: scarab_swarm_23
       rect:
         serializedVersion: 2
-        x: 560
-        y: 116
-        width: 112
-        height: 115
+        x: 840
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -537,11 +537,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 1
-        width: 112
-        height: 115
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -559,11 +559,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 461
-        width: 112
-        height: 115
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -580,12 +580,12 @@ TextureImporter:
       name: scarab_swarm_01
       rect:
         serializedVersion: 2
-        x: 112
-        y: 461
-        width: 112
-        height: 115
+        x: 168
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -602,12 +602,12 @@ TextureImporter:
       name: scarab_swarm_02
       rect:
         serializedVersion: 2
-        x: 224
-        y: 461
-        width: 112
-        height: 115
+        x: 336
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -624,12 +624,12 @@ TextureImporter:
       name: scarab_swarm_03
       rect:
         serializedVersion: 2
-        x: 336
-        y: 461
-        width: 112
-        height: 115
+        x: 504
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -646,12 +646,12 @@ TextureImporter:
       name: scarab_swarm_04
       rect:
         serializedVersion: 2
-        x: 448
-        y: 461
-        width: 112
-        height: 115
+        x: 672
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -668,12 +668,12 @@ TextureImporter:
       name: scarab_swarm_05
       rect:
         serializedVersion: 2
-        x: 560
-        y: 461
-        width: 112
-        height: 115
+        x: 840
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -691,11 +691,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 346
-        width: 112
-        height: 115
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -712,12 +712,12 @@ TextureImporter:
       name: scarab_swarm_07
       rect:
         serializedVersion: 2
-        x: 112
-        y: 346
-        width: 112
-        height: 115
+        x: 168
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -734,12 +734,12 @@ TextureImporter:
       name: scarab_swarm_08
       rect:
         serializedVersion: 2
-        x: 224
-        y: 346
-        width: 112
-        height: 115
+        x: 336
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -756,12 +756,12 @@ TextureImporter:
       name: scarab_swarm_09
       rect:
         serializedVersion: 2
-        x: 336
-        y: 346
-        width: 112
-        height: 115
+        x: 504
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03267974}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -770,6 +770,248 @@ TextureImporter:
       bones: []
       spriteID: ae25a7a1c62da4810a82e50b8fc8eb9a
       internalID: -801583514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_25
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 168
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2ab78761e05943f49aa9fc0623f7c92
+      internalID: 1164160016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_26
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 168
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdef1d1e59baa4cc285e7042fd1c329c
+      internalID: 926084964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_27
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 168
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1d14948bb98a4da882b2cb7da485821
+      internalID: 1763142896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_28
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 168
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc5836f1f630d4e90ac63bfcbedf77eb
+      internalID: -400314169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_29
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 168
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c11e99a820c0d49beaf7a9a1b5dd6e0c
+      internalID: 1650110083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b60d15116a36440095e695be1c1c7e4
+      internalID: 703426708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_31
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9de6ab3d067546e4be172337d7cccd2
+      internalID: 32620509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_32
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaa8a982c2edc4a09b854833271f6bac
+      internalID: 1747517873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_33
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c1c6a07d591f41f0a6092ceccb3c447
+      internalID: -1928466564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_34
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36008ceb5295246a2866f9251129d685
+      internalID: 128140361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarab_swarm_35
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 422137b804f2f4a98be759ade6eccc12
+      internalID: 719499362
       vertices: []
       indices: 
       edges: []
@@ -813,6 +1055,17 @@ TextureImporter:
       scarab_swarm_22: 4243028877781390362
       scarab_swarm_23: 7204971821393994180
       scarab_swarm_24: -8157109066971501567
+      scarab_swarm_25: 1164160016
+      scarab_swarm_26: 926084964
+      scarab_swarm_27: 1763142896
+      scarab_swarm_28: -400314169
+      scarab_swarm_29: 1650110083
+      scarab_swarm_30: 703426708
+      scarab_swarm_31: 32620509
+      scarab_swarm_32: 1747517873
+      scarab_swarm_33: -1928466564
+      scarab_swarm_34: 128140361
+      scarab_swarm_35: 719499362
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

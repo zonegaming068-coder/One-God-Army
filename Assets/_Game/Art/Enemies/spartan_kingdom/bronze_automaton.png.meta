@@ -123,7 +123,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 112.5
+  spritePixelsToUnits: 92.747
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -150,7 +150,7 @@ TextureImporter:
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 2
-    compressionQuality: 70
+    compressionQuality: 90
     crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
@@ -176,7 +176,7 @@ TextureImporter:
     resizeAlgorithm: 0
     textureFormat: 29
     textureCompression: 1
-    compressionQuality: 35
+    compressionQuality: 90
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
@@ -216,12 +216,12 @@ TextureImporter:
       name: bronze_automaton_10
       rect:
         serializedVersion: 2
-        x: 0
-        y: 287
-        width: 162
-        height: 143
+        x: 672
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -238,12 +238,12 @@ TextureImporter:
       name: bronze_automaton_11
       rect:
         serializedVersion: 2
-        x: 162
-        y: 287
-        width: 162
-        height: 143
+        x: 840
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -260,12 +260,12 @@ TextureImporter:
       name: bronze_automaton_12
       rect:
         serializedVersion: 2
-        x: 324
-        y: 287
-        width: 162
-        height: 143
+        x: 0
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -282,12 +282,12 @@ TextureImporter:
       name: bronze_automaton_13
       rect:
         serializedVersion: 2
-        x: 486
-        y: 287
-        width: 162
-        height: 143
+        x: 168
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -304,12 +304,12 @@ TextureImporter:
       name: bronze_automaton_14
       rect:
         serializedVersion: 2
-        x: 648
-        y: 287
-        width: 162
-        height: 143
+        x: 336
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -326,12 +326,12 @@ TextureImporter:
       name: bronze_automaton_15
       rect:
         serializedVersion: 2
-        x: 0
-        y: 144
-        width: 162
-        height: 143
+        x: 504
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -348,12 +348,12 @@ TextureImporter:
       name: bronze_automaton_16
       rect:
         serializedVersion: 2
-        x: 162
-        y: 144
-        width: 162
-        height: 143
+        x: 672
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -370,12 +370,12 @@ TextureImporter:
       name: bronze_automaton_17
       rect:
         serializedVersion: 2
-        x: 324
-        y: 144
-        width: 162
-        height: 143
+        x: 840
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -392,12 +392,12 @@ TextureImporter:
       name: bronze_automaton_18
       rect:
         serializedVersion: 2
-        x: 486
-        y: 144
-        width: 162
-        height: 143
+        x: 0
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -414,12 +414,12 @@ TextureImporter:
       name: bronze_automaton_19
       rect:
         serializedVersion: 2
-        x: 648
-        y: 144
-        width: 162
-        height: 143
+        x: 168
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -436,12 +436,12 @@ TextureImporter:
       name: bronze_automaton_20
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1
-        width: 162
-        height: 143
+        x: 336
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -458,12 +458,12 @@ TextureImporter:
       name: bronze_automaton_21
       rect:
         serializedVersion: 2
-        x: 162
-        y: 1
-        width: 162
-        height: 143
+        x: 504
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -480,12 +480,12 @@ TextureImporter:
       name: bronze_automaton_22
       rect:
         serializedVersion: 2
-        x: 324
-        y: 1
-        width: 162
-        height: 143
+        x: 672
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -502,12 +502,12 @@ TextureImporter:
       name: bronze_automaton_23
       rect:
         serializedVersion: 2
-        x: 486
-        y: 1
-        width: 162
-        height: 143
+        x: 840
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -524,12 +524,12 @@ TextureImporter:
       name: bronze_automaton_24
       rect:
         serializedVersion: 2
-        x: 648
-        y: 1
-        width: 162
-        height: 143
+        x: 0
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -547,11 +547,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 573
-        width: 162
-        height: 143
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -568,12 +568,12 @@ TextureImporter:
       name: bronze_automaton_01
       rect:
         serializedVersion: 2
-        x: 162
-        y: 573
-        width: 162
-        height: 143
+        x: 168
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -590,12 +590,12 @@ TextureImporter:
       name: bronze_automaton_02
       rect:
         serializedVersion: 2
-        x: 324
-        y: 573
-        width: 162
-        height: 143
+        x: 336
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -612,12 +612,12 @@ TextureImporter:
       name: bronze_automaton_03
       rect:
         serializedVersion: 2
-        x: 486
-        y: 573
-        width: 162
-        height: 143
+        x: 504
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -634,12 +634,12 @@ TextureImporter:
       name: bronze_automaton_04
       rect:
         serializedVersion: 2
-        x: 648
-        y: 573
-        width: 162
-        height: 143
+        x: 672
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -656,12 +656,12 @@ TextureImporter:
       name: bronze_automaton_05
       rect:
         serializedVersion: 2
-        x: 0
-        y: 430
-        width: 162
-        height: 143
+        x: 840
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -678,12 +678,12 @@ TextureImporter:
       name: bronze_automaton_06
       rect:
         serializedVersion: 2
-        x: 162
-        y: 430
-        width: 162
-        height: 143
+        x: 0
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -700,12 +700,12 @@ TextureImporter:
       name: bronze_automaton_07
       rect:
         serializedVersion: 2
-        x: 324
-        y: 430
-        width: 162
-        height: 143
+        x: 168
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -722,12 +722,12 @@ TextureImporter:
       name: bronze_automaton_08
       rect:
         serializedVersion: 2
-        x: 486
-        y: 430
-        width: 162
-        height: 143
+        x: 336
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -744,12 +744,12 @@ TextureImporter:
       name: bronze_automaton_09
       rect:
         serializedVersion: 2
-        x: 648
-        y: 430
-        width: 162
-        height: 143
+        x: 504
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.03141361}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -758,6 +758,248 @@ TextureImporter:
       bones: []
       spriteID: 8f35ae9e8ea2e4283ad7164c960f673f
       internalID: 1759464478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_25
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 168
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5036ab99fa2b452cbd746c7cf11610a
+      internalID: 17670731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_26
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 168
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4704d246ea4ec4f7393c762dfd56f9ff
+      internalID: -1858034110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_27
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 168
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5a45a17bad844a1dbb020242dc1b080
+      internalID: 1455282474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_28
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 168
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08ed56603d35548baa28868a0cac20ee
+      internalID: 2001797945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_29
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 168
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03563d1e9a631424a8701328a7118fc0
+      internalID: -216736711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c52efb75d03d64178a1145399db1df8e
+      internalID: 1716348696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_31
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3e9588423f864d588b800b7bd64f230
+      internalID: -748839136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_32
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2632c866e5f074c70b3f94244bf25abc
+      internalID: -94829024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_33
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a5ad0fcae7f84f6a94d804dbd8ff2ed
+      internalID: 1623297600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_34
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86e061157e411415e8a205333fa506d9
+      internalID: -257179270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_automaton_35
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 168
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb4051c5ce50c475da542d6cc60aefe4
+      internalID: -950205942
       vertices: []
       indices: 
       edges: []
@@ -801,6 +1043,17 @@ TextureImporter:
       bronze_automaton_22: 7476925442518902362
       bronze_automaton_23: -6475350871505163056
       bronze_automaton_24: 2964456479927873124
+      bronze_automaton_25: 17670731
+      bronze_automaton_26: -1858034110
+      bronze_automaton_27: 1455282474
+      bronze_automaton_28: 2001797945
+      bronze_automaton_29: -216736711
+      bronze_automaton_30: 1716348696
+      bronze_automaton_31: -748839136
+      bronze_automaton_32: -94829024
+      bronze_automaton_33: 1623297600
+      bronze_automaton_34: -257179270
+      bronze_automaton_35: -950205942
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

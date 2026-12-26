@@ -6,7 +6,7 @@ namespace OneGodArmy
 {
     public static partial class PremiumIcons
     {
-        public enum Helm { None, Greek, Hood, WizardHat, Horned, Crown, Winged, Skull }
+        public enum Helm { None, Greek, Hood, WizardHat, Horned, Crown, Winged, Skull, Nemes }
         public enum Weapon { None, Sword, Spear, Bow, Staff, Hammer, Axe, Scythe }
 
         /// <summary>What a humanoid wears and carries. Colours are mid tones; shading is derived.</summary>
@@ -28,6 +28,17 @@ namespace OneGodArmy
             public bool skeleton;                   // bones instead of skin
             public bool glowEyes;
             public bool cracks;                     // stone/golem body with glowing veins
+            // creature features (enemies)
+            public bool ghost;                      // no legs: the robe trails into a wisp
+            public bool cyclops;                    // one big eye
+            public bool goatHorns, hooves, bareLegs;
+            public Color horns = Color.clear;       // small devil horns when alpha > 0
+            public Color hornCol = H("E8DCC0");
+            public bool fishFin;
+            public bool wrapped;                    // mummy bandages
+            public bool extraArms;                  // hekatoncheir
+            public bool noLegs;                     // centaur rider: the horse body carries the torso
+            public Color wings = Color.clear; public bool featherWings;
         }
 
         static Color Body(Color c, bool back) => back ? Dk(c, 0.72f) : c;
@@ -36,10 +47,32 @@ namespace OneGodArmy
         public static List<Layer> PaintHuman(HumanSpec h, Pose p)
         {
             var b = h.build;
+            if (h.ghost) { p = p.Clone(); p.bob += 0.09f; }
             var s = Solve(p, b);
             var L = new List<Layer>();
             float bk = b.bulk;
 
+            // ---------------- wings (behind everything)
+            if (h.wings.a > 0f)
+            {
+                var ws = new BeastSpec { wing = h.wings, body = Dk(h.wings, 0.8f), horn = h.hornCol, size = 0.9f * bk, undead = false };
+                float flap = 5f + 25f * Mathf.Sin(p.bob * 260f) + 25f * p.glow;
+                var sh = s.torso.Child(new Vector2(-0.04f, 0.2f), 0f);
+                Wing(L, ws, sh, flap + 12f, 0f, true, !h.featherWings);
+                Wing(L, ws, s.torso.Child(new Vector2(-0.02f, 0.21f), 0f), flap, 0f, false, !h.featherWings);
+            }
+            // ---------------- extra arms (hekatoncheir): copies of the back arm fanned out behind the body
+            if (h.extraArms)
+            {
+                float fu = (s.faB.a - s.uaB.a) * Mathf.Rad2Deg, fh = (s.handB.a - s.faB.a) * Mathf.Rad2Deg;
+                for (int i = 0; i < 2; i++)
+                {
+                    var ua = new Bone(s.uaB.o + new Vector2(-0.01f, 0.02f - i * 0.03f), s.uaB.a + (i == 0 ? -2.3f : -1.3f));
+                    var fa = ua.Child(0, b.upper, fu + (i == 0 ? -50f : -35f));
+                    var hn = fa.Child(0, b.fore, fh);
+                    Arm(L, h, ua, fa, hn, true);
+                }
+            }
             // ---------------- cape (behind everything)
             if (h.cape)
             {
@@ -53,13 +86,14 @@ namespace OneGodArmy
             Arm(L, h, s.uaB, s.faB, s.handB, true);
 
             // ---------------- back leg
-            Leg(L, h, s.thB, s.shB, s.footB, true);
+            if (!h.ghost && !h.noLegs) Leg(L, h, s.thB, s.shB, s.footB, true);
+            else if (h.ghost) Wisp(L, h, s, p);
 
             // ---------------- torso
             Torso(L, h, s, p);
 
             // ---------------- front leg
-            Leg(L, h, s.thF, s.shF, s.footF, false);
+            if (!h.ghost && !h.noLegs) Leg(L, h, s.thF, s.shF, s.footF, false);
 
             // skirt / robe front drapes over the front thigh
             Skirt(L, h, s);
@@ -102,6 +136,11 @@ namespace OneGodArmy
             {
                 L.Add(On(ua, SkinL(q => Cone(q, Vector2.zero, new Vector2(0, h.build.upper), 0.034f * bk, 0.029f * bk), skin), new Vector2(0, 0.05f), 0.08f));
                 L.Add(On(fa, SkinL(q => Cone(q, Vector2.zero, new Vector2(0, h.build.fore), 0.029f * bk, 0.026f * bk), skin), new Vector2(0, 0.05f), 0.08f));
+                if (h.wrapped)
+                {
+                    Wrap(L, ua, q => Cone(q, Vector2.zero, new Vector2(0, h.build.upper), 0.034f * bk, 0.029f * bk), skin, new Vector2(0, 0.05f), 0.08f);
+                    Wrap(L, fa, q => Cone(q, Vector2.zero, new Vector2(0, h.build.fore), 0.029f * bk, 0.026f * bk), skin, new Vector2(0, 0.05f), 0.08f);
+                }
                 if (h.cracks)
                 {
                     var mg = new Color(h.magic.r, h.magic.g, h.magic.b, 0.95f);
@@ -109,8 +148,8 @@ namespace OneGodArmy
                     L.Add(On(fa, GlowL(q => Mathf.Min(Seg(q, new Vector2(0.008f, 0.0f), new Vector2(-0.006f, 0.03f), 0.002f), Seg(q, new Vector2(-0.006f, 0.03f), new Vector2(0.004f, 0.05f), 0.002f)), mg, 0.012f), new Vector2(0, 0.03f), 0.07f));
                 }
                 // leather bracer with a metal band
-                L.Add(On(fa, Bev(Gloss(q => Cone(q, new Vector2(0, 0.035f), new Vector2(0, h.build.fore - 0.012f), 0.031f * bk, 0.029f * bk), Body(h.leather, back), 0.03f), 0.02f), new Vector2(0, 0.06f), 0.06f));
-                L.Add(On(fa, Bev(Metal(q => Box(q, new Vector2(0, h.build.fore - 0.02f), new Vector2(0.032f * bk, 0.009f), 0.006f), Body(h.armor, back), 0.012f), 0.012f), new Vector2(0, h.build.fore - 0.02f), 0.04f));
+                if (!h.wrapped && !h.bareLegs) L.Add(On(fa, Bev(Gloss(q => Cone(q, new Vector2(0, 0.035f), new Vector2(0, h.build.fore - 0.012f), 0.031f * bk, 0.029f * bk), Body(h.leather, back), 0.03f), 0.02f), new Vector2(0, 0.06f), 0.06f));
+                if (!h.wrapped) L.Add(On(fa, Bev(Metal(q => Box(q, new Vector2(0, h.build.fore - 0.02f), new Vector2(0.032f * bk, 0.009f), 0.006f), Body(h.armor, back), 0.012f), 0.012f), new Vector2(0, h.build.fore - 0.02f), 0.04f));
             }
             // shoulder guard
             if (h.cuirass && !h.robe)
@@ -147,18 +186,29 @@ namespace OneGodArmy
             }
             else
             {
-                L.Add(On(th, Bev(Cloth(q => Cone(q, Vector2.zero, new Vector2(0, b.thigh), 0.045f * bk, 0.036f * bk), Body(Dk(h.cloth, 0.7f), back)), 0.03f), new Vector2(0, 0.06f), 0.1f));
-                L.Add(On(sh, SkinL(q => Cone(q, Vector2.zero, new Vector2(0, b.shin), 0.034f * bk, 0.028f * bk), Body(h.skin, back)), new Vector2(0, 0.06f), 0.09f));
+                var thighC = h.hooves ? Body(h.hair, back) : h.bareLegs || h.wrapped ? Body(h.skin, back) : Body(Dk(h.cloth, 0.7f), back);
+                if (h.hooves) L.Add(On(th, HairL(q => Cone(q, Vector2.zero, new Vector2(0, b.thigh), 0.05f * bk, 0.036f * bk), thighC), new Vector2(0, 0.06f), 0.1f));
+                else if (h.bareLegs || h.wrapped) L.Add(On(th, SkinL(q => Cone(q, Vector2.zero, new Vector2(0, b.thigh), 0.045f * bk, 0.036f * bk), thighC), new Vector2(0, 0.06f), 0.1f));
+                else L.Add(On(th, Bev(Cloth(q => Cone(q, Vector2.zero, new Vector2(0, b.thigh), 0.045f * bk, 0.036f * bk), thighC), 0.03f), new Vector2(0, 0.06f), 0.1f));
+                if (h.hooves) L.Add(On(sh, HairL(q => Cone(q, Vector2.zero, new Vector2(0, b.shin), 0.034f * bk, 0.022f * bk), Body(h.hair, back)), new Vector2(0, 0.06f), 0.09f));
+                else L.Add(On(sh, SkinL(q => Cone(q, Vector2.zero, new Vector2(0, b.shin), 0.034f * bk, 0.028f * bk), Body(h.skin, back)), new Vector2(0, 0.06f), 0.09f));
+                if (h.wrapped)
+                {
+                    Wrap(L, th, q => Cone(q, Vector2.zero, new Vector2(0, b.thigh), 0.045f * bk, 0.036f * bk), Body(h.skin, back), new Vector2(0, 0.06f), 0.1f);
+                    Wrap(L, sh, q => Cone(q, Vector2.zero, new Vector2(0, b.shin), 0.034f * bk, 0.028f * bk), Body(h.skin, back), new Vector2(0, 0.06f), 0.09f);
+                }
                 // greave over the shin
-                L.Add(On(sh, Bev(Metal(q => Mathf.Max(Cone(q, new Vector2(0, 0.012f), new Vector2(0, b.shin - 0.01f), 0.039f * bk, 0.032f * bk), -q.x - 0.012f * bk), Body(h.armor, back), 0.03f), 0.025f), new Vector2(0, 0.06f), 0.08f));
+                if (!h.bareLegs && !h.hooves && !h.wrapped) L.Add(On(sh, Bev(Metal(q => Mathf.Max(Cone(q, new Vector2(0, 0.012f), new Vector2(0, b.shin - 0.01f), 0.039f * bk, 0.032f * bk), -q.x - 0.012f * bk), Body(h.armor, back), 0.03f), 0.025f), new Vector2(0, 0.06f), 0.08f));
                 // knee cap
-                L.Add(On(sh, Bev(Metal(q => Circle(q, new Vector2(0.006f, 0.008f), 0.03f * bk), Body(h.armor, back), 0.025f), 0.02f), new Vector2(0, 0.008f), 0.04f));
+                if (!h.bareLegs && !h.hooves && !h.wrapped) L.Add(On(sh, Bev(Metal(q => Circle(q, new Vector2(0.006f, 0.008f), 0.03f * bk), Body(h.armor, back), 0.025f), 0.02f), new Vector2(0, 0.008f), 0.04f));
             }
             // boot (foot frame: +x forward, +y up)
-            var bootC = h.skeleton ? H("E8E2CC") : h.leather;
-            Sdf boot = q => Mathf.Min(Box(q, new Vector2(0.022f, -0.012f), new Vector2(0.052f * bk, 0.024f), 0.02f), Box(q, new Vector2(0.0f, 0.012f), new Vector2(0.032f * bk, 0.03f), 0.014f));
+            var bootC = h.skeleton ? H("E8E2CC") : h.hooves ? H("2A2020") : h.bareLegs || h.wrapped ? h.skin : h.leather;
+            Sdf boot = h.hooves
+                ? (Sdf)(q => Poly(q, Pts(-0.022f * bk, 0.03f, 0.022f * bk, 0.03f, 0.04f * bk, -0.035f, -0.03f * bk, -0.035f)))
+                : q => Mathf.Min(Box(q, new Vector2(0.022f, -0.012f), new Vector2(0.052f * bk, 0.024f), 0.02f), Box(q, new Vector2(0.0f, 0.012f), new Vector2(0.032f * bk, 0.03f), 0.014f));
             L.Add(On(foot, Bev(Gloss(boot, Body(bootC, back), 0.03f), 0.025f), new Vector2(0.02f, 0f), 0.07f));
-            if (!h.skeleton)
+            if (!h.skeleton && !h.hooves && !h.bareLegs && !h.wrapped)
             {
                 L.Add(On(foot, Solid(q => Mathf.Max(boot(q), -(q.y + 0.03f)), Body(Dk(h.leather, 0.45f), back)), new Vector2(0.02f, -0.03f), 0.06f));
                 L.Add(On(foot, Bev(Metal(q => Box(q, new Vector2(0.0f, 0.03f), new Vector2(0.034f * bk, 0.008f), 0.005f), Body(h.armor, back), 0.01f), 0.01f), new Vector2(0, 0.03f), 0.04f));
@@ -184,7 +234,8 @@ namespace OneGodArmy
             else if (h.robe)
             {
                 // long robe from shoulders to the ankles, flaring
-                var robe = Pts(-0.085f * bk, 0.235f, 0.085f * bk, 0.235f, 0.15f * bk, -0.25f, -0.15f * bk, -0.25f);
+                float hem = h.ghost ? -0.14f : -0.25f;
+                var robe = Pts(-0.085f * bk, 0.235f, 0.085f * bk, 0.235f, 0.15f * bk, hem, 0.05f * bk, hem + (h.ghost ? 0.04f : 0f), -0.15f * bk, hem);
                 L.Add(On(t, Bev(Cloth(q => Poly(q, robe) - 0.02f, h.cloth), 0.06f, 0.012f, 0.4f), new Vector2(0, 0.0f), 0.3f));
                 // centre trim + belt
                 L.Add(On(t, Bev(Cloth(q => Mathf.Max(Box(q, new Vector2(0.03f, -0.02f), new Vector2(0.025f, 0.25f)), Poly(q, robe) - 0.02f), h.trim), 0.02f, 0f), new Vector2(0.03f, -0.02f), 0.26f));
@@ -196,8 +247,23 @@ namespace OneGodArmy
             }
             else
             {
-                // tunic under the armour
-                L.Add(On(t, Bev(Cloth(q => Box(q, new Vector2(0, 0.11f), new Vector2(0.085f * bk, 0.12f), 0.05f), h.cloth), 0.05f), new Vector2(0, 0.11f), 0.15f));
+                // tunic under the armour (bare chest for brutes)
+                Sdf tun = q => Box(q, new Vector2(0, 0.11f), new Vector2(0.085f * bk, 0.12f), 0.05f);
+                if ((h.bareLegs || h.wrapped) && !h.cuirass)
+                {
+                    L.Add(On(t, SkinL(tun, h.skin, 0.05f), new Vector2(0, 0.11f), 0.15f));
+                    if (h.wrapped) Wrap(L, t, tun, h.skin, new Vector2(0, 0.11f), 0.15f);
+                    else
+                    {
+                        // pecs and abs
+                        L.Add(On(t, Solid(q => Mathf.Max(Ring(q, new Vector2(0.035f, 0.175f), 0.045f, 0.003f), q.y - 0.165f), Dk(h.skin, 0.7f)), new Vector2(0.035f, 0.16f), 0.06f));
+                        L.Add(On(t, Solid(q => Mathf.Min(Box(q, new Vector2(0.04f, 0.09f), new Vector2(0.003f, 0.04f)), Box(q, new Vector2(0.035f, 0.1f), new Vector2(0.03f, 0.0025f))), Dk(h.skin, 0.72f)), new Vector2(0.04f, 0.09f), 0.06f));
+                        // strap across the chest
+                        L.Add(On(t, Bev(Gloss(q => Mathf.Max(Seg(q, new Vector2(-0.07f, 0.04f), new Vector2(0.07f, 0.22f), 0.014f), tun(q)), h.leather, 0.015f), 0.012f), new Vector2(0, 0.13f), 0.13f));
+                    }
+                }
+                else
+                L.Add(On(t, Bev(Cloth(tun, h.cloth), 0.05f), new Vector2(0, 0.11f), 0.15f));
                 if (h.cuirass)
                 {
                     // muscled cuirass: chest bulge leaning forward
@@ -211,6 +277,8 @@ namespace OneGodArmy
                     else
                         L.Add(On(t, Gem(Pts(0.03f, 0.17f, 0.05f, 0.145f, 0.03f, 0.12f, 0.01f, 0.145f), h.gem, 0.4f, 0.007f), new Vector2(0.03f, 0.145f), 0.035f));
                 }
+                if (h.cracks && !h.cuirass)
+                    L.Add(On(t, GlowL(q => Mathf.Min(Mathf.Min(Seg(q, new Vector2(-0.03f, 0.2f), new Vector2(0.01f, 0.14f), 0.003f), Seg(q, new Vector2(0.01f, 0.14f), new Vector2(-0.02f, 0.07f), 0.003f)), Seg(q, new Vector2(0.01f, 0.14f), new Vector2(0.06f, 0.11f), 0.003f)), new Color(h.magic.r, h.magic.g, h.magic.b, 0.95f), 0.016f), new Vector2(0, 0.14f), 0.1f));
                 // belt with buckle
                 L.Add(On(t, Bev(Gloss(q => Box(q, new Vector2(0.0f, 0.03f), new Vector2(0.092f * bk, 0.02f), 0.012f), h.leather, 0.02f), 0.015f), new Vector2(0, 0.03f), 0.1f));
                 L.Add(On(t, Bev(Metal(q => Box(q, new Vector2(0.045f, 0.03f), new Vector2(0.018f, 0.018f), 0.006f), h.hilt, 0.012f), 0.012f, 0.008f), new Vector2(0.045f, 0.03f), 0.03f));
@@ -219,7 +287,7 @@ namespace OneGodArmy
 
         static void Skirt(List<Layer> L, HumanSpec h, Skeleton s)
         {
-            if (!h.skirt || h.robe || h.skeleton) return;
+            if (!h.skirt || h.robe || h.skeleton || h.noLegs || h.ghost) return;
             float bk = h.build.bulk;
             var t = s.pelvis;
             // pteruges: leather strips with metal tips, hanging from the belt
@@ -270,12 +338,26 @@ namespace OneGodArmy
                 // ear
                 L.Add(On(hd, SkinL(q => Ell(q, F(-0.04f, 0.14f), 0.03f * sc, 0.036f * sc), Dk(h.skin, 0.95f), 0.02f, 0.01f), F(-0.04f, 0.14f), 0.04f * sc));
                 L.Add(On(hd, Solid(q => Ell(q, F(-0.038f, 0.138f), 0.012f * sc, 0.018f * sc), Dk(h.skin, 0.65f)), F(-0.04f, 0.14f), 0.03f * sc));
-                Eye(L, h, hd, F(0.083f, 0.152f), 1f * sc, p.blink);
-                Eye(L, h, hd, F(0.0f, 0.153f), 0.72f * sc, p.blink);
-                // brows: determined
-                L.Add(On(hd, Bev(HairL(q => Mathf.Min(Cone(q, F(0.045f, 0.215f), F(0.122f, 0.185f), 0.014f * sc, 0.008f * sc), Cone(q, F(-0.025f, 0.2f), F(0.022f, 0.205f), 0.008f * sc, 0.012f * sc)), h.brows, 0.006f), 0.01f, 0.006f), F(0.05f, 0.2f), 0.09f * sc));
+                if (h.wrapped) Wrap(L, hd, face, h.skin, F(0.02f, 0.14f), 0.17f * sc);
+                if (h.cyclops)
+                {
+                    Eye(L, h, hd, F(0.07f, 0.165f), 1.55f * sc, p.blink);
+                    L.Add(On(hd, Bev(HairL(q => Cone(q, F(0.0f, 0.245f), F(0.13f, 0.215f), 0.016f * sc, 0.01f * sc), h.brows, 0.006f), 0.01f, 0.006f), F(0.06f, 0.23f), 0.09f * sc));
+                }
+                else
+                {
+                    Eye(L, h, hd, F(0.083f, 0.152f), 1f * sc, p.blink);
+                    Eye(L, h, hd, F(0.0f, 0.153f), 0.72f * sc, p.blink);
+                    // brows: determined
+                    if (!h.wrapped) L.Add(On(hd, Bev(HairL(q => Mathf.Min(Cone(q, F(0.045f, 0.215f), F(0.122f, 0.185f), 0.014f * sc, 0.008f * sc), Cone(q, F(-0.025f, 0.2f), F(0.022f, 0.205f), 0.008f * sc, 0.012f * sc)), h.brows, 0.006f), 0.01f, 0.006f), F(0.05f, 0.2f), 0.09f * sc));
+                }
+                if (h.fishFin)
+                {
+                    // gills on the cheek and a spiny fin over the skull
+                    for (int i = 0; i < 3; i++) { float x = (-0.005f + i * 0.016f) * sc; L.Add(On(hd, Solid(q => Seg(q, new Vector2(x, 0.075f * sc), new Vector2(x - 0.008f * sc, 0.115f * sc), 0.0028f * sc), Dk(h.skin, 0.55f)), new Vector2(x, 0.095f * sc), 0.03f * sc)); }
+                }
                 // nose and mouth
-                L.Add(On(hd, Solid(q => Cone(q, F(0.128f, 0.108f), F(0.118f, 0.104f), 0.004f * sc, 0.002f * sc), Dk(h.skin, 0.6f)), F(0.125f, 0.106f), 0.02f * sc));
+                if (!h.wrapped) L.Add(On(hd, Solid(q => Cone(q, F(0.128f, 0.108f), F(0.118f, 0.104f), 0.004f * sc, 0.002f * sc), Dk(h.skin, 0.6f)), F(0.125f, 0.106f), 0.02f * sc));
                 L.Add(On(hd, Solid(q => Mathf.Max(Ring(q, F(0.103f, 0.05f), 0.024f * sc, 0.004f * sc), -(q.y - 0.064f * sc)), H("5A1E1A")), F(0.1f, 0.07f), 0.03f * sc));
                 if (h.beard)
                 {
@@ -292,6 +374,45 @@ namespace OneGodArmy
                 }
             }
             Helmet(L, h, hd, p);
+            if (h.fishFin)
+            {
+                Sdf fin = q => Poly(q, Pts(-0.13f * sc, 0.2f * sc, -0.06f * sc, 0.31f * sc, 0.02f * sc, 0.33f * sc, 0.08f * sc, 0.3f * sc, 0.03f * sc, 0.27f * sc, -0.08f * sc, 0.24f * sc));
+                L.Add(On(hd, Bev(Cloth(fin, Tint(h.cape1, 0.1f)), 0.03f, 0.012f, 0.3f), F(-0.03f, 0.27f), 0.12f * sc));
+                for (int i = 0; i < 4; i++) { float x = (-0.1f + i * 0.045f) * sc; L.Add(On(hd, Solid(q => Mathf.Max(Seg(q, new Vector2(x, 0.24f * sc), new Vector2(x + 0.02f * sc, 0.33f * sc), 0.003f * sc), fin(q)), Dk(h.cape1, 0.6f)), new Vector2(x, 0.28f * sc), 0.06f * sc)); }
+            }
+            if (h.goatHorns)
+            {
+                // ram horns curling back and down around the ear
+                var pts = Curve(F(0.0f, 0.28f), new Vector2(-1f, 0.7f), 0.24f * sc, 230f, 9);
+                L.Add(On(hd, Bev(Gloss(q => Tube(q, pts, 0.034f * sc, 0.012f * sc), h.hornCol, 0.03f), 0.025f, 0.012f, 0.5f), F(-0.07f, 0.22f), 0.16f * sc));
+                for (int i = 1; i < 7; i++) { var c = pts[i]; L.Add(On(hd, Solid(q => Mathf.Max(Circle(q, c, 0.03f * sc), Mathf.Abs((q - c).magnitude - 0.026f * sc) - 0.002f * sc), Dk(h.hornCol, 0.6f)), c, 0.035f * sc)); }
+            }
+            if (h.horns.a > 0f)
+            {
+                for (int sgn = -1; sgn <= 1; sgn += 2)
+                {
+                    var a0 = F(sgn < 0 ? -0.06f : 0.06f, 0.27f); var a1 = a0 + F(sgn * 0.035f + 0.01f, 0.11f);
+                    L.Add(On(hd, Bev(Gloss(q => Cone(q, a0, a1, 0.026f * sc, 0.004f * sc), sgn < 0 ? Dk(h.horns, 0.75f) : h.horns, 0.02f), 0.02f, 0.012f), (a0 + a1) * 0.5f, 0.08f * sc));
+                }
+            }
+        }
+
+        /// <summary>Bandage stripes over a limb or the face (mummies).</summary>
+        static void Wrap(List<Layer> L, Bone b, Sdf shape, Color c, Vector2 centre, float r)
+        {
+            L.Add(On(b, Solid(q => Mathf.Max(shape(q) + 0.002f, Mathf.Abs(Mathf.Repeat(q.y * 42f + q.x * 18f, 1f) - 0.5f) * 0.024f - 0.0018f), Dk(c, 0.62f)), centre, r));
+        }
+
+        /// <summary>Ghost tail: the robe trails into a wavy wisp instead of legs.</summary>
+        static void Wisp(List<Layer> L, HumanSpec h, Skeleton s, Pose p)
+        {
+            var top = s.pelvis.W(0f, 0f);
+            float sway = Mathf.Sin(p.bob * 300f);
+            var pts = new[] { top + new Vector2(0, 0.04f), top + new Vector2(-0.02f, -0.12f), top + new Vector2(-0.06f + 0.02f * sway, -0.23f), top + new Vector2(-0.15f + 0.03f * sway, -0.3f) };
+            Sdf tail = q => Tube(q, pts, 0.11f * h.build.bulk, 0.012f);
+            var cen = top + new Vector2(-0.06f, -0.12f);
+            L.Add(World(Bev(Cloth(tail, h.cloth), 0.05f, 0.012f, 0.35f), cen, 0.25f));
+            L.Add(World(GlowL(tail, new Color(h.magic.r, h.magic.g, h.magic.b, 0.22f), 0.06f), cen, 0.3f));
         }
 
         static void Eye(List<Layer> L, HumanSpec h, Bone hd, Vector2 c, float k, float blink)
@@ -411,6 +532,17 @@ namespace OneGodArmy
                 }
                 case Helm.Skull:
                     break;
+                case Helm.Nemes:
+                {
+                    // striped royal headcloth falling behind the ears, gold band and cobra
+                    Sdf cloth = q => Minus(r => Mathf.Min(Ell(r, F(0.0f, 0.2f), 0.16f * sc, 0.13f * sc), Poly(r, Pts(-0.13f * sc, 0.2f * sc, -0.02f * sc, 0.2f * sc, -0.02f * sc, -0.02f * sc, -0.17f * sc, -0.04f * sc))),
+                                           r => Box(r, F(0.14f, 0.1f), F(0.115f, 0.12f), 0.06f * sc))(q);
+                    L.Add(On(hd, Bev(Cloth(cloth, h.cape1), 0.04f, 0.012f, 0.5f), F(-0.03f, 0.13f), 0.22f * sc));
+                    L.Add(On(hd, Solid(q => Mathf.Max(cloth(q) + 0.004f, Mathf.Abs(Mathf.Repeat(q.y * 30f / sc, 1f) - 0.5f) * 0.04f - 0.007f), h.trim), F(-0.03f, 0.13f), 0.22f * sc));
+                    L.Add(On(hd, Bev(Metal(q => Mathf.Max(Box(q, F(0.03f, 0.23f), F(0.14f, 0.017f), 0.008f * sc), Ell(q, F(0.0f, 0.2f), 0.165f * sc, 0.14f * sc)), h.helmMetal, 0.012f), 0.012f, 0.01f), F(0.03f, 0.23f), 0.15f * sc));
+                    L.Add(On(hd, Bev(Metal(q => Mathf.Min(Ell(q, F(0.13f, 0.27f), 0.014f * sc, 0.03f * sc), Circle(q, F(0.138f, 0.3f), 0.016f * sc)), h.helmMetal, 0.01f), 0.01f, 0.008f), F(0.13f, 0.28f), 0.04f * sc));
+                    break;
+                }
             }
         }
 
