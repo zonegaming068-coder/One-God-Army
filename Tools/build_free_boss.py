@@ -60,6 +60,13 @@ BOSSES = {
         "death": ("Dead", None, 8, False, None), "special": ("Attack_3", None, 9, False, 2),
         "entrance": ("Run", None, 12, False, None), "enrage": ("Defend", None, 8, False, None),
         "special_ground_slam": ("Attack_2", None, 8, False, 2), "special_summon": ("Defend", None, 7, False, 3)}),
+    # 48 px pixel mummy
+    "sphinx_pharaoh": dict(src="Free/Mummy", fs=48, k=8, cx=31, feet=48, ppu=370, clips={
+        "idle": ("Mummy_idle", None, 6, True, None), "walk": ("Mummy_walk", None, 9, True, None),
+        "attack": ("Mummy_attack", None, 10, False, 3), "hit": ("Mummy_hurt", None, 10, False, None),
+        "death": ("Mummy_death", None, 8, False, None), "special": ("Mummy_attack", None, 8, False, 3),
+        "entrance": ("Mummy_walk", None, 9, False, None), "special_summon": ("Mummy_idle", None, 5, False, 2),
+        "special_volley": ("Mummy_attack", None, 12, False, 3), "special_regeneration": ("Mummy_idle", None, 4, False, None)}),
     "cerberus": dict(src="CraftPix/EvilWizard2", fs=250, k=2, cx=128, feet=167, ppu=120, clips={
         "idle": ("Idle", None, 10, True, None), "walk": ("Run", None, 12, True, None),
         "attack": ("Attack1", None, 12, False, 4), "hit": ("Take_hit", None, 12, False, None),
