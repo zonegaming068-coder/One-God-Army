@@ -53,6 +53,13 @@ BOSSES = {
         "entrance": ("summon@5", None, 8, False, None), "enrage": ("skill1@12", [4, 5, 6, 7, 8, 9], 10, False, None),
         "special_summon": ("summon@5", None, 8, False, 3), "special_volley": ("attacking@13", None, 14, False, 3),
         "special_time_stop": ("skill1@12", None, 10, False, 7)}),
+    # CraftPix knight; loose strips evened out by Tools/split_loose_strip.py into 128x100 cells
+    "fallen_titan": dict(src="CraftPix/FallenKnight/strips", fs=128, fh=100, k=4, cx=64, feet=96, ppu=200, clips={
+        "idle": ("Idle", None, 6, True, None), "walk": ("Walk", None, 10, True, None),
+        "attack": ("Attack_1", None, 10, False, 2), "hit": ("Hurt", None, 10, False, None),
+        "death": ("Dead", None, 8, False, None), "special": ("Attack_3", None, 9, False, 2),
+        "entrance": ("Run", None, 12, False, None), "enrage": ("Defend", None, 8, False, None),
+        "special_ground_slam": ("Attack_2", None, 8, False, 2), "special_summon": ("Defend", None, 7, False, 3)}),
     "cerberus": dict(src="CraftPix/EvilWizard2", fs=250, k=2, cx=128, feet=167, ppu=120, clips={
         "idle": ("Idle", None, 10, True, None), "walk": ("Run", None, 12, True, None),
         "attack": ("Attack1", None, 12, False, 4), "hit": ("Take_hit", None, 12, False, None),

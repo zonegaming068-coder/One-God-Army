@@ -142,7 +142,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -156,7 +156,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 240
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -205,11 +205,11 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: WebGL
-    maxTextureSize: 1024
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: 29
     textureCompression: 1
-    compressionQuality: 35
+    compressionQuality: 70
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
@@ -249,12 +249,12 @@ TextureImporter:
       name: fallen_titan_10
       rect:
         serializedVersion: 2
-        x: 1356
-        y: 1352
-        width: 339
-        height: 338
+        x: 0
+        y: 768
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -271,12 +271,12 @@ TextureImporter:
       name: fallen_titan_11
       rect:
         serializedVersion: 2
-        x: 1695
-        y: 1352
-        width: 339
-        height: 338
+        x: 259
+        y: 768
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -293,12 +293,12 @@ TextureImporter:
       name: fallen_titan_12
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1014
-        width: 339
-        height: 338
+        x: 518
+        y: 768
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -315,12 +315,12 @@ TextureImporter:
       name: fallen_titan_13
       rect:
         serializedVersion: 2
-        x: 339
-        y: 1014
-        width: 339
-        height: 338
+        x: 777
+        y: 768
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -337,12 +337,12 @@ TextureImporter:
       name: fallen_titan_14
       rect:
         serializedVersion: 2
-        x: 678
-        y: 1014
-        width: 339
-        height: 338
+        x: 1036
+        y: 768
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -359,12 +359,12 @@ TextureImporter:
       name: fallen_titan_15
       rect:
         serializedVersion: 2
-        x: 1017
-        y: 1014
-        width: 339
-        height: 338
+        x: 0
+        y: 640
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -381,12 +381,12 @@ TextureImporter:
       name: fallen_titan_16
       rect:
         serializedVersion: 2
-        x: 1356
-        y: 1014
-        width: 339
-        height: 338
+        x: 259
+        y: 640
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -403,12 +403,12 @@ TextureImporter:
       name: fallen_titan_17
       rect:
         serializedVersion: 2
-        x: 1695
-        y: 1014
-        width: 339
-        height: 338
+        x: 518
+        y: 640
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -425,12 +425,12 @@ TextureImporter:
       name: fallen_titan_18
       rect:
         serializedVersion: 2
-        x: 0
-        y: 676
-        width: 339
-        height: 338
+        x: 777
+        y: 640
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -447,12 +447,12 @@ TextureImporter:
       name: fallen_titan_19
       rect:
         serializedVersion: 2
-        x: 339
-        y: 676
-        width: 339
-        height: 338
+        x: 1036
+        y: 640
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -469,12 +469,12 @@ TextureImporter:
       name: fallen_titan_20
       rect:
         serializedVersion: 2
-        x: 678
-        y: 676
-        width: 339
-        height: 338
+        x: 0
+        y: 512
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -491,12 +491,12 @@ TextureImporter:
       name: fallen_titan_21
       rect:
         serializedVersion: 2
-        x: 1017
-        y: 676
-        width: 339
-        height: 338
+        x: 259
+        y: 512
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -513,12 +513,12 @@ TextureImporter:
       name: fallen_titan_22
       rect:
         serializedVersion: 2
-        x: 1356
-        y: 676
-        width: 339
-        height: 338
+        x: 518
+        y: 512
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -535,12 +535,12 @@ TextureImporter:
       name: fallen_titan_23
       rect:
         serializedVersion: 2
-        x: 1695
-        y: 676
-        width: 339
-        height: 338
+        x: 777
+        y: 512
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -557,12 +557,12 @@ TextureImporter:
       name: fallen_titan_24
       rect:
         serializedVersion: 2
-        x: 0
-        y: 338
-        width: 339
-        height: 338
+        x: 1036
+        y: 512
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -579,12 +579,12 @@ TextureImporter:
       name: fallen_titan_25
       rect:
         serializedVersion: 2
-        x: 339
-        y: 338
-        width: 339
-        height: 338
+        x: 0
+        y: 384
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -601,12 +601,12 @@ TextureImporter:
       name: fallen_titan_26
       rect:
         serializedVersion: 2
-        x: 678
-        y: 338
-        width: 339
-        height: 338
+        x: 259
+        y: 384
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -623,12 +623,12 @@ TextureImporter:
       name: fallen_titan_27
       rect:
         serializedVersion: 2
-        x: 1017
-        y: 338
-        width: 339
-        height: 338
+        x: 518
+        y: 384
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -645,12 +645,12 @@ TextureImporter:
       name: fallen_titan_28
       rect:
         serializedVersion: 2
-        x: 1356
-        y: 338
-        width: 339
-        height: 338
+        x: 777
+        y: 384
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -667,12 +667,12 @@ TextureImporter:
       name: fallen_titan_29
       rect:
         serializedVersion: 2
-        x: 1695
-        y: 338
-        width: 339
-        height: 338
+        x: 1036
+        y: 384
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -690,11 +690,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 339
-        height: 338
+        y: 256
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -711,12 +711,12 @@ TextureImporter:
       name: fallen_titan_31
       rect:
         serializedVersion: 2
-        x: 339
-        y: 0
-        width: 339
-        height: 338
+        x: 259
+        y: 256
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -733,12 +733,12 @@ TextureImporter:
       name: fallen_titan_32
       rect:
         serializedVersion: 2
-        x: 678
-        y: 0
-        width: 339
-        height: 338
+        x: 518
+        y: 256
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -755,12 +755,12 @@ TextureImporter:
       name: fallen_titan_33
       rect:
         serializedVersion: 2
-        x: 1017
-        y: 0
-        width: 339
-        height: 338
+        x: 777
+        y: 256
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -777,12 +777,12 @@ TextureImporter:
       name: fallen_titan_34
       rect:
         serializedVersion: 2
-        x: 1356
-        y: 0
-        width: 339
-        height: 338
+        x: 1036
+        y: 256
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -799,12 +799,12 @@ TextureImporter:
       name: fallen_titan_35
       rect:
         serializedVersion: 2
-        x: 1695
-        y: 0
-        width: 339
-        height: 338
+        x: 0
+        y: 128
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -822,11 +822,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 1690
-        width: 339
-        height: 338
+        y: 1024
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -843,12 +843,12 @@ TextureImporter:
       name: fallen_titan_01
       rect:
         serializedVersion: 2
-        x: 339
-        y: 1690
-        width: 339
-        height: 338
+        x: 259
+        y: 1024
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -865,12 +865,12 @@ TextureImporter:
       name: fallen_titan_02
       rect:
         serializedVersion: 2
-        x: 678
-        y: 1690
-        width: 339
-        height: 338
+        x: 518
+        y: 1024
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -887,12 +887,12 @@ TextureImporter:
       name: fallen_titan_03
       rect:
         serializedVersion: 2
-        x: 1017
-        y: 1690
-        width: 339
-        height: 338
+        x: 777
+        y: 1024
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -909,12 +909,12 @@ TextureImporter:
       name: fallen_titan_04
       rect:
         serializedVersion: 2
-        x: 1356
-        y: 1690
-        width: 339
-        height: 338
+        x: 1036
+        y: 1024
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -931,12 +931,12 @@ TextureImporter:
       name: fallen_titan_05
       rect:
         serializedVersion: 2
-        x: 1695
-        y: 1690
-        width: 339
-        height: 338
+        x: 0
+        y: 896
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -953,12 +953,12 @@ TextureImporter:
       name: fallen_titan_06
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1352
-        width: 339
-        height: 338
+        x: 259
+        y: 896
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -975,12 +975,12 @@ TextureImporter:
       name: fallen_titan_07
       rect:
         serializedVersion: 2
-        x: 339
-        y: 1352
-        width: 339
-        height: 338
+        x: 518
+        y: 896
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -997,12 +997,12 @@ TextureImporter:
       name: fallen_titan_08
       rect:
         serializedVersion: 2
-        x: 678
-        y: 1352
-        width: 339
-        height: 338
+        x: 777
+        y: 896
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1019,12 +1019,12 @@ TextureImporter:
       name: fallen_titan_09
       rect:
         serializedVersion: 2
-        x: 1017
-        y: 1352
-        width: 339
-        height: 338
+        x: 1036
+        y: 896
+        width: 259
+        height: 128
       alignment: 9
-      pivot: {x: 0.5, y: 0.059241705}
+      pivot: {x: 0.5, y: 0.25680932}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1033,6 +1033,160 @@ TextureImporter:
       bones: []
       spriteID: a9ffd17f187f9468dae282910058811d
       internalID: -1354031790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_36
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 128
+        width: 259
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25680932}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e9531f03183346ddaf5009d20849470
+      internalID: -902239773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_37
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 128
+        width: 259
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25680932}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4304f26ee7a15442f92e8603bbede17f
+      internalID: 1210566162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_38
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 128
+        width: 259
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25680932}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81e07fc179d6247f08c15c7e18779b2f
+      internalID: 1337428614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_39
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 128
+        width: 259
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25680932}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeec7d3fbd3ac47518dc031407997b6d
+      internalID: -187157788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 259
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25680932}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39e19b3053d1048a38028b2a1dd421d1
+      internalID: -905594924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_41
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 0
+        width: 259
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25680932}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 400462bc4dcb140169cbe02a991e7e5e
+      internalID: -506127385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fallen_titan_42
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 0
+        width: 259
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25680932}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7a66bff8cf194ec9ae9fdd877fc3350
+      internalID: -976757079
       vertices: []
       indices: 
       edges: []
@@ -1087,6 +1241,13 @@ TextureImporter:
       fallen_titan_33: 547306071270179783
       fallen_titan_34: 521863919368350158
       fallen_titan_35: 4857949998717549726
+      fallen_titan_36: -902239773
+      fallen_titan_37: 1210566162
+      fallen_titan_38: 1337428614
+      fallen_titan_39: -187157788
+      fallen_titan_40: -905594924
+      fallen_titan_41: -506127385
+      fallen_titan_42: -976757079
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
