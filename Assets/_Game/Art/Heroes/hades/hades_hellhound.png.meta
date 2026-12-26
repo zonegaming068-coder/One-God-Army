@@ -165,7 +165,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 112.5
+  spritePixelsToUnits: 89.348
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -193,7 +193,7 @@ TextureImporter:
     textureFormat: -1
     textureCompression: 2
     compressionQuality: 70
-    crunchedCompression: 1
+    crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
     ignorePlatformSupport: 0
@@ -216,9 +216,9 @@ TextureImporter:
     buildTarget: WebGL
     maxTextureSize: 1024
     resizeAlgorithm: 0
-    textureFormat: 29
+    textureFormat: 12
     textureCompression: 1
-    compressionQuality: 35
+    compressionQuality: 70
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
@@ -258,12 +258,12 @@ TextureImporter:
       name: hades_hellhound_10
       rect:
         serializedVersion: 2
-        x: 728
-        y: 772
-        width: 182
-        height: 154
+        x: 672
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -280,12 +280,12 @@ TextureImporter:
       name: hades_hellhound_11
       rect:
         serializedVersion: 2
-        x: 910
-        y: 772
-        width: 182
-        height: 154
+        x: 840
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -303,11 +303,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 618
-        width: 182
-        height: 154
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -324,12 +324,12 @@ TextureImporter:
       name: hades_hellhound_13
       rect:
         serializedVersion: 2
-        x: 182
-        y: 618
-        width: 182
-        height: 154
+        x: 168
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -346,12 +346,12 @@ TextureImporter:
       name: hades_hellhound_14
       rect:
         serializedVersion: 2
-        x: 364
-        y: 618
-        width: 182
-        height: 154
+        x: 336
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -368,12 +368,12 @@ TextureImporter:
       name: hades_hellhound_15
       rect:
         serializedVersion: 2
-        x: 546
-        y: 618
-        width: 182
-        height: 154
+        x: 504
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -390,12 +390,12 @@ TextureImporter:
       name: hades_hellhound_16
       rect:
         serializedVersion: 2
-        x: 728
-        y: 618
-        width: 182
-        height: 154
+        x: 672
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -412,12 +412,12 @@ TextureImporter:
       name: hades_hellhound_17
       rect:
         serializedVersion: 2
-        x: 910
-        y: 618
-        width: 182
-        height: 154
+        x: 840
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -435,11 +435,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 464
-        width: 182
-        height: 154
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -456,12 +456,12 @@ TextureImporter:
       name: hades_hellhound_19
       rect:
         serializedVersion: 2
-        x: 182
-        y: 464
-        width: 182
-        height: 154
+        x: 168
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -478,12 +478,12 @@ TextureImporter:
       name: hades_hellhound_20
       rect:
         serializedVersion: 2
-        x: 364
-        y: 464
-        width: 182
-        height: 154
+        x: 336
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -500,12 +500,12 @@ TextureImporter:
       name: hades_hellhound_21
       rect:
         serializedVersion: 2
-        x: 546
-        y: 464
-        width: 182
-        height: 154
+        x: 504
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -522,12 +522,12 @@ TextureImporter:
       name: hades_hellhound_22
       rect:
         serializedVersion: 2
-        x: 728
-        y: 464
-        width: 182
-        height: 154
+        x: 672
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -544,12 +544,12 @@ TextureImporter:
       name: hades_hellhound_23
       rect:
         serializedVersion: 2
-        x: 910
-        y: 464
-        width: 182
-        height: 154
+        x: 840
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -567,11 +567,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 310
-        width: 182
-        height: 154
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -588,12 +588,12 @@ TextureImporter:
       name: hades_hellhound_25
       rect:
         serializedVersion: 2
-        x: 182
-        y: 310
-        width: 182
-        height: 154
+        x: 168
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -610,12 +610,12 @@ TextureImporter:
       name: hades_hellhound_26
       rect:
         serializedVersion: 2
-        x: 364
-        y: 310
-        width: 182
-        height: 154
+        x: 336
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -632,12 +632,12 @@ TextureImporter:
       name: hades_hellhound_27
       rect:
         serializedVersion: 2
-        x: 546
-        y: 310
-        width: 182
-        height: 154
+        x: 504
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -654,12 +654,12 @@ TextureImporter:
       name: hades_hellhound_28
       rect:
         serializedVersion: 2
-        x: 728
-        y: 310
-        width: 182
-        height: 154
+        x: 672
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -676,12 +676,12 @@ TextureImporter:
       name: hades_hellhound_29
       rect:
         serializedVersion: 2
-        x: 910
-        y: 310
-        width: 182
-        height: 154
+        x: 840
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -699,11 +699,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 156
-        width: 182
-        height: 154
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -720,12 +720,12 @@ TextureImporter:
       name: hades_hellhound_31
       rect:
         serializedVersion: 2
-        x: 182
-        y: 156
-        width: 182
-        height: 154
+        x: 168
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -742,12 +742,12 @@ TextureImporter:
       name: hades_hellhound_32
       rect:
         serializedVersion: 2
-        x: 364
-        y: 156
-        width: 182
-        height: 154
+        x: 336
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -764,12 +764,12 @@ TextureImporter:
       name: hades_hellhound_33
       rect:
         serializedVersion: 2
-        x: 546
-        y: 156
-        width: 182
-        height: 154
+        x: 504
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -786,12 +786,12 @@ TextureImporter:
       name: hades_hellhound_34
       rect:
         serializedVersion: 2
-        x: 728
-        y: 156
-        width: 182
-        height: 154
+        x: 672
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -808,12 +808,12 @@ TextureImporter:
       name: hades_hellhound_35
       rect:
         serializedVersion: 2
-        x: 910
-        y: 156
-        width: 182
-        height: 154
+        x: 840
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -827,37 +827,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hades_hellhound_36
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 2
-        width: 182
-        height: 154
-      alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4291ab786eded0900800000000000000
-      internalID: 652439095413971236
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: hades_hellhound_00
       rect:
         serializedVersion: 2
         x: 0
-        y: 926
-        width: 182
-        height: 154
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -874,12 +852,12 @@ TextureImporter:
       name: hades_hellhound_01
       rect:
         serializedVersion: 2
-        x: 182
-        y: 926
-        width: 182
-        height: 154
+        x: 168
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -896,12 +874,12 @@ TextureImporter:
       name: hades_hellhound_02
       rect:
         serializedVersion: 2
-        x: 364
-        y: 926
-        width: 182
-        height: 154
+        x: 336
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -918,12 +896,12 @@ TextureImporter:
       name: hades_hellhound_03
       rect:
         serializedVersion: 2
-        x: 546
-        y: 926
-        width: 182
-        height: 154
+        x: 504
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -940,12 +918,12 @@ TextureImporter:
       name: hades_hellhound_04
       rect:
         serializedVersion: 2
-        x: 728
-        y: 926
-        width: 182
-        height: 154
+        x: 672
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -962,12 +940,12 @@ TextureImporter:
       name: hades_hellhound_05
       rect:
         serializedVersion: 2
-        x: 910
-        y: 926
-        width: 182
-        height: 154
+        x: 840
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -985,11 +963,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 772
-        width: 182
-        height: 154
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1006,12 +984,12 @@ TextureImporter:
       name: hades_hellhound_07
       rect:
         serializedVersion: 2
-        x: 182
-        y: 772
-        width: 182
-        height: 154
+        x: 168
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1028,12 +1006,12 @@ TextureImporter:
       name: hades_hellhound_08
       rect:
         serializedVersion: 2
-        x: 364
-        y: 772
-        width: 182
-        height: 154
+        x: 336
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1050,12 +1028,12 @@ TextureImporter:
       name: hades_hellhound_09
       rect:
         serializedVersion: 2
-        x: 546
-        y: 772
-        width: 182
-        height: 154
+        x: 504
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.13592233}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1118,7 +1096,6 @@ TextureImporter:
       hades_hellhound_33: 4895096266267407133
       hades_hellhound_34: 6952563850093722461
       hades_hellhound_35: -4189609161083445370
-      hades_hellhound_36: 652439095413971236
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

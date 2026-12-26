@@ -13,7 +13,7 @@ namespace OneGodArmy
     public static partial class PremiumIcons
     {
         public delegate float Sdf(Vector2 p);
-        public enum Mat { Metal, Gloss, Gem, Wood, Glow, Flat, Cloth }
+        public enum Mat { Metal, Gloss, Gem, Wood, Glow, Flat, Cloth, Skin, Hair }
 
         public class Layer
         {
@@ -27,6 +27,9 @@ namespace OneGodArmy
             public Vector2 facetCentre;
             public float table = 0.45f; // flat top of a gem (fraction of the outline)
             public float grainScale = 22f;
+            public Vector2 domeC; public float domeR;   // dome centre/radius for parts of a bigger picture (0 = whole canvas)
+            public Vector2 bc; public float br;         // bounding circle, to skip far pixels (0 = none)
+            public Vector2 hairDir = Vector2.up;        // strand direction for Mat.Hair
         }
 
         static readonly Dictionary<string, Sprite> cache = new Dictionary<string, Sprite>();
@@ -158,7 +161,7 @@ namespace OneGodArmy
             float t = Mathf.Clamp01(-d / Mathf.Max(0.001f, l.bevel));
             float slope = (1f - t) * 2.2f * (l.inset ? -1f : 1f);
             var n = new Vector3(g.x * slope, g.y * slope, 1f);
-            var bb = p; // gentle dome over the whole layer
+            var bb = l.domeR > 0f ? (p - l.domeC) / l.domeR : p; // gentle dome over the layer
             n.x -= bb.x * l.dome * 0.5f; n.y -= bb.y * l.dome * 0.5f;
             n.Normalize();
             float diff = Vector3.Dot(n, L);
@@ -231,6 +234,27 @@ namespace OneGodArmy
                 case Mat.Flat:
                     c = Color.Lerp(l.mid, l.dark, Mathf.Clamp01(1f - t) * 0.8f);
                     break;
+                case Mat.Skin:
+                {
+                    // soft terminator, warm bounce in the shadow, cool rim, faint sheen
+                    float k = Mathf.SmoothStep(0f, 1f, 0.42f + 0.62f * diff);
+                    c = Ramp(l, k);
+                    float rim = Mathf.Pow(1f - Mathf.Clamp01(n.z), 2.5f);
+                    c = Color.Lerp(c, new Color(1f, 0.93f, 0.86f), rim * 0.22f * Mathf.Clamp01(n.y + 0.6f));
+                    c = Color.Lerp(c, Color.white, Mathf.Pow(Mathf.Max(0f, Vector3.Dot(n, Hh)), 24f) * 0.22f);
+                    break;
+                }
+                case Mat.Hair:
+                {
+                    var hd = l.hairDir.normalized;
+                    float across = p.x * -hd.y + p.y * hd.x, along = p.x * hd.x + p.y * hd.y;
+                    float strand = Noise(across * 90f, along * 6f) - 0.5f;
+                    float k = 0.3f + 0.6f * diff + strand * 0.35f;
+                    c = Ramp(l, k);
+                    float band = Mathf.Exp(-Mathf.Pow((n.y - 0.35f) * 4f, 2f)) * Mathf.Clamp01(diff);
+                    c = Color.Lerp(c, l.light, band * 0.45f * (0.6f + strand));
+                    break;
+                }
                 default:
                     c = l.mid;
                     break;

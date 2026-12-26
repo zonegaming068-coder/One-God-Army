@@ -174,7 +174,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 112.5
+  spritePixelsToUnits: 85.714
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -202,7 +202,7 @@ TextureImporter:
     textureFormat: -1
     textureCompression: 2
     compressionQuality: 70
-    crunchedCompression: 1
+    crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
     ignorePlatformSupport: 0
@@ -225,9 +225,9 @@ TextureImporter:
     buildTarget: WebGL
     maxTextureSize: 1024
     resizeAlgorithm: 0
-    textureFormat: 29
+    textureFormat: 12
     textureCompression: 1
-    compressionQuality: 35
+    compressionQuality: 70
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
@@ -267,12 +267,12 @@ TextureImporter:
       name: zeus_storm_archer_10
       rect:
         serializedVersion: 2
-        x: 588
-        y: 696
-        width: 196
-        height: 174
+        x: 672
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -289,12 +289,12 @@ TextureImporter:
       name: zeus_storm_archer_11
       rect:
         serializedVersion: 2
-        x: 784
-        y: 696
-        width: 196
-        height: 174
+        x: 840
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -311,12 +311,12 @@ TextureImporter:
       name: zeus_storm_archer_12
       rect:
         serializedVersion: 2
-        x: 980
-        y: 696
-        width: 196
-        height: 174
+        x: 0
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -333,12 +333,12 @@ TextureImporter:
       name: zeus_storm_archer_13
       rect:
         serializedVersion: 2
-        x: 1176
-        y: 696
-        width: 196
-        height: 174
+        x: 168
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -355,12 +355,12 @@ TextureImporter:
       name: zeus_storm_archer_14
       rect:
         serializedVersion: 2
-        x: 0
-        y: 522
-        width: 196
-        height: 174
+        x: 336
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -377,12 +377,12 @@ TextureImporter:
       name: zeus_storm_archer_15
       rect:
         serializedVersion: 2
-        x: 196
-        y: 522
-        width: 196
-        height: 174
+        x: 504
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -399,12 +399,12 @@ TextureImporter:
       name: zeus_storm_archer_16
       rect:
         serializedVersion: 2
-        x: 392
-        y: 522
-        width: 196
-        height: 174
+        x: 672
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -421,12 +421,12 @@ TextureImporter:
       name: zeus_storm_archer_17
       rect:
         serializedVersion: 2
-        x: 588
-        y: 522
-        width: 196
-        height: 174
+        x: 840
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -443,12 +443,12 @@ TextureImporter:
       name: zeus_storm_archer_18
       rect:
         serializedVersion: 2
-        x: 784
-        y: 522
-        width: 196
-        height: 174
+        x: 0
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -465,12 +465,12 @@ TextureImporter:
       name: zeus_storm_archer_19
       rect:
         serializedVersion: 2
-        x: 980
-        y: 522
-        width: 196
-        height: 174
+        x: 168
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -487,12 +487,12 @@ TextureImporter:
       name: zeus_storm_archer_20
       rect:
         serializedVersion: 2
-        x: 1176
-        y: 522
-        width: 196
-        height: 174
+        x: 336
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -509,12 +509,12 @@ TextureImporter:
       name: zeus_storm_archer_21
       rect:
         serializedVersion: 2
-        x: 0
-        y: 348
-        width: 196
-        height: 174
+        x: 504
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -531,12 +531,12 @@ TextureImporter:
       name: zeus_storm_archer_22
       rect:
         serializedVersion: 2
-        x: 196
-        y: 348
-        width: 196
-        height: 174
+        x: 672
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -553,12 +553,12 @@ TextureImporter:
       name: zeus_storm_archer_23
       rect:
         serializedVersion: 2
-        x: 392
-        y: 348
-        width: 196
-        height: 174
+        x: 840
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -575,12 +575,12 @@ TextureImporter:
       name: zeus_storm_archer_24
       rect:
         serializedVersion: 2
-        x: 588
-        y: 348
-        width: 196
-        height: 174
+        x: 0
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -597,12 +597,12 @@ TextureImporter:
       name: zeus_storm_archer_25
       rect:
         serializedVersion: 2
-        x: 784
-        y: 348
-        width: 196
-        height: 174
+        x: 168
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -619,12 +619,12 @@ TextureImporter:
       name: zeus_storm_archer_26
       rect:
         serializedVersion: 2
-        x: 980
-        y: 348
-        width: 196
-        height: 174
+        x: 336
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -641,12 +641,12 @@ TextureImporter:
       name: zeus_storm_archer_27
       rect:
         serializedVersion: 2
-        x: 1176
-        y: 348
-        width: 196
-        height: 174
+        x: 504
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -663,12 +663,12 @@ TextureImporter:
       name: zeus_storm_archer_28
       rect:
         serializedVersion: 2
-        x: 0
-        y: 174
-        width: 196
-        height: 174
+        x: 672
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -685,12 +685,12 @@ TextureImporter:
       name: zeus_storm_archer_29
       rect:
         serializedVersion: 2
-        x: 196
-        y: 174
-        width: 196
-        height: 174
+        x: 840
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -707,12 +707,12 @@ TextureImporter:
       name: zeus_storm_archer_30
       rect:
         serializedVersion: 2
-        x: 392
-        y: 174
-        width: 196
-        height: 174
+        x: 0
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -729,12 +729,12 @@ TextureImporter:
       name: zeus_storm_archer_31
       rect:
         serializedVersion: 2
-        x: 588
-        y: 174
-        width: 196
-        height: 174
+        x: 168
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -751,12 +751,12 @@ TextureImporter:
       name: zeus_storm_archer_32
       rect:
         serializedVersion: 2
-        x: 784
-        y: 174
-        width: 196
-        height: 174
+        x: 336
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -773,12 +773,12 @@ TextureImporter:
       name: zeus_storm_archer_33
       rect:
         serializedVersion: 2
-        x: 980
-        y: 174
-        width: 196
-        height: 174
+        x: 504
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -795,12 +795,12 @@ TextureImporter:
       name: zeus_storm_archer_34
       rect:
         serializedVersion: 2
-        x: 1176
-        y: 174
-        width: 196
-        height: 174
+        x: 672
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -817,12 +817,12 @@ TextureImporter:
       name: zeus_storm_archer_35
       rect:
         serializedVersion: 2
-        x: 0
+        x: 840
         y: 0
-        width: 196
-        height: 174
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -836,147 +836,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: zeus_storm_archer_36
-      rect:
-        serializedVersion: 2
-        x: 196
-        y: 0
-        width: 196
-        height: 174
-      alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f426e801d2811ebb0800000000000000
-      internalID: -4908615537026768305
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: zeus_storm_archer_37
-      rect:
-        serializedVersion: 2
-        x: 392
-        y: 0
-        width: 196
-        height: 174
-      alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5df257a8f96239ec0800000000000000
-      internalID: -3561460413655339051
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: zeus_storm_archer_38
-      rect:
-        serializedVersion: 2
-        x: 588
-        y: 0
-        width: 196
-        height: 174
-      alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 88a714ac6c6671490800000000000000
-      internalID: -7775633227649025400
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: zeus_storm_archer_39
-      rect:
-        serializedVersion: 2
-        x: 784
-        y: 0
-        width: 196
-        height: 174
-      alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 343529b847aa70110800000000000000
-      internalID: 1227136841016300355
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: zeus_storm_archer_40
-      rect:
-        serializedVersion: 2
-        x: 980
-        y: 0
-        width: 196
-        height: 174
-      alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 20788650ef02f4a20800000000000000
-      internalID: 3048691748137633538
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: zeus_storm_archer_41
-      rect:
-        serializedVersion: 2
-        x: 1176
-        y: 0
-        width: 196
-        height: 174
-      alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a03d3fd0c640e72f0800000000000000
-      internalID: -973335607328386294
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: zeus_storm_archer_00
       rect:
         serializedVersion: 2
         x: 0
-        y: 870
-        width: 196
-        height: 174
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -993,12 +861,12 @@ TextureImporter:
       name: zeus_storm_archer_01
       rect:
         serializedVersion: 2
-        x: 196
-        y: 870
-        width: 196
-        height: 174
+        x: 168
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1015,12 +883,12 @@ TextureImporter:
       name: zeus_storm_archer_02
       rect:
         serializedVersion: 2
-        x: 392
-        y: 870
-        width: 196
-        height: 174
+        x: 336
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1037,12 +905,12 @@ TextureImporter:
       name: zeus_storm_archer_03
       rect:
         serializedVersion: 2
-        x: 588
-        y: 870
-        width: 196
-        height: 174
+        x: 504
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1059,12 +927,12 @@ TextureImporter:
       name: zeus_storm_archer_04
       rect:
         serializedVersion: 2
-        x: 784
-        y: 870
-        width: 196
-        height: 174
+        x: 672
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1081,12 +949,12 @@ TextureImporter:
       name: zeus_storm_archer_05
       rect:
         serializedVersion: 2
-        x: 980
-        y: 870
-        width: 196
-        height: 174
+        x: 840
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1103,12 +971,12 @@ TextureImporter:
       name: zeus_storm_archer_06
       rect:
         serializedVersion: 2
-        x: 1176
-        y: 870
-        width: 196
-        height: 174
+        x: 0
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1125,12 +993,12 @@ TextureImporter:
       name: zeus_storm_archer_07
       rect:
         serializedVersion: 2
-        x: 0
-        y: 696
-        width: 196
-        height: 174
+        x: 168
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1147,12 +1015,12 @@ TextureImporter:
       name: zeus_storm_archer_08
       rect:
         serializedVersion: 2
-        x: 196
-        y: 696
-        width: 196
-        height: 174
+        x: 336
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1169,12 +1037,12 @@ TextureImporter:
       name: zeus_storm_archer_09
       rect:
         serializedVersion: 2
-        x: 392
-        y: 696
-        width: 196
-        height: 174
+        x: 504
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.14224137}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1237,12 +1105,6 @@ TextureImporter:
       zeus_storm_archer_33: 5974059908831161901
       zeus_storm_archer_34: -1657645490955223357
       zeus_storm_archer_35: 3680704456515906500
-      zeus_storm_archer_36: -4908615537026768305
-      zeus_storm_archer_37: -3561460413655339051
-      zeus_storm_archer_38: -7775633227649025400
-      zeus_storm_archer_39: 1227136841016300355
-      zeus_storm_archer_40: 3048691748137633538
-      zeus_storm_archer_41: -973335607328386294
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

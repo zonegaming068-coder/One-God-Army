@@ -195,7 +195,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 112.5
+  spritePixelsToUnits: 83.102
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -223,7 +223,7 @@ TextureImporter:
     textureFormat: -1
     textureCompression: 2
     compressionQuality: 70
-    crunchedCompression: 1
+    crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
     ignorePlatformSupport: 0
@@ -246,9 +246,9 @@ TextureImporter:
     buildTarget: WebGL
     maxTextureSize: 1024
     resizeAlgorithm: 0
-    textureFormat: 29
+    textureFormat: 12
     textureCompression: 1
-    compressionQuality: 35
+    compressionQuality: 70
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
@@ -288,12 +288,12 @@ TextureImporter:
       name: zeus_storm_eagle_10
       rect:
         serializedVersion: 2
-        x: 588
-        y: 926
-        width: 196
-        height: 185
+        x: 672
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -310,12 +310,12 @@ TextureImporter:
       name: zeus_storm_eagle_11
       rect:
         serializedVersion: 2
-        x: 784
-        y: 926
-        width: 196
-        height: 185
+        x: 840
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -332,12 +332,12 @@ TextureImporter:
       name: zeus_storm_eagle_12
       rect:
         serializedVersion: 2
-        x: 980
-        y: 926
-        width: 196
-        height: 185
+        x: 0
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -354,12 +354,12 @@ TextureImporter:
       name: zeus_storm_eagle_13
       rect:
         serializedVersion: 2
-        x: 1176
-        y: 926
-        width: 196
-        height: 185
+        x: 168
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -376,12 +376,12 @@ TextureImporter:
       name: zeus_storm_eagle_14
       rect:
         serializedVersion: 2
-        x: 0
-        y: 741
-        width: 196
-        height: 185
+        x: 336
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -398,12 +398,12 @@ TextureImporter:
       name: zeus_storm_eagle_15
       rect:
         serializedVersion: 2
-        x: 196
-        y: 741
-        width: 196
-        height: 185
+        x: 504
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -420,12 +420,12 @@ TextureImporter:
       name: zeus_storm_eagle_16
       rect:
         serializedVersion: 2
-        x: 392
-        y: 741
-        width: 196
-        height: 185
+        x: 672
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -442,12 +442,12 @@ TextureImporter:
       name: zeus_storm_eagle_17
       rect:
         serializedVersion: 2
-        x: 588
-        y: 741
-        width: 196
-        height: 185
+        x: 840
+        y: 504
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -464,12 +464,12 @@ TextureImporter:
       name: zeus_storm_eagle_18
       rect:
         serializedVersion: 2
-        x: 784
-        y: 741
-        width: 196
-        height: 185
+        x: 0
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -486,12 +486,12 @@ TextureImporter:
       name: zeus_storm_eagle_19
       rect:
         serializedVersion: 2
-        x: 980
-        y: 741
-        width: 196
-        height: 185
+        x: 168
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -508,12 +508,12 @@ TextureImporter:
       name: zeus_storm_eagle_20
       rect:
         serializedVersion: 2
-        x: 1176
-        y: 741
-        width: 196
-        height: 185
+        x: 336
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -530,12 +530,12 @@ TextureImporter:
       name: zeus_storm_eagle_21
       rect:
         serializedVersion: 2
-        x: 0
-        y: 556
-        width: 196
-        height: 185
+        x: 504
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -552,12 +552,12 @@ TextureImporter:
       name: zeus_storm_eagle_22
       rect:
         serializedVersion: 2
-        x: 196
-        y: 556
-        width: 196
-        height: 185
+        x: 672
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -574,12 +574,12 @@ TextureImporter:
       name: zeus_storm_eagle_23
       rect:
         serializedVersion: 2
-        x: 392
-        y: 556
-        width: 196
-        height: 185
+        x: 840
+        y: 336
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -596,12 +596,12 @@ TextureImporter:
       name: zeus_storm_eagle_24
       rect:
         serializedVersion: 2
-        x: 588
-        y: 556
-        width: 196
-        height: 185
+        x: 0
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -618,12 +618,12 @@ TextureImporter:
       name: zeus_storm_eagle_25
       rect:
         serializedVersion: 2
-        x: 784
-        y: 556
-        width: 196
-        height: 185
+        x: 168
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -640,12 +640,12 @@ TextureImporter:
       name: zeus_storm_eagle_26
       rect:
         serializedVersion: 2
-        x: 980
-        y: 556
-        width: 196
-        height: 185
+        x: 336
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -662,12 +662,12 @@ TextureImporter:
       name: zeus_storm_eagle_27
       rect:
         serializedVersion: 2
-        x: 1176
-        y: 556
-        width: 196
-        height: 185
+        x: 504
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -684,12 +684,12 @@ TextureImporter:
       name: zeus_storm_eagle_28
       rect:
         serializedVersion: 2
-        x: 0
-        y: 371
-        width: 196
-        height: 185
+        x: 672
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -706,12 +706,12 @@ TextureImporter:
       name: zeus_storm_eagle_29
       rect:
         serializedVersion: 2
-        x: 196
-        y: 371
-        width: 196
-        height: 185
+        x: 840
+        y: 168
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -728,12 +728,12 @@ TextureImporter:
       name: zeus_storm_eagle_30
       rect:
         serializedVersion: 2
-        x: 392
-        y: 371
-        width: 196
-        height: 185
+        x: 0
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -750,12 +750,12 @@ TextureImporter:
       name: zeus_storm_eagle_31
       rect:
         serializedVersion: 2
-        x: 588
-        y: 371
-        width: 196
-        height: 185
+        x: 168
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -772,12 +772,12 @@ TextureImporter:
       name: zeus_storm_eagle_32
       rect:
         serializedVersion: 2
-        x: 784
-        y: 371
-        width: 196
-        height: 185
+        x: 336
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -794,12 +794,12 @@ TextureImporter:
       name: zeus_storm_eagle_33
       rect:
         serializedVersion: 2
-        x: 980
-        y: 371
-        width: 196
-        height: 185
+        x: 504
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -816,12 +816,12 @@ TextureImporter:
       name: zeus_storm_eagle_34
       rect:
         serializedVersion: 2
-        x: 1176
-        y: 371
-        width: 196
-        height: 185
+        x: 672
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -838,12 +838,12 @@ TextureImporter:
       name: zeus_storm_eagle_35
       rect:
         serializedVersion: 2
-        x: 0
-        y: 186
-        width: 196
-        height: 185
+        x: 840
+        y: 0
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -857,169 +857,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: zeus_storm_eagle_36
-      rect:
-        serializedVersion: 2
-        x: 196
-        y: 186
-        width: 196
-        height: 185
-      alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4263eb241c2d59410800000000000000
-      internalID: 1483323379778729508
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: zeus_storm_eagle_37
-      rect:
-        serializedVersion: 2
-        x: 392
-        y: 186
-        width: 196
-        height: 185
-      alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6fd650e584d7623a0800000000000000
-      internalID: -6690522446643761674
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: zeus_storm_eagle_38
-      rect:
-        serializedVersion: 2
-        x: 588
-        y: 186
-        width: 196
-        height: 185
-      alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f12255ef634c78f30800000000000000
-      internalID: 4577843286719668767
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: zeus_storm_eagle_39
-      rect:
-        serializedVersion: 2
-        x: 784
-        y: 186
-        width: 196
-        height: 185
-      alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0790352b8997f4f20800000000000000
-      internalID: 3409077139676531056
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: zeus_storm_eagle_40
-      rect:
-        serializedVersion: 2
-        x: 980
-        y: 186
-        width: 196
-        height: 185
-      alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 13905746fa3741120800000000000000
-      internalID: 2383657299927697713
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: zeus_storm_eagle_41
-      rect:
-        serializedVersion: 2
-        x: 1176
-        y: 186
-        width: 196
-        height: 185
-      alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 42e573a4f0f616990800000000000000
-      internalID: -7394507001705308636
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: zeus_storm_eagle_42
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 1
-        width: 196
-        height: 185
-      alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 452998640af42c9b0800000000000000
-      internalID: -5061395481414233516
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: zeus_storm_eagle_00
       rect:
         serializedVersion: 2
         x: 0
-        y: 1111
-        width: 196
-        height: 185
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1036,12 +882,12 @@ TextureImporter:
       name: zeus_storm_eagle_01
       rect:
         serializedVersion: 2
-        x: 196
-        y: 1111
-        width: 196
-        height: 185
+        x: 168
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1058,12 +904,12 @@ TextureImporter:
       name: zeus_storm_eagle_02
       rect:
         serializedVersion: 2
-        x: 392
-        y: 1111
-        width: 196
-        height: 185
+        x: 336
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1080,12 +926,12 @@ TextureImporter:
       name: zeus_storm_eagle_03
       rect:
         serializedVersion: 2
-        x: 588
-        y: 1111
-        width: 196
-        height: 185
+        x: 504
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1102,12 +948,12 @@ TextureImporter:
       name: zeus_storm_eagle_04
       rect:
         serializedVersion: 2
-        x: 784
-        y: 1111
-        width: 196
-        height: 185
+        x: 672
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1124,12 +970,12 @@ TextureImporter:
       name: zeus_storm_eagle_05
       rect:
         serializedVersion: 2
-        x: 980
-        y: 1111
-        width: 196
-        height: 185
+        x: 840
+        y: 840
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1146,12 +992,12 @@ TextureImporter:
       name: zeus_storm_eagle_06
       rect:
         serializedVersion: 2
-        x: 1176
-        y: 1111
-        width: 196
-        height: 185
+        x: 0
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1168,12 +1014,12 @@ TextureImporter:
       name: zeus_storm_eagle_07
       rect:
         serializedVersion: 2
-        x: 0
-        y: 926
-        width: 196
-        height: 185
+        x: 168
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1190,12 +1036,12 @@ TextureImporter:
       name: zeus_storm_eagle_08
       rect:
         serializedVersion: 2
-        x: 196
-        y: 926
-        width: 196
-        height: 185
+        x: 336
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1212,12 +1058,12 @@ TextureImporter:
       name: zeus_storm_eagle_09
       rect:
         serializedVersion: 2
-        x: 392
-        y: 926
-        width: 196
-        height: 185
+        x: 504
+        y: 672
+        width: 168
+        height: 168
       alignment: 9
-      pivot: {x: 0.5, y: 0.12955466}
+      pivot: {x: 0.5, y: 0.05714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1280,13 +1126,6 @@ TextureImporter:
       zeus_storm_eagle_33: -6723312735267951625
       zeus_storm_eagle_34: 1843198361606193419
       zeus_storm_eagle_35: -4889533343859867647
-      zeus_storm_eagle_36: 1483323379778729508
-      zeus_storm_eagle_37: -6690522446643761674
-      zeus_storm_eagle_38: 4577843286719668767
-      zeus_storm_eagle_39: 3409077139676531056
-      zeus_storm_eagle_40: 2383657299927697713
-      zeus_storm_eagle_41: -7394507001705308636
-      zeus_storm_eagle_42: -5061395481414233516
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
