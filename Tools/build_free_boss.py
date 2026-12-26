@@ -38,6 +38,13 @@ BOSSES = {
         "entrance": ("Role1#6:4,7:2", None, 9, False, None),
         "special_ground_slam": ("Role1#6:4,7:2", None, 10, False, 4), "special_summon": ("Role1#0:4,1:1", None, 8, False, 3),
         "special_regeneration": ("Role1#0:4,1:1", None, 6, False, 3)}),
+    # strips exported from Ice_Wraith.aseprite by Tools/aseprite_export.py (80x64 cells)
+    "frost_jotun": dict(src="Free/IceWraith/strips", fs=80, fh=64, k=4, cx=32, feet=68, ppu=125, clips={
+        "idle": ("Idle", None, 7, True, None), "walk": ("Move", None, 10, True, None),
+        "attack": ("Attack", None, 10, False, 4), "hit": ("Hurt", None, 12, False, None),
+        "death": ("Death", None, 9, False, None), "special": ("Attack", None, 8, False, 4),
+        "entrance": ("Move", None, 10, False, None), "enrage": ("Hurt", [7, 6, 5, 4, 3, 2, 1, 0], 10, False, None),
+        "special_ground_slam": ("Attack", None, 8, False, 4), "special_volley": ("Attack", None, 12, False, 4)}),
     "cerberus": dict(src="CraftPix/EvilWizard2", fs=250, k=2, cx=128, feet=167, ppu=120, clips={
         "idle": ("Idle", None, 10, True, None), "walk": ("Run", None, 12, True, None),
         "attack": ("Attack1", None, 12, False, 4), "hit": ("Take_hit", None, 12, False, None),
