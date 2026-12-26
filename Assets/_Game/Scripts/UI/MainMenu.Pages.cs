@@ -388,6 +388,9 @@ namespace OneGodArmy
             var content = UI.ScrollList(holder, out var scroll, 20, new RectOffset(26, 26, 10, 80));
             scroll.GetComponent<RectTransform>().Stretch();
 
+            // Real money (phones only)
+            if (Iap.Supported) { Section(content, "OLYMPUS TREASURY"); LiveOpsUI.RealMoneyShop(content, this); Section(content, "FREE GIFTS"); }
+
             // Free daily reward
             var free = UI.Row(content, 170);
             var fp = UI.Panel(free, new Color(0.08f, 0.32f, 0.2f, 0.95f), "free");

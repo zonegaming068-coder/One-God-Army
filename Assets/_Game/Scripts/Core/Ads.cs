@@ -24,6 +24,7 @@ namespace OneGodArmy
         {
             get
             {
+                if (Iap.Patron) return true;   // Divine Patron: every ad reward without the ad
 #if UNITY_EDITOR
                 return EditorTest;
 #else
@@ -53,7 +54,7 @@ namespace OneGodArmy
         public static void BeforeBattle(Action start)
         {
             battlesSinceAd++;
-            bool due = Available && !Busy && Profile.Data.stats.battlesPlayed >= 3
+            bool due = Available && !Iap.Patron && !Busy && Profile.Data.stats.battlesPlayed >= 3
                 && battlesSinceAd > MidgameEveryBattles && Time.realtimeSinceStartup - lastAdAt > MidgameGap;
             if (!due) { start(); return; }
             battlesSinceAd = 0;
@@ -62,6 +63,8 @@ namespace OneGodArmy
 
         static void Request(string type, Action<bool> done)
         {
+            if (Iap.Patron && type == "rewarded") { done?.Invoke(true); return; }
+            if (Iap.Patron) { done?.Invoke(false); return; }   // no midgame ads for a patron
             if (!Available || Busy) { done?.Invoke(false); return; }
             Busy = true;
             pending = done;

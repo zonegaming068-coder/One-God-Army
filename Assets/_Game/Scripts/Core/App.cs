@@ -24,6 +24,7 @@ namespace OneGodArmy
             QualitySettings.vSyncCount = 0;
             Screen.sleepTimeout = SleepTimeout.NeverSleep;
             Profile.Init();
+            Iap.Init();
             ApplySettings();
             Profile.Toast -= Toaster.Show;
             Profile.Toast += Toaster.Show;

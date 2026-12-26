@@ -15,6 +15,8 @@ namespace OneGodArmy
         /// <summary>Once per session, after the menu's own popups: an incoming challenge, then last week's leaderboard reward.</summary>
         public static void OnMenuOpen(MainMenu m)
         {
+            Iap.Granted -= OnIapGranted; Iap.Granted += OnIapGranted;
+            Iap.Changed -= OnIapChanged; Iap.Changed += OnIapChanged;
             if (menuChecked) return;
             menuChecked = true;
             m.StartCoroutine(MenuChecks(m));
@@ -173,6 +175,105 @@ namespace OneGodArmy
                     if (mm.Ready) UIAnimator.On(bt).pulse = 0.05f;
                 }
             }
+        }
+
+        // ------------------------------------------------------------------ real-money store
+
+        static void OnIapGranted(Iap.Pack p, ChestReward reward)
+        {
+            var m = Object.FindAnyObjectByType<MainMenu>();
+            Sfx.Play("ui_purchase");
+            UIFx.Celebrate("hero_upgrade");
+            Toaster.Show(string.Format(Loc.T("Thank you! {0} added"), Loc.T(p.name)));
+            if (m == null) return;
+            if (reward != null) ChestOpening.Show(m.canvas.transform, reward, () => m.Rebuild());
+            else m.Rebuild();
+        }
+
+        static void OnIapChanged()
+        {
+            var m = Object.FindAnyObjectByType<MainMenu>();
+            if (m != null && m.Current == 0 && Object.FindAnyObjectByType<ChestOpening>() == null) m.Rebuild();
+        }
+
+        /// <summary>Shop section for real money (phones only): starter pack, Divine Patron and crystal packs.</summary>
+        public static void RealMoneyShop(RectTransform content, MainMenu m)
+        {
+            if (!Iap.Supported) return;
+            var starter = Iap.Find("starter_pack");
+            if (!Iap.Owns(starter.id)) BigOffer(content, starter, new Color(0.42f, 0.26f, 0.06f, 0.97f), new Color(1f, 0.82f, 0.3f), GearChests.Kinds[2].Def);
+            var patron = Iap.Find("divine_patron");
+            BigOffer(content, patron, new Color(0.25f, 0.12f, 0.42f, 0.97f), new Color(0.85f, 0.65f, 1f), null);
+
+            var packs = Iap.Packs.Where(p => p.kind == Iap.Kind.Crystals).ToArray();
+            for (int r = 0; r < packs.Length; r += 2)
+            {
+                var row = UI.Row(content, 360);
+                for (int c = 0; c < 2 && r + c < packs.Length; c++)
+                    CrystalTile(row, packs[r + c], new Vector2(c == 0 ? 0.25f : 0.75f, 0.5f), r + c);
+            }
+            if (Iap.NeedsRestoreButton)
+            {
+                var row = UI.Row(content, 100);
+                var b = UI.Button(row, "RESTORE PURCHASES", Palette.ButtonGray, Iap.Restore, 460, 86, 34);
+                b.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(460, 86));
+            }
+        }
+
+        static void BigOffer(RectTransform content, Iap.Pack p, Color fill, Color accent, ChestDefinition chest)
+        {
+            bool owned = p.OneTime && Iap.Owns(p.id);
+            var row = UI.Row(content, 250);
+            var panel = UI.Panel(row, fill, "offer_" + p.id);
+            panel.rectTransform.Stretch();
+            var glow = UI.Img(panel.transform, SpriteFactory.Glow, accent.WithAlpha(0.35f), "glow");
+            glow.rectTransform.Place(new Vector2(0, 0.5f), new Vector2(120, 0), new Vector2(300, 300));
+            if (chest != null)
+            {
+                var art = ChestArt.Create(panel.transform, chest, 170);
+                art.Place(new Vector2(0, 0.5f), new Vector2(120, 0), new Vector2(170, 170));
+                UIAnimator.On(art).bob = 5;
+            }
+            else
+            {
+                var star = UI.Img(panel.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Star), accent, "star");
+                star.rectTransform.Place(new Vector2(0, 0.5f), new Vector2(120, 0), new Vector2(150, 150));
+                UIAnimator.On(star).pulse = 0.05f;
+            }
+            var title = UI.Text(panel.transform, p.name.ToUpperInvariant(), 46, Color.white, true, TextAlignmentOptions.Left);
+            title.rectTransform.Stretch(240, 22, 300, 150);
+            title.Gradient(Color.white, accent);
+            var blurb = UI.Text(panel.transform, p.blurb, 26, Palette.TextLight, false, TextAlignmentOptions.TopLeft);
+            blurb.rectTransform.Stretch(240, 92, 300, 20);
+            var b = UI.Button(panel.transform, owned ? "ACTIVE" : Iap.Busy ? "..." : Iap.Price(p), owned ? Palette.ButtonGray : Palette.ButtonGreen,
+                owned ? (System.Action)null : () => Iap.Buy(p), 250, 110, 46);
+            b.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-150, 0), new Vector2(250, 110));
+            if (!owned) UIAnimator.On(b).pulse = 0.04f;
+        }
+
+        static void CrystalTile(RectTransform row, Iap.Pack p, Vector2 anchor, int index)
+        {
+            var tile = UI.Panel(row, new Color(0.1f, 0.2f, 0.36f, 0.97f), "pack_" + p.id);
+            tile.rectTransform.Place(anchor, Vector2.zero, new Vector2(490, 350));
+            var glow = UI.Img(tile.transform, SpriteFactory.Glow, new Color(0.4f, 0.85f, 1f, 0.3f + 0.08f * index), "glow");
+            glow.rectTransform.Place(new Vector2(0.5f, 0.6f), Vector2.zero, new Vector2(280, 280));
+            // more crystals in the pile for the bigger packs
+            int n = index + 1;
+            for (int i = 0; i < n; i++)
+            {
+                float x = (i - (n - 1) / 2f) * 46f, y = (i % 2) * 18f;
+                UI.Icon(tile.transform, Currency.Crystals, 110 - 6 * n).Place(new Vector2(0.5f, 0.56f), new Vector2(x, y), new Vector2(110 - 6 * n, 110 - 6 * n));
+            }
+            UI.Text(tile.transform, UI.Format(p.crystals), 52, Color.white, true).rectTransform.HBand(1, -40, 60, 10, 10, 1f);
+            UI.Text(tile.transform, p.name, 26, Palette.TextLight, false).rectTransform.HBand(0, 140, 40, 10, 10, 0f);
+            if (index == 1 || index == 3)
+            {
+                var tag = UI.Panel(tile.transform, index == 3 ? Palette.ButtonRed : Palette.ButtonOrange, "tag", false, 16);
+                tag.rectTransform.Place(new Vector2(1, 1), new Vector2(-80, -26), new Vector2(170, 46));
+                UI.Text(tag.transform, index == 3 ? "BEST VALUE" : "POPULAR", 24, Color.white, true).rectTransform.Stretch(4, 2, 4, 2);
+            }
+            var b = UI.Button(tile.transform, Iap.Busy ? "..." : Iap.Price(p), Palette.ButtonGreen, () => Iap.Buy(p), 280, 96, 42);
+            b.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 66), new Vector2(280, 96));
         }
 
         // ------------------------------------------------------------------ armory chests

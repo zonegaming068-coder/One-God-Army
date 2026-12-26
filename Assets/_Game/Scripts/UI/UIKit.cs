@@ -183,6 +183,8 @@ namespace OneGodArmy
             gloss.rectTransform.anchorMax = new Vector2(1, 1);
             gloss.rectTransform.offsetMin = new Vector2(14, 0);
             gloss.rectTransform.offsetMax = new Vector2(-14, -7);
+            // Divine Patron gets every ad reward without the ad, so the "AD" buttons say FREE
+            if (label != null && Iap.Patron) label = label == "AD" ? "FREE" : label.StartsWith("AD: ") ? "FREE: " + label.Substring(4) : label;
             if (!string.IsNullOrEmpty(label))
             {
                 var t = Text(img.transform, label, fontSize, Color.white, true, TextAlignmentOptions.Center, "label");

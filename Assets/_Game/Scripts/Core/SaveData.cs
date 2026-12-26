@@ -129,6 +129,10 @@ namespace OneGodArmy
         public int crystalChainStep;
         public string adChestDate = "";
         public string adGearChestDate = "";
+        // real-money store: one-time packs owned, transaction ids already paid out (no double grants), total spent
+        public List<string> iapOwned = new List<string>();
+        public List<string> iapTx = new List<string>();
+        public int iapSpentCents;
         public string wheelDate = "";
         public int wheelSpins;
         public string dailyOfferDate = "";

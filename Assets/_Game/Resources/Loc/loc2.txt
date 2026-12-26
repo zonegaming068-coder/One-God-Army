@@ -490,3 +490,28 @@ GOLDEN ARMORY	ARMERÍA DE ORO	ARSENAL DE OURO	ARMURERIE D'OR	GOLD-WAFFENTRUHE
 3 items, one Epic or better	3 objetos, uno épico o mejor	3 itens, um épico ou melhor	3 objets, dont un épique ou mieux	3 Gegenstände, einer episch oder besser
 4 items, one Mythic or better	4 objetos, uno mítico o mejor	4 itens, um mítico ou melhor	4 objets, dont un mythique ou mieux	4 Gegenstände, einer mythisch oder besser
 Login streak: 1 day	Racha de conexión: 1 día	Sequência de login: 1 dia	Série de connexions : 1 jour	Login-Serie: 1 Tag
+OLYMPUS TREASURY	TESORO DEL OLIMPO	TESOURO DO OLIMPO	TRÉSOR DE L'OLYMPE	SCHATZ DES OLYMP
+FREE GIFTS	REGALOS GRATIS	PRESENTES GRÁTIS	CADEAUX GRATUITS	GRATIS-GESCHENKE
+POPULAR	POPULAR	POPULAR	POPULAIRE	BELIEBT
+BEST VALUE	MEJOR VALOR	MELHOR VALOR	MEILLEURE OFFRE	BESTER WERT
+RESTORE PURCHASES	RESTAURAR COMPRAS	RESTAURAR COMPRAS	RESTAURER LES ACHATS	KÄUFE WIEDERHERSTELLEN
+Starter Pack	Pack inicial	Pacote inicial	Pack de départ	Starterpaket
+STARTER PACK	PACK INICIAL	PACOTE INICIAL	PACK DE DÉPART	STARTERPAKET
+Divine Patron	Mecenas divino	Patrono divino	Mécène divin	Göttlicher Gönner
+DIVINE PATRON	MECENAS DIVINO	PATRONO DIVINO	MÉCÈNE DIVIN	GÖTTLICHER GÖNNER
+500 Crystals, 5,000 Gold and a Golden Armory. Once only!	500 cristales, 5.000 de oro y una Armería de oro. ¡Solo una vez!	500 cristais, 5.000 de ouro e um Arsenal de ouro. Só uma vez!	500 cristaux, 5 000 or et une Armurerie d'or. Une seule fois !	500 Kristalle, 5.000 Gold und eine Gold-Waffentruhe. Nur einmal!
+Every AD reward is free forever, no ads to watch. Plus 300 Crystals.	Todas las recompensas de anuncios son gratis para siempre, sin ver anuncios. Además, 300 cristales.	Todas as recompensas de anúncio ficam grátis para sempre, sem assistir anúncios. Mais 300 cristais.	Toutes les récompenses de pub sont gratuites pour toujours, sans pub à regarder. Plus 300 cristaux.	Jede Werbe-Belohnung ist für immer gratis, ohne Werbung. Dazu 300 Kristalle.
+Handful of Crystals	Puñado de cristales	Punhado de cristais	Poignée de cristaux	Handvoll Kristalle
+Pouch of Crystals	Bolsa de cristales	Bolsa de cristais	Bourse de cristaux	Beutel voller Kristalle
+Chest of Crystals	Cofre de cristales	Baú de cristais	Coffre de cristaux	Truhe voller Kristalle
+Vault of Crystals	Bóveda de cristales	Cofre-forte de cristais	Chambre forte de cristaux	Tresor voller Kristalle
+Thank you! {0} added	¡Gracias! {0} añadido	Obrigado! {0} adicionado	Merci ! {0} ajouté	Danke! {0} hinzugefügt
+Purchase failed	La compra falló	A compra falhou	L'achat a échoué	Kauf fehlgeschlagen
+Purchase waiting for approval	Compra pendiente de aprobación	Compra aguardando aprovação	Achat en attente d'approbation	Kauf wartet auf Freigabe
+The store is not available right now	La tienda no está disponible ahora	A loja não está disponível agora	La boutique n'est pas disponible pour le moment	Der Shop ist gerade nicht verfügbar
+Purchases restored	Compras restauradas	Compras restauradas	Achats restaurés	Käufe wiederhergestellt
+Restore failed	No se pudo restaurar	Falha ao restaurar	Échec de la restauration	Wiederherstellung fehlgeschlagen
+FREE: OPEN	GRATIS: ABRIR	GRÁTIS: ABRIR	GRATUIT : OUVRIR	GRATIS: ÖFFNEN
+FREE: SPIN	GRATIS: GIRAR	GRÁTIS: GIRAR	GRATUIT : TOURNER	GRATIS: DREHEN
+FREE: x2	GRATIS: x2	GRÁTIS: x2	GRATUIT : x2	GRATIS: x2
+FREE: NEW CHOICES	GRATIS: NUEVAS OPCIONES	GRÁTIS: NOVAS ESCOLHAS	GRATUIT : NOUVEAUX CHOIX	GRATIS: NEUE AUSWAHL
