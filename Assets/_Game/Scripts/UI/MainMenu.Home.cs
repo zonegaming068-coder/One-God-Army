@@ -22,10 +22,9 @@ namespace OneGodArmy
             var ring = UI.Img(stage, SpriteFactory.RingSprite, g.accentColor.WithAlpha(0.5f), "ring");
             ring.rectTransform.Place(new Vector2(0.5f, 0.45f), Vector2.zero, new Vector2(640, 640));
             UIAnimator.On(ring).spin = -10f;
-            var pedestal = UI.Img(stage, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), new Color(0.92f, 0.88f, 0.78f), "pedestal");
-            pedestal.rectTransform.Place(new Vector2(0.5f, 0.12f), Vector2.zero, new Vector2(520, 150));
-            var pedRim = UI.Img(stage, SpriteFactory.RingSprite, Palette.Gold, "pedRim");
-            pedRim.rectTransform.Place(new Vector2(0.5f, 0.12f), Vector2.zero, new Vector2(540, 160));
+            var world0 = GameDatabase.Instance.worlds[g.id == GodId.Hades ? 1 : 0];
+            var pedestal = UI.Img(stage, PropArt.Dais(PropArt.Marble(world0), g.accentColor), Color.white, "pedestal");
+            pedestal.rectTransform.Place(new Vector2(0.5f, 0.12f), new Vector2(0, -50), new Vector2(580, 272));
             var v = g.visual.Clone();
             if (Profile.Stage(gp) >= EvolutionStage.Ascended) v.wings = true;
             GodAura.AddToUI(stage, new Vector2(0.5f, 0.12f), 540, Profile.Stage(gp), g.visual.glow);
