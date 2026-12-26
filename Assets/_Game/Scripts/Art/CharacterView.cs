@@ -7,12 +7,14 @@ namespace OneGodArmy
 {
     public static class Mats
     {
-        static Material sprite, additive;
+        static Material sprite, additive, character;
+        /// <summary>Sprite material with volume shading and an outline, for the flat hero and enemy art (not the painted gods).</summary>
+        public static Material Character { get { if (character == null) { character = Make("OneGodArmy/Sprite", "Sprites/Default"); character.name = "OGA_Character"; character.SetFloat("_Shade", 1f); } return character; } }
         public static Material Sprite { get { if (sprite == null) sprite = Make("OneGodArmy/Sprite", "Sprites/Default"); return sprite; } }
         public static Material Additive { get { if (additive == null) additive = Make("OneGodArmy/Additive", "Sprites/Default"); return additive; } }
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        static void ResetStatics() { sprite = null; additive = null; }
+        static void ResetStatics() { sprite = null; additive = null; character = null; }
 
         static Material Make(string shader, string fallback)
         {
@@ -146,7 +148,7 @@ namespace OneGodArmy
         void BuildSpriteArt()
         {
             float k = SpriteScale;
-            anim = SpriteRigAnimator.Create(rig, animSet, Mats.Sprite);
+            anim = SpriteRigAnimator.Create(rig, animSet, animSet.godIdleEffects ? Mats.Sprite : Mats.Character);
             anim.transform.localScale = Vector3.one * k;
             anim.sr.sortingOrder = 0;
             renderers.Add(anim.sr);
