@@ -438,9 +438,6 @@ AD: SPIN	ANUNCIO: GIRAR	ANÚNCIO: GIRAR	PUB : TOURNER	WERBUNG: DREHEN
 One free spin every day	Un giro gratis cada día	Um giro grátis todo dia	Un tour gratuit chaque jour	Jeden Tag einmal gratis drehen
 Watch an ad for one more spin today	Mira un anuncio para girar otra vez hoy	Assista a um anúncio para girar mais uma vez hoje	Regarde une pub pour un tour de plus aujourd'hui	Sieh dir Werbung an und dreh heute noch einmal
 Come back tomorrow for more spins	Vuelve mañana para girar más	Volte amanhã para girar mais	Reviens demain pour d'autres tours	Komm morgen wieder für mehr Drehungen
-{0} Gold	{0} Oro	{0} Ouro	{0} Or	{0} Gold
-{0} Crystals	{0} Cristales	{0} Cristais	{0} Cristaux	{0} Kristalle
-{0} Essence	{0} Esencia	{0} Essência	{0} Essence	{0} Essenz
 +{0} Crystals	+{0} Cristales	+{0} Cristais	+{0} Cristaux	+{0} Kristalle
 +{0} Essence	+{0} Esencia	+{0} Essência	+{0} Essence	+{0} Essenz
 +{0}  (CHESTS)	+{0}  (COFRES)	+{0}  (BAÚS)	+{0}  (COFFRES)	+{0}  (TRUHEN)
@@ -454,3 +451,31 @@ Play Endless to get on the board	Juega a Infinito para entrar en la clasificaci�
 Could not reach the leaderboard. Try again later.	No se pudo cargar la clasificación. Inténtalo más tarde.	Não foi possível carregar o ranking. Tente mais tarde.	Impossible de charger le classement. Réessaie plus tard.	Rangliste nicht erreichbar. Versuch es später noch einmal.
 Loading...	Cargando...	Carregando...	Chargement...	Lädt...
 Nobody is on the board yet this week. Be the first!	Aún no hay nadie esta semana. ¡Sé el primero!	Ninguém no ranking ainda esta semana. Seja o primeiro!	Personne au classement cette semaine. Sois le premier !	Diese Woche ist noch niemand dabei. Sei der Erste!
+WEEKEND: x2 GOLD	FIN DE SEMANA: ORO x2	FIM DE SEMANA: OURO x2	WEEK-END : OR x2	WOCHENENDE: GOLD x2
+LAST WEEK'S RESULTS	RESULTADOS DE LA SEMANA	RESULTADOS DA SEMANA	RÉSULTATS DE LA SEMAINE	ERGEBNIS DER WOCHE
+You finished in the top 10 of the Endless leaderboard!	¡Terminaste en el top 10 de la clasificación de Infinito!	Você terminou no top 10 do ranking do Infinito!	Tu as fini dans le top 10 du classement sans fin !	Du bist in den Top 10 der Endlos-Rangliste gelandet!
+Last week you were #{0}! Take your reward.	¡La semana pasada fuiste #{0}! Recoge tu premio.	Semana passada você foi #{0}! Pegue sua recompensa.	La semaine dernière tu étais #{0} ! Prends ta récompense.	Letzte Woche warst du #{0}! Hol dir deine Belohnung.
+CHALLENGE A FRIEND	RETA A UN AMIGO	DESAFIE UM AMIGO	DÉFIE UN AMI	FORDERE EINEN FREUND HERAUS
+Send a link: can they beat your wave {0}?	Envía un enlace: ¿podrán superar tu oleada {0}?	Envie um link: será que superam sua onda {0}?	Envoie un lien : battra-t-il ta vague {0} ?	Schick einen Link: Schafft er deine Welle {0}?
+Link ready to send!	¡Enlace listo para enviar!	Link pronto para enviar!	Lien prêt à envoyer !	Link bereit zum Senden!
+CHALLENGE!	¡RETO!	DESAFIO!	DÉFI !	HERAUSFORDERUNG!
+{0} challenges you!	¡{0} te reta!	{0} desafia você!	{0} te défie !	{0} fordert dich heraus!
+Reach wave {0} in Endless to beat them.	Llega a la oleada {0} en Infinito para ganar.	Chegue à onda {0} no Infinito para vencer.	Atteins la vague {0} en mode sans fin pour gagner.	Erreiche Welle {0} in Endlos, um zu gewinnen.
+ACCEPT	ACEPTAR	ACEITAR	ACCEPTER	ANNEHMEN
+COLLECTION	COLECCIÓN	COLEÇÃO	COLLECTION	SAMMLUNG
+ALBUM	ÁLBUM	ÁLBUM	ALBUM	ALBUM
+Collect and level up every hero of a god to earn crystals and chests.	Consigue y mejora todos los héroes de un dios para ganar cristales y cofres.	Colete e evolua todos os heróis de um deus para ganhar cristais e baús.	Collectionne et améliore tous les héros d'un dieu pour gagner cristaux et coffres.	Sammle und verbessere alle Helden eines Gottes für Kristalle und Truhen.
+ARMY OF {0}	EJÉRCITO DE {0}	EXÉRCITO DE {0}	ARMÉE DE {0}	ARMEE VON {0}
+UNLOCK EVERY HERO	DESBLOQUEA TODOS LOS HÉROES	DESBLOQUEIE TODOS OS HERÓIS	DÉBLOQUE TOUS LES HÉROS	SCHALTE ALLE HELDEN FREI
+EVERY HERO AT LEVEL {0}	TODOS LOS HÉROES A NIVEL {0}	TODOS OS HERÓIS NO NÍVEL {0}	TOUS LES HÉROS NIVEAU {0}	ALLE HELDEN AUF STUFE {0}
++{0} Crystals and a chest!	¡+{0} cristales y un cofre!	+{0} cristais e um baú!	+{0} cristaux et un coffre !	+{0} Kristalle und eine Truhe!
+Looks only: they change how your cards and battlefield look.	Solo estética: cambian cómo se ven tus cartas y el campo de batalla.	Só visual: mudam a aparência das cartas e do campo de batalha.	Juste le look : ils changent l'apparence de tes cartes et du champ de bataille.	Nur Optik: ändert das Aussehen deiner Karten und des Schlachtfelds.
+Classic	Clásico	Clássico	Classique	Klassisch
+Golden Laurel	Laurel dorado	Louro dourado	Laurier d'or	Goldener Lorbeer
+Storm Bolt	Rayo de tormenta	Raio da tempestade	Éclair d'orage	Sturmblitz
+Soul Fire	Fuego de almas	Fogo das almas	Feu des âmes	Seelenfeuer
+War Blood	Sangre de guerra	Sangue de guerra	Sang de guerre	Kriegsblut
+Starlight	Luz estelar	Luz estelar	Lumière d'étoile	Sternenlicht
+EQUIPPED	EQUIPADO	EQUIPADO	ÉQUIPÉ	AUSGERÜSTET
+BATTLEFIELDS	CAMPOS DE BATALLA	CAMPOS DE BATALHA	CHAMPS DE BATAILLE	SCHLACHTFELDER
+Each world's own floor	El suelo de cada mundo	O chão de cada mundo	Le sol de chaque monde	Der Boden jeder Welt

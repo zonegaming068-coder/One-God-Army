@@ -1,0 +1,276 @@
+using System.Collections;
+using System.Linq;
+using TMPro;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
+
+namespace OneGodArmy
+{
+    /// <summary>Screens for the weekend event, leaderboard rewards, collection rewards, friend challenges and cosmetics.</summary>
+    public static class LiveOpsUI
+    {
+        static bool menuChecked;
+
+        /// <summary>Once per session, after the menu's own popups: an incoming challenge, then last week's leaderboard reward.</summary>
+        public static void OnMenuOpen(MainMenu m)
+        {
+            if (menuChecked) return;
+            menuChecked = true;
+            m.StartCoroutine(MenuChecks(m));
+        }
+
+        static bool PopupOpen => Object.FindObjectsByType<Popup>().Length > 0;
+
+        static IEnumerator MenuChecks(MainMenu m)
+        {
+            yield return new WaitForSecondsRealtime(1.2f);
+            while (m != null && PopupOpen) yield return new WaitForSecondsRealtime(0.5f);
+            if (m == null) yield break;
+            if (Challenge.TakeIncoming(out int wave, out string from))
+            {
+                IncomingChallenge(m, wave, from);
+                yield break;
+            }
+            if (!Leaderboard.Available) yield break;
+            bool done = false;
+            if (Leaderboard.Stale) Leaderboard.Refresh(() => done = true); else done = true;
+            float t = 0;
+            while (!done && t < 15f) { t += 0.25f; yield return new WaitForSecondsRealtime(0.25f); }
+            while (m != null && PopupOpen) yield return new WaitForSecondsRealtime(0.5f);
+            if (m != null && LeaderboardRewards.Pending > 0) LeaderboardReward(m);
+        }
+
+        // ------------------------------------------------------------------ weekend
+
+        /// <summary>A ribbon on the Battle button while the weekend event runs.</summary>
+        public static void WeekendTag(Transform battleButton)
+        {
+            if (!Weekend.Active) return;
+            var tag = UI.Img(battleButton, SpriteFactory.UIRound(18, 0), new Color(0.1f, 0.65f, 0.25f), "weekend");
+            tag.rectTransform.Place(new Vector2(0.5f, 0), new Vector2(0, 14), new Vector2(300, 52));
+            tag.raycastTarget = false;
+            var t = UI.Text(tag.transform, "WEEKEND: x2 GOLD", 28, Color.white, true);
+            t.rectTransform.Stretch(6, 2, 6, 2);
+            t.raycastTarget = false;
+            UIAnimator.On(tag).pulse = 0.05f;
+        }
+
+        // ------------------------------------------------------------------ leaderboard
+
+        public static void LeaderboardReward(MainMenu m)
+        {
+            int rank = LeaderboardRewards.Pending;
+            if (rank == 0) return;
+            var (crystals, chest) = LeaderboardRewards.For(rank);
+            var chestDef = GameDatabase.Instance.Chest(chest);
+            var p = Popup.Open(m.canvas.transform, "LAST WEEK'S RESULTS", 900, 1050, new Color(0.3f, 0.12f, 0.45f));
+            var b = p.body;
+            var glow = UI.Img(b, SpriteFactory.Glow, Palette.Gold.WithAlpha(0.5f), "glow");
+            glow.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -330), new Vector2(520, 520));
+            UI.Text(b, $"#{rank}", 150, Palette.Gold, true).rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -250), new Vector2(600, 170));
+            UI.Text(b, $"You finished in the top 10 of the Endless leaderboard!", 34, Color.white, true).rectTransform.HBand(1, -360, 100, 50, 50, 1f);
+            if (chestDef != null)
+            {
+                var art = ChestArt.Create(b, chestDef, 220);
+                art.Place(new Vector2(0.5f, 1), new Vector2(-150, -580), new Vector2(220, 220));
+                UIAnimator.On(art).bob = 5;
+            }
+            UI.Icon(b, Currency.Crystals, 110).Place(new Vector2(0.5f, 1), new Vector2(110, -560), new Vector2(110, 110));
+            UI.Text(b, $"+{crystals}", 56, Palette.Gold, true).rectTransform.Place(new Vector2(0.5f, 1), new Vector2(110, -660), new Vector2(260, 70));
+            var claim = UI.Button(b, "CLAIM", Palette.ButtonGreen, () =>
+            {
+                if (LeaderboardRewards.Claim()) { Sfx.Play("ui_reward"); Fx.Shake(0.06f); Toaster.Show($"+{crystals} Crystals"); }
+                p.Close(); m.Rebuild();
+            }, 440, 140, 54);
+            claim.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 120), new Vector2(440, 140));
+            UIAnimator.On(claim).pulse = 0.04f;
+        }
+
+        /// <summary>Rank page: the reward row (when there is one) and the friend challenge row.</summary>
+        public static void RankExtras(RectTransform content, MainMenu m)
+        {
+            int rank = LeaderboardRewards.Pending;
+            if (rank > 0)
+            {
+                var r = UI.Row(content, 150);
+                var pnl = UI.Panel(r, new Color(0.1f, 0.4f, 0.2f, 0.95f), "lbReward");
+                pnl.rectTransform.Stretch();
+                UI.Text(pnl.transform, $"Last week you were #{rank}! Take your reward.", 34, Color.white, true, TextAlignmentOptions.Left).rectTransform.Stretch(30, 10, 330, 10);
+                var bt = UI.Button(pnl.transform, "CLAIM", Palette.ButtonGreen, () => LeaderboardReward(m), 280, 110, 44);
+                bt.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-170, 0), new Vector2(280, 110));
+                UIAnimator.On(bt).pulse = 0.05f;
+            }
+            int best = Profile.Data.endlessBestWave;
+            if (Challenge.Supported && best > 0)
+            {
+                var r = UI.Row(content, 150);
+                var pnl = UI.Panel(r, new Color(0.12f, 0.18f, 0.4f, 0.95f), "challenge");
+                pnl.rectTransform.Stretch();
+                UI.Text(pnl.transform, "CHALLENGE A FRIEND", 40, Palette.Gold, true, TextAlignmentOptions.Left).rectTransform.HBand(1, -20, 56, 30, 330, 1f);
+                UI.Text(pnl.transform, $"Send a link: can they beat your wave {best}?", 28, Palette.TextLight, false, TextAlignmentOptions.Left).rectTransform.HBand(1, -80, 44, 30, 330, 1f);
+                var bt = UI.Button(pnl.transform, "SHARE", Palette.ButtonOrange, () => Toaster.Show("Link ready to send!"), 280, 110, 44);
+                bt.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-170, 0), new Vector2(280, 110));
+                bt.gameObject.AddComponent<ChallengeShare>().wave = best;
+            }
+        }
+
+        public static void IncomingChallenge(MainMenu m, int wave, string from)
+        {
+            var p = Popup.Open(m.canvas.transform, "CHALLENGE!", 900, 900, new Color(0.35f, 0.12f, 0.12f));
+            var b = p.body;
+            var glow = UI.Img(b, SpriteFactory.Glow, new Color(1f, 0.4f, 0.2f, 0.45f), "glow");
+            glow.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -280), new Vector2(480, 480));
+            var sw = UI.Img(b, BlessingIcons.Ui(BlessingIcons.UiIcon.Swords), Color.white, "swords");
+            sw.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -250), new Vector2(200, 200));
+            sw.preserveAspect = true;
+            UIAnimator.On(sw).bob = 5;
+            UI.Text(b, $"{from} challenges you!", 50, Palette.Gold, true).rectTransform.HBand(1, -390, 70, 40, 40, 1f);
+            UI.Text(b, $"Reach wave {wave} in Endless to beat them.", 36, Color.white, false).rectTransform.HBand(1, -470, 60, 40, 40, 1f);
+            var go = UI.Button(b, "ACCEPT", Palette.ButtonGreen, () => { p.Close(); App.StartBattle(BattleSetup.Endless()); }, 420, 140, 54);
+            go.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 110), new Vector2(420, 140));
+            UIAnimator.On(go).pulse = 0.04f;
+        }
+
+        /// <summary>Arms the share on pointer-down, so the browser lets it open the share sheet.</summary>
+        public class ChallengeShare : MonoBehaviour, IPointerDownHandler
+        {
+            public int wave;
+            public void OnPointerDown(PointerEventData e) => Challenge.Arm(wave);
+        }
+
+        // ------------------------------------------------------------------ collection
+
+        public static void CollectionPopup(MainMenu m)
+        {
+            var p = Popup.Open(m.canvas.transform, "COLLECTION", 980, 1500, new Color(0.14f, 0.18f, 0.38f));
+            var holder = UI.Rect(p.body, "content");
+            holder.Stretch(20, 130, 20, 30);
+            var content = UI.ScrollList(holder, out var scroll, 16, new RectOffset(10, 10, 6, 30));
+            scroll.GetComponent<RectTransform>().Stretch();
+            var intro = UI.Row(content, 90);
+            UI.Text(intro, "Collect and level up every hero of a god to earn crystals and chests.", 30, Palette.TextLight, false).rectTransform.Stretch(10, 0, 10, 0);
+            foreach (var g in Collection.Gods)
+            {
+                var head = UI.Row(content, 80);
+                UI.Text(head, "ARMY OF " + g.displayName.ToUpperInvariant(), 46, Palette.Gold, true, TextAlignmentOptions.Left).rectTransform.Stretch(10, 0, 10, 0);
+                foreach (var ms in Collection.For(g))
+                {
+                    var mm = ms;
+                    var r = UI.Row(content, 150);
+                    var pnl = UI.Panel(r, mm.Claimed ? new Color(0.06f, 0.14f, 0.08f, 0.9f) : new Color(0.07f, 0.09f, 0.2f, 0.92f), "ms", !mm.Claimed);
+                    pnl.rectTransform.Stretch();
+                    UI.Text(pnl.transform, mm.label.ToUpperInvariant(), 36, mm.Claimed ? Palette.Positive : Color.white, true, TextAlignmentOptions.Left).rectTransform.HBand(1, -16, 48, 30, 300, 1f);
+                    var bar = UI.Bar(pnl.transform, Palette.Positive, 520, 26);
+                    bar.GetComponent<RectTransform>().HBand(0, 22, 26, 30, 300, 0f);
+                    bar.Set((float)Mathf.Min(mm.progress, mm.target) / mm.target, $"{Mathf.Min(mm.progress, mm.target)}/{mm.target}");
+                    string reward = mm.crystals + (mm.chest.HasValue ? " +CHEST" : "");
+                    var bt = UI.Button(pnl.transform, mm.Claimed ? "DONE" : reward, mm.Ready ? Palette.ButtonGreen : Palette.ButtonGray, () =>
+                    {
+                        if (Collection.Claim(mm)) { Sfx.Play("ui_reward"); Toaster.Show($"+{mm.crystals} Crystals" + (mm.chest.HasValue ? " and a chest!" : "")); p.Close(); CollectionPopup(m); m.Rebuild(); }
+                    }, 250, 100, 34);
+                    bt.GetComponent<RectTransform>().Place(new Vector2(1, 0.5f), new Vector2(-150, 0), new Vector2(250, 100));
+                    if (mm.Ready) UIAnimator.On(bt).pulse = 0.05f;
+                }
+            }
+        }
+
+        // ------------------------------------------------------------------ cosmetics
+
+        /// <summary>Shop section: card frames and arena themes.</summary>
+        public static void CosmeticsShop(RectTransform content, MainMenu m)
+        {
+            var note = UI.Row(content, 60);
+            UI.Text(note, "Looks only: they change how your cards and battlefield look.", 28, Palette.TextDim, false).rectTransform.Stretch();
+
+            var sample = Collection.Gods.SelectMany(g => g.heroes).FirstOrDefault(h => h != null && Profile.IsUnlocked(h))
+                         ?? Collection.Gods.SelectMany(g => g.heroes).FirstOrDefault(h => h != null);
+            // card frames: the default plus the shop's frames, three to a row
+            var ids = new System.Collections.Generic.List<string> { "" };
+            ids.AddRange(Cosmetics.Frames.Select(f => f.id));
+            for (int i = 0; i < ids.Count; i += 3)
+            {
+                var row = UI.Row(content, 470);
+                for (int k = 0; k < 3 && i + k < ids.Count; k++)
+                    FrameTile(row, ids[i + k], sample, new Vector2((k + 0.5f) / 3f, 0.5f), m);
+            }
+
+            var head = UI.Row(content, 70);
+            UI.Text(head, "BATTLEFIELDS", 40, Palette.Gold, true, TextAlignmentOptions.Left).rectTransform.Stretch(10, 0, 10, 0);
+            var worlds = GameDatabase.Instance.worlds;
+            var all = new System.Collections.Generic.List<int> { -1 };
+            all.AddRange(worlds.Select(w => w.index));
+            for (int i = 0; i < all.Count; i += 3)
+            {
+                var row = UI.Row(content, 440);
+                for (int k = 0; k < 3 && i + k < all.Count; k++)
+                    ArenaTile(row, all[i + k], new Vector2((k + 0.5f) / 3f, 0.5f), m);
+            }
+        }
+
+        static void FrameTile(RectTransform row, string id, HeroDefinition sample, Vector2 anchor, MainMenu m)
+        {
+            bool equipped = (Profile.Data.cardFrame ?? "") == id;
+            bool owned = Cosmetics.OwnsFrame(id);
+            var f = Cosmetics.Frames.FirstOrDefault(x => x.id == id);
+            var tile = UI.Rect(row, "frame_" + (id == "" ? "default" : id));
+            tile.Place(anchor, Vector2.zero, new Vector2(300, 460));
+            if (sample != null)
+            {
+                Cosmetics.SuppressAuto = true;
+                var cv = CardView.Create(tile, sample, 170, 230, false, false);
+                Cosmetics.SuppressAuto = false;
+                cv.Rt.Place(new Vector2(0.5f, 1), new Vector2(0, -135), new Vector2(170, 230));
+                if (id != "") Cosmetics.Decorate(cv, 170, id);
+            }
+            UI.Text(tile, id == "" ? "Classic" : f.name, 30, Color.white, true).rectTransform.HBand(1, -270, 44, 0, 0, 1f);
+            string label = equipped ? "EQUIPPED" : owned ? "EQUIP" : f.price.ToString();
+            var color = equipped ? Palette.ButtonGray : owned ? Palette.ButtonBlue : Palette.ButtonGreen;
+            var b = UI.Button(tile, label, color, () =>
+            {
+                if (equipped) return;
+                if (!owned && !Cosmetics.BuyFrame(f)) return;
+                Cosmetics.EquipFrame(id);
+                Sfx.Play(owned ? "ui_tab" : "ui_purchase");
+                m.Rebuild();
+            }, 260, 100, 34);
+            b.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 70), new Vector2(260, 100));
+            if (!owned) UI.Icon(b.transform, Currency.Crystals, 46).Place(new Vector2(0, 0.5f), new Vector2(38, 0), new Vector2(46, 46));
+        }
+
+        static void ArenaTile(RectTransform row, int world, Vector2 anchor, MainMenu m)
+        {
+            bool equipped = Profile.Data.arenaTheme == world;
+            bool owned = Cosmetics.OwnsArena(world);
+            var wd = world >= 0 ? GameDatabase.Instance.World(world) : null;
+            var tile = UI.Rect(row, "arena_" + world);
+            tile.Place(anchor, Vector2.zero, new Vector2(300, 430));
+            var frame = UI.Img(tile, SpriteFactory.UIRound(20, 1), equipped ? Palette.Gold : new Color(0.3f, 0.32f, 0.45f), "frame");
+            frame.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -120), new Vector2(230, 230));
+            if (wd != null)
+            {
+                var floor = UI.Img(frame.transform, ArenaArt.Floor(wd), Color.white, "floor");
+                floor.rectTransform.Stretch(8, 8, 8, 8);
+                floor.preserveAspect = false;
+            }
+            else
+            {
+                var t = UI.Text(frame.transform, "Each world's own floor", 30, Color.white, true);
+                t.rectTransform.Stretch(16, 16, 16, 16);
+            }
+            UI.Text(tile, wd != null ? wd.displayName : "Classic", 30, Color.white, true).rectTransform.HBand(1, -258, 44, 0, 0, 1f);
+            string label = equipped ? "EQUIPPED" : owned ? "EQUIP" : Cosmetics.ArenaPrice.ToString();
+            var color = equipped ? Palette.ButtonGray : owned ? Palette.ButtonBlue : Palette.ButtonGreen;
+            var b = UI.Button(tile, label, color, () =>
+            {
+                if (equipped) return;
+                if (!owned && !Cosmetics.BuyArena(world)) return;
+                Cosmetics.EquipArena(world);
+                Sfx.Play(owned ? "ui_tab" : "ui_purchase");
+                m.Rebuild();
+            }, 260, 100, 34);
+            b.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 70), new Vector2(260, 100));
+            if (!owned) UI.Icon(b.transform, Currency.Crystals, 46).Place(new Vector2(0, 0.5f), new Vector2(38, 0), new Vector2(46, 46));
+        }
+    }
+}

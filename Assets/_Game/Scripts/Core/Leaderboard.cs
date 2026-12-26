@@ -12,7 +12,8 @@ namespace OneGodArmy
     {
         [Serializable] public class Entry { public string name; public int score; public string god; public bool mine; }
         [Serializable] public class Me { public int score; public int rank; }
-        [Serializable] public class Board { public int ends_in; public int players; public Entry[] top; public Me me; }
+        [Serializable] public class LastWeek { public string week; public int score; public int rank; }
+        [Serializable] public class Board { public int ends_in; public int players; public Entry[] top; public Me me; public LastWeek last; }
 
         public static bool Available => !string.IsNullOrEmpty(OnlineConfig.Url) && !string.IsNullOrEmpty(OnlineConfig.Key);
 

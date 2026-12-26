@@ -87,6 +87,7 @@ namespace OneGodArmy
             cv.dim = UI.Img(root, SpriteFactory.UIRound(26, 0), new Color(0.05f, 0.05f, 0.1f, 0.55f), "dim");
             cv.dim.rectTransform.Stretch();
             cv.dim.gameObject.SetActive(false);
+            Cosmetics.Decorate(cv, w);
             return cv;
         }
 

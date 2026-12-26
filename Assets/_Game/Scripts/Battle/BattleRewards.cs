@@ -170,6 +170,7 @@ namespace OneGodArmy
                 Profile.Data.stats.battlesWon++;
                 Profile.Track(QuestType.WinBattles, 1);
             }
+            if (Weekend.Active) r.gold *= Weekend.GoldMultiplier;
             Profile.Add(Currency.Gold, r.gold);
             Profile.Add(Currency.Crystals, r.crystals);
             Profile.Add(Currency.DivineShards, r.shards);

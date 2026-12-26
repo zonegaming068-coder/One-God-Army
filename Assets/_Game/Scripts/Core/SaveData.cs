@@ -88,6 +88,11 @@ namespace OneGodArmy
         public string playerName = "Demigod";
         public string playerId = "";      // random id for the weekly leaderboard (players without a game account)
         public int lbPending;              // best Endless wave not yet sent to the leaderboard
+        public string lbRewardWeek = "";   // the leaderboard week whose top-10 reward was taken
+        public List<string> collectionClaimed = new List<string>();
+        public List<string> cosmetics = new List<string>();
+        public string cardFrame = "";
+        public int arenaTheme = -1;        // -1: each world's own floor
         public int playerLevel = 1;
         public int playerXp;
         public int gold;

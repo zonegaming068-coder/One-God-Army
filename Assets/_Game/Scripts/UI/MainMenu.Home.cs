@@ -82,6 +82,7 @@ namespace OneGodArmy
                 App.StartBattle(BattleSetup.Campaign(world, stageIdx));
             }, 560, 190, 110);
             battle.GetComponent<RectTransform>().Place(new Vector2(0.5f, 0), new Vector2(0, 240), new Vector2(560, 190));
+            LiveOpsUI.WeekendTag(battle.transform);
             var bglow = UI.Img(battle.transform, SpriteFactory.Glow, new Color(1f, 0.7f, 0.2f, 0.6f), "glow");
             bglow.rectTransform.Stretch(-80, -80, -80, -80);
             bglow.transform.SetAsFirstSibling();
@@ -109,6 +110,7 @@ namespace OneGodArmy
             SideButton(p, new Vector2(0, 0.74f), "TALENTS", new Color(0.75f, 0.3f, 0.25f), Talents.Instance.PointsAvailable(Profile.Data.selectedGod), () => TalentUI.Open(this));
             SideButton(p, new Vector2(1, 0.74f), "MISSIONS", new Color(0.1f, 0.55f, 0.45f), Expeditions.ReadyCount + Expeditions.IdleCount, () => ExpeditionUI.Open(this));
             SideButton(p, new Vector2(1, 0.38f), "GEAR", Palette.ButtonBlue, Profile.Data.gearNew, () => GearUI.Inventory(this));
+            SideButton(p, new Vector2(0, 0.26f), "ALBUM", new Color(0.2f, 0.4f, 0.75f), Collection.ReadyCount, () => LiveOpsUI.CollectionPopup(this));
             SideButton(p, new Vector2(1, 0.26f), "WHEEL", new Color(0.85f, 0.45f, 0.1f), LuckyWheel.FreeAvailable ? 1 : 0, () => LuckyWheel.Open(this));
             SideButton(p, new Vector2(1, 0.5f), "DAILY", Palette.ButtonGreen, Profile.Data.loginClaimedToday ? 0 : 1, () => Popups.DailyLogin(this));
             refreshables[2] = () => { };
@@ -133,6 +135,7 @@ namespace OneGodArmy
                 "TEMPLE" => BlessingIcons.Ui(BlessingIcons.UiIcon.Temple),
                 "TALENTS" => BlessingIcons.Ui(BlessingIcons.UiIcon.LevelUp),
                 "WHEEL" => BlessingIcons.Ui(BlessingIcons.UiIcon.Star),
+                "ALBUM" => BlessingIcons.Ui(BlessingIcons.UiIcon.Crown),
                 _ => BlessingIcons.Ui(BlessingIcons.UiIcon.Calendar),
             };
             var ai = UI.Img(icon, art, Color.white, "art");

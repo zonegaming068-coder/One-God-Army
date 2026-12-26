@@ -491,10 +491,7 @@ namespace OneGodArmy
             }
 
             Section(content, "COSMETICS");
-            var cos = UI.Row(content, 150);
-            var cp = UI.Panel(cos, new Color(0.1f, 0.1f, 0.2f, 0.9f), "cosmetics");
-            cp.rectTransform.Stretch();
-            UI.Text(cp.transform, "God skins, card frames and battlefield themes are coming soon.", 34, Palette.TextDim, false).rectTransform.Stretch(30, 10, 30, 10);
+            LiveOpsUI.CosmeticsShop(content, this);
             refreshables[0] = () => BuildPage(0);
         }
 
@@ -634,6 +631,7 @@ namespace OneGodArmy
             tt.rectTransform.Stretch(230, 10, 20, 10);
 
             LeaderboardRows(content);
+            LiveOpsUI.RankExtras(content, this);
 
             Section(content, "RECORDS");
             var stats = new (string, string)[]

@@ -68,6 +68,7 @@ namespace OneGodArmy
             ShowPage(2, true);
             if (!Profile.Data.loginClaimedToday) Invoke(nameof(OpenLogin), 0.6f);
             else if (!welcomeShown && Profile.TempleHours >= 0.5) { welcomeShown = true; Invoke(nameof(OpenWelcome), 0.6f); }
+            LiveOpsUI.OnMenuOpen(this);
         }
 
         void OpenLogin() => Popups.DailyLogin(this);
