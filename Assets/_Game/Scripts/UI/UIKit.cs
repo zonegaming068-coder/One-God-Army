@@ -232,6 +232,16 @@ namespace OneGodArmy
             var rt = Rect(parent, "icon_" + c);
             rt.sizeDelta = new Vector2(size, size);
             var col = Palette.Of(c);
+            var painted = PremiumIcons.Currency(c);
+            if (painted != null)
+            {
+                // painted currency art (gold coin, crystal, essence orb, divine shard)
+                var pi = Img(rt, painted, Color.white, "art");
+                pi.preserveAspect = true;
+                pi.raycastTarget = false;
+                pi.rectTransform.Stretch(-size * 0.12f, -size * 0.12f, -size * 0.12f, -size * 0.12f);
+                return rt;
+            }
             switch (c)
             {
                 case Currency.Gold:

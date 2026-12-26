@@ -8,6 +8,8 @@ namespace OneGodArmy
     {
         public static Sprite Gear(GearSlot slot, int design)
         {
+            var painted = PremiumIcons.Gear(slot, design);
+            if (painted != null) return painted;
             string key = "gear_" + slot + design;
             if (cache.TryGetValue(key, out var s) && s != null) return s;
             s = Paint(GearDesign(slot, design), key);

@@ -29,34 +29,21 @@ namespace OneGodArmy
             var shadow = UI.Img(root, SpriteFactory.Shadow, new Color(0, 0, 0, 0.45f), "shadow");
             shadow.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(0, -78 * s), new Vector2(200 * s, 50 * s));
 
-            art.body = UI.Img(root, SpriteFactory.UIRound(22, 1), wood, "body").rectTransform;
-            art.body.Place(new Vector2(0.5f, 0.5f), new Vector2(0, -25 * s), new Vector2(170 * s, 105 * s));
-            for (int i = -1; i <= 1; i += 2)
-            {
-                var band = UI.Img(art.body, SpriteFactory.UIRound(8, 1), trim, "band");
-                band.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(i * 55 * s, 0), new Vector2(20 * s, 105 * s));
-            }
-            var rim = UI.Img(art.body, SpriteFactory.UIRound(8, 1), trim.Mul(0.85f), "rim");
-            rim.rectTransform.Place(new Vector2(0.5f, 1f), Vector2.zero, new Vector2(176 * s, 16 * s));
-
+            // painted chest: body and lid are two sprites on one canvas; the lid turns about its hinge
+            bool fancy = c != null && c.id >= ChestId.Mythic && c.id <= ChestId.God;
+            var spr = PremiumIcons.Chest(wood, trim, fancy);
+            var bodyImg = UI.Img(root, spr.body, Color.white, "body");
+            bodyImg.raycastTarget = false;
+            art.body = bodyImg.rectTransform;
+            art.body.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(size * 1.06f, size * 1.06f));
+            float hinge = (PremiumIcons.LidHinge + 1f) * 0.5f;
             art.lid = UI.Rect(root, "lid");
-            art.lid.Place(new Vector2(0.5f, 0.5f), new Vector2(0, 27 * s), new Vector2(170 * s, 60 * s), new Vector2(0.5f, 0f));
-            var lidImg = UI.Img(art.lid, SpriteFactory.UIRound(30, 1), wood.Mul(1.1f), "lidBody");
+            art.lid.Place(new Vector2(0.5f, 0.5f), new Vector2(0, (hinge - 0.5f) * size * 1.06f), new Vector2(size * 1.06f, size * 1.06f), new Vector2(0.5f, hinge));
+            var lidImg = UI.Img(art.lid, spr.lid, Color.white, "lidBody");
+            lidImg.raycastTarget = false;
             lidImg.rectTransform.Stretch();
-            for (int i = -1; i <= 1; i += 2)
-            {
-                var band = UI.Img(art.lid, SpriteFactory.UIRound(8, 1), trim, "band");
-                band.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(i * 55 * s, 0), new Vector2(20 * s, 60 * s));
-            }
-            var lockBack = UI.Img(root, SpriteFactory.UIRound(10, 1), trim, "lock");
-            lockBack.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(0, 15 * s), new Vector2(44 * s, 50 * s));
-            art.gem = UI.Img(lockBack.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Diamond), Color.Lerp(trim, Color.white, 0.4f), "gem").rectTransform;
-            art.gem.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(28 * s, 28 * s));
-            if (c != null && c.id >= ChestId.Mythic && c.id <= ChestId.God)
-            {
-                var crown = UI.Img(art.lid, SpriteFactory.Shaded(SpriteFactory.Shape.Star), trim, "crown");
-                crown.rectTransform.Place(new Vector2(0.5f, 1f), new Vector2(0, 8 * s), new Vector2(46 * s, 46 * s));
-            }
+            art.gem = UI.Rect(root, "gem");
+            art.gem.Place(new Vector2(0.5f, 0.5f), new Vector2(0, -0.05f * size * 0.53f), new Vector2(28 * s, 28 * s));
             return art;
         }
     }
