@@ -5,8 +5,8 @@ namespace OneGodArmy
 {
     /// <summary>
     /// Painted battle floors, one look per world: natural flagstones (not a brick grid) with the world's own touch:
-    /// a golden mosaic ring on Olympus, glowing lava cracks in the Underworld, puddles in Atlantis, moss in Sparta,
-    /// sand drifts in Egypt, snow in Asgard, a clock ring for Kronos and glowing rifts in Chaos.
+    /// gold veins on Olympus, glowing lava cracks in the Underworld, puddles in Atlantis, moss in Sparta,
+    /// sand drifts in Egypt, snow in Asgard, a golden sheen for the Titans and glowing rifts in Chaos.
     /// </summary>
     public static class ArenaArt
     {
@@ -99,13 +99,10 @@ namespace OneGodArmy
                 float r = (new Vector2(xs, ys) - center / k).magnitude;
                 switch (w.index)
                 {
-                    case 0: // Olympus: gold veins and a mosaic ring around the middle of the field
+                    case 0: // Olympus: faint gold veins in the marble
                     {
                         float vein = Mathf.Abs(Mathf.Sin((xs * 0.7f + ys) * 0.045f + n * 7f));
                         c = Color.Lerp(c, acc, (1f - Smooth(0f, 0.07f, vein)) * 0.25f);
-                        float ring = Mathf.Abs(r - 118f);
-                        if (ring < 9f) c = Color.Lerp(c, Color.Lerp(acc, Color.white, 0.25f), (1f - Smooth(6f, 9f, ring)) * 0.8f);
-                        else if (Mathf.Abs(r - 100f) < 2.5f) c = Color.Lerp(c, acc, 0.5f);
                         break;
                     }
                     case 1: // Underworld: glowing cracks in the grout, darker stone
@@ -152,14 +149,9 @@ namespace OneGodArmy
                         flat = snow * 0.7f;
                         break;
                     }
-                    case 6: // Realm of Titans: a golden clock ring with twelve marks
+                    case 6: // Realm of Titans: a faint golden glow in the stone
                     {
-                        float ring = Mathf.Abs(r - 120f);
-                        float ang = Mathf.Atan2(ys - center.y / k, xs - center.x / k) * Mathf.Rad2Deg;
-                        float tick = Mathf.Abs(Mathf.Repeat(ang + 15f, 30f) - 15f);
-                        bool mark = r > 98f && r < 112f && tick < 2.2f;
-                        if (ring < 5f || mark) c = Color.Lerp(c, acc, 0.85f);
-                        c = Color.Lerp(c, acc, (1f - Smooth(0f, 30f, Mathf.Abs(r - 120f))) * 0.15f);
+                        c = Color.Lerp(c, acc, Smooth(0.55f, 0.8f, Mathf.PerlinNoise(xs * 0.02f + 6f, ys * 0.02f)) * 0.12f);
                         break;
                     }
                     case 7: // Chaos: rifts glowing through the grout

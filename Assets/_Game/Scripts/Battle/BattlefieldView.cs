@@ -121,9 +121,6 @@ namespace OneGodArmy
             deployZone.drawMode = SpriteDrawMode.Sliced;
             deployZone.size = new Vector2(halfWidth * 2f - 0.6f, midY - (godY + 0.5f));
             deployZone.transform.position = new Vector3(0, (midY + godY + 0.5f) * 0.5f, 0);
-            var midLine = Sprite("midLine", SpriteFactory.Flat(SpriteFactory.Shape.Box), god.themeColor.WithAlpha(0.25f), -879, true);
-            midLine.transform.position = new Vector3(0, midY, 0);
-            midLine.transform.localScale = new Vector3(halfWidth * 2f / 1.28f * 0.9f, 0.04f, 1);
 
             // God pedestal
             var ped = Sprite("pedestalShadow", SpriteFactory.Shadow, Color.white, -870);
