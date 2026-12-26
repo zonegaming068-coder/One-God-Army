@@ -183,38 +183,107 @@ namespace OneGodArmy
         {
             var p = Popup.Open(m.canvas.transform, "OLYMPUS PASS", 980, 1640, new Color(0.16f, 0.09f, 0.3f));
             var b = p.body;
-            var left = SeasonPass.EndsIn;
-            UI.Text(b, string.Format(Loc.T("{0} SEASON  •  ends in {1}d {2}h"), Loc.T(SeasonPass.SeasonName), left.Days, left.Hours), 34, new Color(0.85f, 0.75f, 1f), true)
-                .rectTransform.HBand(1, -130, 50, 30, 30, 1f);
             int tier = SeasonPass.Tier, pts = SeasonPass.Points;
-            var bar = UI.Bar(b, new Color(0.7f, 0.45f, 1f), 820, 52, "passBar");
-            bar.GetComponent<RectTransform>().Place(new Vector2(0.5f, 1), new Vector2(0, -215), new Vector2(820, 52));
             bool maxed = tier >= SeasonPass.Tiers;
             int inTier = pts - tier * SeasonPass.PointsPerTier;
-            bar.Set(maxed ? 1f : inTier / (float)SeasonPass.PointsPerTier, maxed ? Loc.T("SEASON COMPLETE!") : string.Format(Loc.T("TIER {0}  •  {1}/{2} to the next"), tier, inTier, SeasonPass.PointsPerTier));
-            UI.Text(b, string.Format(Loc.T("Win battles for {0} points, lose for {1}. First daily boss or challenge win: +{2}."), SeasonPass.WinPoints, SeasonPass.LossPoints, SeasonPass.DailyBonus), 26, Palette.TextLight, false)
-                .rectTransform.HBand(1, -285, 70, 50, 50, 1f);
 
+            // ---- header: season banner with the current tier medallion and progress
+            var head = UI.Img(b, OrnateArt.GoldFrame(new Color(0.36f, 0.16f, 0.6f), new Color(0.13f, 0.05f, 0.26f)), Color.white, "passHeader");
+            head.type = Image.Type.Sliced;
+            head.raycastTarget = false;
+            head.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -250), new Vector2(900, 250));
+            var rays = UI.Img(head.transform, OrnateArt.Rays, new Color(1f, 0.8f, 0.45f, 0.22f), "rays");
+            rays.raycastTarget = false;
+            rays.rectTransform.Place(new Vector2(0, 0.5f), new Vector2(130, 0), new Vector2(420, 420));
+            UIAnimator.On(rays).spin = 8f;
+            head.gameObject.AddComponent<RectMask2D>().padding = new Vector4(14, 14, 14, 14);
+            var med = UI.Img(head.transform, OrnateArt.Medallion, Color.white, "tierMedal");
+            med.raycastTarget = false;
+            med.rectTransform.Place(new Vector2(0, 0.5f), new Vector2(130, 0), new Vector2(190, 190));
+            var core = UI.Img(med.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Circle, 0f), new Color(0.45f, 0.2f, 0.75f), "core");
+            core.rectTransform.Stretch(34, 34, 34, 34);
+            UI.Text(med.transform, Loc.T("TIER"), 22, new Color(1f, 0.9f, 0.6f), true).rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(0, 30), new Vector2(150, 30));
+            var tn = UI.Text(med.transform, tier.ToString(), 66, Color.white, true);
+            tn.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(0, -12), new Vector2(150, 80));
+            tn.outlineWidth = 0.2f; tn.outlineColor = new Color32(40, 10, 60, 255);
+            var left = SeasonPass.EndsIn;
+            var sn = UI.Text(head.transform, string.Format(Loc.T("{0} SEASON"), Loc.T(SeasonPass.SeasonName)), 46, new Color(1f, 0.88f, 0.5f), true, TextAlignmentOptions.Left);
+            sn.rectTransform.Place(new Vector2(0, 1), new Vector2(560, -62), new Vector2(620, 60));
+            var ends = UI.Text(head.transform, string.Format(Loc.T("ends in {0}d {1}h"), left.Days, left.Hours), 28, new Color(0.85f, 0.78f, 1f), false, TextAlignmentOptions.Left);
+            ends.rectTransform.Place(new Vector2(0, 1), new Vector2(560, -112), new Vector2(620, 40));
+            var bar = UI.Bar(head.transform, new Color(1f, 0.72f, 0.2f), 600, 50, "passBar");
+            bar.GetComponent<RectTransform>().Place(new Vector2(0, 0), new Vector2(560, 64), new Vector2(600, 50));
+            bar.Set(maxed ? 1f : inTier / (float)SeasonPass.PointsPerTier, maxed ? Loc.T("SEASON COMPLETE!") : string.Format(Loc.T("{0}/{1} to tier {2}"), inTier, SeasonPass.PointsPerTier, tier + 1));
+            UI.Text(b, string.Format(Loc.T("Win battles for {0} points, lose for {1}. First daily boss or challenge win: +{2}."), SeasonPass.WinPoints, SeasonPass.LossPoints, SeasonPass.DailyBonus), 25, Palette.TextLight, false)
+                .rectTransform.HBand(1, -390, 60, 50, 50, 1f);
+
+            // ---- reward track: a gold line runs through every tier medallion, lit up to the tier reached
             var holder = UI.Rect(b, "tiers");
-            holder.Stretch(24, 340, 24, 210);
-            var content = UI.ScrollList(holder, out var scroll, 10, new RectOffset(8, 8, 6, 20));
+            holder.Stretch(24, 460, 24, 210);
+            var content = UI.ScrollList(holder, out var scroll, 0, new RectOffset(8, 8, 6, 20));
             scroll.GetComponent<RectTransform>().Stretch();
             int claimed = SeasonPass.Claimed;
+            var cardDone = OrnateArt.GoldFrame(new Color(0.16f, 0.15f, 0.22f), new Color(0.09f, 0.08f, 0.13f));
+            var cardReady = OrnateArt.GoldFrame(new Color(0.16f, 0.5f, 0.28f), new Color(0.06f, 0.26f, 0.13f));
+            var cardBig = OrnateArt.GoldFrame(new Color(0.5f, 0.22f, 0.72f), new Color(0.22f, 0.07f, 0.36f));
+            var cardLocked = OrnateArt.GoldFrame(new Color(0.22f, 0.15f, 0.38f), new Color(0.11f, 0.07f, 0.2f));
             for (int t = 1; t <= SeasonPass.Tiers; t++)
             {
                 var r = SeasonPass.RewardOf(t);
-                bool got = t <= claimed, ready = !got && t <= tier;
-                var row = UI.Row(content, r.big ? 130 : 104);
-                var fill = got ? new Color(0.12f, 0.12f, 0.18f, 0.9f) : ready ? new Color(0.2f, 0.45f, 0.25f, 0.97f) : r.big ? new Color(0.32f, 0.18f, 0.5f, 0.95f) : new Color(0.18f, 0.14f, 0.3f, 0.95f);
-                var panel = UI.Panel(row, fill, "tier" + t, r.big);
-                panel.rectTransform.Stretch();
-                UI.Text(panel.transform, t.ToString(), 46, got ? Palette.TextDim : Color.white, true).rectTransform.Place(new Vector2(0, 0.5f), new Vector2(62, 0), new Vector2(100, 80));
-                var icon = PassIcon(panel.transform, r, r.big ? 104 : 80);
-                icon.Place(new Vector2(0, 0.5f), new Vector2(180, 0), new Vector2(r.big ? 104 : 80, r.big ? 104 : 80));
-                UI.Text(panel.transform, SeasonPass.Label(r), r.big ? 38 : 32, got ? Palette.TextDim : Color.white, r.big, TextAlignmentOptions.Left).rectTransform.Stretch(250, 6, 230, 6);
-                string state = got ? Loc.T("CLAIMED") : ready ? Loc.T("READY") : "";
-                if (state != "") UI.Text(panel.transform, state, 30, got ? Palette.TextDim : new Color(0.55f, 1f, 0.6f), true).rectTransform.Place(new Vector2(1, 0.5f), new Vector2(-110, 0), new Vector2(200, 60));
-                else UI.Img(panel.transform, BlessingIcons.Ui(BlessingIcons.UiIcon.Lock), new Color(1, 1, 1, 0.45f), "lock").rectTransform.Place(new Vector2(1, 0.5f), new Vector2(-80, 0), new Vector2(54, 54));
+                bool got = t <= claimed, ready = !got && t <= tier, reached = t <= tier;
+                float h = r.big ? 150 : 124;
+                var row = UI.Row(content, h);
+                // track segment behind the medallion
+                var line = UI.Img(row, SpriteFactory.Solid, reached ? new Color(1f, 0.76f, 0.25f) : new Color(0.22f, 0.16f, 0.32f), "track");
+                line.raycastTarget = false;
+                line.rectTransform.Place(new Vector2(0, 0.5f), new Vector2(66, 0), new Vector2(14, h + 2));
+                var card = UI.Img(row, got ? cardDone : ready ? cardReady : r.big ? cardBig : cardLocked, Color.white, "tier" + t);
+                card.type = Image.Type.Sliced;
+                card.raycastTarget = false;
+                card.rectTransform.Stretch(130, 8, 4, 8);
+                var md = UI.Img(row, OrnateArt.Medallion, reached ? Color.white : new Color(0.6f, 0.55f, 0.7f), "medal");
+                md.raycastTarget = false;
+                md.rectTransform.Place(new Vector2(0, 0.5f), new Vector2(66, 0), new Vector2(r.big ? 112 : 96, r.big ? 112 : 96));
+                var mc = UI.Img(md.transform, SpriteFactory.Shaded(SpriteFactory.Shape.Circle, 0f), reached ? new Color(0.95f, 0.55f, 0.1f) : new Color(0.25f, 0.2f, 0.36f), "core");
+                mc.rectTransform.Stretch(r.big ? 20 : 17, r.big ? 20 : 17, r.big ? 20 : 17, r.big ? 20 : 17);
+                var num = UI.Text(md.transform, t.ToString(), r.big ? 40 : 34, Color.white, true);
+                num.rectTransform.Stretch();
+                num.outlineWidth = 0.2f; num.outlineColor = new Color32(30, 15, 5, 255);
+                // reward picture on a soft glow
+                var halo = UI.Img(card.transform, SpriteFactory.Glow, got ? new Color(1, 1, 1, 0.08f) : r.big ? new Color(1f, 0.8f, 0.4f, 0.55f) : new Color(0.7f, 0.6f, 1f, 0.3f), "halo");
+                halo.raycastTarget = false;
+                halo.rectTransform.Place(new Vector2(0, 0.5f), new Vector2(90, 0), new Vector2(h * 1.15f, h * 1.15f));
+                float isz = r.big ? 108 : 84;
+                var icon = PassIcon(card.transform, r, isz);
+                icon.Place(new Vector2(0, 0.5f), new Vector2(90, 0), new Vector2(isz, isz));
+                if (got) foreach (var g in icon.GetComponentsInChildren<Graphic>()) g.color = g.color * new Color(0.55f, 0.55f, 0.6f, 1f);
+                var lbl = UI.Text(card.transform, SeasonPass.Label(r), r.big ? 38 : 33, got ? Palette.TextDim : Color.white, true, TextAlignmentOptions.Left);
+                lbl.rectTransform.Stretch(170, r.big && !got ? 30 : 6, 190, 6);
+                if (r.big && !got)
+                {
+                    var tag = UI.Text(card.transform, Loc.T("GRAND REWARD"), 20, new Color(1f, 0.85f, 0.45f), true, TextAlignmentOptions.Left);
+                    tag.rectTransform.Place(new Vector2(0, 1), new Vector2(170 + 150, -38), new Vector2(300, 28));
+                }
+                if (got)
+                {
+                    var ok = UI.Text(card.transform, "✓ " + Loc.T("CLAIMED"), 26, Palette.TextDim, true);
+                    ok.rectTransform.Place(new Vector2(1, 0.5f), new Vector2(-100, 0), new Vector2(190, 50));
+                }
+                else if (ready)
+                {
+                    var pill = UI.Img(card.transform, SpriteFactory.UIRound(30, 0), new Color(0.25f, 0.85f, 0.4f), "ready");
+                    pill.raycastTarget = false;
+                    pill.rectTransform.Place(new Vector2(1, 0.5f), new Vector2(-100, 0), new Vector2(160, 58));
+                    UI.Text(pill.transform, Loc.T("READY"), 28, Color.white, true).rectTransform.Stretch();
+                    UIAnimator.On(pill).pulse = 0.06f;
+                }
+                else
+                {
+                    var lk = UI.Img(card.transform, BlessingIcons.Ui(BlessingIcons.UiIcon.Lock), new Color(1, 1, 1, 0.55f), "lock");
+                    lk.raycastTarget = false;
+                    lk.preserveAspect = true;
+                    lk.rectTransform.Place(new Vector2(1, 0.5f), new Vector2(-80, 0), new Vector2(56, 56));
+                }
             }
             // open the list near the first unclaimed tier
             Canvas.ForceUpdateCanvases();

@@ -1,0 +1,1130 @@
+fileFormatVersion: 2
+guid: c97251de213084ce299e7fe4040cab0e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8700414293072005398
+    second: hades_menu_p1_0
+  - first:
+      213: -8336430371696515343
+    second: hades_menu_p1_1
+  - first:
+      213: 5195995635065934302
+    second: hades_menu_p1_2
+  - first:
+      213: -9163687693585817762
+    second: hades_menu_p1_3
+  - first:
+      213: -8491280979520742546
+    second: hades_menu_p1_4
+  - first:
+      213: 8929367874814920420
+    second: hades_menu_p1_5
+  - first:
+      213: 4154845504338626132
+    second: hades_menu_p1_6
+  - first:
+      213: -7987954441631549687
+    second: hades_menu_p1_7
+  - first:
+      213: 8520646820135517087
+    second: hades_menu_p1_8
+  - first:
+      213: -5919537157043243754
+    second: hades_menu_p1_9
+  - first:
+      213: 6217969280295255597
+    second: hades_menu_p1_10
+  - first:
+      213: 3192060858371247481
+    second: hades_menu_p1_11
+  - first:
+      213: 2309429273798611537
+    second: hades_menu_p1_12
+  - first:
+      213: -3330366700344849935
+    second: hades_menu_p1_13
+  - first:
+      213: 5264532251368032157
+    second: hades_menu_p1_14
+  - first:
+      213: 8550652120948218746
+    second: hades_menu_p1_15
+  - first:
+      213: -8489570567018872856
+    second: hades_menu_p1_16
+  - first:
+      213: -3510826706418674898
+    second: hades_menu_p1_17
+  - first:
+      213: -6223154126002185364
+    second: hades_menu_p1_18
+  - first:
+      213: 4646974084379213194
+    second: hades_menu_p1_19
+  - first:
+      213: 6805737297331292232
+    second: hades_menu_p1_20
+  - first:
+      213: -6023037997042926167
+    second: hades_menu_p1_21
+  - first:
+      213: 1556455653839351576
+    second: hades_menu_p1_22
+  - first:
+      213: 5984833338880333319
+    second: hades_menu_p1_23
+  - first:
+      213: 5146158095704955125
+    second: hades_menu_p1_24
+  - first:
+      213: -4697825302607880943
+    second: hades_menu_p1_25
+  - first:
+      213: 8662025908484433088
+    second: hades_menu_p1_26
+  - first:
+      213: 561999151026458234
+    second: hades_menu_p1_27
+  - first:
+      213: -2123242066433228399
+    second: hades_menu_p1_28
+  - first:
+      213: -3514791197922643800
+    second: hades_menu_p1_29
+  - first:
+      213: 2734786528861840332
+    second: hades_menu_p1_30
+  - first:
+      213: -5675287189258684958
+    second: hades_menu_p1_31
+  - first:
+      213: 4455240887942460901
+    second: hades_menu_p1_32
+  - first:
+      213: 1883317846898149610
+    second: hades_menu_p1_33
+  - first:
+      213: -8710205914177153031
+    second: hades_menu_p1_34
+  - first:
+      213: -8026944588674822827
+    second: hades_menu_p1_35
+  - first:
+      213: 3236589738387730197
+    second: hades_menu_p1_36
+  - first:
+      213: 3798288648223262251
+    second: hades_menu_p1_37
+  - first:
+      213: -2878772818818719196
+    second: hades_menu_p1_38
+  - first:
+      213: 7672995783904090831
+    second: hades_menu_p1_39
+  - first:
+      213: -8598533744921437814
+    second: hades_menu_p1_40
+  - first:
+      213: -5000885385206425629
+    second: hades_menu_p1_41
+  - first:
+      213: -4838374175380845604
+    second: hades_menu_p1_42
+  - first:
+      213: 6340396472947674188
+    second: hades_menu_p1_43
+  - first:
+      213: -8285863967305853963
+    second: hades_menu_p1_44
+  - first:
+      213: 5731998716428317913
+    second: hades_menu_p1_45
+  - first:
+      213: 531253596712254555
+    second: hades_menu_p1_46
+  - first:
+      213: 4802760283956434048
+    second: hades_menu_p1_47
+  - first:
+      213: 5406552444143391316
+    second: hades_menu_30
+  - first:
+      213: -7028150447695477357
+    second: hades_menu_31
+  - first:
+      213: 7240932479521442976
+    second: hades_menu_32
+  - first:
+      213: -1070582639813068802
+    second: hades_menu_33
+  - first:
+      213: -7320475379109878922
+    second: hades_menu_34
+  - first:
+      213: 8881839342095540744
+    second: hades_menu_35
+  - first:
+      213: -1852031166150160605
+    second: hades_menu_36
+  - first:
+      213: 4607069641613199494
+    second: hades_menu_37
+  - first:
+      213: 2357448209523828984
+    second: hades_menu_38
+  - first:
+      213: -7221320842735840133
+    second: hades_menu_39
+  - first:
+      213: 8998054154232577069
+    second: hades_menu_40
+  - first:
+      213: -4604654999835625749
+    second: hades_menu_41
+  - first:
+      213: -1294573146338022161
+    second: hades_menu_42
+  - first:
+      213: -3877229119794302563
+    second: hades_menu_43
+  - first:
+      213: -7742501654930924526
+    second: hades_menu_44
+  - first:
+      213: 5289573604824696689
+    second: hades_menu_45
+  - first:
+      213: 3460766413669646552
+    second: hades_menu_46
+  - first:
+      213: -6360794788304794097
+    second: hades_menu_47
+  - first:
+      213: -6246155937272998404
+    second: hades_menu_48
+  - first:
+      213: 2018833048447127274
+    second: hades_menu_49
+  - first:
+      213: 4351012263680993265
+    second: hades_menu_50
+  - first:
+      213: -520288266376100502
+    second: hades_menu_51
+  - first:
+      213: 4720416761785001639
+    second: hades_menu_52
+  - first:
+      213: 1975573640841081337
+    second: hades_menu_53
+  - first:
+      213: -457790662256993669
+    second: hades_menu_54
+  - first:
+      213: 5028270526064523594
+    second: hades_menu_55
+  - first:
+      213: 7364126819098118469
+    second: hades_menu_56
+  - first:
+      213: -1884769803804929325
+    second: hades_menu_57
+  - first:
+      213: -9220692091366555454
+    second: hades_menu_58
+  - first:
+      213: 2787535801034476873
+    second: hades_menu_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 60
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 12
+    textureCompression: 1
+    compressionQuality: 60
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hades_menu_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1750
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452dfa48dcee70b40800000000000000
+      internalID: 5406552444143391316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_31
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1750
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395cb11976ef67e90800000000000000
+      internalID: -7028150447695477357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_32
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 1750
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0acc67cd9b5fc7460800000000000000
+      internalID: 7240932479521442976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_33
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 1750
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7fd33e2c68421f0800000000000000
+      internalID: -1070582639813068802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_34
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 1750
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673a921ad62786a90800000000000000
+      internalID: -7320475379109878922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1452
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802a1b9d2d1a24b70800000000000000
+      internalID: 8881839342095540744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_36
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1452
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fcaa487734c46e0800000000000000
+      internalID: -1852031166150160605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_37
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 1452
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68847d30e699fef30800000000000000
+      internalID: 4607069641613199494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_38
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 1452
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f86c0108a657b020800000000000000
+      internalID: 2357448209523828984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_39
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 1452
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b741b9724f6b8cb90800000000000000
+      internalID: -7221320842735840133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1154
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2cb2cc54928fdc70800000000000000
+      internalID: 8998054154232577069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_41
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1154
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be632959caaf810c0800000000000000
+      internalID: -4604654999835625749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_42
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 1154
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec23c41590c80ee0800000000000000
+      internalID: -1294573146338022161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_43
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 1154
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d913cd178a0513ac0800000000000000
+      internalID: -3877229119794302563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_44
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 1154
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21cd7f034cb1d8490800000000000000
+      internalID: -7742501654930924526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 856
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177cbd01b27586940800000000000000
+      internalID: 5289573604824696689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_46
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 856
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0c161a7bc170030800000000000000
+      internalID: 3460766413669646552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_47
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 856
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ecfe947dae9b7a0800000000000000
+      internalID: -6360794788304794097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_48
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 856
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf55523c4423159a0800000000000000
+      internalID: -6246155937272998404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_49
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 856
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee828916f5540c10800000000000000
+      internalID: 2018833048447127274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 558
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7e216e996e16c30800000000000000
+      internalID: 4351012263680993265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_51
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 558
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6549dd049097c8f0800000000000000
+      internalID: -520288266376100502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_52
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 558
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6aef5f80a428140800000000000000
+      internalID: 4720416761785001639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_53
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 558
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f135f162c5aa6b10800000000000000
+      internalID: 1975573640841081337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_54
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 558
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a5ea271d995a9f0800000000000000
+      internalID: -457790662256993669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 260
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4974ac076108c540800000000000000
+      internalID: 5028270526064523594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_56
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 260
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549454d3352a23660800000000000000
+      internalID: 7364126819098118469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_57
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 260
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d213d079d3f7d5e0800000000000000
+      internalID: -1884769803804929325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_58
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 260
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0c7de6565890080800000000000000
+      internalID: -9220692091366555454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hades_menu_59
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 260
+        width: 342
+        height: 298
+      alignment: 9
+      pivot: {x: 0.538012, y: 0.013423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d0853ca015fa620800000000000000
+      internalID: 2787535801034476873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hades_menu_30: 5406552444143391316
+      hades_menu_31: -7028150447695477357
+      hades_menu_32: 7240932479521442976
+      hades_menu_33: -1070582639813068802
+      hades_menu_34: -7320475379109878922
+      hades_menu_35: 8881839342095540744
+      hades_menu_36: -1852031166150160605
+      hades_menu_37: 4607069641613199494
+      hades_menu_38: 2357448209523828984
+      hades_menu_39: -7221320842735840133
+      hades_menu_40: 8998054154232577069
+      hades_menu_41: -4604654999835625749
+      hades_menu_42: -1294573146338022161
+      hades_menu_43: -3877229119794302563
+      hades_menu_44: -7742501654930924526
+      hades_menu_45: 5289573604824696689
+      hades_menu_46: 3460766413669646552
+      hades_menu_47: -6360794788304794097
+      hades_menu_48: -6246155937272998404
+      hades_menu_49: 2018833048447127274
+      hades_menu_50: 4351012263680993265
+      hades_menu_51: -520288266376100502
+      hades_menu_52: 4720416761785001639
+      hades_menu_53: 1975573640841081337
+      hades_menu_54: -457790662256993669
+      hades_menu_55: 5028270526064523594
+      hades_menu_56: 7364126819098118469
+      hades_menu_57: -1884769803804929325
+      hades_menu_58: -9220692091366555454
+      hades_menu_59: 2787535801034476873
+      hades_menu_p1_0: -8700414293072005398
+      hades_menu_p1_1: -8336430371696515343
+      hades_menu_p1_10: 6217969280295255597
+      hades_menu_p1_11: 3192060858371247481
+      hades_menu_p1_12: 2309429273798611537
+      hades_menu_p1_13: -3330366700344849935
+      hades_menu_p1_14: 5264532251368032157
+      hades_menu_p1_15: 8550652120948218746
+      hades_menu_p1_16: -8489570567018872856
+      hades_menu_p1_17: -3510826706418674898
+      hades_menu_p1_18: -6223154126002185364
+      hades_menu_p1_19: 4646974084379213194
+      hades_menu_p1_2: 5195995635065934302
+      hades_menu_p1_20: 6805737297331292232
+      hades_menu_p1_21: -6023037997042926167
+      hades_menu_p1_22: 1556455653839351576
+      hades_menu_p1_23: 5984833338880333319
+      hades_menu_p1_24: 5146158095704955125
+      hades_menu_p1_25: -4697825302607880943
+      hades_menu_p1_26: 8662025908484433088
+      hades_menu_p1_27: 561999151026458234
+      hades_menu_p1_28: -2123242066433228399
+      hades_menu_p1_29: -3514791197922643800
+      hades_menu_p1_3: -9163687693585817762
+      hades_menu_p1_30: 2734786528861840332
+      hades_menu_p1_31: -5675287189258684958
+      hades_menu_p1_32: 4455240887942460901
+      hades_menu_p1_33: 1883317846898149610
+      hades_menu_p1_34: -8710205914177153031
+      hades_menu_p1_35: -8026944588674822827
+      hades_menu_p1_36: 3236589738387730197
+      hades_menu_p1_37: 3798288648223262251
+      hades_menu_p1_38: -2878772818818719196
+      hades_menu_p1_39: 7672995783904090831
+      hades_menu_p1_4: -8491280979520742546
+      hades_menu_p1_40: -8598533744921437814
+      hades_menu_p1_41: -5000885385206425629
+      hades_menu_p1_42: -4838374175380845604
+      hades_menu_p1_43: 6340396472947674188
+      hades_menu_p1_44: -8285863967305853963
+      hades_menu_p1_45: 5731998716428317913
+      hades_menu_p1_46: 531253596712254555
+      hades_menu_p1_47: 4802760283956434048
+      hades_menu_p1_5: 8929367874814920420
+      hades_menu_p1_6: 4154845504338626132
+      hades_menu_p1_7: -7987954441631549687
+      hades_menu_p1_8: 8520646820135517087
+      hades_menu_p1_9: -5919537157043243754
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

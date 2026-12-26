@@ -277,6 +277,22 @@ namespace OneGodArmy
                 }
             }
 
+            if (gp.unlocked && g.playable)
+            {
+                // ability upgrades cost Essence: show what the player has right above them
+                var er = UI.Row(content, 92);
+                var chip = UI.Img(er, SpriteFactory.UIRound(40, 0), new Color(0.05f, 0.06f, 0.16f, 0.92f), "essenceBalance", true);
+                chip.rectTransform.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(620, 80));
+                var eo = chip.gameObject.AddComponent<UnityEngine.UI.Outline>();
+                eo.effectColor = Palette.Of(Currency.Essence).WithAlpha(0.8f); eo.effectDistance = new Vector2(3, -3);
+                var eic = UI.Icon(chip.transform, Currency.Essence, 66);
+                eic.Place(new Vector2(0, 0.5f), new Vector2(52, 0), new Vector2(66, 66));
+                var et = UI.Text(chip.transform, $"ESSENCE  {UI.Format(Profile.Data.essence)}", 40, Color.white, true, TextAlignmentOptions.Left);
+                et.rectTransform.Stretch(100, 0, 20, 0);
+                var eh = UI.Text(chip.transform, "upgrades powers", 24, Palette.TextDim, false, TextAlignmentOptions.Right);
+                eh.rectTransform.Stretch(100, 0, 26, 0);
+            }
+
             AbilityRow(content, "PASSIVE", g.passive.name, g.passive.description, g.themeColor, null, 0, BlessingIcons.Ability(g, 0));
             AbilityRow(content, "ACTIVE", g.active.name, g.active.description + (g.playable ? $"  Cooldown {g.active.cooldown:0}s." : ""), g.themeColor, gp.unlocked && g.playable ? (System.Action)(() => { if (Profile.UpgradeGodAbility(gp, false)) { Sfx.Play("ui_god_upgrade"); BuildPage(3); } }) : null, gp.activeLevel, BlessingIcons.Ability(g, 1));
             AbilityRow(content, "ULTIMATE", g.ultimate.name, g.ultimate.description, g.accentColor, gp.unlocked && g.playable ? (System.Action)(() => { if (Profile.UpgradeGodAbility(gp, true)) { Sfx.Play("ui_god_upgrade"); BuildPage(3); } }) : null, gp.ultimateLevel, BlessingIcons.Ability(g, 2));

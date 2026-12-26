@@ -40,7 +40,8 @@ namespace OneGodArmy
                     return;
                 }
             }
-            var set = packArt ? null : SpriteAnimSet.Load(v.animSet);
+            // big menu portraits (home, god page) use the full-resolution menu idle when the god has one
+            var set = packArt ? null : (size >= 300f ? SpriteAnimSet.LoadMenu(v.animSet) : null) ?? SpriteAnimSet.Load(v.animSet);
             if (set != null && set.idle?.frames?.Length > 0)
             {
                 // Imported character art (e.g. Zeus): approved idle pose with breathing + lightning glow.

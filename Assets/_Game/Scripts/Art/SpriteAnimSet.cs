@@ -110,6 +110,13 @@ namespace OneGodArmy
         /// <summary>Cell-space point (0..1) to local units relative to the ground pivot, at scale 1.</summary>
         public Vector2 Local(Vector2 cell) => new Vector2((cell.x - pivot.x) * cellPixels.x, (cell.y - pivot.y) * cellPixels.y) / pixelsPerUnit;
 
+        /// <summary>Full-resolution idle-only set for big menu portraits (Characters/&lt;id&gt;_Menu_AnimSet), or null.</summary>
+        public static SpriteAnimSet LoadMenu(string id)
+        {
+            if (string.IsNullOrEmpty(id) || id.Contains("/")) return null;
+            return Resources.Load<SpriteAnimSet>("Characters/" + id + "_Menu_AnimSet");
+        }
+
         public static SpriteAnimSet Load(string id)
         {
             if (string.IsNullOrEmpty(id)) return null;

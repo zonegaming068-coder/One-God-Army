@@ -24,14 +24,14 @@ namespace OneGodArmy
 
         public static readonly Prize[] Prizes =
         {
-            new Prize { label = "300 Gold", currency = Currency.Gold, amount = 300, weight = 22, color = new Color(0.86f, 0.62f, 0.12f) },
-            new Prize { label = "10 Crystals", currency = Currency.Crystals, amount = 10, weight = 18, color = new Color(0.16f, 0.5f, 0.85f) },
-            new Prize { label = "60 Essence", currency = Currency.Essence, amount = 60, weight = 14, color = new Color(0.55f, 0.28f, 0.78f) },
-            new Prize { label = "800 Gold", currency = Currency.Gold, amount = 800, weight = 14, color = new Color(0.86f, 0.62f, 0.12f) },
-            new Prize { label = "Basic Chest", isChest = true, chest = ChestId.Basic, weight = 10, color = new Color(0.55f, 0.33f, 0.16f) },
-            new Prize { label = "25 Crystals", currency = Currency.Crystals, amount = 25, weight = 10, color = new Color(0.16f, 0.5f, 0.85f) },
-            new Prize { label = "2000 Gold", currency = Currency.Gold, amount = 2000, weight = 8, color = new Color(0.86f, 0.62f, 0.12f) },
-            new Prize { label = "Royal Chest", isChest = true, chest = ChestId.Royal, weight = 4, color = new Color(0.85f, 0.2f, 0.25f) },
+            new Prize { label = "300 Gold", currency = Currency.Gold, amount = 300, weight = 22, color = new Color(0.98f, 0.66f, 0.1f) },
+            new Prize { label = "10 Crystals", currency = Currency.Crystals, amount = 10, weight = 18, color = new Color(0.12f, 0.5f, 1f) },
+            new Prize { label = "60 Essence", currency = Currency.Essence, amount = 60, weight = 14, color = new Color(0.62f, 0.25f, 0.92f) },
+            new Prize { label = "800 Gold", currency = Currency.Gold, amount = 800, weight = 14, color = new Color(0.98f, 0.66f, 0.1f) },
+            new Prize { label = "Basic Chest", isChest = true, chest = ChestId.Basic, weight = 10, color = new Color(0.2f, 0.72f, 0.35f) },
+            new Prize { label = "25 Crystals", currency = Currency.Crystals, amount = 25, weight = 10, color = new Color(0.12f, 0.5f, 1f) },
+            new Prize { label = "2000 Gold", currency = Currency.Gold, amount = 2000, weight = 8, color = new Color(0.98f, 0.66f, 0.1f) },
+            new Prize { label = "Royal Chest", isChest = true, chest = ChestId.Royal, weight = 4, color = new Color(0.92f, 0.18f, 0.28f) },
         };
 
         public const int FreeSpins = 1, AdSpins = 1;
@@ -66,52 +66,69 @@ namespace OneGodArmy
             int n = Prizes.Length;
             float seg = 360f / n;
 
-            var glow = UI.Img(b, SpriteFactory.Glow, Palette.Gold.WithAlpha(0.45f), "glow");
-            glow.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -440), new Vector2(size + 260, size + 260));
-            var rim = UI.Img(b, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), Palette.Gold, "rim");
-            rim.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -440), new Vector2(size + 44, size + 44));
+            const float cy = -470f;
+            // backdrop: slow golden rays and a warm glow behind the wheel
+            var rays = UI.Img(b, OrnateArt.Rays, new Color(1f, 0.82f, 0.4f, 0.32f), "rays");
+            rays.raycastTarget = false;
+            rays.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, cy), new Vector2(size + 420, size + 420));
+            UIAnimator.On(rays).spin = 6f;
+            var glow = UI.Img(b, SpriteFactory.Glow, new Color(1f, 0.7f, 0.25f, 0.5f), "glow");
+            glow.raycastTarget = false;
+            glow.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, cy), new Vector2(size + 200, size + 200));
+
+            var shadow = UI.Img(b, SpriteFactory.Glow, new Color(0, 0, 0, 0.55f), "shadow");
+            shadow.raycastTarget = false;
+            shadow.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(10, cy - 18), new Vector2(size + 60, size + 60));
 
             var wheel = UI.Rect(b, "wheel");
-            wheel.Place(new Vector2(0.5f, 1), new Vector2(0, -440), new Vector2(size, size));
+            wheel.Place(new Vector2(0.5f, 1), new Vector2(0, cy), new Vector2(size, size));
+            var colors = new Color[n];
+            for (int i = 0; i < n; i++) colors[i] = Prizes[i].color;
+            var face = UI.Img(wheel, OrnateArt.WheelFace(colors), Color.white, "face");
+            face.raycastTarget = false;
+            face.rectTransform.Stretch();
             for (int i = 0; i < n; i++)
             {
-                var s = UI.Img(wheel, SpriteFactory.Flat(SpriteFactory.Shape.Circle), i % 2 == 0 ? Prizes[i].color : Color.Lerp(Prizes[i].color, Color.black, 0.22f), "seg" + i);
-                s.rectTransform.Stretch();
-                s.type = Image.Type.Filled;
-                s.fillMethod = Image.FillMethod.Radial360;
-                s.fillOrigin = (int)Image.Origin360.Top;
-                s.fillClockwise = true;
-                s.fillAmount = 1f / n;
-                s.rectTransform.localRotation = Quaternion.Euler(0, 0, -i * seg);
-
+                // prize picture and amount, reading outwards from the hub
                 float a = (i + 0.5f) * seg;
-                var holder = UI.Rect(wheel, "label" + i);
-                holder.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(0, 0));
+                var holder = UI.Rect(wheel, "prize" + i);
+                holder.Place(new Vector2(0.5f, 0.5f), Vector2.zero, Vector2.zero);
                 holder.localRotation = Quaternion.Euler(0, 0, -a);
-                var t = UI.Text(holder, Prizes[i].isChest ? Prizes[i].label : Prizes[i].label.Replace(" ", "\n"), 34, Color.white, true);
-                t.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(0, size * 0.33f), new Vector2(170, 110));
-                t.outlineWidth = 0.2f;
-                t.outlineColor = new Color32(30, 20, 10, 255);
+                var pr = Prizes[i];
+                RectTransform pic = pr.isChest ? ChestArt.Create(holder, GameDatabase.Instance.Chest(pr.chest), 92) : UI.Icon(holder, pr.currency, 78);
+                pic.Place(new Vector2(0.5f, 0.5f), new Vector2(0, size * 0.355f), pic.sizeDelta);
+                var t = UI.Text(holder, pr.isChest ? pr.label.Split(' ')[0].ToUpperInvariant() : UI.Format(pr.amount), pr.isChest ? 26 : 38, Color.white, true);
+                t.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(0, size * 0.235f), new Vector2(170, 50));
+                t.outlineWidth = 0.25f;
+                t.outlineColor = new Color32(25, 12, 4, 255);
+                t.raycastTarget = false;
             }
-            for (int i = 0; i < n; i++)
+            // rim lights
+            var bulbs = new Image[n * 2];
+            for (int i = 0; i < bulbs.Length; i++)
             {
-                var line = UI.Img(wheel, SpriteFactory.Flat(SpriteFactory.Shape.Box), new Color(1f, 0.92f, 0.65f, 0.9f), "line" + i);
-                line.rectTransform.pivot = new Vector2(0.5f, 0f);
-                line.rectTransform.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(6, size * 0.5f));
-                line.rectTransform.localRotation = Quaternion.Euler(0, 0, -i * seg);
+                float a = (i + 0.5f) * 360f / bulbs.Length * Mathf.Deg2Rad;
+                var bl = UI.Img(wheel, OrnateArt.Bulb, Color.white, "bulb" + i);
+                bl.raycastTarget = false;
+                bl.rectTransform.Place(new Vector2(0.5f, 0.5f), new Vector2(Mathf.Sin(a), Mathf.Cos(a)) * size * 0.4675f, new Vector2(48, 48));
+                bulbs[i] = bl;
             }
-            var hub = UI.Img(wheel, SpriteFactory.Shaded(SpriteFactory.Shape.Circle), Palette.Gold, "hub");
-            hub.rectTransform.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(120, 120));
-            var star = UI.Img(hub.transform, BlessingIcons.Ui(BlessingIcons.UiIcon.Star), Color.white, "star");
-            star.rectTransform.Stretch(18, 18, 18, 18);
-            star.preserveAspect = true;
+            var lights = wheel.gameObject.AddComponent<WheelLights>();
+            lights.bulbs = bulbs;
+            var hub = UI.Img(wheel, OrnateArt.Hub, Color.white, "hub");
+            hub.raycastTarget = false;
+            hub.rectTransform.Place(new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(150, 150));
 
-            var pointer = UI.Img(b, SpriteFactory.Shaded(SpriteFactory.Shape.Triangle), Palette.ButtonRed, "pointer");
-            pointer.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, -440 + size * 0.5f + 6), new Vector2(70, 80));
-            pointer.rectTransform.localRotation = Quaternion.Euler(0, 0, 180);
+            var pointer = UI.Img(b, OrnateArt.Pointer, Color.white, "pointer");
+            pointer.raycastTarget = false;
+            pointer.rectTransform.pivot = new Vector2(0.5f, 0.75f);
+            pointer.rectTransform.Place(new Vector2(0.5f, 1), new Vector2(0, cy + size * 0.5f + 30f), new Vector2(110, 110));
+            lights.pointer = pointer.rectTransform;
+            lights.wheel = wheel;
+            lights.segment = seg;
 
             var info = UI.Text(b, "", 32, Palette.TextLight, false);
-            info.rectTransform.HBand(0, 290, 60, 40, 40, 0f);
+            info.rectTransform.HBand(0, 260, 60, 40, 40, 0f);
 
             Button spinBtn = null;
             bool spinning = false;
@@ -155,12 +172,15 @@ namespace OneGodArmy
             void StartSpin()
             {
                 spinning = true;
+                lights.spinning = true;
                 int idx = Spin();
                 if (spinBtn != null) spinBtn.interactable = false;
                 Sfx.Play("ui_click");
                 p.StartCoroutine(Turn(wheel, (idx + 0.5f) * seg + Random.Range(-seg * 0.3f, seg * 0.3f), () =>
                 {
                     spinning = false;
+                    lights.spinning = false;
+                    lights.Celebrate();
                     var prize = Prizes[idx];
                     Sfx.Play(prize.isChest || prize.weight <= 8 ? "ui_reward" : "ui_gold");
                     Fx.Shake(prize.weight <= 8 ? 0.08f : 0.04f);
@@ -191,6 +211,40 @@ namespace OneGodArmy
             }
             if (wheel != null) wheel.localRotation = Quaternion.Euler(0, 0, end);
             done?.Invoke();
+        }
+    }
+
+    /// <summary>Wheel rim lights (chase while spinning, slow twinkle when idle, flash on a win) and the pointer
+    /// flicking back as each divider passes it.</summary>
+    public class WheelLights : MonoBehaviour
+    {
+        public Image[] bulbs;
+        public RectTransform pointer, wheel;
+        public float segment = 45f;
+        public bool spinning;
+        float t, flash, kick, lastZ;
+
+        public void Celebrate() => flash = 1.6f;
+
+        void Update()
+        {
+            float dt = Time.unscaledDeltaTime;
+            t += dt;
+            flash = Mathf.Max(0f, flash - dt);
+            for (int i = 0; i < bulbs.Length; i++)
+            {
+                float on;
+                if (flash > 0f) on = Mathf.Repeat(t * 6f, 1f) < 0.5f ? 1f : 0.25f;
+                else if (spinning) on = Mathf.Repeat(t * 10f - i * 0.5f, 3f) < 1f ? 1f : 0.3f;
+                else on = (i % 2 == (int)(t * 1.2f) % 2) ? 1f : 0.45f;
+                bulbs[i].color = new Color(1f, 0.85f + 0.15f * on, 0.45f + 0.55f * on, 0.55f + 0.45f * on);
+            }
+            if (pointer == null || wheel == null) return;
+            float z = wheel.localEulerAngles.z;
+            if (Mathf.FloorToInt(z / segment) != Mathf.FloorToInt(lastZ / segment) && spinning) kick = 1f;
+            lastZ = z;
+            kick = Mathf.Max(0f, kick - dt * 6f);
+            pointer.localRotation = Quaternion.Euler(0, 0, -kick * 18f);
         }
     }
 }
