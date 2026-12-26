@@ -1,0 +1,80 @@
+#!/usr/bin/env python3
+"""Replaces a boss's art with a free sprite pack (strips of square frames, one PNG per animation).
+Converts the strips into the enemy pack layout (512 px boss cells, 4 columns, feet on the pack's ground
+line), runs the normal enemy atlas builder for that one boss and updates enemy_sprites.json.
+
+Run:  python3 Tools/build_free_boss.py <boss_id>
+Then rebuild ONLY that boss in Unity (PrepareImporter / SliceAtlases / BuildEnemy with the existing
+Character_Base placeholders). The full 'Rebuild Enemy Sprites' menu recreates Character_Base and
+would break the hero override controllers."""
+import json, os, sys
+from PIL import Image
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_enemy_sprites as B
+
+FW = 512
+# src: folder under ArtSource; fs: source frame size; k: integer upscale (nearest); cx/feet: figure centre
+# and feet line in the source frame; ppu: physical size (lower = bigger); clips: name -> (file, frames slice, fps, loop, impact)
+BOSSES = {
+    "minotaur_king": dict(src="CraftPix/Minotaur", fs=128, k=4, cx=58.5, feet=128, ppu=300, clips={
+        "idle": ("Idle", None, 10, True, None), "walk": ("Walk", None, 12, True, None),
+        "attack": ("Attack", None, 10, False, 3), "hit": ("Hurt", None, 12, False, None),
+        "death": ("Dead", None, 8, False, None), "special": ("Attack", None, 7, False, 3),
+        "entrance": ("Idle", slice(0, 6), 8, False, None), "enrage": ("Attack", [0, 1, 2, 0, 1, 2], 10, False, None),
+        "special_ground_slam": ("Attack", None, 7, False, 3), "special_charge": ("Walk", None, 18, False, 6)}),
+    "cerberus": dict(src="CraftPix/EvilWizard2", fs=250, k=2, cx=128, feet=167, ppu=120, clips={
+        "idle": ("Idle", None, 10, True, None), "walk": ("Run", None, 12, True, None),
+        "attack": ("Attack1", None, 12, False, 4), "hit": ("Take_hit", None, 12, False, None),
+        "death": ("Death", None, 9, False, None), "special": ("Attack2", None, 10, False, 5),
+        "entrance": ("Fall", [0, 1, 0, 1], 8, False, None), "enrage": ("Attack2", [0, 1, 2, 3, 2, 1], 10, False, None),
+        "special_charge": ("Run", None, 18, False, 4), "special_volley": ("Attack1", None, 12, False, 4)}),
+}
+
+
+def main(bid):
+    c = BOSSES[bid]
+    src = os.path.join(B.ROOT, "ArtSource", c["src"])
+    grid_dir = os.path.join(src, "grid")
+    os.makedirs(grid_dir, exist_ok=True)
+    fs, k = c["fs"], c["k"]
+    feet_y = FW - B.GROUND * FW
+    ox, oy = int(FW / 2 - c["cx"] * k), int(feet_y - c["feet"] * k)
+
+    def strip(name):
+        s = Image.open(os.path.join(src, name + ".png")).convert("RGBA")
+        return [s.crop((i * fs, 0, i * fs + fs, fs)) for i in range(s.width // fs)]
+
+    def grid(frames, out):
+        cols, rows = 4, (len(frames) + 3) // 4
+        sheet = Image.new("RGBA", (cols * FW, rows * FW), (0, 0, 0, 0))
+        for i, f in enumerate(frames):
+            big = f.resize((fs * k, fs * k), Image.NEAREST)
+            cell = Image.new("RGBA", (FW, FW), (0, 0, 0, 0))
+            cell.paste(big, (ox, oy), big)
+            sheet.paste(cell, ((i % cols) * FW, (i // cols) * FW))
+        sheet.save(os.path.join(grid_dir, out + ".png"))
+
+    anims, cache = [], {}
+    for name, (file, sel, fps, loop, imp) in c["clips"].items():
+        fr = cache.setdefault(file, strip(file))
+        fr = fr if sel is None else (fr[sel] if isinstance(sel, slice) else [fr[i] for i in sel])
+        grid(fr, name)
+        anims.append({"animation": name, "path": "grid/%s.png" % name, "frames": len(fr), "frameWidth": FW, "frameHeight": FW, "fps": fps, "loop": loop, "impactFrame": imp})
+    cache["Idle"][0].resize((512, 512), Image.NEAREST).save(os.path.join(grid_dir, "portrait.png"))
+
+    m = json.load(open(os.path.join(B.SRC, "manifest.json")))
+    e = dict([x for x in m["enemies"] if x["id"] == bid][0])
+    e["portrait"] = "grid/portrait.png"
+    base = ("idle", "walk", "attack", "hit", "death", "special")
+    e["animations"] = [a for a in anims if a["animation"] in base]
+    extra = [dict(a, _abs=os.path.join(src, a["path"])) for a in anims if a["animation"] not in base]
+    B.SOURCE_PPU = {**B.SOURCE_PPU, FW: c["ppu"]}
+    r = B.build_enemy(e, src=src, extra=extra, scale={FW: 0.5})
+    meta = json.load(open(B.META))
+    meta["enemies"] = [r if x["id"] == bid else x for x in meta["enemies"]]
+    json.dump(meta, open(B.META, "w"), indent=1)
+    print(bid, r["cell"], "unique", r["uniqueFrames"], "height %.2f" % r["height"], r["atlasSizes"], r["atlases"])
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])

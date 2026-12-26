@@ -220,6 +220,7 @@ MonoBehaviour:
     impactFrame: 6
   holdDeathFrame: 0
   godIdleEffects: 0
+  flatArt: 1
   referenceSize: 1
   shadowWidth: 0.646
   pivot: {x: 0.5, y: 0.007853403}

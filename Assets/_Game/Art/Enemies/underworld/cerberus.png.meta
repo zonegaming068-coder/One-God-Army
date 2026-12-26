@@ -178,7 +178,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -192,7 +192,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 240
+  spritePixelsToUnits: 60
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -241,11 +241,11 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: WebGL
-    maxTextureSize: 1024
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: 29
     textureCompression: 1
-    compressionQuality: 35
+    compressionQuality: 70
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
@@ -285,12 +285,12 @@ TextureImporter:
       name: cerberus_10
       rect:
         serializedVersion: 2
-        x: 846
-        y: 1256
-        width: 282
-        height: 314
+        x: 932
+        y: 942
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -307,12 +307,12 @@ TextureImporter:
       name: cerberus_11
       rect:
         serializedVersion: 2
-        x: 1128
-        y: 1256
-        width: 282
-        height: 314
+        x: 1165
+        y: 942
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -329,12 +329,12 @@ TextureImporter:
       name: cerberus_12
       rect:
         serializedVersion: 2
-        x: 1410
-        y: 1256
-        width: 282
-        height: 314
+        x: 0
+        y: 785
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -351,12 +351,12 @@ TextureImporter:
       name: cerberus_13
       rect:
         serializedVersion: 2
-        x: 1692
-        y: 1256
-        width: 282
-        height: 314
+        x: 233
+        y: 785
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -373,12 +373,12 @@ TextureImporter:
       name: cerberus_14
       rect:
         serializedVersion: 2
-        x: 0
-        y: 942
-        width: 282
-        height: 314
+        x: 466
+        y: 785
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -395,12 +395,12 @@ TextureImporter:
       name: cerberus_15
       rect:
         serializedVersion: 2
-        x: 282
-        y: 942
-        width: 282
-        height: 314
+        x: 699
+        y: 785
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -417,12 +417,12 @@ TextureImporter:
       name: cerberus_16
       rect:
         serializedVersion: 2
-        x: 564
-        y: 942
-        width: 282
-        height: 314
+        x: 932
+        y: 785
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -439,12 +439,12 @@ TextureImporter:
       name: cerberus_17
       rect:
         serializedVersion: 2
-        x: 846
-        y: 942
-        width: 282
-        height: 314
+        x: 1165
+        y: 785
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -461,12 +461,12 @@ TextureImporter:
       name: cerberus_18
       rect:
         serializedVersion: 2
-        x: 1128
-        y: 942
-        width: 282
-        height: 314
+        x: 0
+        y: 628
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -483,12 +483,12 @@ TextureImporter:
       name: cerberus_19
       rect:
         serializedVersion: 2
-        x: 1410
-        y: 942
-        width: 282
-        height: 314
+        x: 233
+        y: 628
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -505,12 +505,12 @@ TextureImporter:
       name: cerberus_20
       rect:
         serializedVersion: 2
-        x: 1692
-        y: 942
-        width: 282
-        height: 314
+        x: 466
+        y: 628
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -527,12 +527,12 @@ TextureImporter:
       name: cerberus_21
       rect:
         serializedVersion: 2
-        x: 0
+        x: 699
         y: 628
-        width: 282
-        height: 314
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -549,12 +549,12 @@ TextureImporter:
       name: cerberus_22
       rect:
         serializedVersion: 2
-        x: 282
+        x: 932
         y: 628
-        width: 282
-        height: 314
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -571,12 +571,12 @@ TextureImporter:
       name: cerberus_23
       rect:
         serializedVersion: 2
-        x: 564
+        x: 1165
         y: 628
-        width: 282
-        height: 314
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -593,12 +593,12 @@ TextureImporter:
       name: cerberus_24
       rect:
         serializedVersion: 2
-        x: 846
-        y: 628
-        width: 282
-        height: 314
+        x: 0
+        y: 471
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -615,12 +615,12 @@ TextureImporter:
       name: cerberus_25
       rect:
         serializedVersion: 2
-        x: 1128
-        y: 628
-        width: 282
-        height: 314
+        x: 233
+        y: 471
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -637,12 +637,12 @@ TextureImporter:
       name: cerberus_26
       rect:
         serializedVersion: 2
-        x: 1410
-        y: 628
-        width: 282
-        height: 314
+        x: 466
+        y: 471
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -659,12 +659,12 @@ TextureImporter:
       name: cerberus_27
       rect:
         serializedVersion: 2
-        x: 1692
-        y: 628
-        width: 282
-        height: 314
+        x: 699
+        y: 471
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -681,12 +681,12 @@ TextureImporter:
       name: cerberus_28
       rect:
         serializedVersion: 2
-        x: 0
-        y: 314
-        width: 282
-        height: 314
+        x: 932
+        y: 471
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -703,12 +703,12 @@ TextureImporter:
       name: cerberus_29
       rect:
         serializedVersion: 2
-        x: 282
-        y: 314
-        width: 282
-        height: 314
+        x: 1165
+        y: 471
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -725,12 +725,12 @@ TextureImporter:
       name: cerberus_30
       rect:
         serializedVersion: 2
-        x: 564
+        x: 0
         y: 314
-        width: 282
-        height: 314
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -747,12 +747,12 @@ TextureImporter:
       name: cerberus_31
       rect:
         serializedVersion: 2
-        x: 846
+        x: 233
         y: 314
-        width: 282
-        height: 314
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -769,12 +769,12 @@ TextureImporter:
       name: cerberus_32
       rect:
         serializedVersion: 2
-        x: 1128
+        x: 466
         y: 314
-        width: 282
-        height: 314
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -791,12 +791,12 @@ TextureImporter:
       name: cerberus_33
       rect:
         serializedVersion: 2
-        x: 1410
+        x: 699
         y: 314
-        width: 282
-        height: 314
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -813,12 +813,12 @@ TextureImporter:
       name: cerberus_34
       rect:
         serializedVersion: 2
-        x: 1692
+        x: 932
         y: 314
-        width: 282
-        height: 314
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -835,12 +835,12 @@ TextureImporter:
       name: cerberus_35
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 282
-        height: 314
+        x: 1165
+        y: 314
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -857,12 +857,12 @@ TextureImporter:
       name: cerberus_36
       rect:
         serializedVersion: 2
-        x: 282
-        y: 0
-        width: 282
-        height: 314
+        x: 0
+        y: 157
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -879,12 +879,12 @@ TextureImporter:
       name: cerberus_37
       rect:
         serializedVersion: 2
-        x: 564
-        y: 0
-        width: 282
-        height: 314
+        x: 233
+        y: 157
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -901,12 +901,12 @@ TextureImporter:
       name: cerberus_38
       rect:
         serializedVersion: 2
-        x: 846
-        y: 0
-        width: 282
-        height: 314
+        x: 466
+        y: 157
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -923,12 +923,12 @@ TextureImporter:
       name: cerberus_39
       rect:
         serializedVersion: 2
-        x: 1128
-        y: 0
-        width: 282
-        height: 314
+        x: 699
+        y: 157
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -945,12 +945,12 @@ TextureImporter:
       name: cerberus_40
       rect:
         serializedVersion: 2
-        x: 1410
-        y: 0
-        width: 282
-        height: 314
+        x: 932
+        y: 157
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -967,12 +967,12 @@ TextureImporter:
       name: cerberus_41
       rect:
         serializedVersion: 2
-        x: 1692
-        y: 0
-        width: 282
-        height: 314
+        x: 1165
+        y: 157
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -990,11 +990,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 1570
-        width: 282
-        height: 314
+        y: 1099
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1011,12 +1011,12 @@ TextureImporter:
       name: cerberus_01
       rect:
         serializedVersion: 2
-        x: 282
-        y: 1570
-        width: 282
-        height: 314
+        x: 233
+        y: 1099
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1033,12 +1033,12 @@ TextureImporter:
       name: cerberus_02
       rect:
         serializedVersion: 2
-        x: 564
-        y: 1570
-        width: 282
-        height: 314
+        x: 466
+        y: 1099
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1055,12 +1055,12 @@ TextureImporter:
       name: cerberus_03
       rect:
         serializedVersion: 2
-        x: 846
-        y: 1570
-        width: 282
-        height: 314
+        x: 699
+        y: 1099
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1077,12 +1077,12 @@ TextureImporter:
       name: cerberus_04
       rect:
         serializedVersion: 2
-        x: 1128
-        y: 1570
-        width: 282
-        height: 314
+        x: 932
+        y: 1099
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1099,12 +1099,12 @@ TextureImporter:
       name: cerberus_05
       rect:
         serializedVersion: 2
-        x: 1410
-        y: 1570
-        width: 282
-        height: 314
+        x: 1165
+        y: 1099
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1121,12 +1121,12 @@ TextureImporter:
       name: cerberus_06
       rect:
         serializedVersion: 2
-        x: 1692
-        y: 1570
-        width: 282
-        height: 314
+        x: 0
+        y: 942
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1143,12 +1143,12 @@ TextureImporter:
       name: cerberus_07
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1256
-        width: 282
-        height: 314
+        x: 233
+        y: 942
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1165,12 +1165,12 @@ TextureImporter:
       name: cerberus_08
       rect:
         serializedVersion: 2
-        x: 282
-        y: 1256
-        width: 282
-        height: 314
+        x: 466
+        y: 942
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1187,12 +1187,12 @@ TextureImporter:
       name: cerberus_09
       rect:
         serializedVersion: 2
-        x: 564
-        y: 1256
-        width: 282
-        height: 314
+        x: 699
+        y: 942
+        width: 233
+        height: 157
       alignment: 9
-      pivot: {x: 0.5, y: 0.06361323}
+      pivot: {x: 0.5, y: 0.09235669}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1201,6 +1201,50 @@ TextureImporter:
       bones: []
       spriteID: d1e2f16e3567043e19f614395cc4ec1a
       internalID: -672346158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 233
+        height: 157
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09235669}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baaade28adb6e493da0d0d068d3b40b4
+      internalID: -288993676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cerberus_43
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 0
+        width: 233
+        height: 157
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09235669}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ace5fbd51ff442b99db21463ba86892
+      internalID: -1755923909
       vertices: []
       indices: 
       edges: []
@@ -1261,6 +1305,8 @@ TextureImporter:
       cerberus_39: 6219202188859176345
       cerberus_40: 7137709513829379909
       cerberus_41: -2673255995667625802
+      cerberus_42: -288993676
+      cerberus_43: -1755923909
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

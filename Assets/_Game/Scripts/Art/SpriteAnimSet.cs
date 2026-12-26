@@ -54,6 +54,8 @@ namespace OneGodArmy
         [Header("Kind")]
         [Tooltip("Zeus-style idle extras: breathing stretch, lightning glows, bolt hand-swap sparks.")]
         public bool godIdleEffects = true;
+        /// <summary>Pixel-art sheets (free boss packs): no volume shading, which smears thin pixel detail.</summary>
+        public bool flatArt;
         [Tooltip("VisualSpec.size at which the art shows at worldScale (gods 1.6; enemies 1 = their relative size applies once).")]
         public float referenceSize = 1.6f;
         [Tooltip("Ground shadow width in world units at scale 1.")]

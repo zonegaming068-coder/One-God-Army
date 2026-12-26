@@ -148,7 +148,7 @@ namespace OneGodArmy
         void BuildSpriteArt()
         {
             float k = SpriteScale;
-            anim = SpriteRigAnimator.Create(rig, animSet, animSet.godIdleEffects ? Mats.Sprite : Mats.Character);
+            anim = SpriteRigAnimator.Create(rig, animSet, animSet.godIdleEffects || animSet.flatArt ? Mats.Sprite : Mats.Character);
             anim.transform.localScale = Vector3.one * k;
             anim.sr.sortingOrder = 0;
             renderers.Add(anim.sr);
